@@ -7,7 +7,8 @@ module ExtendableEnum
     end
 
     def values
-      @mapping.freeze
+      # return a frozen copy, freezing @mapping itself would break later add_value calls
+      @mapping.dup.freeze
     end
   end
 
