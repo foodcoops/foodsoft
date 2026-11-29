@@ -330,7 +330,7 @@ class FinanceReport < RenderPdf
     return @general_rows if defined?(@general_rows)
 
     unassigned = FinancialTransaction.where(ordergroup_id: nil)
-    @general_rows = unassigned.where(created_on: @from..@to).exists? ||
+    @general_rows = unassigned.exists?(created_on: @from..@to) ||
                     unassigned.where(created_on: ...@from).sum(:amount) != 0
   end
 
