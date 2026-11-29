@@ -411,13 +411,13 @@ class FinanceReport < RenderPdf
       @data.each do |r|
         range.each do |idx|
           sum_row[idx] += r[idx] if r[idx]
-          r[idx] = number_to_currency(r[idx]) if r[idx]
+          r[idx] = number_to_currency(r[idx]).tr("\u202F", ' ') if r[idx]
         end
       end
 
       sum_row[0] = I18n.t('documents.finance_report.sum')
       range.each do |idx|
-        sum_row[idx] = number_to_currency(sum_row[idx])
+        sum_row[idx] = number_to_currency(sum_row[idx]).tr("\u202F", ' ')
       end
 
       [@header, *@data, sum_row]
