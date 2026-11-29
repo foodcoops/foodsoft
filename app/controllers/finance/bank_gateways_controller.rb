@@ -21,10 +21,10 @@ class Finance::BankGatewaysController < Finance::BaseController
 
     # Back to where the user came from, or to the account that was imported.
     redirect_back fallback_location: redirect_to_url, notice: t('.notice', count: count)
-  rescue StandardError => error
-    report_callback_failure error
+  rescue StandardError => e
+    report_callback_failure e
     redirect_to_url ||= redirect_url_for nil
-    redirect_to redirect_to_url, alert: t('errors.general_msg', msg: error.message)
+    redirect_to redirect_to_url, alert: t('errors.general_msg', msg: e.message)
   end
 
   def import
@@ -44,8 +44,8 @@ class Finance::BankGatewaysController < Finance::BaseController
 
     location = @bank_gateway.connector.pay_and_import_url callback_uri, user, nil, reconfigure: reconfigure
     redirect_to location, status: :found, allow_other_host: true
-  rescue StandardError => error
-    redirect_to finance_bank_accounts_url, alert: t('errors.general_msg', msg: error.message)
+  rescue StandardError => e
+    redirect_to finance_bank_accounts_url, alert: t('errors.general_msg', msg: e.message)
   end
 
   private

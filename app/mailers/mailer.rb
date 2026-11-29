@@ -107,7 +107,7 @@ class Mailer < ActionMailer::Base
     @user = bankgateway.unattended_user
 
     mail to: @user,
-      subject: I18n.t('mailer.failure_in_unattended_bank_import.subject', bankgateway: bankgateway.name)
+         subject: I18n.t('mailer.failure_in_unattended_bank_import.subject', bankgateway: bankgateway.name)
   end
 
   def not_enough_users_assigned(task, user)

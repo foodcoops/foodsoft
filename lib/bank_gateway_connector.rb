@@ -67,10 +67,8 @@ class BankGatewayConnector
     # always sent to the gateway host, so the dangerous shapes are the ones a server
     # resolves against itself -- a parent traversal, and a bare '*' that some
     # backends read as a wildcard route instead of a literal name.
-    unsafe = lambda { |segment| ['.', '..', '*'].include?(segment) || segment.match?(/\A%2e|%2e%2e\z/i) }
-    unless result.match?(RESULT_REFERENCE) && result.split('/').none? { |segment| unsafe.call(segment) }
-      raise Error, I18n.t('bank_gateway_connector.invalid_result_url')
-    end
+    unsafe = ->(segment) { ['.', '..', '*'].include?(segment) || segment.match?(/\A%2e|%2e%2e\z/i) }
+    raise Error, I18n.t('bank_gateway_connector.invalid_result_url') unless result.match?(RESULT_REFERENCE) && result.split('/').none? { |segment| unsafe.call(segment) }
 
     # A reference handed back by a gateway whose url carries a base path is
     # relative to that base; one from a host-only url is already the full path.
@@ -117,7 +115,7 @@ class BankGatewayConnector
         unknown << iban
         next
       end
-      next if allowed && !allowed.include?(iban)
+      next if allowed&.exclude?(iban)
 
       baii = BankAccountInformationImporter.new(ba)
       ret += baii.import_data! t
@@ -209,17 +207,17 @@ class BankGatewayConnector
     bank_account.import_continuation_point.to_s.strip.presence
   end
 
-  def http_request(&block)
+  def http_request(&)
     url = result_uri
     use_ssl = url.scheme == 'https'
     raise Error, I18n.t('bank_gateway_connector.insecure_gateway_url') unless use_ssl || Rails.env.development?
 
-    ret = Net::HTTP.start(url.hostname, url.port, use_ssl: use_ssl, &block)
+    ret = Net::HTTP.start(url.hostname, url.port, use_ssl: use_ssl, &)
     if ret.code.to_i >= 400
       message = ret.message
       begin
         details = JSON.parse(ret.body, symbolize_names: true)[:message]
-      rescue
+      rescue StandardError
         details = ''
       end
       message = "#{message}: #{details}" if details

@@ -1,14 +1,15 @@
 require_relative '../spec_helper'
 
 describe BankGatewayConnector do
-  let(:gateway) { create :bank_gateway, url: 'https://bankproxy.example.com', authorization: 'Basic dGVzdDp0ZXN0' }
   subject(:connector) { described_class.new gateway }
+
+  let(:gateway) { create(:bank_gateway, url: 'https://bankproxy.example.com', authorization: 'Basic dGVzdDp0ZXN0') }
 
   # validate_result is private: nothing outside the connector may fetch a url it
   # picked itself. The rules it enforces are worth pinning directly, so this goes
   # through the object rather than widening its interface.
   def validate(value, url: nil)
-    target = url ? described_class.new(create :bank_gateway, url: url) : connector
+    target = url ? described_class.new(create(:bank_gateway, url: url)) : connector
     target.send :validate_result, value
   end
 

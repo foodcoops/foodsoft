@@ -88,9 +88,7 @@ class Finance::InvoicesController < ApplicationController
   end
 
   def pay
-    if params[:invoices].blank?
-      return redirect_to unpaid_finance_invoices_path, alert: I18n.t('finance.invoices.controller.pay.no_invoices')
-    end
+    return redirect_to unpaid_finance_invoices_path, alert: I18n.t('finance.invoices.controller.pay.no_invoices') if params[:invoices].blank?
 
     ids = params[:invoices].filter_map { |v| Integer(v, exception: false) }
     return redirect_with_alert(:no_invoices) if ids.empty?
@@ -103,9 +101,7 @@ class Finance::InvoicesController < ApplicationController
                     .includes({ bank_accounts: { supplier_categories: { suppliers: :invoices } } })
                     .where({ invoices: { id: invoices.ids } })
 
-    unless bank_gateways.length == 1
-      return redirect_with_alert(:multiple_bank_gateways)
-    end
+    return redirect_with_alert(:multiple_bank_gateways) unless bank_gateways.length == 1
 
     bank_gateway = bank_gateways.first
 
@@ -119,9 +115,7 @@ class Finance::InvoicesController < ApplicationController
 
     # A transfer is handed over once only: refuse while the very same set of
     # invoices is still waiting for the bank to come back with a confirmation.
-    if BankGatewayCallback.live.where(bank_gateway: bank_gateway, payments_digest: digest).exists?
-      return redirect_with_alert(:payment_pending)
-    end
+    return redirect_with_alert(:payment_pending) if BankGatewayCallback.live.exists?(bank_gateway: bank_gateway, payments_digest: digest)
 
     callback = BankGatewayCallback.issue! bank_gateway: bank_gateway,
                                           bank_account: paying_bank_account(bank_gateway),
@@ -137,9 +131,9 @@ class Finance::InvoicesController < ApplicationController
 
     Rails.logger.info "Bank gateway payment: skipped #{skipped.map(&:number).join(', ')} (no gateway account)" if skipped.any?
     redirect_to location, status: :found, allow_other_host: true
-  rescue StandardError => error
-    Rails.logger.warn "Bank gateway payment failed: #{error.class}: #{error.message}"
-    redirect_to unpaid_finance_invoices_path, alert: t('errors.general_msg', msg: error.message)
+  rescue StandardError => e
+    Rails.logger.warn "Bank gateway payment failed: #{e.class}: #{e.message}"
+    redirect_to unpaid_finance_invoices_path, alert: t('errors.general_msg', msg: e.message)
   end
 
   private

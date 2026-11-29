@@ -147,7 +147,7 @@ class BankGatewayCallback < ApplicationRecord
     attr_reader :reason
   end
 
-  TOKEN_FORMAT = /\A[0-9a-zA-Z_-]{#{TOKEN_BYTES * 4 / 3 }}\z/.freeze
+  TOKEN_FORMAT = /\A[0-9a-zA-Z_-]{#{TOKEN_BYTES * 4 / 3}}\z/.freeze
 
   # The token is the only thing that authenticates the callback, so it has to be
   # unguessable: 24 random bytes are ~144 bits.
@@ -224,5 +224,4 @@ class BankGatewayCallback < ApplicationRecord
       out + object.inspect
     end
   end
-
 end
