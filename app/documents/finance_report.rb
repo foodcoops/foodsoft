@@ -99,8 +99,13 @@ class FinanceReport < RenderPdf
                                               'SUM(CASE WHEN financial_transactions.amount > 0 THEN financial_transactions.amount ELSE 0 END) AS sum_amount_positive',
                                               'SUM(financial_transactions.amount) AS sum_amount')
 
-      financial_transaction_classes.each do |row|
-        t.row row.name, sums_begin[row.id] || 0, row.sum_amount_positive, row.sum_amount_negative, sums_end[row.id] || 0
+      # Also list classes that only carry a balance into the period, otherwise
+      # the old/new columns would not add up to the actual balances.
+      activity = financial_transaction_classes.index_by(&:id)
+      FinancialTransactionClass.where(id: sums_end.keys | activity.keys).order(:name).each do |ftc|
+        row = activity[ftc.id]
+        t.row ftc.name, sums_begin[ftc.id] || 0, row&.sum_amount_positive || 0,
+              row&.sum_amount_negative || 0, sums_end[ftc.id] || 0
       end
     end
   end
@@ -253,9 +258,11 @@ class FinanceReport < RenderPdf
   end
 
   def body_groups
-    Ordergroup.includes(:financial_transactions)
-              .where(financial_transactions: { created_on: @from..@to })
-              .where.not(id: 0).order(:name).group(:id).pluck(:id, :name).each do |og|
+    ids = FinancialTransaction.where.not(ordergroup_id: nil)
+                              .where(created_on: @from..@to).distinct.pluck(:ordergroup_id)
+    ids |= carried_over_ordergroup_ids
+
+    Ordergroup.where(id: ids).where.not(id: 0).order(:name).pluck(:id, :name).each do |og|
       body_group(og[0], "#{Ordergroup.model_name.human} #{og[1]}")
     end
   end
@@ -268,15 +275,15 @@ class FinanceReport < RenderPdf
                  heading_helper(FinancialTransaction, :financial_transaction_type),
                  heading_helper(FinancialTransaction, :note)
                ]) do |ta|
-      if og_id
-        inital_sums = FinancialTransaction.where(ordergroup_id: og_id)
-                                          .includes(:financial_transaction_type)
-                                          .where(created_on: ...@from)
-                                          .group(:financial_transaction_class_id)
-                                          .sum(:amount)
+      # `og_id` is nil for the 'General' page, which carries over the
+      # unassigned balance the same way.
+      inital_sums = FinancialTransaction.where(ordergroup_id: og_id)
+                                        .includes(:financial_transaction_type)
+                                        .where(created_on: ...@from)
+                                        .group(:financial_transaction_class_id)
+                                        .sum(:amount)
 
-        ta.row t('.carry_over'), nil, nil, inital_sums unless inital_sums.empty?
-      end
+      ta.row t('.carry_over'), nil, nil, inital_sums unless inital_sums.empty?
 
       FinancialTransaction.where(ordergroup_id: og_id, created_on: @from..@to)
                           .includes(:financial_transaction_type).order(:created_on)
@@ -316,15 +323,25 @@ class FinanceReport < RenderPdf
 
   private
 
-  # Are there transactions in the reporting period that belong to the foodcoop
-  # as a whole rather than to one ordergroup? Used to skip the empty 'General'
-  # page. The page only shows unassigned transactions, so carry-over balances
-  # from before the period are not enough on their own.
+  # Is there anything to show for the foodcoop as a whole rather than one
+  # ordergroup, i.e. unassigned transactions in the period or an unassigned
+  # balance carried into it? Used to skip an empty 'General' page.
   def general_rows?
-    @general_rows ||= FinancialTransaction
-                      .where(ordergroup_id: nil)
-                      .where(created_on: @from..@to)
-                      .any?
+    return @general_rows if defined?(@general_rows)
+
+    unassigned = FinancialTransaction.where(ordergroup_id: nil)
+    @general_rows = unassigned.where(created_on: @from..@to).exists? ||
+                    unassigned.where(created_on: ...@from).sum(:amount) != 0
+  end
+
+  # Ordergroups with a non-zero balance from before the period, they get a
+  # page even without transactions in the period.
+  def carried_over_ordergroup_ids
+    FinancialTransaction.where.not(ordergroup_id: nil)
+                        .where(created_on: ...@from)
+                        .group(:ordergroup_id)
+                        .having('SUM(amount) <> 0')
+                        .pluck(:ordergroup_id)
   end
 
   # Column headers of the "old / in / out / new" balance tables.
