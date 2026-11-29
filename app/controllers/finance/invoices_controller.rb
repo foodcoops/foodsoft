@@ -88,49 +88,115 @@ class Finance::InvoicesController < ApplicationController
   end
 
   def pay
-    unless params[:invoices]
-      return redirect_to unpaid_finance_invoices_path, alert: I18n.t('finance.invoices.controller.pay.no_invoices'), allow_other_host:true
+    if params[:invoices].blank?
+      return redirect_to unpaid_finance_invoices_path, alert: I18n.t('finance.invoices.controller.pay.no_invoices')
     end
 
-    ids = params[:invoices].map(&:to_i)
-    invoices = Invoice.includes(:supplier).where(id: ids)
+    ids = params[:invoices].filter_map { |v| Integer(v, exception: false) }
+    return redirect_with_alert(:no_invoices) if ids.empty?
+
+    # Unpaid only: a paid invoice must not end up in a transfer twice.
+    invoices = Invoice.unpaid.includes(supplier: :supplier_category).where(id: ids)
+    return redirect_with_alert(:no_invoices) if invoices.empty?
 
     bank_gateways = BankGateway
                     .includes({ bank_accounts: { supplier_categories: { suppliers: :invoices } } })
-                    .where({ invoices: { id: ids } })
+                    .where({ invoices: { id: invoices.ids } })
 
     unless bank_gateways.length == 1
-      return redirect_to unpaid_finance_invoices_path, alert: I18n.t('finance.invoices.controller.pay.multiple_bank_gateways')
+      return redirect_with_alert(:multiple_bank_gateways)
     end
 
     bank_gateway = bank_gateways.first
 
-    payments = invoices.map do |i|
-      {
-        instructedAmount: {
-          currency: 'EUR',
-          amount: i.amount.to_s
-        },
-        debtorAccount: {
-          currency: 'EUR',
-          iban: i.supplier.supplier_category.bank_account.iban
-        },
-        creditorName: i.supplier.name,
-        creditorAccount: {
-          iban: i.supplier.iban
-        },
-        remittanceInformationUnstructured: i.number,
-        requestedExecutionDate: (Date.current + 1).strftime('%Y-%m-%d')
-      }
+    # Only invoices this gateway can actually pay are sent to the bank. Anything
+    # else would be paid out of the wrong account or with a missing IBAN.
+    payable, skipped = invoices.partition { |i| payable_by?(bank_gateway, i) }
+    return redirect_with_alert(:no_gateway_for_invoices) if payable.empty?
+
+    payments = payable.map { |i| payment_for i }
+    digest = BankGatewayCallback.digest(sepaCreditTransferPayments: payments)
+
+    # A transfer is handed over once only: refuse while the very same set of
+    # invoices is still waiting for the bank to come back with a confirmation.
+    if BankGatewayCallback.live.where(bank_gateway: bank_gateway, payments_digest: digest).exists?
+      return redirect_with_alert(:payment_pending)
     end
 
-    callback_url = callback_finance_bank_gateway_url(bank_gateway)
-    user = bank_gateway.unattended_user != current_user && current_user
+    callback = BankGatewayCallback.issue! bank_gateway: bank_gateway,
+                                          bank_account: paying_bank_account(bank_gateway),
+                                          user: current_user,
+                                          invoice_ids: payable.map(&:id),
+                                          payments_digest: digest
+
+    # The callback record stands in for the gateway here, so pass its gateway
+    # explicitly: `callback` is a member route of bank_gateways and takes an id.
+    callback_url = url_for(action: :callback, id: bank_gateway.id, token: callback.token, only_path: false)
+    user = bank_gateway.unattended_user == current_user ? nil : current_user
     location = bank_gateway.connector.pay_and_import_url callback_url, user, { sepaCreditTransferPayments: payments }
+
+    Rails.logger.info "Bank gateway payment: skipped #{skipped.map(&:number).join(', ')} (no gateway account)" if skipped.any?
     redirect_to location, status: :found, allow_other_host: true
+  rescue StandardError => error
+    Rails.logger.warn "Bank gateway payment failed: #{error.class}: #{error.message}"
+    redirect_to unpaid_finance_invoices_path, alert: t('errors.general_msg', msg: error.message)
   end
 
   private
+
+  # Back to the unpaid list with one of the messages of this action.
+  def redirect_with_alert(key)
+    redirect_to unpaid_finance_invoices_path,
+                alert: I18n.t("finance.invoices.controller.pay.#{key}")
+    nil
+  end
+
+  # SEPA payment for one invoice.
+  #
+  # The currency follows the foodcoop setting rather than being fixed, so a
+  # transfer is not built with an amount in a currency the account is not in.
+  def payment_for(invoice)
+    currency = FoodsoftConfig[:currency] || 'EUR'
+    {
+      instructedAmount: {
+        currency: currency,
+        amount: invoice.amount.to_s
+      },
+      debtorAccount: {
+        currency: currency,
+        iban: invoice.supplier.supplier_category.bank_account.iban
+      },
+      creditorName: invoice.supplier.name,
+      creditorAccount: {
+        iban: invoice.supplier.iban
+      },
+      remittanceInformationUnstructured: invoice.number,
+      requestedExecutionDate: execution_date
+    }
+  end
+
+  # Next day, moved to the next working day: a bank takes a transfer with a
+  # date it cannot execute on and rejects the whole batch.
+  def execution_date
+    date = Date.current + 1
+    date += 1 while date.saturday? || date.sunday?
+    date.strftime('%Y-%m-%d')
+  end
+
+  # Whether this gateway has a bank account with an IBAN for the supplier's
+  # category, which is what a transfer is paid out of.
+  def payable_by?(bank_gateway, invoice)
+    account = invoice.supplier&.supplier_category&.bank_account
+    return false if account.nil? || account.iban.blank?
+
+    bank_gateway.bank_accounts.any? { |ba| ba.id == account.id }
+  end
+
+  # The account the transfer goes out of, when all invoices share one.
+  def paying_bank_account(bank_gateway)
+    ids = bank_gateway.bank_accounts.map(&:id)
+    ids.length == 1 ? ids.first : nil
+  end
 
   def find_invoice
     @invoice = Invoice.find(params[:id])

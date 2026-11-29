@@ -10,6 +10,17 @@
         = f.input :description, as: :text
         = f.input :balance
         = f.association :bank_gateway
+        -# Where the gateway starts reading this account's history. Only used while
+        -# the account has nothing imported yet: once transactions are in, the
+        -# newest of those decides the window. Its own column, so this is a plain
+        -# date field and the bank's entry reference next door stays untouched.
+        -#
+        -# Guarded because the field is not the only thing on this form: without the
+        -# column, rendering it would take the whole modal down, so an un-migrated
+        -# deployment loses the field rather than the page.
+        - if @bank_account.import_start_date_column?
+          = f.input :import_start_date, as: :date_picker, include_blank: true, required: false,
+            hint: t('.hint_import_start_date')
       .modal-footer
         = link_to t('ui.close'), '#', class: 'btn btn-default', data: {dismiss: 'modal'}
         = f.submit class: 'btn btn-primary'

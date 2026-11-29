@@ -8,7 +8,10 @@
       - if @bank_account.bank_gateway.can_reconfigure?(current_user)
         = link_to '#', data: {toggle: 'dropdown'}, class: 'btn btn-primary dropdown-toggle' do
           %span.caret
-        %ul.dropdown-menu
+        -# The actionbar is pulled to the right edge of the page, so the menu would
+        -# otherwise open straight out of the window. Right-aligning it makes it
+        -# hang left from the toggle instead.
+        %ul.dropdown-menu.dropdown-menu-right
           %li= link_to t('.import_transactions_reconfigured'), import_finance_bank_gateway_path(@bank_account.bank_gateway, bank_account: @bank_account.id, reconfigure: true)
   - else
     = link_to t('.import_transactions'), import_finance_bank_account_path(@bank_account), class: 'btn btn-primary'

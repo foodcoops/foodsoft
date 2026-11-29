@@ -110,6 +110,21 @@ namespace :foodsoft do
     end
   end
 
+  desc 'Prune bank gateway callbacks that can no longer be used'
+  task prune_bank_gateway_callbacks: :environment do
+    # Callbacks hold a token that gives access to bank data, so they should not
+    # linger. Override with e.g. RETAIN_AFTER_EXPIRY_DAYS=14 when a payment needs
+    # to stay traceable for longer. Anything under a day is nearly always a typo
+    # and would delete still-valid tokens, so it is refused rather than trusted.
+    retain_days = (ENV['RETAIN_AFTER_EXPIRY_DAYS'] || 7).to_i
+    if retain_days < 1
+      rake_say 'RETAIN_AFTER_EXPIRY_DAYS must be at least 1 day, skipping'
+    else
+      count = BankGatewayCallback.prune!(retain_after_expiry: retain_days.days)
+      rake_say "Pruned #{count} bank gateway callback#{'s' if count != 1} (older than #{retain_days} days past expiry)"
+    end
+  end
+
   desc 'Synchronize suppliers with remote_auto_sync flag'
   task remote_sync_suppliers: :environment do
     suppliers = Supplier.undeleted.where(remote_auto_sync: true)

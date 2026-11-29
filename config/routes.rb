@@ -244,7 +244,7 @@ Rails.application.routes.draw do
         end
       end
 
-      resources :bank_transactions, only: %i[:index, :show]
+      resources :bank_transactions, only: %i[index show]
     end
 
     ########### Administration
