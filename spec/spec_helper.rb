@@ -5,15 +5,11 @@ require_relative 'support/coverage' # needs to be first
 require File.expand_path('../config/environment', __dir__)
 require 'rspec/rails'
 require 'capybara/rails'
-require 'capybara/apparition'
 
 Capybara.server = :puma, { Silent: true }
-Capybara.javascript_driver = :apparition
 
-# TODO: Remove temporary fix to ignore JavaScript errors
-Capybara.register_driver :apparition do |app|
-  Capybara::Apparition::Driver.new(app, { js_errors: false })
-end
+# The javascript driver itself is registered in spec/support/cuprite.rb, which
+# is loaded below along with the rest of spec/support.
 
 # Requires supporting ruby files with custom matchers and macros, etc,
 # in spec/support/ and its subdirectories.

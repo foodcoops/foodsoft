@@ -119,7 +119,7 @@ group :development, :test do
 end
 
 group :test do
-  gem 'apparition' # Capybara javascript driver
+  gem 'cuprite' # Capybara javascript driver
   gem 'capybara'
   gem 'connection_pool'
   gem 'database_cleaner'
