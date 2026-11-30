@@ -57,10 +57,14 @@ describe BankAccount do
 
     # Nothing was submitted for the missing field, so there is nothing to check.
     it 'does not try to validate a column that is not there' do
-      account = build(:bank_account, name: 'Some account')
+      # A persisted account, so `not_to have_received` really means 'never called':
+      # on a fresh build every attribute read falls back to the type cast of the
+      # default value, which would answer as a call to the method being watched.
+      account = create(:bank_account, import_start_date: 'whenever')
+      allow(account).to receive(:import_start_date)
 
       expect(account).to be_valid
-      expect(account).not_to receive(:import_start_date)
+      expect(account).not_to have_received(:import_start_date)
       account.valid?
     end
 

@@ -532,6 +532,16 @@ RSpec/VerifiedDoubles:
   Exclude:
     - 'spec/support/api_oauth.rb'
 
+# Offense count: 3
+# Configuration parameters: IgnoredMethods.
+# IgnoredMethods: []
+# This cop supports safe autocorrection (--autocorrect).
+RSpec/AnyInstance:
+  Exclude:
+    - 'spec/controllers/foodcoop/allocations_controller.rb'
+    - 'spec/controllers/pdf_controller_spec.rb'
+    - 'spec/models/ability_spec.rb'
+
 # Offense count: 1
 # This cop supports unsafe autocorrection (--autocorrect-all).
 Rails/ApplicationMailer:

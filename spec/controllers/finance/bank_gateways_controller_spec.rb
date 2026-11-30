@@ -5,25 +5,32 @@ require 'spec_helper'
 describe Finance::BankGatewaysController do
   # authorization is a real column with its own admin field but is not set by the
   # factory, so without it here the connector sends a nil Authorization header.
-  let(:gateway) { create :bank_gateway, url: 'https://bankproxy.example.com', authorization: 'Basic dGVzdDp0ZXN0' }
-  let(:account) { create :bank_account, bank_gateway: gateway }
-  let(:user) { create :user, :role_finance }
+  let(:gateway) { create(:bank_gateway, url: 'https://bankproxy.example.com', authorization: 'Basic dGVzdDp0ZXN0') }
+  let(:account) { create(:bank_account, bank_gateway: gateway) }
+  let(:user) { create(:user, :role_finance) }
 
-  # Stubbed on every BankGateway instance.
+  # Stubbed on the singleton of the record the controller loads, not on the class
+  # and not on any instance.
   #
-  # Tried on the class three times, and each time the real connector ran and died on
-  # DNS. Whether that was the class the controller resolves differing from the one this
-  # file names (config.eager_load is off unless CI is set -- config/environments/test.rb:18
-  # -- so the controller's constant is resolved lazily), or something in the double, is
-  # still unproven. Stubbing any instance of the class needs no such assumption and
-  # cannot be missed by the controller, which only ever asks its own record.
+  # A class-level stub never reached the connector the controller resolved (the real
+  # one ran and died on DNS, three times), and allow_any_instance_of is both a cop
+  # and a trap: it applies to every BankGateway, so an example that looks at a
+  # second gateway gets a stub it never asked for.
   #
-  # Each double permits only the method its example is about, so a connector call the
-  # controller stops making fails here instead of passing unnoticed.
-  def stub_connector(methods)
-    connector = instance_double(BankGatewayConnector)
-    methods.each { |name, retval| allow(connector).to receive(name).and_return(retval) }
-    allow_any_instance_of(BankGateway).to receive(:connector).and_return(connector)
+  # Whether the controller's record is this very object depends on how it finds it,
+  # so this is stated rather than assumed. The double starts with the one connector
+  # method every action here needs, `load`, so an example cannot allow the same
+  # method twice, which would silently replace what an earlier allow returned;
+  # `raise` values are wrapped to take any arguments, since they are called with the
+  # arguments of the call. Anything else the controller calls that is not listed
+  # fails here instead of passing unnoticed.
+  def stub_connector(methods, on: gateway)
+    connector = instance_double(BankGatewayConnector, load: [])
+    methods.each do |name, retval|
+      return_value = retval.is_a?(Proc) ? retval : ->(*) { retval }
+      allow(connector).to receive(name).and_return(&return_value)
+    end
+    allow(on).to receive(:connector).and_return(connector)
     connector
   end
 
@@ -37,9 +44,10 @@ describe Finance::BankGatewaysController do
     # caught because nothing here ran the action.
     it 'hands the consumed callback to the connector and imports the result' do
       callback = BankGatewayCallback.issue! bank_gateway: gateway, bank_account_id: account.id
-      # Returning the token record is what the controller reads the payments digest
-      # and imported count from.
-      stub_connector(handle_callback: [3, callback])
+      # An empty reply, not a number: the value comes back from the bank, and 0 is
+      # blank, so a count would take this through the controller's rescue and still
+      # look red-free.
+      stub_connector(handle_callback: [[], callback])
 
       get :callback, params: { id: gateway.id, foodcoop: FoodsoftConfig[:default_scope], token: callback.token, result: '/result/token123' }
 
@@ -74,8 +82,8 @@ describe Finance::BankGatewaysController do
         # have to be handed the very same IBAN. Each account gets its own pair: sharing
         # one supplier would make both transactions match one invoice and leave the other
         # account looking unassigned for the wrong reason.
-        supplier = create :supplier, iban: Faker::Bank.iban
-        invoice = create :invoice, supplier: supplier, number: '77881', amount: 12.34
+        supplier = create(:supplier, iban: Faker::Bank.iban)
+        create(:invoice, supplier: supplier, number: '77881', amount: 12.34)
         transactions << create(:bank_transaction, bank_account: a, iban: supplier.iban,
                                                   reference: '77881', amount: -12.34, financial_link: nil)
       end
@@ -97,14 +105,24 @@ describe Finance::BankGatewaysController do
     # An account bound to the token is imported through that account alone: assigning
     # across the gateway would touch accounts the user never asked about.
     it 'does not assign across the gateway when the token is bound to one account' do
+      # A second account with a linkable transaction of its own. The point is what
+      # does *not* happen: the gateway-wide assignment pass is skipped, so that row
+      # stays unlinked even though it is sitting there matchable. The stub itself
+      # only answers what the controller asks, so a wrong call is what would show up
+      # as an alert rather than as a linked transaction.
       callback = BankGatewayCallback.issue! bank_gateway: gateway, bank_account_id: account.id
-      stub_connector(handle_callback: [2, callback])
-
-      expect_any_instance_of(BankAccount).not_to receive(:assign_unlinked_transactions)
+      stub_connector(handle_callback: [[], callback])
+      other = create(:bank_account, bank_gateway: gateway, name: 'Second account', iban: Faker::Bank.iban)
+      supplier = create(:supplier, iban: Faker::Bank.iban)
+      create(:invoice, supplier: supplier, number: '77882', amount: 12.34)
+      transaction = create(:bank_transaction, bank_account: other, iban: supplier.iban,
+                                              reference: '77882', amount: -12.34, financial_link: nil)
 
       get :callback, params: { id: gateway.id, foodcoop: FoodsoftConfig[:default_scope], token: callback.token, result: '/result/abc' }
 
       expect(response).to be_redirect
+      expect(flash[:alert]).to be_nil
+      expect(transaction.reload.financial_link_id).to be_nil
     end
 
     it 'refuses a token that was already used, without asking the gateway again' do
@@ -115,18 +133,20 @@ describe Finance::BankGatewaysController do
       # this example turns entirely on that. The first call is legitimate -- that is the
       # import -- so it is counted, and only a second may not happen.
       #
-      # Re-stubbing after stub_connector also replaces the [0, callback] return value,
-      # so the block has to return what the controller unpacks: it reads `count, =` and
-      # then the digest off the second element. Returning nil there would land the
-      # first request in the rescue and this would pass for the wrong reason.
+      # Re-stubbing after stub_connector also replaces the return value, so the block
+      # has to answer what the controller unpacks: it reads `count, =` and then the
+      # digest off the second element. Returning nil there would land the first
+      # request in the rescue and this would pass for the wrong reason. An empty
+      # reply rather than a count: 0 is blank, so a count would fail `flash[:alert]
+      # to be_present` for a reason that has nothing to do with this example.
       #
       # Passing, and worth saying plainly: the token is single-use and consume! does
       # persist. An earlier failure here showing consumed_at: nil was the unconsumed
       # record from setup appearing in the matcher output, not a real double-spend.
-      connector = stub_connector(handle_callback: [0, callback])
+      connector = stub_connector(handle_callback: [[], callback])
       allow(connector).to receive(:handle_callback) do |args|
         calls << args[:callback]
-        [0, args[:callback]]
+        [[], args[:callback]]
       end
 
       get :callback, params: { id: gateway.id, foodcoop: FoodsoftConfig[:default_scope], token: callback.token, result: '/result/abc' }
@@ -140,14 +160,17 @@ describe Finance::BankGatewaysController do
     end
 
     it 'refuses a token issued for another gateway' do
-      other = create :bank_gateway, url: 'https://other.example.com'
+      # The stub sits on the other gateway, the one the token really belongs to, so
+      # "the gateway being imported from is never asked" holds for the record under
+      # test as well: nothing on it can reach the bank.
+      other = create(:bank_gateway, url: 'https://other.example.com')
       callback = BankGatewayCallback.issue! bank_gateway: other
-      connector = stub_connector(handle_callback: [0, callback])
-      expect(connector).not_to receive(:handle_callback)
+      connector = stub_connector(handle_callback: [[], callback], on: other)
 
       get :callback, params: { id: gateway.id, foodcoop: FoodsoftConfig[:default_scope], token: callback.token, result: '/result/abc' }
 
       expect(flash[:alert]).to be_present
+      expect(connector).not_to have_received(:handle_callback)
     end
   end
 
@@ -175,8 +198,8 @@ describe Finance::BankGatewaysController do
     end
 
     it 'does not bind an account belonging to another gateway' do
-      other = create :bank_gateway, url: 'https://other.example.com'
-      foreign = create :bank_account, bank_gateway: other
+      other = create(:bank_gateway, url: 'https://other.example.com')
+      foreign = create(:bank_account, bank_gateway: other)
       stub_connector(pay_and_import_url: 'https://bank.example/redirect')
 
       get_with_defaults :import, params: { id: gateway.id, bank_account: foreign.id }
@@ -185,9 +208,12 @@ describe Finance::BankGatewaysController do
     end
 
     # The message goes to whoever started it, and must not arrive as a stack trace.
+    #
+    # Failure raised by the stub rather than by a double standing in for the whole
+    # class: allow_any_instance_of on a class is a cop, and the double only answers
+    # the methods stub_connector lists.
     it 'reports a gateway failure without an unhandled exception' do
-      allow_any_instance_of(BankGatewayConnector).to receive(:pay_and_import_url)
-                                                   .and_raise(BankGatewayConnector::Error, 'the bank said no')
+      stub_connector(pay_and_import_url: ->(*) { raise BankGatewayConnector::Error, 'the bank said no' })
 
       get_with_defaults :import, params: { id: gateway.id, bank_account: account.id }
 

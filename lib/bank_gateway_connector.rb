@@ -75,9 +75,9 @@ class BankGatewayConnector
     # Joining blindly turns '/result/x' into '/gateway/result/x', and one that
     # already includes the base into '/gateway/gateway/result/x'.
     base = result_uri.path.to_s
-    if base.empty? || base == '/'
-      result
-    elsif result.start_with?(base + '/')
+    if base.empty? || base == '/' || result.start_with?(base + '/')
+      # Nothing to prepend -- either the gateway has no base path, or the
+      # reference already carries it.
       result
     else
       File.join base, result

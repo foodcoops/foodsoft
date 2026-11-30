@@ -64,17 +64,30 @@ describe BankGatewayConnector do
     end
   end
 
+  # An account as the connector sees it: the fields the import methods read, and
+  # nothing else. Checked against BankAccount, so a typo or a renamed column fails
+  # here rather than quietly returning nil -- with a plain double an unstubbed
+  # method answers nil and every rule below would look right for the wrong reason.
+  # The rest of the model is stubbed out, hence :as_null_object (a stubbed method
+  # has to be allowed before it can be re-allowed with a return value).
+  def connector_account(**overrides)
+    attrs = { import_continuation_point: nil, last_transaction_date: nil, import_start_date: nil }.merge(overrides)
+    instance_double(BankAccount, **attrs).tap do |double|
+      allow(double).to receive(:as_null_object).and_return(double)
+    end
+  end
+
   describe '#import_from_date' do
     # dateFrom: nil is the bank's cue to return the whole history, so an account
     # that has never been imported has to get a bound rather than none.
     it 'bounds a first import instead of asking for everything' do
-      account = double(last_transaction_date: nil, import_start_date: nil)
+      account = connector_account
 
       expect(connector.send(:import_from_date, account)).to eq (Date.current - 12.months).beginning_of_month
     end
 
     it 'rounds the default window to the start of a month' do
-      date = connector.send(:import_from_date, double(last_transaction_date: nil, import_start_date: nil))
+      date = connector.send(:import_from_date, connector_account)
 
       expect(date.day).to eq 1
     end
@@ -82,7 +95,7 @@ describe BankGatewayConnector do
     # The point of the admin field: an account whose real history starts earlier
     # or later than the default can be aimed at that date.
     it 'uses the starting date set in admin when nothing has been imported' do
-      account = double(last_transaction_date: nil, import_start_date: Date.new(2019, 5, 1))
+      account = connector_account(import_start_date: Date.new(2019, 5, 1))
 
       expect(connector.send(:import_from_date, account)).to eq Date.new(2019, 5, 1)
     end
@@ -90,13 +103,13 @@ describe BankGatewayConnector do
     # An already-populated account knows its own place; a starting date left over
     # from before must not drag the window back through rows we hold already.
     it 'prefers the newest imported date over a starting date' do
-      account = double(last_transaction_date: Date.new(2026, 6, 15), import_start_date: Date.new(2019, 5, 1))
+      account = connector_account(last_transaction_date: Date.new(2026, 6, 15), import_start_date: Date.new(2019, 5, 1))
 
       expect(connector.send(:import_from_date, account)).to eq Date.new(2026, 6, 15)
     end
 
     it 'uses the newest date we already hold once anything has been imported' do
-      account = double(last_transaction_date: Date.new(2026, 6, 15), import_start_date: nil)
+      account = connector_account(last_transaction_date: Date.new(2026, 6, 15))
 
       expect(connector.send(:import_from_date, account)).to eq Date.new(2026, 6, 15)
     end
@@ -104,7 +117,7 @@ describe BankGatewayConnector do
 
   describe '#reference_continuation_point' do
     it 'sends a bank entry reference as the bank gave it' do
-      account = double(import_continuation_point: 'E1')
+      account = connector_account(import_continuation_point: 'E1')
 
       expect(connector.send(:reference_continuation_point, account)).to eq 'E1'
     end
@@ -112,18 +125,29 @@ describe BankGatewayConnector do
     # A starting date belongs to its own column, so whatever lands here is the
     # bank's reference and can be sent verbatim.
     it 'sends the reference without reformatting it' do
-      account = double(import_continuation_point: '  0045  ')
+      account = connector_account(import_continuation_point: '  0045  ')
 
       expect(connector.send(:reference_continuation_point, account)).to eq '0045'
     end
 
     it 'sends nothing when the account has no continuation point' do
-      expect(connector.send(:reference_continuation_point, double(import_continuation_point: nil))).to be_nil
-      expect(connector.send(:reference_continuation_point, double(import_continuation_point: '  '))).to be_nil
+      expect(connector.send(:reference_continuation_point, connector_account)).to be_nil
+      expect(connector.send(:reference_continuation_point, connector_account(import_continuation_point: '  ')))
+        .to be_nil
     end
   end
 
   describe '#pay_and_import_url' do
+    def http_response(code, message, location)
+      # Built the way a real response behaves: #header returns the response itself
+      # and lookup is case-insensitive, so a plain hash keyed on 'location' would not
+      # answer res.header['Location'] -- the very thing pay_and_import_url reads -- and
+      # the connector would correctly report that no redirect came back.
+      response = Net::HTTPResponse.new('1.1', code, message)
+      response['Location'] = location
+      response
+    end
+
     # Building the post path from the gateway url turned a host-only url into
     # '//', which the bankproxy has no route for -- it came back as a 405 on a
     # method it does serve at '/'. Pinning the root so that cannot come back.
@@ -131,23 +155,25 @@ describe BankGatewayConnector do
       # Stubbed on the class, not on Net::HTTP instances: http_request goes through
       # Net::HTTP.start, which constructs its own object, so an instance stub is never
       # reached and the example ends up looking bankproxy.example.com up for real.
-      http = double('http')
+      #
+      # The object handed to that block is a real Net::HTTP rather than a double, so
+      # the call below is verified against the class instead of trusting a double's
+      # spelling. Only its transport is replaced -- it never reaches the network.
+      http = Net::HTTP.new('bankproxy.example.com', 443)
+      allow(http).to receive(:post).and_call_original
+      response = http_response('302', 'Found', 'https://bank.example/redirect')
       allow(Net::HTTP).to receive(:start) do |_host, _port, _opts, &block|
         block.call(http)
       end
 
-      # Built the way the real response behaves: #header returns the response itself
-      # and lookup is case-insensitive, so a plain hash keyed on 'location' would not
-      # answer res.header['Location'] -- the very thing pay_and_import_url reads -- and
-      # the connector would correctly report that no redirect came back.
-      response = double('response', code: '302', message: 'Found')
-      allow(response).to receive(:header).and_return(response)
-      allow(response).to receive(:[]).with('Location').and_return(['https://bank.example/redirect'])
-
       # There is no 'X-Redirect-To' header anywhere in this codebase or upstream: the
       # place to come back to travels in the JSON body as callbackUri, which is what
       # this pins. Asserting a header instead would have had us invent one.
-      expect(http).to receive(:post) do |path, body, headers|
+      #
+      # Spied rather than a message expectation: the call happens inside the block
+      # Net::HTTP.start receives, i.e. after the action under test, which is too late
+      # for `expect(http).to receive`.
+      expect(http).to have_received(:post) do |path, body, headers|
         expect(path).to eq '/'
         expect(headers['Content-Type']).to eq 'application/json'
         expect(headers['Authorization']).to eq gateway.authorization

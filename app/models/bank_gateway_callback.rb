@@ -98,7 +98,7 @@ class BankGatewayCallback < ApplicationRecord
     # that is nearly right.
     record = live.find_by(token: token)
     if record.nil?
-      raise InvalidCallback, :expired if expired.where(token: token).exists?
+      raise InvalidCallback, :expired if expired.exists?(token: token)
 
       raise InvalidCallback, :unknown
     end
@@ -139,7 +139,7 @@ class BankGatewayCallback < ApplicationRecord
   # a whole positive id is dropped, never coerced: Integer(2.5) is 2, which would
   # silently aim a payment confirmation at an unrelated invoice.
   def invoice_ids=(value)
-    super Array(value).filter_map { |v| v.to_s.match?(/\A\d+\z/) ? v.to_i : nil }
+    super(Array(value).filter_map { |v| v.to_s.match?(/\A\d+\z/) ? v.to_i : nil })
   end
 
   # The invoices this callback was issued for, when it was a payment.
@@ -153,13 +153,13 @@ class BankGatewayCallback < ApplicationRecord
     def initialize(reason = :invalid)
       reason = :invalid unless REASONS.include?(reason)
       @reason = reason
-      super I18n.t("finance.bank_gateways.callback.error.#{reason}")
+      super(I18n.t("finance.bank_gateways.callback.error.#{reason}"))
     end
 
     attr_reader :reason
   end
 
-  TOKEN_FORMAT = /\A[0-9a-zA-Z_-]{#{TOKEN_BYTES * 4 / 3}}\z/.freeze
+  TOKEN_FORMAT = /\A[0-9a-zA-Z_-]{#{TOKEN_BYTES * 4 / 3}}\z/
 
   # The token is the only thing that authenticates the callback, so it has to be
   # unguessable: 24 random bytes are ~144 bits.
@@ -202,32 +202,32 @@ class BankGatewayCallback < ApplicationRecord
       items = object.map { |v| canonize(v) }
       '[' + items.join(',') + ']'
     when Symbol
-      out = "symbol:"
+      out = 'symbol:'
       out + object.to_s
     when String
-      out = "string:"
+      out = 'string:'
       out + object
     when Integer
-      out = "integer:"
+      out = 'integer:'
       out + object.to_s
     when Float
       # Equal values must digest equal, and float formatting is platform
       # dependent, so a payment amount that arrives as 10.0 versus '10.0' stays
       # distinguishable but 10.0 versus 10.0 does not flicker between runs.
-      out = "float:"
+      out = 'float:'
       out + object.to_s
     when BigDecimal
-      out = "bigdecimal:"
+      out = 'bigdecimal:'
       out + object.to_s('F')
     when true
       'bool:true'
     when false
       'bool:false'
     when Date
-      out = "date:"
+      out = 'date:'
       out + object.iso8601
     when Time
-      out = "time:"
+      out = 'time:'
       out + object.utc.iso8601(6)
     when nil
       'null'

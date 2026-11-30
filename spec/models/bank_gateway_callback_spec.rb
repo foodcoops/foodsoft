@@ -1,8 +1,8 @@
 require_relative '../spec_helper'
 
 describe BankGatewayCallback do
-  let(:gateway) { create :bank_gateway }
-  let(:account) { create :bank_account, bank_gateway: gateway }
+  let(:gateway) { create(:bank_gateway) }
+  let(:account) { create(:bank_account, bank_gateway: gateway) }
 
   describe '.issue!' do
     it 'stores an unguessable token and a short expiry' do
@@ -113,7 +113,7 @@ describe BankGatewayCallback do
     it 'drops anything that is not an id' do
       callback = described_class.issue! bank_gateway: gateway, invoice_ids: [4, '7', 'drop table', nil, 2.5]
 
-      expect(callback.reload.invoice_id_list).to match_array [4, 7]
+      expect(callback.reload.invoice_id_list).to contain_exactly(4, 7)
     end
 
     it 'is empty when there were no invoices' do
@@ -179,7 +179,7 @@ describe BankGatewayCallback do
       callback = described_class.issue! bank_gateway: gateway
       callback.update! expires_at: 8.days.ago
 
-      expect { described_class.prune! }.to change { described_class.count }.by(-1)
+      expect { described_class.prune! }.to change(described_class, :count).by(-1)
     end
 
     it 'removes a consumed callback once it is old enough' do
@@ -187,20 +187,20 @@ describe BankGatewayCallback do
       described_class.consume! callback.token
       callback.update! expires_at: 8.days.ago
 
-      expect { described_class.prune! }.to change { described_class.count }.by(-1)
+      expect { described_class.prune! }.to change(described_class, :count).by(-1)
     end
 
     it 'keeps a callback that is still usable' do
       described_class.issue! bank_gateway: gateway
 
-      expect { described_class.prune! }.not_to change { described_class.count }
+      expect { described_class.prune! }.not_to change(described_class, :count)
     end
 
     it 'keeps a recently expired callback, so a payment can still be traced' do
       callback = described_class.issue! bank_gateway: gateway
       callback.update! expires_at: 2.days.ago
 
-      expect { described_class.prune! }.not_to change { described_class.count }
+      expect { described_class.prune! }.not_to change(described_class, :count)
     end
 
     it 'honours a shorter retention, so cron can be tuned per installation' do
@@ -208,7 +208,7 @@ describe BankGatewayCallback do
       callback.update! expires_at: 2.days.ago
 
       expect { described_class.prune!(retain_after_expiry: 1.day) }
-        .to change { described_class.count }.by(-1)
+        .to change(described_class, :count).by(-1)
     end
 
     it 'never removes a callback whose expiry is still in the future' do
@@ -216,12 +216,12 @@ describe BankGatewayCallback do
 
       # Aggressive retention must still not redeem a live token early.
       expect { described_class.prune!(retain_after_expiry: 1.day) }
-        .not_to change { described_class.count }
+        .not_to change(described_class, :count)
       expect(callback).to be_live
     end
 
     it 'does not depend on columns the table lacks' do
-      expect(BankGatewayCallback.column_names).to include('expires_at')
+      expect(described_class.column_names).to include('expires_at')
       expect { described_class.prune! }.not_to raise_error
     end
   end
