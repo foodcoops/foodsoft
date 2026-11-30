@@ -59,15 +59,27 @@ class BankGatewayCallback < ApplicationRecord
                   invoice_ids: nil, payments_digest: nil)
     raise ArgumentError, 'give bank_account or bank_account_id, not both' if bank_account && bank_account_id
 
+    # Only ever one of the two writers. Handing both to `create!` looks harmless
+    # when the id is nil, but it is not: the id assignment resets the association
+    # target that belongs_to cached from the object, which leaves the callback
+    # pointing at no account at all -- a row with a null bank_account_id and an
+    # empty in-memory association, i.e. an import that silently covers every
+    # account instead of the one that was asked for.
+    attributes = if bank_account
+                   { bank_account: bank_account }
+                 else
+                   { bank_account_id: bank_account_id }
+                 end
+
     create!(
-      bank_gateway: bank_gateway,
-      bank_account: bank_account,
-      bank_account_id: bank_account_id,
-      user: user,
-      invoice_ids: invoice_ids,
-      payments_digest: payments_digest,
-      token: generate_token,
-      expires_at: Time.now.utc + VALID_FOR
+      attributes.merge(
+        bank_gateway: bank_gateway,
+        user: user,
+        invoice_ids: invoice_ids,
+        payments_digest: payments_digest,
+        token: generate_token,
+        expires_at: Time.now.utc + VALID_FOR
+      )
     )
   end
 

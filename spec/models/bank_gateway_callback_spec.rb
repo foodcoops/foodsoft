@@ -24,6 +24,18 @@ describe BankGatewayCallback do
       expect(callback.reload.bank_account).to eq account
     end
 
+    # An object that is already saved has an id, so this is the shape a caller
+    # gets when it passes an account it fetched earlier. Handing both writers to
+    # create! reset the association to the nil id, so the callback came back with
+    # no account and the import covered every account of the gateway.
+    it 'keeps an account that has an id' do
+      callback = described_class.issue! bank_gateway: gateway, bank_account: account
+
+      expect(callback.bank_account).to eq account
+      expect(callback.reload.bank_account).to eq account
+      expect(callback.bank_account_id).to eq account.id
+    end
+
     it 'accepts a nil id, for a callback covering every account' do
       callback = described_class.issue! bank_gateway: gateway, bank_account_id: nil
 
