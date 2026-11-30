@@ -152,36 +152,47 @@ describe BankGatewayConnector do
     # '//', which the bankproxy has no route for -- it came back as a 405 on a
     # method it does serve at '/'. Pinning the root so that cannot come back.
     it 'posts to the root of the gateway host, not to a path built from the url' do
-      # Stubbed on the class, not on Net::HTTP instances: http_request goes through
-      # Net::HTTP.start, which constructs its own object, so an instance stub is never
-      # reached and the example ends up looking bankproxy.example.com up for real.
-      #
-      # The object handed to that block is a real Net::HTTP rather than a double, so
-      # the call below is verified against the class instead of trusting a double's
-      # spelling. Only its transport is replaced -- it never reaches the network.
+      # The transport is the seam this example is about, so it is replaced here and the
+      # real connector runs above it. `Net::HTTP.start` builds its own object, so the
+      # instance the block receives is one this example made -- a real Net::HTTP with
+      # only its post swapped out, never reaching the network.
       http = Net::HTTP.new('bankproxy.example.com', 443)
-      allow(http).to receive(:post).and_call_original
       response = http_response('302', 'Found', 'https://bank.example/redirect')
-      allow(Net::HTTP).to receive(:start) do |_host, _port, _opts, &block|
-        block.call(http)
+      captured = {}
+      # The connector calls `Net::HTTP.start(host, port, use_ssl: true) { |h| h.post '/',
+      # body, headers }` -- one block argument, so start gets no trailing positional hash
+      # while post gets three arguments and no keyword hash. rspec-mocks reads a trailing
+      # Hash as keywords, so spelling either call with positionals alone
+      # (`with('/', anything, anything)`) matches nothing and the real request goes out to
+      # DNS. Forwarding `|*args|` sidesteps both traps; the arguments are read off
+      # `captured` below, where the way they came in cannot matter.
+      allow(http).to receive(:post) do |*args|
+        path, body, headers = args
+        captured[:path] = path
+        captured[:body] = body
+        captured[:headers] = headers
+        response
       end
+      allow(Net::HTTP).to receive(:start) { |*_args, &block| block.call(http) }
 
       # There is no 'X-Redirect-To' header anywhere in this codebase or upstream: the
       # place to come back to travels in the JSON body as callbackUri, which is what
       # this pins. Asserting a header instead would have had us invent one.
       #
-      # Spied rather than a message expectation: the call happens inside the block
-      # Net::HTTP.start receives, i.e. after the action under test, which is too late
-      # for `expect(http).to receive`.
-      expect(http).to have_received(:post) do |path, body, headers|
-        expect(path).to eq '/'
-        expect(headers['Content-Type']).to eq 'application/json'
-        expect(headers['Authorization']).to eq gateway.authorization
-        expect(JSON.parse(body, symbolize_names: true)[:callbackUri]).to eq 'https://coop/callback'
-        response
-      end
+      # The action first, the assertions after it: the post happens inside the block
+      # Net::HTTP.start receives, so nothing has reached `http` until the call below has
+      # been made. Verified against the object the stub hands that block rather than
+      # through `with(...)`, whose trailing hash rspec-mocks reads as keywords when the
+      # connector posts three positionals.
+      location = connector.pay_and_import_url('https://coop/callback', nil, nil)
 
-      connector.pay_and_import_url('https://coop/callback', nil, nil)
+      expect(http).to have_received(:post)
+      expect(captured[:path]).to eq '/'
+      expect(captured[:headers]['Content-Type']).to eq 'application/json'
+      expect(captured[:headers]['Authorization']).to eq gateway.authorization
+      expect(JSON.parse(captured[:body], symbolize_names: true)[:callbackUri]).to eq 'https://coop/callback'
+
+      expect(location).to eq 'https://bank.example/redirect'
     end
   end
 end
