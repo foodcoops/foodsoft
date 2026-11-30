@@ -1118,6 +1118,8 @@ en:
       workgroup:
         edit: Edit group
         show_tasks: Show all tasks
+  foodsoft_file:
+    invalid_unit: '"%{unit}" is not a valid unit (article %{article})'
   group_order_articles:
     form:
       amount_change_for: Change amount for %{article}
