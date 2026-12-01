@@ -73,6 +73,7 @@ gem 'foodsoft_discourse', path: 'plugins/discourse'
 gem 'foodsoft_documents', path: 'plugins/documents'
 gem 'foodsoft_links', path: 'plugins/links'
 gem 'foodsoft_messages', path: 'plugins/messages'
+gem 'foodsoft_pickup_api', path: 'plugins/pickup_api'
 gem 'foodsoft_polls', path: 'plugins/polls'
 gem 'foodsoft_wiki', path: 'plugins/wiki'
 

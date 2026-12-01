@@ -154,6 +154,7 @@ Rails.application.routes.draw do
     end
 
     resources :article_categories
+    resources :pickup
 
     ########### Finance
 
