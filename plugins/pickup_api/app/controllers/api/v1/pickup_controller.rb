@@ -15,7 +15,7 @@ class Api::V1::PickupController < Api::BaseController
 
   def index
     ordergroup_id = params.fetch(:ordergroup_id, nil) || current_ordergroup&.id
-    render json: { group_orders: pickup_group_orders(ordergroup_id).map { |go| group_order_json(go) } }
+    render json: { group_orders: pickup_group_orders(ordergroup_id).map { |group_order| group_order_json(group_order) } }
   end
 
   def show
@@ -110,17 +110,17 @@ class Api::V1::PickupController < Api::BaseController
 
   # --- JSON (key order kept identical to the original controller) ---
 
-  def group_order_json(go)
-    order = go.order
+  def group_order_json(group_order)
+    order = group_order.order
     {
-      id: go.id,
+      id: group_order.id,
       ends: order.ends,
       pickup: order.pickup,
       state: order.state,
       order_id: order.id,
       name: order.name,
       supplier_note: supplier_note(order),
-      articles: go.group_order_articles.map do |goa|
+      articles: group_order.group_order_articles.map do |goa|
         article = goa.order_article.article_version
         {
           id: goa.id,

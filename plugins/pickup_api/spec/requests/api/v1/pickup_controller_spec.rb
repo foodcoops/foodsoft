@@ -1,7 +1,7 @@
 require 'spec_helper'
 
 # Run from the foodsoft root: bundle exec rspec plugins/pickup_api/spec
-describe Api::V1::PickupController, type: :request do
+describe Api::V1::PickupController do
   let(:user) { create(:user, :ordergroup) }
   let(:token) { create(:oauth2_access_token, resource_owner_id: user.id, scopes: 'none').token }
   let(:headers) { { 'Authorization' => "Bearer #{token}", 'Accept' => 'application/json' } }

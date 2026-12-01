@@ -10,6 +10,7 @@ Gem::Specification.new do |s|
   s.homepage    = 'https://github.com/foodcoopsat/foodsoft'
   s.summary     = 'Pickup API plugin for foodsoft.'
   s.description = 'JSON API used by the pickup and distribute apps.'
+  s.required_ruby_version = '>= 3.4.0'
 
   s.files = Dir['{app,config,lib}/**/*'] + ['README.md']
 
