@@ -38,6 +38,6 @@ class ArticleUnit < ApplicationRecord
       options[label] = code
     end
 
-    options
+    options.sort_by { |label, _code| label.to_s.downcase }.to_h
   end
 end
