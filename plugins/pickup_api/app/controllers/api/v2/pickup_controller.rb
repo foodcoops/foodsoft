@@ -1,26 +1,26 @@
 # from: https://github.com/foodcoops/foodsoft/blob/f594be8e64f4d3748d0e418df05fbb554ccce71b/app/controllers/api/v2/pickup_controller.rb
 class Api::V2::PickupController < Api::BaseController
-  
-  skip_before_action :verify_authenticity_token 
+  DEFAULT_WEEKS = 5
+
+  skip_before_action :verify_authenticity_token
   # This endpoint is an API, don’t enforce CSRF
   # prevents foodsoft CSRF error if API is called via AJAX request
 
-  def index   
-    ordergroup_id = params.fetch(:ordergroup_id, nil) || 
-      (current_user.ordergroup ? current_user.ordergroup.id : nil)
+  def index
+    ordergroup_id = params.fetch(:ordergroup_id, nil) || current_user.ordergroup&.id
     render_ordergroup_orders(ordergroup_id)
   end
 
   def show
-    result = params.require(:id) 
-    if result == "users" 
+    result = params.require(:id)
+    if result == 'users'
       render_users_and_ordergroups
-    elsif result == "orders"
+    elsif result == 'orders'
       # get orders for all ordergroups
-      order_ids = params.fetch(:ids, "").split(",").map(&:to_i)
+      order_ids = params.fetch(:ids, '').split(',').map(&:to_i)
       if order_ids.any?
         render_orders(order_ids)
-      else 
+      else
         render_orders_overview
       end
     end
@@ -29,21 +29,21 @@ class Api::V2::PickupController < Api::BaseController
   def update
     # update GroupOrderArticle attributes like received and create order comments
     order_id = params.require(:id)
-    comment = params.fetch(:comment, "")
+    comment = params.fetch(:comment, '')
     if comment && order_id
       Order.transaction do
         order = Order.find(order_id)
-        order.comments.create(user: current_user, text:comment)
+        order.comments.create(user: current_user, text: comment)
       end
     end
     GroupOrderArticle.transaction do
-      params.fetch(:updates, {}).each do |article_id, property_updates| 
+      params.fetch(:updates, {}).each do |article_id, property_updates|
         goa = GroupOrderArticle.find(article_id)
         property_updates.each do |property, value|
           goa.update_attribute(property, value) # allows updates for closed orders, skips validation
-          if property == "result" && params.fetch(:update_result_sum, true)
+          if property == 'result' && params.fetch(:update_result_sum, true)
             total = GroupOrderArticle.where(order_article_id: goa.order_article_id).sum(:result)
-            goa.order_article.update!(units_received: total)  
+            goa.order_article.update!(units_received: total)
           end
         end
       end
@@ -54,7 +54,7 @@ class Api::V2::PickupController < Api::BaseController
 
   def time_now
     if Rails.env.development?
-      #Time.new(2025, 12, 17)
+      # Time.new(2025, 12, 17)
       Time.new(2026, 10, 11)
     else
       Time.current
@@ -66,18 +66,19 @@ class Api::V2::PickupController < Api::BaseController
   end
 
   def last_weeks
-    time_now.weeks_ago(params.fetch(:weeks, 5))..time_now.weeks_since(1)
+    time_now.weeks_ago(params.fetch(:weeks, DEFAULT_WEEKS).to_i)..time_now.weeks_since(1)
   end
 
   def unit_name(unit)
-    ArticleUnitsLib.get_translated_symbol_for_code(unit) || 
-    ArticleUnitsLib.get_translated_name_for_code(unit)
+    ArticleUnitsLib.get_translated_symbol_for_code(unit) ||
+      ArticleUnitsLib.get_translated_name_for_code(unit)
   end
 
-  def content_per_ordered_unit(article, unit) # "GRM", "MLT"
+  # unit is one of "GRM", "MLT"
+  def content_per_ordered_unit(article, unit)
     article.convert_quantity(1, article.group_order_unit, unit)
-    rescue PriceCalculation::UnsupportedUnitConversionError => e
-      nil
+  rescue PriceCalculation::UnsupportedUnitConversionError
+    nil
   end
 
   def price_per_ordered_unit(article)
@@ -88,25 +89,25 @@ class Api::V2::PickupController < Api::BaseController
 
   def render_ordergroup_orders(ordergroup_id)
     base_scope = GroupOrder
-      .includes(group_order_articles: { order_article: {article_version: :article_unit_ratios} },
-                order: [:supplier, :comments])
-      .references(:orders)
-      .where(ordergroup_id: ordergroup_id)
-      .limit(200)
+                 .includes(group_order_articles: { order_article: { article_version: :article_unit_ratios } },
+                           order: %i[supplier comments])
+                 .references(:orders)
+                 .where(ordergroup_id: ordergroup_id)
+                 .limit(200)
     group_orders = base_scope.where(
       orders: {
-        state: "open",
+        state: 'open',
         pickup: nil, # z.B. Leergut Rückgabe
         ends: last_week
       }
     ).or(
       base_scope.where(
         orders: {
-          state: "open",
+          state: 'open',
           supplier_id: nil, # Lager
           ends: last_week
         }
-      )  
+      )
     ).or(
       base_scope.where(
         orders: {
@@ -116,147 +117,149 @@ class Api::V2::PickupController < Api::BaseController
       )
     )
 
-    #require "byebug"; byebug
-  
-    render json: 
+    # require "byebug"; byebug
+
+    render json:
     {
-      group_orders: group_orders.map { |go|
+      group_orders: group_orders.map do |go|
         {
-          id: go.id, 
+          id: go.id,
           ends: go.order.ends, # date where order ends # rubymate:disable-line
           pickup: go.order.pickup, # date where order pickup starts
           state: go.order.state,
           order_id: go.order.id,
           name: go.order.name,
-          supplier_note: go.order.supplier ? go.order.supplier.note : ""  ,
-          articles: go.group_order_articles.map { |goa|
+          supplier_note: go.order.supplier ? go.order.supplier.note : '',
+          articles: go.group_order_articles.map do |goa|
             a = goa.order_article.article_version
             { id: goa.id,
               name: a.name,
               unit: a.unit,
-              unit_group_order: a.group_order_unit, 
-              unit_group_order_name: unit_name(a.group_order_unit), 
+              unit_group_order: a.group_order_unit,
+              unit_group_order_name: unit_name(a.group_order_unit),
               unit_billing: a.billing_unit,
-              grams_per_ordered_unit: content_per_ordered_unit(a, "GRM"),
-              milliliter_per_ordered_unit: content_per_ordered_unit(a, "MLT"),
+              grams_per_ordered_unit: content_per_ordered_unit(a, 'GRM'),
+              milliliter_per_ordered_unit: content_per_ordered_unit(a, 'MLT'),
               price: price_per_ordered_unit(a),
               deposit: a.deposit,
 
               ordered: goa.quantity,
-              tolerance: goa.tolerance, 
-              received: goa.result,   
+              tolerance: goa.tolerance,
+              received: goa.result,
 
-              grouporder_article_id: goa.order_article.id, 
-              ordered_total: goa.order_article.quantity, 
-              received_total: goa.order_article.units_received, 
-            }
-          },
-          comments: go.order.comments,
+              grouporder_article_id: goa.order_article.id,
+              ordered_total: goa.order_article.quantity,
+              received_total: goa.order_article.units_received }
+          end,
+          comments: go.order.comments
         }
-      }         
+      end
     }
   end
-
-
 
   def render_orders(order_ids)
     orders = Order.where(id: order_ids).includes(
       :supplier,
-      :comments, 
-      order_articles:  { group_order_articles: { group_order: :ordergroup }}
+      :comments,
+      order_articles: { group_order_articles: { group_order: :ordergroup } }
     )
 
     render json:
-    { 
-      orders: orders.map { |order|
-        { 
+    {
+      orders: orders.map do |order|
+        {
           id: order.id,
           name: order.name,
           state: order.state,
           ends: order.ends,
           pickup: order.pickup,
-          supplier_note: order.supplier ? order.supplier.note : ""  ,
-          articles: order.order_articles.map { |oa|
-            a = oa.article_version
-            oa.group_order_articles.any? ? { 
-              id: oa.id,
-              name: a.name,
-              unit: a.unit,
-              unit_group_order: a.group_order_unit, 
-              unit_group_order_name: unit_name(a.group_order_unit), 
-              unit_billing: a.billing_unit,
-              grams_per_ordered_unit: content_per_ordered_unit(a, "GRM"),
-              milliliter_per_ordered_unit: content_per_ordered_unit(a, "MLT"),
-              price: price_per_ordered_unit(a),
-              deposit: a.deposit,
-              grouporders: oa.group_order_articles.map { |goa|
-                { 
-                  id: goa.id,
-                  ordergroup_name: (goa.group_order.ordergroup ? goa.group_order.ordergroup.name : "none"),
-                  ordered: goa.quantity,
-                  tolerance: goa.tolerance, 
-                  received: goa.result, 
-                }
-              },
-              ordered: oa.quantity, # new !!!
-              received: oa.units_received, # new!!!
-            } : nil 
-          }.compact, # remove nil elements
-          comments: order.comments,
-        }
+          supplier_note: order.supplier ? order.supplier.note : '',
+          articles: # remove nil elements
+order.order_articles.map do |oa|
+  # new !!!
+  # new!!!
+  a = oa.article_version
+  next unless oa.group_order_articles.any?
+
+  {
+    id: oa.id,
+    name: a.name,
+    unit: a.unit,
+    unit_group_order: a.group_order_unit,
+    unit_group_order_name: unit_name(a.group_order_unit),
+    unit_billing: a.billing_unit,
+    grams_per_ordered_unit: content_per_ordered_unit(a, 'GRM'),
+    milliliter_per_ordered_unit: content_per_ordered_unit(a, 'MLT'),
+    price: price_per_ordered_unit(a),
+    deposit: a.deposit,
+    grouporders: oa.group_order_articles.map do |goa|
+      {
+        id: goa.id,
+        ordergroup_name: (goa.group_order.ordergroup ? goa.group_order.ordergroup.name : 'none'),
+        ordered: goa.quantity,
+        tolerance: goa.tolerance,
+        received: goa.result
       }
+    end,
+    ordered: oa.quantity, # new !!!
+    received: oa.units_received # new!!!
+  }
+end.compact,
+          comments: order.comments
+        }
+      end
     }
   end
 
   def render_orders_overview
     orders = Order.where(
-        state: %w[finished received closed],
-        pickup: last_weeks
+      state: %w[finished received closed],
+      pickup: last_weeks
     ).includes(:supplier)
 
     render json:
     {
-      orders: orders.map { |order|
+      orders: orders.map do |order|
         { # only overview for order selection, no article details
           id: order.id,
           name: order.name,
           state: order.state,
           ends: order.ends,
           pickup: order.pickup,
-          supplier_note: order.supplier ? order.supplier.note : ""  
+          supplier_note: order.supplier ? order.supplier.note : ''
         }
-      }
+      end
     }
   end
 
   def render_users_and_ordergroups
-    # get all active users and their ordergroup (if member of an ordergroup)  
+    # get all active users and their ordergroup (if member of an ordergroup)
     ordergroup_subquery = Membership
-      .joins(:group)
-      .where(groups: { type: "Ordergroup" })
-      .select("memberships.user_id, groups.*")
+                          .joins(:group)
+                          .where(groups: { type: 'Ordergroup' })
+                          .select('memberships.user_id, groups.*')
     users = User.undeleted
-      .joins(
-        "LEFT JOIN (#{ordergroup_subquery.to_sql}) AS ordergroups
+                .joins(
+                  "LEFT JOIN (#{ordergroup_subquery.to_sql}) AS ordergroups
         ON ordergroups.user_id = users.id"
-      )     
-      .select(
-        "users.*,
+                )
+                .select(
+                  "users.*,
         ordergroups.id   AS ordergroup_id,
         ordergroups.name AS ordergroup_name"
-      )
-    render json:  
+                )
+    render json:
     {
-      users: users.map { |user|
-        { 
-          id: user.id, 
+      users: users.map do |user|
+        {
+          id: user.id,
           name: user.name,
-          email: user.email, 
-          locale: user.locale, 
+          email: user.email,
+          locale: user.locale,
           ordergroup_id: user[:ordergroup_id] || nil,
-          ordergroup_name:  user[:ordergroup_name] || nil,
+          ordergroup_name: user[:ordergroup_name] || nil
         }
-      }
+      end
     }
   end
 end
