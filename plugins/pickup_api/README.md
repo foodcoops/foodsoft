@@ -52,3 +52,8 @@ routes replaced by the test foodcoop, e.g. `f`, as `docker-entrypoint.sh` does).
 
 This plugin is part of the foodsoft package and uses the AGPL-3 license (see
 foodsoft's LICENSE for the full text).
+
+Maintainers
+-----------
+
+* Martin Ortbauer (foodcoopsat) -- https://github.com/foodcoopsat/foodsoft
