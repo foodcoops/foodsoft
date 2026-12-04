@@ -73,7 +73,6 @@ gem 'foodsoft_discourse', path: 'plugins/discourse'
 gem 'foodsoft_documents', path: 'plugins/documents'
 gem 'foodsoft_links', path: 'plugins/links'
 gem 'foodsoft_messages', path: 'plugins/messages'
-gem 'foodsoft_pickup_api', path: 'plugins/pickup_api'
 gem 'foodsoft_polls', path: 'plugins/polls'
 gem 'foodsoft_wiki', path: 'plugins/wiki'
 
@@ -83,6 +82,7 @@ gem 'foodsoft_wiki', path: 'plugins/wiki'
 # gem 'foodsoft_printer', path: 'plugins/printer'
 # gem 'foodsoft_uservoice', path: 'plugins/uservoice'
 # gem 'foodsoft_mollie', path: 'plugins/mollie'
+# gem 'foodsoft_pickup_api', path: 'plugins/pickup_api'
 
 group :development do
   gem 'listen'

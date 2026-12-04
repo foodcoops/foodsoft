@@ -53,13 +53,6 @@ PATH
       rails
 
 PATH
-  remote: plugins/pickup_api
-  specs:
-    foodsoft_pickup_api (0.1.0)
-      rails
-
-
-PATH
   remote: plugins/polls
   specs:
     foodsoft_polls (0.0.1)
@@ -769,7 +762,6 @@ DEPENDENCIES
   foodsoft_documents!
   foodsoft_links!
   foodsoft_messages!
-  foodsoft_pickup_api!
   foodsoft_polls!
   foodsoft_wiki!
   gaffe
