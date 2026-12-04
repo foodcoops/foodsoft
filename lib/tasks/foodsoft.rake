@@ -66,6 +66,21 @@ namespace :foodsoft do
 
   desc 'Import and assign bank transactions'
   task import_and_assign_bank_transactions: :environment do
+    BankGateway.with_unattended_support.each do |bg|
+      import_count = bg.connector.import_unattended
+      rake_say "#{bg.name}: imported #{import_count}"
+      next unless import_count
+
+      bg.bank_accounts.each do |ba|
+        assign_count = ba.assign_unlinked_transactions
+        rake_say "#{ba.name}: assigned #{assign_count}"
+      end
+    rescue StandardError
+      Mailer.deliver_now_with_user_locale bg.unattended_user do
+        Mailer.failure_in_unattended_bank_import(bg)
+      end
+    end
+
     BankAccount.find_each do |ba|
       importer = ba.find_connector
       next unless importer
@@ -90,6 +105,21 @@ namespace :foodsoft do
       end
     else
       rake_say "Please configure your app_config.yml accordingly:\nattachment_retention_days: <number of days>"
+    end
+  end
+
+  desc 'Prune bank gateway callbacks that can no longer be used'
+  task prune_bank_gateway_callbacks: :environment do
+    # Callbacks hold a token that gives access to bank data, so they should not
+    # linger. Override with e.g. RETAIN_AFTER_EXPIRY_DAYS=14 when a payment needs
+    # to stay traceable for longer. Anything under a day is nearly always a typo
+    # and would delete still-valid tokens, so it is refused rather than trusted.
+    retain_days = (ENV['RETAIN_AFTER_EXPIRY_DAYS'] || 7).to_i
+    if retain_days < 1
+      rake_say 'RETAIN_AFTER_EXPIRY_DAYS must be at least 1 day, skipping'
+    else
+      count = BankGatewayCallback.prune!(retain_after_expiry: retain_days.days)
+      rake_say "Pruned #{count} bank gateway callback#{'s' if count != 1} (older than #{retain_days} days past expiry)"
     end
   end
 

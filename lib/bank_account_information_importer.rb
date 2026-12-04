@@ -14,12 +14,20 @@ class BankAccountInformationImporter
 
     booked = data.fetch(:transactions, {}).fetch(:booked, [])
 
+    # Counted before anything is written: the rows are found-or-created, so once
+    # they exist they are no longer new. Without this the same transactions are
+    # reported as newly imported on every run, because the bank re-delivers them
+    # while the continuation point stays where it was.
+    existing = @bank_account.bank_transactions.where(external_id: booked.pluck(:transactionId)).pluck(:external_id)
+
     ret = 0
     booked.each do |t|
       amount = parse_account_information_amount t[:transactionAmount]
       entity_name = amount < 0 ? t[:creditorName] : t[:debtorName]
       entity_account = amount < 0 ? t[:creditorAccount] : t[:debtorAccount]
       reference = [t[:endToEndId], t[:remittanceInformationUnstructured]].join("\n").strip
+
+      new = existing.exclude?(t[:transactionId])
 
       @bank_account.bank_transactions.where(external_id: t[:transactionId]).first_or_create.update({
                                                                                                      date: t[:bookingDate],
@@ -29,7 +37,7 @@ class BankAccountInformationImporter
                                                                                                      text: entity_name,
                                                                                                      receipt: t[:additionalInformation]
                                                                                                    })
-      ret += 1
+      ret += 1 if new
     end
 
     balances = (data[:balances] ? data[:balances].map { |b| [b[:balanceType], b[:balanceAmount]] } : []).to_h

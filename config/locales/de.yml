@@ -62,6 +62,7 @@ de:
         price_unit: Preiseinheit
         minimum_order_quantity: Mindestbestellmenge
       bank_account:
+        import_start_date: Startdatum für Importe
         balance: Kontostand
         bank_gateway: Bankgateway
         description: Beschreibung
@@ -273,6 +274,8 @@ de:
     errors:
       has_many_left: ist noch mit einem/r %{collection} verknüpft!
       models:
+        bank_account:
+          invalid_start_date: muss ein gültiges Datum sein, zum Beispiel 2024-01-15
         article_version:
           attributes:
             name:
@@ -335,6 +338,7 @@ de:
         username: Benutzername
     bank_accounts:
       form:
+        hint_import_start_date: Hier beginnt die Bank mit der Lieferung von Transaktionen. Gilt nur, solange aus diesem Konto noch nichts importiert wurde; leer lassen, um die letzten 12 Monate zu verwenden.
         title_edit: Bankkonto bearbeiten
         title_new: Bankkonto anlegen
     bank_gateways:
@@ -642,6 +646,11 @@ de:
       password: Passwort
       tan: TAN
       username: Benutzername
+  bank_gateway_connector:
+    insecure_gateway_url: Das Bankgateway ist nicht mit https konfiguriert.
+    invalid_gateway_url: Das Bankgateway ist nicht mit einer gültigen URL konfiguriert.
+    invalid_result_url: Das Bankgateway hat einen unbrauchbaren Verweis zurückgegeben.
+    no_location: Das Bankgateway hat keine Weiterleitung zurückgegeben.
   config:
     hints:
       applepear_url: Seite, auf der das Äpfel- und Birnensystem für Aufgaben erklärt wird.
@@ -954,10 +963,19 @@ de:
         title: Banktransaktionen für %{name} importieren
       index:
         title: Bankkonten
+    bank_gateways:
+      callback:
+        error:
+          expired: Dieser Zahlungslink ist abgelaufen.
+          invalid: Dieser Zahlungslink ist ungültig.
+          unknown: Dieser Zahlungslink ist nicht bekannt.
+          used: Dieser Zahlungslink wurde bereits verwendet.
+        notice: 'Es wurden %{count} neue Transaktionen importiert.'
     bank_transactions:
       index:
         assign_unlinked_transactions: Transaktionen zuordenen
         import_transactions: Importieren
+        import_transactions_reconfigured: Neu konfigurieren und importieren
         title: Banktransaktionen für %{name} (%{balance})
       show:
         add_financial_link: Finanzlink hinzufügen
@@ -1057,6 +1075,12 @@ de:
       title: Finanzbereich
       unpaid_invoices: Unbezahlte Rechnungen
     invoices:
+      controller:
+        pay:
+          multiple_bank_gateways: Die ausgewählten Rechnungen gehören zu mehr als einem Bankgateway, bitte zahle sie getrennt.
+          no_gateway_for_invoices: Keine der ausgewählten Rechnungen kann über ein Bankgateway bezahlt werden.
+          no_invoices: Bitte wähle mindestens eine Rechnung aus.
+          payment_pending: Eine Zahlung für die ausgewählten Rechnungen ist bereits auf dem Weg zur Bank.
       edit:
         title: Rechnung bearbeiten
       form:
@@ -1072,6 +1096,7 @@ de:
       unpaid:
         invoices_sum: Gesamtsumme
         invoices_text: Verwendungszweck
+        pay: Ausgewählte Rechnungen bezahlen
         title: Unbezahlte Rechnungen
     ordergroups:
       index:
@@ -1389,6 +1414,13 @@ de:
 
 
         Viele Grüße von %{foodcoop}
+    failure_in_unattended_bank_import:
+      subject: 'bankgateway "%{bankgateway}" import hat fehlgeschlagen!'
+      text: |
+        Liebe(r) %{user},
+
+        du bist als Benutzer des Headless Jobs des Bankgateways "%{bankgateway}" eingetragen und
+        dieser Job ist fehlgeschlagen.
     not_enough_users_assigned:
       subject: '"%{task}" braucht noch Leute!'
       text: |

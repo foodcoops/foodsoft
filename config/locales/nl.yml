@@ -34,6 +34,7 @@ nl:
         tax: BTW
         unit_quantity: Colligrootte
       bank_account:
+        import_start_date: Startdatum voor import
         balance: Tegoed
         bank_gateway: Bank gateway
         description: Omschrijving
@@ -241,6 +242,8 @@ nl:
     errors:
       has_many_left: is nog met een %{collection} verbonden!
       models:
+        bank_account:
+          invalid_start_date: moet een geldige datum zijn, bijvoorbeeld 2024-01-15
         article_version:
           attributes:
             name:
@@ -300,6 +303,7 @@ nl:
         username: gebruikersnaam
     bank_accounts:
       form:
+        hint_import_start_date: Hier begint de bank met het leveren van transacties. Alleen van toepassing zolang uit deze rekening nog niets is geïmporteerd; laat leeg om de afgelopen 12 maanden te gebruiken.
         title_edit: Bankrekening bewerken
         title_new: Nieuwe bankrekening toevoegen
     bank_gateways:
@@ -584,6 +588,11 @@ nl:
       password: Wachtwoord
       tan: TAN
       username: Gebruikersnaam
+  bank_gateway_connector:
+    insecure_gateway_url: De bankgateway is niet met https geconfigureerd.
+    invalid_gateway_url: De bankgateway is niet met een geldige URL geconfigureerd.
+    invalid_result_url: De bankgateway heeft een onbruikbare verwijzing teruggegeven.
+    no_location: De bankgateway heeft geen doorverwijzing teruggegeven.
   config:
     hints:
       applepear_url: Website waar het appelpuntensysteem wordt uitgelegd.
@@ -880,10 +889,19 @@ nl:
         title: Importeer banktransacties voor %{name}
       index:
         title: Bankrekeningen
+    bank_gateways:
+      callback:
+        error:
+          expired: Deze koppeling is verlopen.
+          invalid: Deze koppeling is niet geldig.
+          unknown: Deze koppeling is niet bekend.
+          used: Deze koppeling is al gebruikt.
+        notice: '%{count} nieuwe transacties zijn geïmporteerd'
     bank_transactions:
       index:
         assign_unlinked_transactions: Transacties toewijzen
         import_transactions: Importeren
+        import_transactions_reconfigured: Nieuw configureren en importeren
         title: Banktransacties voor %{name} (%{balance})
       show:
         add_financial_link: Financiële link toevoegen
@@ -987,6 +1005,12 @@ nl:
       title: Financiën
       unpaid_invoices: Onbetaalde facturen
     invoices:
+      controller:
+        pay:
+          multiple_bank_gateways: De geselecteerde facturen behoren tot meer dan één bankgateway, betaal ze apart.
+          no_gateway_for_invoices: Geen van de geselecteerde facturen kan via een bankgateway betaald worden.
+          no_invoices: Selecteer minstens één factuur.
+          payment_pending: Een betaling voor de geselecteerde facturen is al naar de bank onderweg.
       edit:
         title: Factuur bewerken
       form:

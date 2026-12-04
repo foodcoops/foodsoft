@@ -182,6 +182,10 @@ Rails.application.routes.draw do
       end
 
       resources :invoices do
+        collection do
+          post :pay
+        end
+        get :attachment
         get :form_on_supplier_id_change, on: :collection
         get :unpaid, on: :collection
         delete 'delete_attachment/:attachment_id', to: 'invoices#delete_attachment', as: 'delete_attachment', on: :member
@@ -231,6 +235,13 @@ Rails.application.routes.draw do
         end
 
         resources :bank_transactions, as: :transactions
+      end
+
+      resources :bank_gateways do
+        member do
+          get :callback
+          get :import
+        end
       end
 
       resources :bank_transactions, only: %i[index show]

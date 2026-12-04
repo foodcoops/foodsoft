@@ -10,7 +10,7 @@
 #
 # It's strongly recommended that you check this file into your version control system.
 
-ActiveRecord::Schema[7.2].define(version: 2026_07_11_191316) do
+ActiveRecord::Schema[7.2].define(version: 2026_11_29_160000) do
   create_table "action_text_rich_texts", charset: "utf8mb4", collation: "utf8mb4_general_ci", force: :cascade do |t|
     t.string "name", null: false
     t.text "body", size: :long
@@ -124,6 +124,22 @@ ActiveRecord::Schema[7.2].define(version: 2026_07_11_191316) do
     t.datetime "last_import", precision: nil
     t.string "import_continuation_point"
     t.integer "bank_gateway_id"
+    t.date "import_start_date"
+  end
+
+  create_table "bank_gateway_callbacks", id: :integer, charset: "utf8mb4", collation: "utf8mb4_general_ci", force: :cascade do |t|
+    t.integer "bank_gateway_id", null: false
+    t.integer "bank_account_id"
+    t.string "token", null: false
+    t.datetime "expires_at", null: false
+    t.datetime "consumed_at"
+    t.integer "user_id"
+    t.text "invoice_ids"
+    t.text "payments_digest"
+    t.index ["bank_account_id"], name: "index_bank_gateway_callbacks_on_bank_account_id"
+    t.index ["bank_gateway_id"], name: "index_bank_gateway_callbacks_on_bank_gateway_id"
+    t.index ["expires_at"], name: "index_bank_gateway_callbacks_on_expires_at"
+    t.index ["token"], name: "index_bank_gateway_callbacks_on_token", unique: true
   end
 
   create_table "bank_gateways", id: :integer, charset: "utf8mb4", collation: "utf8mb4_general_ci", force: :cascade do |t|

@@ -408,4 +408,60 @@ describe BankTransaction do
     expect(bt3.reference).to eq('')
     expect(bt3.receipt).to be_nil
   end
+
+  # The count is what the user is told, so it has to mean "new".
+  describe 'counting' do
+    def three_transactions
+      {
+        transactions: {
+          booked: [
+            { transactionId: 'T1', entryReference: 'E1', bookingDate: '2020-01-01',
+              transactionAmount: { amount: '11' }, debtorName: 'DN1' },
+            { transactionId: 'T2', entryReference: 'E2', bookingDate: '2010-02-01',
+              transactionAmount: { amount: '-22' }, creditorName: 'CN2' },
+            { transactionId: 'T3', entryReference: 'E3', bookingDate: '2000-03-01',
+              transactionAmount: { amount: '33' }, debtorName: 'DN3' }
+          ]
+        },
+        balances: []
+      }
+    end
+
+    it 'counts all three the first time' do
+      expect(BankAccountInformationImporter.new(bank_account).import_data!(three_transactions)).to eq 3
+    end
+
+    # The bank re-delivering the same rows used to report "3 new transactions" on
+    # every single import, which read as an import loop.
+    it 'counts none when the bank hands back rows we already have' do
+      account = bank_account
+      BankAccountInformationImporter.new(account).import_data!(three_transactions)
+
+      expect(BankAccountInformationImporter.new(account).import_data!(three_transactions)).to eq 0
+      expect(account.bank_transactions.count).to eq 3
+    end
+
+    # The rows still have to be written: a correction arriving late for a known
+    # transaction must land even though it is not counted as new.
+    it 'still updates a known transaction while counting it as nothing new' do
+      account = bank_account
+      BankAccountInformationImporter.new(account).import_data!(three_transactions)
+
+      changed = three_transactions
+      changed[:transactions][:booked][0][:transactionAmount][:amount] = '1111'
+      expect(BankAccountInformationImporter.new(account).import_data!(changed)).to eq 0
+      expect(account.bank_transactions.find_by(external_id: 'T1').amount).to eq 1111
+    end
+
+    it 'counts only the genuinely new row when mixed with known ones' do
+      account = bank_account
+      BankAccountInformationImporter.new(account).import_data!(three_transactions)
+
+      data = three_transactions
+      data[:transactions][:booked] << { transactionId: 'T9', entryReference: 'E9', bookingDate: '2021-01-01',
+                                        transactionAmount: { amount: '9' }, debtorName: 'DN9' }
+      expect(BankAccountInformationImporter.new(account).import_data!(data)).to eq 1
+      expect(account.bank_transactions.count).to eq 4
+    end
+  end
 end

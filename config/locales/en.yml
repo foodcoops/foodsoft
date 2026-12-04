@@ -64,6 +64,7 @@ en:
         price_unit: Price unit
         minimum_order_quantity: Minimum order quantity
       bank_account:
+        import_start_date: Import start date
         balance: Balance
         bank_gateway: Bank gateway
         description: Description
@@ -275,6 +276,8 @@ en:
     errors:
       has_many_left: is still associated with a %{collection}!
       models:
+        bank_account:
+          invalid_start_date: must be a valid date, for example 2024-01-15
         article_version:
           attributes:
             name:
@@ -337,6 +340,7 @@ en:
         username: username
     bank_accounts:
       form:
+        hint_import_start_date: Where the bank should start sending transactions. Only applies while nothing has been imported from this account yet; leave empty to fall back to the last 12 months.
         title_edit: Edit bank account
         title_new: Add new bank account
     bank_gateways:
@@ -646,6 +650,11 @@ en:
       password: Password
       tan: TAN
       username: Username
+  bank_gateway_connector:
+    insecure_gateway_url: The bank gateway is not configured with https.
+    invalid_gateway_url: The bank gateway is not configured with a valid url.
+    invalid_result_url: The bank gateway returned an unusable reference.
+    no_location: The bank gateway did not return a redirect.
   config:
     hints:
       applepear_url: Website where the apple and pear system for tasks is explained.
@@ -960,10 +969,19 @@ en:
         title: Import bank transactions for %{name}
       index:
         title: Bank Accounts
+    bank_gateways:
+      callback:
+        error:
+          expired: This payment link has expired.
+          invalid: This payment link is not valid.
+          unknown: This payment link is not known.
+          used: This payment link has already been used.
+        notice: '%{count} new transactions have been imported'
     bank_transactions:
       index:
         assign_unlinked_transactions: Assign transactions
         import_transactions: Import
+        import_transactions_reconfigured: Reconfigure and import
         title: Bank transactions for %{name} (%{balance})
       show:
         add_financial_link: Add financial link
@@ -1063,6 +1081,12 @@ en:
       title: Finances
       unpaid_invoices: Unpaid invoices
     invoices:
+      controller:
+        pay:
+          multiple_bank_gateways: The selected invoices belong to more than one bank gateway, please pay them separately.
+          no_gateway_for_invoices: None of the selected invoices can be paid through a bank gateway.
+          no_invoices: Please select at least one invoice.
+          payment_pending: A payment for the selected invoices is already on its way to the bank.
       edit:
         title: Edit invoice
       form:
@@ -1078,6 +1102,7 @@ en:
       unpaid:
         invoices_sum: Total sum
         invoices_text: Reference
+        pay: Pay selected invoices
         title: Unpaid invoices
     ordergroups:
       index:
@@ -1398,6 +1423,13 @@ en:
 
 
         Kind regards from %{foodcoop}.
+    failure_in_unattended_bank_import:
+      subject: 'bankgateway "%{bankgateway}" import failed!'
+      text: |
+        Dear %{user},
+
+        you are the uattended user for the bankgateway "%{bankgateway}" import job which failed.
+
     not_enough_users_assigned:
       subject: '"%{task}" still needs people!'
       text: |
