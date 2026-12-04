@@ -1,0 +1,4 @@
+/ insert_before ':root:first-child'
+.row
+    .col-md-4
+        = config_input form, :use_services, as: :boolean
