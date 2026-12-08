@@ -1,0 +1,9 @@
+en:
+  services:
+    dropdown:
+      my_services: my services
+  config:
+    hints:
+      use_services: use the modern services adaptation
+    keys:
+      use_services: use services

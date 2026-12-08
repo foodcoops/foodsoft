@@ -1,0 +1,3 @@
+/ insert_after 'haml:contains("my_profile")'
+- if FoodsoftServices.enabled?
+  %li= link_to t('services.dropdown.my_services'), "/#{FoodsoftConfig.scope}/app/users/#{current_user.id}"
