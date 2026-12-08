@@ -1,8 +1,11 @@
 # Services
-Short description and motivation.
+The plugin itself only adds a Services/Dienste Link into the navbar. The route
+is then served by an external application running on the same host. 
+The idea was to be able to replace parts of the foodsoft with better suited software.
 
 ## Usage
-How to use my plugin.
+To be useful it needs integration of another application into the software
+stack, this needs more documenation.
 
 ## Installation
 Add this line to your application's Gemfile:
