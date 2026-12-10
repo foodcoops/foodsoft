@@ -17,7 +17,7 @@ class Finance::BankAccountsController < Finance::BaseController
     importer = @bank_account.find_connector
 
     if importer
-      importer.load params[:state] && YAML.load(params[:state])
+      importer.load params[:state] && YAML.safe_load(params[:state])
 
       ok = importer.import params[:controls]
 
