@@ -1,28 +1,61 @@
-version: '2'
+# Development environment, see doc/SETUP_DEVELOPMENT_DOCKER.md
+#
+#   docker compose -f docker-compose-dev.yml up
+#
+# On every `up`, two one-shot init services run before the app starts:
+#   bundle  - installs gems into the `bundle` volume (no-op if up to date)
+#   setup   - copies sample configs, creates/migrates/seeds the dev + test db
+x-foodsoft: &foodsoft
+  build:
+    context: .
+    dockerfile: Dockerfile-dev
+  platform: linux/x86_64
+  volumes:
+    - bundle:/usr/local/bundle
+    - .:/app
+  environment:
+    - DATABASE_URL=mysql2://root:secret@mariadb/development?encoding=utf8mb4
+    - REDIS_URL=redis://redis:6379
+    - TEST_DATABASE_URL=mysql2://root:secret@mariadb/test?encoding=utf8mb4
+    - DATABASE_CLEANER_ALLOW_REMOTE_DATABASE_URL=true
+    - MAILCATCHER_ADDRESS=mailcatcher
+    - MAILCATCHER_PORT=25
+    - FOODSOFT_SEED=${FOODSOFT_SEED:-}
+
 services:
 
+  bundle:
+    <<: *foodsoft
+    command: sh -c "bundle check || bundle install"
+    restart: "no"
+
+  setup:
+    <<: *foodsoft
+    command: ./script/docker-dev-setup
+    restart: "no"
+    depends_on:
+      bundle:
+        condition: service_completed_successfully
+      mariadb:
+        condition: service_healthy
+
   foodsoft:
-    extends: foodsoft_worker
+    <<: *foodsoft
     command: ./proc-start web
     ports:
       - "3000:3000"
+    depends_on: &app_depends_on
+      setup:
+        condition: service_completed_successfully
+      redis:
+        condition: service_started
+      mailcatcher:
+        condition: service_started
 
   foodsoft_worker:
-    build:
-      context: .
-      dockerfile: Dockerfile-dev
-    platform: linux/x86_64
+    <<: *foodsoft
     command: ./proc-start worker
-    volumes:
-      - bundle:/usr/local/bundle
-      - .:/app
-    environment:
-      - DATABASE_URL=mysql2://root:secret@mariadb/development?encoding=utf8mb4
-      - REDIS_URL=redis://redis:6379
-      - TEST_DATABASE_URL=mysql2://root:secret@mariadb/test?encoding=utf8mb4
-      - DATABASE_CLEANER_ALLOW_REMOTE_DATABASE_URL=true
-      - MAILCATCHER_ADDRESS=mailcatcher
-      - MAILCATCHER_PORT=25
+    depends_on: *app_depends_on
 
   mailcatcher:
     image: tophfr/mailcatcher
@@ -36,6 +69,12 @@ services:
       - MYSQL_DATABASE=development
     volumes:
       - mariadb:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+      start_period: 10s
 
   phpmyadmin:
     image: phpmyadmin/phpmyadmin
@@ -45,6 +84,9 @@ services:
       - PMA_PASSWORD=secret
     ports:
       - "2080:80"
+    depends_on:
+      mariadb:
+        condition: service_healthy
 
   redis:
     image: redis:6.2-alpine
