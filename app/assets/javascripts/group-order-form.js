@@ -179,11 +179,10 @@ class GroupOrderForm {
     totalPrice$.data('price', round(totalPrice));
 
     missing$.text(round(missing));
-    if (tolerance$.length === 1) {
-      this.setRowStyle(row$, missing, granularity, quantity);
-    }
+    this.setRowStyle(row$, missing, granularity, quantity);
   }
 
+  // Keep in sync with get_missing_units_css_class in app/helpers/group_orders_helper.rb
   setRowStyle(row$, missing, granularity, quantity) {
     row$.removeClass('missing-many missing-few missing-none');
     if (missing === 0) {
