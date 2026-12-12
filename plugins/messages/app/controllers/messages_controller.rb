@@ -3,7 +3,8 @@ class MessagesController < ApplicationController
 
   # Renders the "inbox" action.
   def index
-    @messages = Message.readable_for(current_user).page(params[:page]).per(@per_page).order('created_at DESC').includes(:sender)
+    @messages = Message.readable_for(current_user).page(params[:page]).per(@per_page).order('created_at DESC').includes(:sender, :rich_text_body)
+    @messages = @messages.search(params[:query]) if params[:query].present?
   end
 
   # Creates a new message object.

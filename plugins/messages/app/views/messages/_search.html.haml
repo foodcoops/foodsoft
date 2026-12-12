@@ -1,0 +1,31 @@
+.well.well-small
+  = form_tag url, method: :get, remote: true, 'data-submit-onchange' => true, class: 'messages-search' do
+    = hidden_field_tag :per_page, @per_page, id: nil
+    -# full width on small screens, but never wider than 700px - so it doesn't shrink when switching to the desktop layout
+    .input-group.d-flex{style: 'max-width: 700px'}
+      = text_field_tag :query, params[:query], class: 'form-control search-query', placeholder: t('.placeholder')
+      %button.btn.reset-search{type: :button, title: t('.reset'), class: ('btn-primary' if params[:query].present?)}
+        %i.glyphicon.glyphicon-remove
+
+-# scripts must go to the end of the page, where jQuery is loaded
+- content_for :javascript do
+  :javascript
+    $(function() {
+      var form$ = $('form.messages-search');
+      var input$ = form$.find('input[name=query]');
+      var reset$ = form$.find('.reset-search');
+
+      // highlight the reset button while a search is active, like on the group order page
+      input$.on('keyup change', function() {
+        reset$.toggleClass('btn-primary', input$.val() !== '');
+      });
+
+      reset$.on('click', function() {
+        if (input$.val() === '') return;
+        clearTimeout(input$.data('submit-timeout-id'));
+        input$.removeData('submit-timeout-id');
+        input$.val('').data('old-value', '');
+        reset$.removeClass('btn-primary');
+        form$.submit();
+      });
+    });
