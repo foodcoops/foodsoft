@@ -96,6 +96,7 @@ en:
     index:
       title: Messages
     messages:
+      no_results: No messages found
       reply: Reply
     model:
       reply_header: ! '%{user} wrote on %{when}:'
@@ -117,6 +118,9 @@ en:
       search: Search ...
       search_user: Search user
       title: New message
+    search:
+      placeholder: Search in subject and message text ...
+      reset: Reset search
     show:
       all_messages: All messages
       change_visibility: 'Change'

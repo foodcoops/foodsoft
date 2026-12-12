@@ -38,4 +38,6 @@
   %p
     = link_to t('.reply'), new_message_path(:message => {:reply_to => @message.id}), class: 'btn btn-default'
     |
-    = link_to t('.all_messages'), messages_path
+    = link_to t('.all_messages'), messages_path, data: { back_to_list: messages_path }
+
+= render 'messages/back_to_list'

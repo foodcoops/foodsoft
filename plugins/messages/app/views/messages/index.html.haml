@@ -2,5 +2,7 @@
 
 = render 'actionbar', active: 'messages'
 
+= render 'search', url: messages_path
+
 #messages
   = render 'messages', messages: @messages, pagination: true

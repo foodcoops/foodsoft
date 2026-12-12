@@ -1,0 +1,7 @@
+- if params[:query].present? && @message_threads.empty?
+  %p= t('messages.messages.no_results')
+- else
+  = render 'groupmessage_threads', group: nil, name: t('message_threads.index.general'), id: 0
+
+  - for group in @groups
+    = render 'groupmessage_threads', group: group, name: group.name, id: group.id

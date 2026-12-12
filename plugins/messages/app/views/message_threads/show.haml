@@ -3,5 +3,7 @@
 - else
   - title @group.name
 
+= render 'messages/search', url: message_thread_path(params[:id])
+
 #message_threads
   = render 'message_threads', message_threads: @message_threads, pagination: true
