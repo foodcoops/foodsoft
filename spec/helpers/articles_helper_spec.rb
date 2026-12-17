@@ -69,6 +69,42 @@ describe ArticlesHelper do
         )
         expect(result).to eq('Pallet (200 kg)')
       end
+
+      it 'formats ratio to last unit if there is no SI ratio' do
+        result = test_with_article_data(
+          supplier_order_unit: 'XPX',
+          ratios: [[100, 'XBX'], [400, 'XPP']],
+          group_order_unit: 'XPX'
+        )
+        expect(result).to eq('Pallet (400 × Piece)')
+      end
+
+      it 'formats ratio from group order unit to last unit if there is no SI ratio' do
+        result = test_with_article_data(
+          supplier_order_unit: 'XCR',
+          ratios: [[20, 'XPK'], [80, 'XPP']],
+          group_order_unit: 'XPK'
+        )
+        expect(result).to eq('Crate (20 × 4 × Piece)')
+      end
+
+      it 'omits last unit if group order unit only contains one of it' do
+        result = test_with_article_data(
+          supplier_order_unit: 'XCR',
+          ratios: [[3, 'XPK'], [3, 'XPP']],
+          group_order_unit: 'XPK'
+        )
+        expect(result).to eq('Crate (3 × Package)')
+      end
+
+      it 'prefers SI ratio to last unit' do
+        result = test_with_article_data(
+          supplier_order_unit: 'XPK',
+          ratios: [[400, 'GRM'], [4, 'XPP']],
+          group_order_unit: 'XPK'
+        )
+        expect(result).to eq('Package (400 g)')
+      end
     end
   end
 
@@ -108,6 +144,33 @@ describe ArticlesHelper do
         )
         expect(result).to eq('Bottle (0.5 l)')
       end
+
+      it 'formats group order unit with ratio to last unit if there is no SI ratio' do
+        result = test_with_article_data(
+          supplier_order_unit: 'XPK',
+          ratios: [[4, 'XPP']],
+          group_order_unit: 'XPK'
+        )
+        expect(result).to eq('Package (4 × Piece)')
+      end
+
+      it 'formats group order unit without ratios if it only contains one of the last unit' do
+        result = test_with_article_data(
+          supplier_order_unit: 'XPK',
+          ratios: [[1, 'XPP']],
+          group_order_unit: 'XPK'
+        )
+        expect(result).to eq('Package')
+      end
+    end
+  end
+
+  describe 'formatting billing unit' do
+    it 'does not format ratio from group order unit back to billing unit' do
+      setup_article_version(supplier_order_unit: 'XPK', group_order_unit: 'XPK', ratios: [[4, 'XPP']])
+      article_version.billing_unit = 'XPP'
+      result = format_billing_unit_with_ratios(article_version).gsub(Prawn::Text::NBSP, ' ')
+      expect(result).to eq('Piece (0.25 × Package)')
     end
   end
 end
