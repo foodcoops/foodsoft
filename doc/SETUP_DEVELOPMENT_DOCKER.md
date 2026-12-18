@@ -33,29 +33,42 @@ afterwards.
 
 ## Setup
 
-Then start the database server and setup foodsoft development (this will take
-some time, containers needs to be pulled from docker registry and a lot
-dependencies needs to be installed)
-
-    docker-compose -f docker-compose-dev.yml up -d mariadb
-    docker-compose -f docker-compose-dev.yml run --rm foodsoft \
-      bundle install
-    docker-compose -f docker-compose-dev.yml run --rm foodsoft \
-      bundle exec rake foodsoft:setup_development_docker
-
-Optionally an initial database (here seeded with `small.en`) can be loaded by running
-
-    docker-compose -f docker-compose-dev.yml run mariadb \
-      mariadb --host=mariadb --password=secret --execute="DROP DATABASE development; CREATE DATABASE development"
-    docker-compose -f docker-compose-dev.yml run --rm foodsoft \
-      bundle exec rake db:schema:load db:seed:small.en
+Docker Compose v2 (`docker compose`, not the legacy `docker-compose` v1) is required,
+since the setup relies on init services with `service_completed_successfully`.
 
 To avoid having to pass the `-f` argument all the time, it is recommended to setup
 an alias, e.g. by adding the following line to your ~/.bashrc
 
-    alias docker-compose-dev='docker-compose -f docker-compose-dev.yml'
+    alias docker-compose-dev='docker compose -f docker-compose-dev.yml'
 
 then reload it by executing `. ~/.bashrc`. Following commands assume this is setup.
+
+There are no manual setup steps. On every `docker-compose-dev up`, two one-shot
+init services run before `foodsoft` and `foodsoft_worker` start:
+
+* `bundle` runs `bundle install` into the `bundle` volume (skipped if the
+  bundle is already up to date).
+* `setup` waits for MariaDB to be healthy and runs `script/docker-dev-setup`, which
+  * copies `config/app_config.yml`, `config/storage.yml` and
+    `config/environments/development.rb` from their samples if they don't exist yet
+    (existing files are never overwritten),
+  * on first run creates the `development` database, loads the schema and seeds it,
+    on later runs only runs pending migrations,
+  * does the same for the `test` database (without seeding).
+
+The first start takes some time, because images need to be pulled and a lot of
+dependencies need to be installed. Follow progress with
+
+    docker-compose-dev logs -f bundle setup
+
+By default the development database is seeded with `db/seeds.rb` (`small.en`).
+To pick another seed from `db/seeds/` for a fresh database, set `FOODSOFT_SEED`, e.g.
+
+    FOODSOFT_SEED=minimal docker-compose-dev up
+
+To start over with a fresh database, remove the volume:
+
+    docker-compose-dev down -v
 
 
 ## Usage
@@ -74,18 +87,13 @@ Open a rails console
 
     docker-compose-dev run --rm foodsoft bundle exec rails c
 
-Setup the test database
-
-    docker-compose-dev run --rm mariadb mariadb --host=mariadb --password=secret --execute="CREATE DATABASE test"
-    docker-compose-dev run --rm foodsoft bundle exec rake db:schema:load RAILS_ENV=test DATABASE_URL=mysql2://root:secret@mariadb/test?encoding=utf8mb4
-
 Run the tests
 
     docker-compose-dev run --rm foodsoft ./bin/test
 
 Jump in a running container for debugging.
 
-    docker exec -ti foodsoft_foodsoft_1 bash
+    docker-compose-dev exec foodsoft bash
 
 
 ## Notes
@@ -100,12 +108,13 @@ Go to [http://localhost:2080](http://localhost:2080)
 
 ### Gemfile updates
 
-As the gem bundle is stored in a volume, you can run
+The gem bundle is stored in a volume and the `bundle` init service installs
+missing gems on every start, so after changing the `Gemfile` just run
 
-    docker-compose-dev run --rm foodsoft bundle install
-    docker-compose-dev restart foodsoft foodsoft_worker
+    docker-compose-dev up -d
 
-Do this each time you update your `Gemfile`.
+(or `docker-compose-dev run --rm bundle` followed by
+`docker-compose-dev restart foodsoft foodsoft_worker`).
 
 ### Database configuration
 

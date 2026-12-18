@@ -1,0 +1,84 @@
+#!/bin/sh
+#
+# Idempotent, non-interactive setup for the docker development environment.
+# Run by the `setup` init service in docker-compose-dev.yml; safe to re-run.
+#
+# Does what doc/SETUP_DEVELOPMENT_DOCKER.md describes as manual steps:
+#   - copy sample config files (only if missing, never overwrites)
+#   - development db: create + load schema + seed on first run, migrate afterwards
+#   - test db: create + load schema on first run, migrate afterwards
+#
+# Env:
+#   FOODSOFT_SEED  seed to load into a fresh development db, e.g. `small.en` or
+#                  `minimal` (see db/seeds/). Empty = default `db:seed`.
+#   TEST_DATABASE_URL  if set, the test database is prepared as well.
+set -e
+
+copy_sample() {
+  if [ ! -e "$1" ]; then
+    echo "== Copying $2 -> $1"
+    cp -p "$2" "$1"
+  fi
+}
+
+copy_sample config/app_config.yml config/app_config.yml.SAMPLE
+copy_sample config/storage.yml config/storage.yml.SAMPLE
+copy_sample config/environments/development.rb config/environments/development.rb.SAMPLE
+
+# Create the database from a mysql2:// URL without booting Rails.
+# `rails db:create` can't be used: booting the app already queries the database
+# (FoodsoftConfig[] via config/initializers/01_load_app_config.rb), so it fails
+# with ActiveRecord::NoDatabaseError when the database doesn't exist yet.
+# shellcheck disable=SC2016  # single quotes intended: Ruby code, not shell
+create_db() {
+  bundle exec ruby -e '
+    require "mysql2"
+    require "uri"
+    url = URI(ARGV[0])
+    db = url.path.delete_prefix("/")
+    client = Mysql2::Client.new(
+      host: url.host, port: url.port || 3306,
+      username: URI.decode_www_form_component(url.user.to_s),
+      password: URI.decode_www_form_component(url.password.to_s)
+    )
+    client.query("CREATE DATABASE IF NOT EXISTS `#{client.escape(db)}` " \
+                 "CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci")
+  ' "$1"
+}
+
+# exits 0 if the database exists and has a schema, non-zero otherwise
+has_schema() {
+  bundle exec rails runner \
+    'exit(ActiveRecord::Base.connection.table_exists?(:schema_migrations) ? 0 : 1)' \
+    >/dev/null 2>&1
+}
+
+if has_schema; then
+  echo "== Development database exists, running migrations"
+  bundle exec rails db:migrate
+else
+  echo "== Creating development database"
+  create_db "$DATABASE_URL"
+  bundle exec rails db:schema:load
+  if [ -n "$FOODSOFT_SEED" ]; then
+    bundle exec rails "db:seed:$FOODSOFT_SEED"
+  else
+    bundle exec rails db:seed
+  fi
+fi
+
+if [ -n "$TEST_DATABASE_URL" ]; then
+  (
+    export RAILS_ENV=test DATABASE_URL="$TEST_DATABASE_URL"
+    if has_schema; then
+      echo "== Test database exists, running migrations"
+      bundle exec rails db:migrate
+    else
+      echo "== Creating test database"
+      create_db "$DATABASE_URL"
+      bundle exec rails db:schema:load
+    fi
+  )
+fi
+
+echo "== Setup done"
