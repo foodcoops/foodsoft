@@ -145,6 +145,15 @@ describe ArticlesHelper do
         expect(result).to eq('Bottle (0.5 l)')
       end
 
+      it 'formats group order unit with ratio to first SI unit if group order unit is not SI conversible ommitting 1x even if the factor isn\'t exactly 1' do
+        result = test_with_article_data(
+          supplier_order_unit: 'XCR',
+          ratios: [[12, 'XBO'], [6, 'LTR']],
+          group_order_unit: 'XBO'
+        )
+        expect(result).to eq('Bottle (0.5 l)')
+      end
+
       it 'formats group order unit with ratio to last unit if there is no SI ratio' do
         result = test_with_article_data(
           supplier_order_unit: 'XPK',
