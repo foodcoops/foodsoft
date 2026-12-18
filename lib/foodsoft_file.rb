@@ -13,15 +13,15 @@ class FoodsoftFile
       article = { availability: row[0]&.strip == I18n.t('simple_form.yes'),
                   order_number: row[1],
                   name: row[2],
-                  supplier_order_unit: ArticleUnitsLib.get_code_for_unit_name(row[3]),
+                  supplier_order_unit: FoodsoftFile.parse_unit(row[3], row[2]),
                   unit: row[4],
-                  article_unit_ratios: FoodsoftFile.parse_ratios_cell(row[5]),
+                  article_unit_ratios: FoodsoftFile.parse_ratios_cell(row[5], row[2]),
                   minimum_order_quantity: row[6],
-                  billing_unit: ArticleUnitsLib.get_code_for_unit_name(row[7]),
+                  billing_unit: FoodsoftFile.parse_unit(row[7], row[2]),
                   group_order_granularity: row[8],
-                  group_order_unit: ArticleUnitsLib.get_code_for_unit_name(row[9]),
+                  group_order_unit: FoodsoftFile.parse_unit(row[9], row[2]),
                   price: row[10],
-                  price_unit: ArticleUnitsLib.get_code_for_unit_name(row[11]),
+                  price_unit: FoodsoftFile.parse_unit(row[11], row[2]),
                   tax: row[12],
                   deposit: (row[13].nil? ? '0' : row[13]),
                   note: row[14],
@@ -35,7 +35,16 @@ class FoodsoftFile
     articles
   end
 
-  def self.parse_ratios_cell(ratios_cell)
+  def self.parse_unit(unit_name, article_name)
+    return nil if unit_name.blank?
+
+    code = ArticleUnitsLib.get_code_for_unit_name(unit_name)
+    raise I18n.t('foodsoft_file.invalid_unit', unit: unit_name, article: article_name) if code.nil?
+
+    code
+  end
+
+  def self.parse_ratios_cell(ratios_cell, article_name)
     return [] if ratios_cell.blank?
 
     previous_quantity = nil
@@ -47,7 +56,7 @@ class FoodsoftFile
       {
         sort: index + 1,
         quantity: calculated_quantity,
-        unit: ArticleUnitsLib.get_code_for_unit_name(md[:unit_name])
+        unit: FoodsoftFile.parse_unit(md[:unit_name], article_name)
       }
     end
 

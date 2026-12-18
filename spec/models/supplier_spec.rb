@@ -17,6 +17,21 @@ describe Supplier do
       expect(updated_article_pairs.first[1][:name]).to eq 'Tomaten'
       expect(outlisted_articles.first).to eq article2
     end
+
+    it 'rejects an unknown unit with a clear message naming the unit and article' do
+      csv = Rails.root.join('spec/fixtures/foodsoft_file_02.csv').read
+      csv.sub!('Yes;1;Tomatoes;;', 'Yes;1;Tomatoes;kg;')
+      file = Tempfile.new(['foodsoft_file_invalid_unit', '.csv'])
+      file.write(csv)
+      file.rewind
+
+      expect do
+        supplier.sync_from_file(file, filename: 'foodsoft_file_invalid_unit.csv')
+      end.to raise_error('"kg" is not a valid unit (article Tomatoes)')
+    ensure
+      file.close
+      file.unlink
+    end
   end
 
   describe '#read_from_remote' do

@@ -1137,6 +1137,8 @@ de:
       workgroup:
         edit: Gruppe bearbeiten
         show_tasks: Alle Aufgaben zeigen
+  foodsoft_file:
+    invalid_unit: '"%{unit}" ist keine gültige Einheit (Artikel %{article})'
   group_order_articles:
     form:
       amount_change_for: Mengenänderung für %{article}
