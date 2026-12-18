@@ -87,11 +87,11 @@ module ArticlesHelper
       code: reference_unit_code
     }]
 
-    first_si_conversible_unit_after_reference_unit = get_first_si_conversible_unit(article_version, reference_unit_code) unless ArticleUnitsLib.unit_is_si_convertible(reference_unit_code)
-    unless first_si_conversible_unit_after_reference_unit.nil?
+    content_unit = get_content_unit(article_version, unit_code, reference_unit_code) unless ArticleUnitsLib.unit_is_si_convertible(reference_unit_code)
+    unless content_unit.nil?
       factors << {
-        quantity: article_version.convert_quantity(1, reference_unit_code, first_si_conversible_unit_after_reference_unit),
-        code: first_si_conversible_unit_after_reference_unit
+        quantity: article_version.convert_quantity(1, reference_unit_code, content_unit),
+        code: content_unit
       }
     end
 
@@ -100,13 +100,26 @@ module ArticlesHelper
     format_unit_factors(factors)
   end
 
-  def get_first_si_conversible_unit(article_version, after_unit)
+  # First SI conversible unit after the reference unit or - if there is none - the last unit (e.g. the pieces in a package)
+  def get_content_unit(article_version, formatted_unit, reference_unit)
+    units = get_units_after(article_version, reference_unit)
+    first_si_conversible_unit = units.find { |unit| ArticleUnitsLib.unit_is_si_convertible(unit) }
+    return first_si_conversible_unit unless first_si_conversible_unit.nil?
+
+    last_unit = units.last
+    return nil if last_unit.nil? || last_unit == formatted_unit
+
+    # "Package (1 × Piece)" wouldn't add any information
+    last_unit unless article_version.convert_quantity(1, reference_unit, last_unit).round(2) == 1
+  end
+
+  def get_units_after(article_version, after_unit)
     relevant_units = [article_version.supplier_order_unit] + article_version.article_unit_ratios.map(&:unit)
 
     unit_index = relevant_units.find_index { |unit| unit == after_unit }
-    return nil if unit_index.nil?
+    return [] if unit_index.nil?
 
-    relevant_units[unit_index + 1..].find { |unit| ArticleUnitsLib.unit_is_si_convertible(unit) }
+    relevant_units[unit_index + 1..]
   end
 
   def format_unit_factors(factors)
