@@ -133,7 +133,7 @@ class GroupOrderForm {
     const converter = quantity$.unitConversionField('getConverter');
     const packSizeDeterminedBySupplierOrderUnit = converter && !converter.isUnitSiConversible(supplierOrderUnit);
 
-    const packSize = packSizeDeterminedBySupplierOrderUnit ? parseFloat(quantity$.data('ratio-group-order-unit-supplier-unit')) : 0.001;
+    const packSize = parseFloat(quantity$.data('ratio-group-order-unit-supplier-unit'));
     const othersQuantity = parseFloat(quantity$.data('others-quantity'));
     const othersTolerance = parseFloat(quantity$.data('others-tolerance'));
     const usedQuantity = parseFloat(quantity$.data('used-quantity'));
@@ -143,7 +143,7 @@ class GroupOrderForm {
     const totalQuantity = Big(quantity).add(othersQuantity).toNumber();
     const totalTolerance = Big(tolerance).add(othersTolerance).toNumber();
 
-    const totalPacks = this.calculatePacks(packSize, totalQuantity, totalTolerance, minimumOrderQuantity)
+    const totalPacks = this.calculatePacks(packSize, totalQuantity, totalTolerance, minimumOrderQuantity, packSizeDeterminedBySupplierOrderUnit)
 
     const totalPrice = Big(price).mul(Big(quantity).add(this.toleranceIsCostly ? tolerance : 0)).toNumber();
 
@@ -169,7 +169,7 @@ class GroupOrderForm {
     usedTolerance$.text(round(usedTolerance));
     unusedTolerance$.text(round(unusedTolerance));
 
-    totalPacks$.text(packSizeDeterminedBySupplierOrderUnit ? round(totalPacks) : round(totalQuantity));
+    totalPacks$.text(round(totalPacks));
 
     totalPacks$.css('color', this.packCompletedFromTolerance(packSize, totalQuantity, totalTolerance) ? 'grey' : '');
 
@@ -195,12 +195,12 @@ class GroupOrderForm {
     }
   }
 
-  calculatePacks(packSize, quantity, tolerance, minimumOrderQuantity) {
+  calculatePacks(packSize, quantity, tolerance, minimumOrderQuantity, packSizeDeterminedBySupplierOrderUnit) {
     if (Big(quantity).add(tolerance).toNumber() < minimumOrderQuantity) {
       return 0;
     }
 
-    const used = Big(quantity).div(packSize).round(0, Big.roundDown).toNumber();
+    const used = Big(quantity).div(packSize).round(packSizeDeterminedBySupplierOrderUnit ? 0 : 3, Big.roundDown).toNumber();
     const remainder = Big(quantity).mod(packSize).toNumber();
     return Big(used).add((remainder > 0) && (Big(remainder).add(tolerance).toNumber() >= packSize) ? 1 : 0).toNumber();
   }
