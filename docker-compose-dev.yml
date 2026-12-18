@@ -63,7 +63,9 @@ services:
       - "1080:80"
 
   mariadb:
-    image: mariadb:10.5
+    image: mariadb:10.11
+    command:
+      - --innodb-force-recovery=1
     environment:
       - MYSQL_ROOT_PASSWORD=secret
       - MYSQL_DATABASE=development
