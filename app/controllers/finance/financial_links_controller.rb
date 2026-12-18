@@ -78,8 +78,14 @@ class Finance::FinancialLinksController < Finance::BaseController
 
   def create_financial_transaction
     financial_transaction = FinancialTransaction.new(financial_transaction_params)
-    financial_transaction.ordergroup.add_financial_transaction! financial_transaction.amount,
-                                                                financial_transaction.note, current_user, financial_transaction.financial_transaction_type, @financial_link
+    if financial_transaction.ordergroup
+      financial_transaction.ordergroup.add_financial_transaction! financial_transaction.amount,
+                                                                  financial_transaction.note, current_user, financial_transaction.financial_transaction_type, @financial_link
+    else
+      financial_transaction.user = current_user
+      financial_transaction.financial_link = @financial_link
+      financial_transaction.save!
+    end
     redirect_to finance_link_url(@financial_link), notice: t('.notice')
   rescue StandardError => e
     redirect_to finance_link_url(@financial_link), alert: t('errors.general_msg', msg: e)
