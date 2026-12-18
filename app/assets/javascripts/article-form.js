@@ -57,15 +57,15 @@ class ArticleForm {
 
   initializePriceDisplay() {
     mergeJQueryObjects([this.price$, this.priceUnit$, this.tax$, this.deposit$]).on('change keyup', () => {
-      const price = parseFloat(this.price$.val());
+      const price = this.getSupplierUnitPrice();
       const tax = parseFloat(this.tax$.val());
       const deposit = parseFloat(this.deposit$.val());
       const grossPrice = (price + deposit) * (tax / 100 + 1);
       const fcPrice = grossPrice  * (this.priceMarkup / 100 + 1);
-      const priceUnitLabel = this.getUnitLabel(this.priceUnit$.val());
+      const priceUnitLabel = this.getUnitLabel(this.supplierUnitSelect$.val());
       this.fcPrice$.find('.price_value').text(isNaN(fcPrice) ? '?' : I18n.l('currency', fcPrice));
       this.fcPrice$.find('.price_per_text').toggle(priceUnitLabel.trim() !== '');
-      this.fcPrice$.find('.price_unit').text(priceUnitLabel);
+      $('.supplier_order_unit_label', this.articleForm$).text(priceUnitLabel);
     });
 
     this.price$.trigger('change');
@@ -160,15 +160,19 @@ class ArticleForm {
   }
 
   undoPriceConversion() {
+    const supplierUnitPrice = this.getSupplierUnitPrice();
+    const hiddenPriceField$ = $(`<input type="hidden" name="${this.price$.attr('name')}" value="${supplierUnitPrice}" />`);
+    this.articleForm$.append(hiddenPriceField$);
+  }
+
+  getSupplierUnitPrice() {
     const relativePrice = this.price$.val();
     const priceUnit = this.priceUnit$.val();
     if (priceUnit === undefined) {
-      return;
+      return parseFloat(relativePrice);
     }
     const ratio = this.getUnitRatio(1, priceUnit, this.supplierUnitSelect$.val());
-    const supplierUnitPrice = relativePrice / ratio;
-    const hiddenPriceField$ = $(`<input type="hidden" name="${this.price$.attr('name')}" value="${supplierUnitPrice}" />`);
-    this.articleForm$.append(hiddenPriceField$);
+    return relativePrice / ratio;
   }
 
   undoOrderAndReceivedUnitsConversion() {
