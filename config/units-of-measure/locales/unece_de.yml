@@ -686,7 +686,7 @@ unece_units:
     name: Schrumpfverpackung
   XSE:
     name: Seekasten
-  XSX:
+  SET:
     name: Set
   XIE:
     name: Show-Paket
@@ -936,14 +936,16 @@ unece_units:
     symbols:
     - dm²
   H16:
-    name: Quadratdekameter
+    name: Ar
     long_name: Quadratdekameter
     symbols:
+    - a
     - dam²
   H18:
-    name: Quadrathektometer
+    name: Hektar
     long_name: Quadrathektometer
     symbols:
+    - ha
     - hm²
   MMK:
     name: Quadratmillimeter
@@ -955,16 +957,6 @@ unece_units:
     long_name: Circular mil
     symbols:
     - cmil
-  ARE:
-    name: Ar
-    long_name: Ar
-    symbols:
-    - a
-  HAR:
-    name: Hektar
-    long_name: Hektar
-    symbols:
-    - ha
   INK:
     name: Quadratzoll
     long_name: Quadratzoll

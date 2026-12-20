@@ -104,7 +104,7 @@ unece_units:
     name: Çuval
   XBM:
     name: Kase
-  XSX:
+  SET:
     name: Set
   XDN:
     name: Dağıtıcı
@@ -228,14 +228,16 @@ unece_units:
     symbols:
     - dm²
   H16:
-    name: Kare dekametre
+    name: Ar
     long_name: Kare dekametre
     symbols:
+    - a
     - dam²
   H18:
-    name: Hektometre kare
+    name: Hektar
     long_name: Hektometre kare
     symbols:
+    - ha
     - hm²
   MMK:
     name: Kare milimetre
@@ -247,16 +249,6 @@ unece_units:
     long_name: Dairesel mil
     symbols:
     - cmil
-  ARE:
-    name: Ar
-    long_name: Ar
-    symbols:
-    - a
-  HAR:
-    name: Hektar
-    long_name: Hektar
-    symbols:
-    - ha
   INK:
     name: İnç kare
     long_name: İnç kare

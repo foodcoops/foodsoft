@@ -104,7 +104,7 @@ unece_units:
     name: Saco
   XBM:
     name: Tazón
-  XSX:
+  SET:
     name: Establecer
   XDN:
     name: Dispensador
@@ -228,14 +228,16 @@ unece_units:
     symbols:
     - dm²
   H16:
-    name: Decámetro cuadrado
+    name: Ar
     long_name: Decámetro cuadrado
     symbols:
+    - a
     - dam²
   H18:
-    name: Hectómetro cuadrado
+    name: Hectáres
     long_name: Hectómetro cuadrado
     symbols:
+    - ha
     - hm²
   MMK:
     name: Milímetro cuadrado
@@ -247,16 +249,6 @@ unece_units:
     long_name: Circular mil
     symbols:
     - cmil
-  ARE:
-    name: Ar
-    long_name: Ar
-    symbols:
-    - a
-  HAR:
-    name: Hectáreas
-    long_name: Hectáreas
-    symbols:
-    - ha
   INK:
     name: Pulgada cuadrada
     long_name: Pulgada cuadrada

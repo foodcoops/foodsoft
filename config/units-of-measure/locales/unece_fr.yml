@@ -104,7 +104,7 @@ unece_units:
     name: Sac
   XBM:
     name: Cuvette
-  XSX:
+  SET:
     name: Set
   XDN:
     name: Distributeur
@@ -228,14 +228,16 @@ unece_units:
     symbols:
     - dm²
   H16:
-    name: Décamètre carré
+    name: Ar
     long_name: Décamètre carré
     symbols:
+    - a
     - dam²
   H18:
-    name: Hectomètre carré
+    name: Hectares
     long_name: Hectomètre carré
     symbols:
+    - ha
     - hm²
   MMK:
     name: Millimètre carré
@@ -247,16 +249,6 @@ unece_units:
     long_name: Mils circulaires
     symbols:
     - cmil
-  ARE:
-    name: Ar
-    long_name: Ar
-    symbols:
-    - a
-  HAR:
-    name: Hectares
-    long_name: Hectares
-    symbols:
-    - ha
   INK:
     name: Pouce carré
     long_name: Pouce carré
