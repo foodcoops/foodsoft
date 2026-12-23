@@ -122,6 +122,14 @@ class User < ApplicationRecord
     settings.profile['language']
   end
 
+  # Value to show in forms: what was submitted (not saved yet after a failed validation), else the stored setting.
+  def form_setting(namespace, key)
+    submitted = settings_attributes&.dig(namespace, key)
+    return settings.public_send(namespace)[key] if submitted.nil?
+
+    %w[0 1].include?(submitted) ? submitted == '1' : submitted
+  end
+
   def name
     [first_name, last_name].join(' ')
   end
