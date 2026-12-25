@@ -1,4 +1,3 @@
----
 unece_units:
   XCU:
     name: Tazas
@@ -51,7 +50,7 @@ unece_units:
   X8B:
     name: Caja de madera
   XCV:
-    name: Sobre
+    name: Funda
   XWA:
     name: Contenedor intermedio a granel (IBC)
   XEI:
@@ -723,3 +722,702 @@ unece_units:
     long_name: Megavatios
     symbols:
       - MW
+  X1A:
+    name: Bidón con ruedas
+  X1B:
+    name: Bidón de aluminio
+  X1D:
+    name: Bidón de contrachapado
+  X1F:
+    name: Contenedor flexible
+  X1G:
+    name: Bidón de fibra
+  X1W:
+    name: Barril de madera (drum)
+  X2C:
+    name: Barril de madera
+  X3A:
+    name: Bidón de acero
+  X3H:
+    name: Bidón de plástico
+  X4A:
+    name: Caja de acero
+  X4B:
+    name: Caja de aluminio
+  X4C:
+    name: Caja de madera natural
+  X4D:
+    name: Caja de contrachapado
+  X4F:
+    name: Caja de madera reconstituida
+  X4G:
+    name: Caja de tablero de fibra
+  X4H:
+    name: Caja de plástico
+  X5H:
+    name: Bolsa de plástico tejida
+  X6P:
+    name: Envase compuesto de vidrio
+  X7A:
+    name: Maleta para coche
+  X7B:
+    name: Cajón de madera
+  X8A:
+    name: Palé de madera
+  X8C:
+    name: Haz de madera
+  XAA:
+    name: Contenedor intermedio a granel de plástico rígido
+  XAB:
+    name: Recipiente de fibra
+  XAC:
+    name: Recipiente de papel
+  XAD:
+    name: Recipiente de madera
+  XAF:
+    name: Palé modular, marcos de 80 cms * 60 cms
+  XAG:
+    name: Palé envuelto en plástico retráctil
+  XAH:
+    name: Palé, 100 cms * 110 cms
+  XAJ:
+    name: Cono
+  XAL:
+    name: Ball
+  XAM:
+    name: Ampoule
+  XAP:
+    name: Ampolla protegida
+  XAT:
+    name: Atomizador
+  XAV:
+    name: Cápsula
+  XB4:
+    name: Belt
+  XBB:
+    name: Bobina
+  XBC:
+    name: Bottlecrate / bottlerack
+  XBF:
+    name: Globo
+  XBL:
+    name: Paca comprimida
+  XBN:
+    name: Bale
+  XBP:
+    name: Globo protegido
+  XBS:
+    name: Botella bulbosa
+  XBU:
+    name: Butt
+  XBV:
+    name: Botella bulbosa protegida
+  XBW:
+    name: Caja para líquidos
+  XBY:
+    name: Tablas agrupadas
+  XBZ:
+    name: Barras
+  XCA:
+    name: Lata rectangular
+  XCB:
+    name: Caja de cerveza
+  XCC:
+    name: Churn
+  XCD:
+    name: Lata con asa y pico vertedor
+  XCE:
+    name: Creel
+  XCF:
+    name: Coffer
+  XCG:
+    name: Cage
+  XCH:
+    name: Cofre
+  XCI:
+    name: Canister
+  XCJ:
+    name: Coffin
+  XCL:
+    name: Bobina de alambre
+  XCM:
+    name: Tarjeta
+  XCO:
+    name: Carboy
+  XCP:
+    name: Garrafa protegida
+  XCQ:
+    name: Cartucho
+  XCS:
+    name: Caso
+  XCT:
+    name: Carton
+  XCY:
+    name: Cilindro
+  XCZ:
+    name: Canvas
+  XDA:
+    name: Caja de plástico, de varias capas
+  XDB:
+    name: Caja de madera, de varias capas
+  XDC:
+    name: Caja de cartón, de varias capas
+  XDG:
+    name: Jaula CHEP
+  XDI:
+    name: Bidón de hierro
+  XDJ:
+    name: Demijohn
+  XDK:
+    name: Caja de cartón a granel
+  XDL:
+    name: Caja a granel de plástico
+  XDM:
+    name: Caja a granel de madera
+  XDP:
+    name: Demijohn protegido
+  XDR:
+    name: Drum
+  XDS:
+    name: Bandeja de plástico, de una sola capa, sin tapa
+  XDT:
+    name: Bandeja de madera, de una sola capa, sin tapa
+  XDU:
+    name: Bandeja de poliestireno, de una sola capa, sin tapa
+  XDV:
+    name: Bandeja de cartón, de una sola capa, sin tapa
+  XDW:
+    name: Bandeja de plástico, de dos capas, sin tapa
+  XDX:
+    name: Bandeja de madera, de dos capas, sin tapa
+  XDY:
+    name: Bandeja de cartón, de dos capas, sin tapa
+  XED:
+    name: Caja con base de palé
+  XEE:
+    name: Caja de madera con base de palé
+  XEF:
+    name: Caja de cartón con base de palé
+  XEG:
+    name: Caja de plástico con base de palé
+  XEH:
+    name: Caja metálica con base de palé
+  XEN:
+    name: Sobre
+  XFC:
+    name: Caja de fruta
+  XFD:
+    name: Caja con marco
+  XFE:
+    name: Flexitank
+  XFL:
+    name: Flask
+  XFO:
+    name: Footlocker
+  XFP:
+    name: Filmpack
+  XFR:
+    name: Frame
+  XFW:
+    name: Carro de plataforma
+  XFX:
+    name: Bolsa contenedora flexible
+  XGB:
+    name: Botella de gas
+  XGL:
+    name: Recipiente de un galón
+  XGU:
+    name: Bandeja que contiene objetos planos apilados horizontalmente
+  XGZ:
+    name: Vigas
+  XHA:
+    name: Cesta de plástico con asa
+  XHB:
+    name: Cesta de madera con asa
+  XHC:
+    name: Cesta de cartón con asa
+  XHG:
+    name: Hogshead
+  XHN:
+    name: Percha
+  XHR:
+    name: Cesta de transporte
+  XIA:
+    name: Paquete expositor de madera
+  XIB:
+    name: Paquete expositor de cartón
+  XIC:
+    name: Envase de plástico para exposición
+  XID:
+    name: Envase expositor metálico
+  XIE:
+    name: Paquete de exposición
+  XIF:
+    name: Flow package
+  XIG:
+    name: Paquete envuelto en papel
+  XIH:
+    name: Barril de plástico
+  XIK:
+    name: Embalaje de cartón con orificios para sujetar botellas
+  XIL:
+    name: Bandeja rígida con tapa, apilable
+  XIN:
+    name: Lingote
+  XIZ:
+    name: Lingotes
+  XJB:
+    name: Jumbo bag
+  XJC:
+    name: Bidón rectangular
+  XJG:
+    name: Jug
+  XKG:
+    name: Keg
+  XKI:
+    name: Kit
+  XLE:
+    name: Equipaje
+  XLG:
+    name: Log
+  XLT:
+    name: Lote
+  XLV:
+    name: Liftvan
+  XLZ:
+    name: Troncos
+  XMA:
+    name: Caja metálica
+  XMB:
+    name: Multiply bag
+  XMC:
+    name: Caja de leche
+  XME:
+    name: Contenedor metálico
+  XMR:
+    name: Recipiente metálico
+  XMS:
+    name: Saco de paredes múltiples
+  XMT:
+    name: Mat
+  XMW:
+    name: Recipiente envuelto en plástico
+  XMX:
+    name: Caja de cerillas
+  XNA:
+    name: No disponible
+  XNE:
+    name: Sin envasar
+  XNF:
+    name: Unidad individual sin embalar
+  XNG:
+    name: Varias unidades sin embalar
+  XNS:
+    name: Nest
+  XNU:
+    name: Red de tubos de plástico
+  XNV:
+    name: Red tubular textil
+  XO1:
+    name: Jaula de dos lados sobre ruedas con correa de sujeción
+  XO2:
+    name: Carrito
+  XO3:
+    name: Palé de un solo uso ISO 0 - 1/2 EURO Pallet
+  XO4:
+    name: Palé de un solo uso ISO 1 - 1/1 EURO Pallet
+  XO5:
+    name: Palé de un solo uso ISO 2 - 2/1 EURO Pallet
+  XO6:
+    name: Palé con dimensiones excepcionales
+  XO7:
+    name: Palé de madera  40 cm x 80 cm
+  XO8:
+    name: Palé de plástico SRS 60 cm x 80 cm
+  XO9:
+    name: Palé de plástico SRS 80 cm x 120 cm
+  XOA:
+    name: Palé CHEP, 40 cm x 60 cm
+  XOB:
+    name: Palé CHEP, 80 cm x 120 cm
+  XOC:
+    name: Palé CHEP, 100 cm x 120 cm
+  XOD:
+    name: Palé, AS 4068-1993
+  XOE:
+    name: Palé, ISO T11
+  XOF:
+    name: Plataforma
+  XOG:
+    name: Palé ISO 0 - 1/2 EURO Pallet
+  XOH:
+    name: Palé ISO 1 - 1/1 EURO Pallet
+  XOI:
+    name: Palé ISO 2 – 2/1 EURO Pallet
+  XOJ:
+    name: 1/4 de palé EURO
+  XOL:
+    name: 1/8 de palé EURO
+  XOM:
+    name: Palé sintético ISO 1
+  XON:
+    name: Palé sintético ISO 2
+  XOP:
+    name: Palé mayorista
+  XOQ:
+    name: Palé de 80 x 100 cm
+  XOR:
+    name: Palé de 60 x 100 cm
+  XOT:
+    name: Octabin
+  XOU:
+    name: Contenedor exterior
+  XOX:
+    name: Palé con ruedas y borde elevado (81 x 67 x 135)
+  XOY:
+    name: Palé con ruedas y borde elevado (81 x 72 x 135)
+  XOZ:
+    name: Palé con ruedas y borde elevado (81 x 60 x 16)
+  XP1:
+    name: Palé CHEP de 60 cm x 80 cm
+  XP3:
+    name: Palé LPR de 60 cm x 80 cm
+  XP4:
+    name: Palé LPR de 80 cm x 120 cm
+  XPB:
+    name: Caja de palé
+  XPD:
+    name: Palé modular, marcos de 80 cm × 100 cm
+  XPE:
+    name: Palé modular, marcos de 80 cm × 120 cm
+  XPF:
+    name: Pen
+  XPG:
+    name: Plato
+  XPH:
+    name: Jarra
+  XPI:
+    name: Pipe
+  XPJ:
+    name: Punnet
+  XPL:
+    name: Pail
+  XPN:
+    name: Plank
+  XPO:
+    name: Pouch
+  XPV:
+    name: Tubos
+  XPY:
+    name: Placas
+  XPZ:
+    name: Tablones
+  XQA:
+    name: Bidón de acero, tapa no desmontable
+  XQB:
+    name: Bidón de acero, tapa desmontable
+  XQC:
+    name: Bidón de aluminio, tapa no desmontable
+  XQD:
+    name: Bidón de aluminio, tapa desmontable
+  XQF:
+    name: Bidón de plástico, tapa no desmontable
+  XQG:
+    name: Bidón de plástico, tapa desmontable
+  XQH:
+    name: Barril de madera, tipo con tapón
+  XQJ:
+    name: Barril de madera, tapa desmontable
+  XQK:
+    name: Bidón de acero, con tapón no desmontable
+  XQL:
+    name: Bidón de acero, tapa extraíble
+  XQM:
+    name: Bidón de plástico, tapón no extraíble
+  XQN:
+    name: Bidón de plástico, con tapón desmontable
+  XQP:
+    name: Caja de madera, madera natural, corriente
+  XQQ:
+    name: Caja de madera, de madera natural, con paredes a prueba de polvo
+  XQR:
+    name: Caja de plástico expandido
+  XQS:
+    name: Caja de plástico rígido
+  XRD:
+    name: Rod
+  XRG:
+    name: Ring
+  XRJ:
+    name: Perchero para colgar ropa
+  XRK:
+    name: Rack
+  XRL:
+    name: Reel
+  XRO:
+    name: Roll
+  XRT:
+    name: Rednet
+  XRZ:
+    name: Rods
+  XSB:
+    name: Slab
+  XSD:
+    name: Spindle
+  XSE:
+    name: Caja de mar
+  XSI:
+    name: Skid
+  XSK:
+    name: Caja esquelética
+  XSL:
+    name: Slipsheet
+  XSM:
+    name: Chapa metálica
+  XSO:
+    name: Carrete
+  XSP:
+    name: Lámina de plástico para envolver
+  XSS:
+    name: Carcasa de acero
+  XSU:
+    name: Maleta
+  XSV:
+    name: Envolvente de acero
+  XSW:
+    name: Envuelto en plástico retráctil
+  XSY:
+    name: Sleeve
+  XSZ:
+    name: Hojas
+  XT1:
+    name: Tablet
+  XTB:
+    name: Tub
+  XTC:
+    name: Caja de té
+  XTD:
+    name: Tubo plegable
+  XTE:
+    name: Neumático
+  XTG:
+    name: Contenedor cisterna
+  XTI:
+    name: Tierce
+  XTK:
+    name: Depósito rectangular
+  XTL:
+    name: Cubeta con tapa
+  XTN:
+    name: Lata
+  XTO:
+    name: Tun
+  XTR:
+    name: Trunk
+  XTS:
+    name: Truss
+  XTT:
+    name: Bolso de mano
+  XTV:
+    name: Tubo con boquilla
+  XTW:
+    name: Palé Triwall
+  XTY:
+    name: Tank
+  XTZ:
+    name: Horma de tubos
+  XUC:
+    name: Sin jaula
+  XVG:
+    name: Gas a granel
+  XVI:
+    name: Vial
+  XVK:
+    name: Vanpack
+  XVL:
+    name: Carga líquida a granel
+  XVN:
+    name: Vehículo
+  XVO:
+    name: Partículas grandes a granel sólidas («nódulos»)
+  XVP:
+    name: Envasado al vacío
+  XVQ:
+    name: Gas licuado a granel
+  XVR:
+    name: Partículas granulares a granel sólidas («granos»)
+  XVS:
+    name: Chatarra a granel
+  XVY:
+    name: Partículas finas a granel sólidas («polvos»)
+  XWB:
+    name: Wickerbottle
+  XWC:
+    name: Contenedor intermedio a granel de acero
+  XWD:
+    name: Contenedor intermedio a granel de aluminio
+  XWF:
+    name: Contenedor metálico intermedio a granel
+  XWG:
+    name: Contenedor intermedio a granel de acero, presurizado > 10 kPa
+  XWH:
+    name: Contenedor intermedio a granel de aluminio, presurizado > 10 kPa
+  XWJ:
+    name: Contenedor metálico intermedio a granel, presión 10 kPa
+  XWK:
+    name: Contenedor intermedio de acero para líquidos a granel
+  XWL:
+    name: Contenedor intermedio de aluminio para líquidos a granel
+  XWM:
+    name: Contenedor metálico intermedio para líquidos a granel
+  XWN:
+    name: Contenedor intermedio a granel de plástico tejido sin 
+      revestimiento/forro
+  XWP:
+    name: Contenedor intermedio a granel de plástico tejido, recubierto
+  XWQ:
+    name: Contenedor intermedio a granel de plástico trenzado con revestimiento
+  XWR:
+    name: Contenedor intermedio a granel de plástico tejido, recubierto y con 
+      revestimiento
+  XWS:
+    name: Contenedor intermedio a granel de película plástica
+  XWT:
+    name: Contenedor a granel intermedio de material textil sin revestimiento ni
+      forro
+  XWU:
+    name: Contenedor intermedio a granel de madera natural con revestimiento 
+      interior
+  XWV:
+    name: Contenedor intermedio a granel textil, recubierto
+  XWW:
+    name: Contenedor intermedio a granel textil con revestimiento
+  XWX:
+    name: Contenedor intermedio a granel textil, recubierto y con revestimiento
+  XWY:
+    name: Contenedor intermedio a granel de contrachapado con revestimiento 
+      interior
+  XWZ:
+    name: Contenedor intermedio a granel de madera reconstituida con 
+      revestimiento interior
+  XXA:
+    name: Bolsa de plástico tejida sin revestimiento interior/forro
+  XXB:
+    name: Bolsa de plástico tejida, a prueba de tamiz
+  XXC:
+    name: Bolsa de plástico tejida, resistente al agua
+  XXD:
+    name: Bolsa de película plástica
+  XXF:
+    name: Bolsa textil sin forro interior
+  XXG:
+    name: Bolsa textil, a prueba de tamiz
+  XXH:
+    name: Bolsa textil, resistente al agua
+  XXJ:
+    name: Bolsa de papel de varias capas
+  XXK:
+    name: Bolsa de papel de varias capas, resistente al agua
+  XYA:
+    name: Recipiente de plástico en un embalaje compuesto con bidón de acero
+  XYB:
+    name: Recipiente de plástico en embalaje compuesto de cajas metálicas
+  XYC:
+    name: Recipiente de plástico en un embalaje compuesto de bidón de aluminio
+  XYD:
+    name: Recipiente de plástico en embalaje compuesto de caja de aluminio
+  XYF:
+    name: Recipiente de plástico en embalaje compuesto con caja de madera
+  XYG:
+    name: Recipiente de plástico en embalaje compuesto de bidón de madera 
+      contrachapada
+  XYH:
+    name: Recipiente de plástico en caja de madera contrachapada (envase 
+      compuesto)
+  XYJ:
+    name: Recipiente de plástico en un embalaje compuesto de bidón de fibra
+  XYK:
+    name: Recipiente de plástico en embalaje compuesto con caja de cartón
+  XYL:
+    name: Recipiente de plástico en un embalaje compuesto de bidón de plástico
+  XYM:
+    name: Recipiente de plástico en una caja de plástico macizo con embalaje 
+      compuesto
+  XYN:
+    name: Recipiente de vidrio en embalaje compuesto con bidón de acero
+  XYP:
+    name: Recipiente de vidrio en caja de acero, embalaje compuesto
+  XYQ:
+    name: Recipiente de vidrio en un embalaje compuesto de bidón de aluminio
+  XYR:
+    name: Recipiente de vidrio en embalaje compuesto con caja de aluminio
+  XYS:
+    name: Recipiente de vidrio en embalaje compuesto con caja de madera
+  XYT:
+    name: Recipiente de vidrio en embalaje compuesto de bidón de madera 
+      contrachapada
+  XYV:
+    name: Recipiente de vidrio en cesta de mimbre, embalaje compuesto
+  XYW:
+    name: Recipiente de vidrio en embalaje compuesto de bidón de fibra
+  XYX:
+    name: Recipiente de vidrio en embalaje compuesto con caja de cartón 
+      aglomerado
+  XYY:
+    name: Recipiente de vidrio en envase de plástico expandible, envase 
+      compuesto
+  XYZ:
+    name: Recipiente de vidrio en un embalaje compuesto de plástico rígido
+  XZA:
+    name: Contenedor intermedio a granel de papel de paredes múltiples
+  XZB:
+    name: Saco grande
+  XZC:
+    name: Contenedor intermedio a granel de papel, de paredes múltiples, 
+      resistente al agua
+  XZD:
+    name: Contenedor intermedio a granel de plástico rígido, con equipamiento 
+      estructural, sólidos
+  XZF:
+    name: Contenedor intermedio a granel de plástico rígido, independiente, para
+      sólidos
+  XZG:
+    name: Contenedor intermedio a granel de plástico rígido, con equipamiento 
+      estructural, presurizado
+  XZH:
+    name: Contenedor intermedio a granel de plástico rígido, independiente, 
+      presurizado
+  XZJ:
+    name: Contenedor intermedio a granel de plástico rígido, con equipamiento 
+      estructural, líquidos
+  XZK:
+    name: Contenedor intermedio a granel de plástico rígido, independiente, para
+      líquidos
+  XZL:
+    name: Contenedor intermedio a granel compuesto, plástico rígido, sólidos
+  XZM:
+    name: Contenedor intermedio a granel compuesto, plástico flexible, sólidos
+  XZN:
+    name: Contenedor intermedio a granel compuesto, plástico rígido, presurizado
+  XZP:
+    name: Contenedor intermedio a granel compuesto, plástico flexible, 
+      presurizado
+  XZQ:
+    name: Contenedor intermedio a granel de material compuesto, plástico rígido,
+      líquidos
+  XZR:
+    name: Contenedor intermedio a granel compuesto, plástico flexible, líquidos
+  XZS:
+    name: Contenedor intermedio a granel de material compuesto
+  XZT:
+    name: Contenedor intermedio a granel de cartón prensado
+  XZU:
+    name: Contenedor flexible intermedio a granel
+  XZV:
+    name: Contenedor intermedio a granel de metal, excepto de acero
+  XZW:
+    name: Contenedor intermedio a granel de madera natural
+  XZX:
+    name: Contenedor intermedio a granel de contrachapado
+  XZY:
+    name: Contenedor intermedio a granel de madera reconstituida
