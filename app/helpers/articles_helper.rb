@@ -134,9 +134,9 @@ module ArticlesHelper
   end
 
   def format_unit_factor(factor, with_unit)
-    return nil if !with_unit && factor[:quantity] == 1
-
     quantity_str = number_with_precision(factor[:quantity], precision: 2, strip_insignificant_zeros: true)
+    return nil if !with_unit && quantity_str == '1'
+
     return quantity_str unless with_unit
 
     unit_data = ArticleUnitsLib.units.to_h[factor[:code]]
