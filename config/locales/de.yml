@@ -400,7 +400,7 @@ de:
         title: E-Mail Probleme
     ordergroups:
       destroy:
-        error: 'Bestellgruppe konnte nicht als gelöscht markiert werden: %{error}'
+        error: "Bestellgruppe konnte nicht als gelöscht markiert werden: %{error}"
         notice: Bestellgruppe wurde als gelöscht markiert
       edit:
         title: Bestellgruppe bearbeiten
@@ -411,7 +411,7 @@ de:
         first_paragraph: Hier kannst du %{url} anlegen, Gruppen bearbeiten und löschen.
         new_ordergroup: Neue Bestellgruppe anlegen
         new_ordergroups: neue Bestellgruppen
-        second_paragraph: 'Beachte dabei den <em>Unterschied zwischen Gruppe und Bestellgruppe</em>: Eine Bestellgruppe hat ein Konto und kann Essen bestellen. In einer <em>%{url}</em> (z.b. ''Sortiergruppe'') koordinieren sich die Mitglieder mittels Aufgaben und Nachrichten. Nutzer/innen können immer nur einer Bestellgruppe, aber beliebig vielen anderen Gruppen angehören.'
+        second_paragraph: "Beachte dabei den <em>Unterschied zwischen Gruppe und Bestellgruppe</em>: Eine Bestellgruppe hat ein Konto und kann Essen bestellen. In einer <em>%{url}</em> (z.b. 'Sortiergruppe') koordinieren sich die Mitglieder mittels Aufgaben und Nachrichten. Nutzer/innen können immer nur einer Bestellgruppe, aber beliebig vielen anderen Gruppen angehören."
         title: Bestellgruppen
         workgroup: Arbeitsgruppe
       new:
@@ -425,7 +425,7 @@ de:
       controller:
         sudo_done: Du bist jetzt als Benutzer %{user} angemeldet. Sei vorsichtig und melde dich ab, wenn du fertig bist!
       destroy:
-        error: 'Benutzer/in konnte nicht gelöscht werden: %{error}'
+        error: "Benutzer/in konnte nicht gelöscht werden: %{error}"
         notice: Benutzer/in wurde gelöscht
       edit:
         title: Benutzer/in bearbeiten
@@ -442,7 +442,7 @@ de:
       new:
         title: Neue/n Benutzer/in anlegen
       restore:
-        error: 'Benutzer/in konnte nicht wiederhergestellt werden: %{error}'
+        error: "Benutzer/in konnte nicht wiederhergestellt werden: %{error}"
         notice: Benutzer/in wurde wiederhergestellt
       show:
         confirm_sudo: Wenn du fortsetzt, dann wirst du als Benutzer %{user} angemeldet. Sei vorsichtig und melde dich ab, wenn du fertig bist!
@@ -456,7 +456,7 @@ de:
         show_email_problems: Zeige E-Mail Probleme
     workgroups:
       destroy:
-        error: 'Arbeitsgruppe konnte nicht gelöscht werden: %{error}'
+        error: "Arbeitsgruppe konnte nicht gelöscht werden: %{error}"
         notice: Arbeitsgruppe wurde gelöscht
       edit:
         title: Arbeitsgruppe bearbeiten
@@ -468,7 +468,7 @@ de:
         new_workgroup: Neue Arbeitsgruppe anlegen
         new_workgroups: neue Arbeitsgruppen
         ordergroup: Bestellgruppe
-        second_paragraph: 'Beachte dabei den Unterschied zwischen <em>Gruppe</em> und <em>Bestellgruppe</em>: eine <em>%{url}</em> hat ein Konto und kann Essen bestellen. In einer Arbeitsgruppe (z.b. ''Sortiergruppe'') koordinieren sich die Mitglieder mittels Aufgaben und Nachrichten. Benutzer/innen können immer nur einer Bestellgruppe, aber beliebig vielen anderen Gruppen angehören.'
+        second_paragraph: "Beachte dabei den Unterschied zwischen <em>Gruppe</em> und <em>Bestellgruppe</em>: eine <em>%{url}</em> hat ein Konto und kann Essen bestellen. In einer Arbeitsgruppe (z.b. 'Sortiergruppe') koordinieren sich die Mitglieder mittels Aufgaben und Nachrichten. Benutzer/innen können immer nur einer Bestellgruppe, aber beliebig vielen anderen Gruppen angehören."
         title: Arbeitsgruppen
       new:
         title: Arbeitsgruppe anlegen
@@ -496,7 +496,7 @@ de:
     create:
       notice: Die Kategorie wurde gespeichert
     destroy:
-      error: 'Kategorie konnte nicht gelöscht werden: %{message}'
+      error: "Kategorie konnte nicht gelöscht werden: %{message}"
     edit:
       title: Kategorie ändern
     index:
@@ -508,7 +508,7 @@ de:
       notice: Die Kategorie wurde aktualisiert
   articles:
     article:
-      last_update: 'zuletzt geändert: %{last_update} | Brutto: %{gross_price}'
+      last_update: "zuletzt geändert: %{last_update} | Brutto: %{gross_price}"
     articles:
       confirm_delete: Willst Du wirklich alle gewählten Artikel löschen?
       option_available: Artikel sind verfügbar
@@ -523,7 +523,7 @@ de:
         notice: "Es wurden %{count} neue Artikel gespeichert."
       error_invalid: Artikel sind fehlerhaft
       error_nosel: Du hast keine Artikel ausgewählt
-      error_update: 'Es trat ein Fehler beim Aktualisieren des Artikels ''%{article}'' auf: %{msg}'
+      error_update: "Es trat ein Fehler beim Aktualisieren des Artikels '%{article}' auf: %{msg}"
       parse_upload:
         no_file: Bitte eine Datei zum hochladen auswählen.
         notice: "%{count} Artikel sind erfolgreich analysiert."
@@ -543,10 +543,10 @@ de:
       drop: entfernen
       note: "%{article} wird in laufenden Bestellungen verwendet und kann nicht gelöscht werden. Bitte zuerst den Artikel aus den Bestellungen %{drop_link}."
     edit_all:
-      note: 'Pflichtfelder sind: Name, Einheit, (netto) Preis und Bestellnummer.'
+      note: "Pflichtfelder sind: Name, Einheit, (netto) Preis und Bestellnummer."
       submit: Alle Artikel aktualisieren
       title: Alle Artikel von %{supplier} bearbeiten
-      warning: 'Achtung, alle Artikel werden aktualisiert!'
+      warning: "Achtung, alle Artikel werden aktualisiert!"
     form:
       title_edit: Artikel bearbeiten
       title_new: Neuen Artikel einfügen
@@ -595,7 +595,7 @@ de:
     sync:
       outlist:
         alert_used: Achtung, %{article} wird gerade in einer laufenden Bestellung verwendet. Bitte erst Bestellung anpassen.
-        body: 'Folgende Artikel wurden ausgelistet und werden <b>gelöscht</b>:'
+        body: "Folgende Artikel wurden ausgelistet und werden <b>gelöscht</b>:"
         body_ignored:
           one: Ein Artikel ohne Bestellnummer wurde übersprungen.
           other: "%{count} Artikel ohne Bestellnummer wurden übersprungen."
@@ -606,7 +606,7 @@ de:
       title: Artikel mit externer Datenbank synchronisieren
       unit_quantity_short: GebGr
       update:
-        body: 'Jeder Artikel wird doppelt angezeigt: die alten Werte sind grau und die Textfelder sind mit den aktuellen Werten vorausgefüllt. Abweichungen zu den alten Artikeln sind gelb markiert.'
+        body: "Jeder Artikel wird doppelt angezeigt: die alten Werte sind grau und die Textfelder sind mit den aktuellen Werten vorausgefüllt. Abweichungen zu den alten Artikeln sind gelb markiert."
         title: Aktualisieren ...
         update_msg:
           one: Ein Artikel muss aktualisiert werden.
@@ -770,7 +770,7 @@ de:
       tasks: Aufgaben
   deliveries:
     add_stock_change:
-      how_many_units: 'Wie viele Einheiten (%{unit}) des Artikels »%{name}« liefern?'
+      how_many_units: "Wie viele Einheiten (%{unit}) des Artikels »%{name}« liefern?"
     create:
       notice: Lieferung wurde erstellt. Bitte nicht vergessen die Rechnung anzulegen!
     destroy:
@@ -786,7 +786,7 @@ de:
       title_select_stock_articles: 1. Lagerartikel auswählen
     index:
       confirm_delete: Bist Du sicher?
-      new_delivery: 'Neue Lieferung für %{supplier} anlegen'
+      new_delivery: "Neue Lieferung für %{supplier} anlegen"
       title: "%{supplier}/Lieferungen"
     invoice_amount: Rechnungsbetrag
     invoice_net_amount: bereinigter Rechnungsbetrag
@@ -817,21 +817,21 @@ de:
       carry_over: Übertrag
       expense: Ausgang
       filename: Finanzbericht %{begin}-%{end}
-      financial_transactions: 'Kontotransaktionen: %{name}'
+      financial_transactions: "Kontotransaktionen: %{name}"
       general: Allgemein
       group_transactions: Kontotransaktionen der Bestellgruppen
       income: Eingang
       invoices: Rechnungen
-      period: 'Zeitraum: %{begin} bis %{end}'
+      period: "Zeitraum: %{begin} bis %{end}"
       sum: Summe
       title: Finanzbericht
     order_by_articles:
       filename: Bestellung %{name}-%{date} - Artikelsortierung
-      title: 'Artikelsortierung der Bestellung: %{name}, beendet am %{date}'
+      title: "Artikelsortierung der Bestellung: %{name}, beendet am %{date}"
     order_by_groups:
       filename: Bestellung %{name}-%{date} - Gruppensortierung
       sum: Summe
-      title: 'Gruppensortierung der Bestellung: %{name}, beendet am %{date}'
+      title: "Gruppensortierung der Bestellung: %{name}, beendet am %{date}"
     order_fax:
       filename: Bestellung %{name}-%{date} - Fax
       rows:
@@ -845,11 +845,11 @@ de:
     order_matrix:
       filename: Bestellung %{name}-%{date} - Sortiermatrix
       heading: Artikelübersicht (%{count})
-      title: 'Sortiermatrix der Bestellung: %{name}, beendet am %{date}'
+      title: "Sortiermatrix der Bestellung: %{name}, beendet am %{date}"
   errors:
     general: Ein Problem ist aufgetreten.
     general_again: Ein Fehler ist aufgetreten. Bitte erneut versuchen.
-    general_msg: 'Ein Fehler ist aufgetreten: %{msg}'
+    general_msg: "Ein Fehler ist aufgetreten: %{msg}"
     internal_server_error:
       text1: Ein unerwarteter Fehler ist aufgetreten. Entschuldigung!
       text2: Wir wurden benachrichtigt. Fall das Problem weiterhin besteht, gib uns bitte bescheid.
@@ -869,16 +869,16 @@ de:
   finance:
     balancing:
       close:
-        alert: 'Ein Fehler ist beim Abrechnen aufgetreten: %{message}'
+        alert: "Ein Fehler ist beim Abrechnen aufgetreten: %{message}"
         notice: Bestellung wurde erfolgreich abgerechnet, die Kontostände aktualisiert.
       close_all_direct_with_invoice:
-        notice: 'Es wurden %{count} Bestellung abgerechnet.'
+        notice: "Es wurden %{count} Bestellung abgerechnet."
       close_direct:
-        alert: 'Bestellung kann nicht abgerechnet werden: %{message}'
+        alert: "Bestellung kann nicht abgerechnet werden: %{message}"
         notice: Bestellung wurde abgerechnet.
       confirm:
         clear: Abrechnen
-        first_paragraph: 'Wenn die Bestellung abgerechnet wird, werden ebenfalls alle Gruppenkonten aktualisiert.<br />Die Konten werden wie folgt belastet:'
+        first_paragraph: "Wenn die Bestellung abgerechnet wird, werden ebenfalls alle Gruppenkonten aktualisiert.<br />Die Konten werden wie folgt belastet:"
         create_financial_link: Erstelle einen gemeinsamen Finanzlink für die neuen Transaktionen.
         create_foodcoop_transaction: Erstelle eine Foodcoop-Transaktion mit der invertierten Summe (%{sum}).
         or_cancel: oder zurück zur Abrechnung
@@ -903,14 +903,14 @@ de:
         title: Beendete Bestellungen
       invoice:
         edit: Rechnung bearbeiten
-        invoice_amount: 'Rechnungsbetrag:'
-        invoice_date: 'Rechnungsdatum:'
-        invoice_number: 'Rechnungsnummer:'
+        invoice_amount: "Rechnungsbetrag:"
+        invoice_date: "Rechnungsdatum:"
+        invoice_number: "Rechnungsnummer:"
         minus_refund_calculated: "- Pfand berechnet:"
         new: neue Rechnung erstellen
-        new_body: 'Eine Rechnung für diese Bestellung anlegen:'
+        new_body: "Eine Rechnung für diese Bestellung anlegen:"
         plus_refund_credited: "+ Pfand gutgeschrieben:"
-        refund_adjusted_amount: 'pfandbereinigter Betrag:'
+        refund_adjusted_amount: "pfandbereinigter Betrag:"
       new:
         alert: Achtung, Bestellung wurde schon abgerechnet
         articles_overview: Artikelübersicht
@@ -926,7 +926,7 @@ de:
         invoice: Rechnung
         notes_and_journal: Notizen/Protokoll
         summary: Zusammenfassung
-        title: '%{name} abrechnen'
+        title: "%{name} abrechnen"
         view_options: Ansichtsoptionen
       order_article:
         confirm: Bist du sicher?
@@ -941,23 +941,23 @@ de:
       summary:
         changed: Daten wurden verändert!
         duration: von %{starts} bis %{ends}
-        fc_amount: 'FC-Betrag:'
+        fc_amount: "FC-Betrag:"
         fc_profit: FC Gewinn
-        gross_amount: 'Bruttobetrag:'
-        groups_amount: 'Gruppenbeträge:'
-        net_amount: 'Nettobetrag:'
+        gross_amount: "Bruttobetrag:"
+        groups_amount: "Gruppenbeträge:"
+        net_amount: "Nettobetrag:"
         reload: Zusammenfassung neu laden
-        with_extra_charge: 'mit Aufschlag:'
-        without_extra_charge: 'ohne Aufschlag:'
+        with_extra_charge: "mit Aufschlag:"
+        without_extra_charge: "ohne Aufschlag:"
     base:
       report_form:
         submit: Erstellen
         title: Bericht erstellen
     bank_accounts:
       assign_unlinked_transactions:
-        notice: 'Es wurden %{count} Transaktionen zugeordnet.'
+        notice: "Es wurden %{count} Transaktionen zugeordnet."
       import:
-        notice: 'Es wurden %{count} neue Transaktionen importiert.'
+        notice: "Es wurden %{count} neue Transaktionen importiert."
         no_import_method: Für dieses Bankkonto ist keine Importmethode konfiguriert.
         submit: Abschicken
         title: Banktransaktionen für %{name} importieren
@@ -970,7 +970,7 @@ de:
           invalid: Dieser Zahlungslink ist ungültig.
           unknown: Dieser Zahlungslink ist nicht bekannt.
           used: Dieser Zahlungslink wurde bereits verwendet.
-        notice: 'Es wurden %{count} neue Transaktionen importiert.'
+        notice: "Es wurden %{count} neue Transaktionen importiert."
     bank_transactions:
       index:
         assign_unlinked_transactions: Transaktionen zuordenen
@@ -1028,13 +1028,13 @@ de:
         create:
           notice: Die Transaktion wurde gespeichert.
         create_collection:
-          alert: 'Ein Fehler ist aufgetreten: %{error}'
+          alert: "Ein Fehler ist aufgetreten: %{error}"
           error_note_required: Notiz wird benötigt!
           notice: Alle Transaktionen wurden gespeichert.
         destroy:
           notice: Transaktion wurde gelöscht.
       index:
-        balance: 'Kontostand: %{balance}'
+        balance: "Kontostand: %{balance}"
         last_updated_at: "(zuletzt aktualisiert vor %{when})"
         new_transaction: Neue Transaktion anlegen
         title: Kontoauszug für %{name}
@@ -1142,7 +1142,7 @@ de:
   group_order_articles:
     form:
       amount_change_for: Mengenänderung für %{article}
-      result_hint: 'Einheit: %{unit}'
+      result_hint: "Einheit: %{unit}"
   self_service:
     index:
       title: Selbstbedienung
@@ -1263,9 +1263,9 @@ de:
       apply: Anwenden
   home:
     apple_bar:
-      desc: 'Abgebildet ist das Verhältnis von erledigten Aufgaben zu dem Bestellvolumen Deiner Bestellgruppe im Vergleich zum Durchschnitt in der Foodcoop. Konkret: Pro %{amount} Bestellsumme solltest Du eine Aufgabe machen!'
+      desc: "Abgebildet ist das Verhältnis von erledigten Aufgaben zu dem Bestellvolumen Deiner Bestellgruppe im Vergleich zum Durchschnitt in der Foodcoop. Konkret: Pro %{amount} Bestellsumme solltest Du eine Aufgabe machen!"
       more_info: Mehr Informationen
-      points: 'Deine aktueller Äpfelpunktestand: %{points}'
+      points: "Deine aktueller Äpfelpunktestand: %{points}"
       warning: Achtung, hast Du weniger als %{threshold} Äpfel, darfst Du nicht mehr bestellen!
     changes_saved: Änderungen wurden gespeichert.
     index:
@@ -1350,10 +1350,10 @@ de:
   layouts:
     email:
       footer_1_separator: "--"
-      footer_2_foodsoft: 'Foodsoft: %{url}'
-      footer_3_homepage: 'Foodcoop: %{url}'
-      footer_4_help: 'Hilfe: %{url}'
-      help: 'Hilfe'
+      footer_2_foodsoft: "Foodsoft: %{url}"
+      footer_3_homepage: "Foodcoop: %{url}"
+      footer_4_help: "Hilfe: %{url}"
+      help: "Hilfe"
     foodsoft: Foodsoft
     footer:
       revision: Revision %{revision}
@@ -1437,7 +1437,7 @@ de:
 
         Deine Aufgaben: %{user_tasks_url}
     order_result:
-      subject: 'Bestellung beendet: %{name}'
+      subject: "Bestellung beendet: %{name}"
       text0: |
         Liebe Bestellgruppe %{ordergroup},
 
@@ -1454,7 +1454,7 @@ de:
 
         Viele Grüße von %{foodcoop}
     order_received:
-      subject: 'Bestellung entgegengenommen: %{name}'
+      subject: "Bestellung entgegengenommen: %{name}"
       text0: |
         Liebe Bestellgruppe %{ordergroup},
 
@@ -1491,7 +1491,7 @@ de:
 
         Grüße sendet die Foodsoft! :)
     upcoming_tasks:
-      nextweek: 'Aufgaben für die nächtste Woche:'
+      nextweek: "Aufgaben für die nächtste Woche:"
       subject: Aufgaben werden fällig!
       text0: |
         Liebe(r) %{user},
@@ -1598,15 +1598,15 @@ de:
       invalid_balance: ist keine gültige Zahl
   orders:
     articles:
-      article_count: 'Bestellte Artikel:'
+      article_count: "Bestellte Artikel:"
       prices: Netto-/Bruttopreis
-      prices_sum: 'Summe (Netto/Brutto-Preise):'
+      prices_sum: "Summe (Netto/Brutto-Preise):"
       units_full: Volle Gebinde
       units_ordered: Bestellte Einheiten
     create:
       notice: Die Bestellung wurde erstellt.
     edit:
-      title: 'Bestellung bearbeiten: %{name}'
+      title: "Bestellung bearbeiten: %{name}"
     edit_amount:
       field_locked_title: Die Verteilung dieses Artikels auf die einzelnen Bestellgruppen wurde manuell angepasst. Das Eingabefeld wurde gesperrt, um die manuellen Änderungen zu bewahren. Um den Artikel neu zu verteilen, drücke den Entsperrknopf und ändere die gelieferte Menge.
       field_unlocked_title: Die Verteilung dieses Artikels auf die einzelnen Bestellgruppen wurde manuell angepasst. Wenn du die gelieferte Menge änderst, werden die vorherigen manuellen Änderungen überschrieben.
@@ -1648,30 +1648,30 @@ de:
       error_nosel: Es muss mindestens ein Artikel ausgewählt sein.
       error_starts_before_boxfill: muss nach dem Bestellstart liegen (oder leer bleiben)
       error_starts_before_ends: muss nach dem Bestellstart liegen (oder leer bleiben)
-      notice_close: 'Bestellung: %{name}, bis %{ends}'
+      notice_close: "Bestellung: %{name}, bis %{ends}"
       stock: Lager
-      warning_ordered: 'Warnung: Die rot markierten Artikel wurden in der laufenden Bestellung bereits bestellt. Wenn Du sie hier abwählst, werden alle bestehenden Bestellungen dieses Artikels gelöscht.'
-      warning_ordered_stock: 'Warnung: Die rot markierten Artikel wurden in der laufenden Lagerbestellung bereits bestellt bzw. gekauft. Wenn Du sie hier abwählst, werden alle bestehenden Bestellungen bzw. Käufe dieses Artikels gelöscht und nicht abgerechnet!'
+      warning_ordered: "Warnung: Die rot markierten Artikel wurden in der laufenden Bestellung bereits bestellt. Wenn Du sie hier abwählst, werden alle bestehenden Bestellungen dieses Artikels gelöscht."
+      warning_ordered_stock: "Warnung: Die rot markierten Artikel wurden in der laufenden Lagerbestellung bereits bestellt bzw. gekauft. Wenn Du sie hier abwählst, werden alle bestehenden Bestellungen bzw. Käufe dieses Artikels gelöscht und nicht abgerechnet!"
       error_invalid: "Die Bestellung enthält Fehler."
     new:
       title: Neue Bestellung anlegen
     receive:
       add_article: Artikel hinzufügen
       consider_member_tolerance: Toleranz berücksichtigen
-      notice: 'Bestellung in Empfang genommen: %{msg}'
+      notice: "Bestellung in Empfang genommen: %{msg}"
       notice_none: Keine neuen Artikel für den Empfang ausgewählt.
       paragraph: Wenn die Bestellmenge mit der Liefermenge übereinstimmt, können die entsprechenden Felder frei gelassen werden. Es empfiehlt sich aber dennoch alle Felder auszufüllen, da daurch einfach nachvollziebar ist ob alle Mengen kontrolliert wurden.
       rest_to_stock: Rest ins Lager
       submit: Bestellung in Empfang nehmen
-      surplus_options: 'Verteilungsoptionen:'
-      title: '»%{order}« in Empfang nehmen'
+      surplus_options: "Verteilungsoptionen:"
+      title: "»%{order}« in Empfang nehmen"
     send_to_supplier:
       notice: Die Bestellung wurde an die Lieferantin geschickt.
     show:
       action_end: Beenden!
-      amounts: 'Netto/Bruttosumme:'
+      amounts: "Netto/Bruttosumme:"
       articles: Artikelübersicht
-      articles_ordered: 'Bestellte Artikel:'
+      articles_ordered: "Bestellte Artikel:"
       comments:
         title: Kommentare
       comments_link: Kommentare
@@ -1687,7 +1687,7 @@ de:
         starts: läuft von %{starts}
         starts_ends: läuft von %{starts} bis %{ends}
       description2: "%{ordergroups} haben %{article_count} Artikel mit einem Gesamtwert von %{net_sum} / %{gross_sum} (netto / brutto) bestellt."
-      group_orders: 'Gruppenbestellungen:'
+      group_orders: "Gruppenbestellungen:"
       search_placeholder:
         articles: Suche nach Artikeln ...
         default: Suche nach Artikeln ...
@@ -1698,7 +1698,7 @@ de:
       sort_article: Sortiert nach Artikeln
       sort_group: Sortiert nach Gruppen
       stock_order: Lagerbestellung
-      title: 'Bestellung: %{name}'
+      title: "Bestellung: %{name}"
       warn_not_closed: Achtung, Bestellung wurde noch nicht abgerechnet.
     state:
       closed: abgerechnet
@@ -1837,7 +1837,7 @@ de:
           privacy: Privatsphäre
       article:
         supplier_id: Lieferantin
-    'no': 'Nein'
+    no: "Nein"
     options:
       settings:
         profile:
@@ -1851,7 +1851,7 @@ de:
     required:
       mark: "*"
       text: benötigt
-    'yes': 'Ja'
+    yes: "Ja"
   stock_takings:
     create:
       notice: Inventur wurde erfolgreich angelegt.
@@ -1907,13 +1907,13 @@ de:
       new_stock_taking: Inventur anlegen
       order_online: Lagerbestellung online stellen
       show_stock_takings: Inventurübersicht
-      stock_count: 'Artikelanzahl:'
-      stock_worth: 'Aktueller Lagerwert:'
+      stock_count: "Artikelanzahl:"
+      stock_worth: "Aktueller Lagerwert:"
       title: Lager (%{article_count})
       toggle_unavailable: Nicht verfügbare Artikel zeigen/verstecken
       view_options: Ansichtsoptionen
     new:
-      search_text: 'Suche nache Artikeln aus allen Katalogen:'
+      search_text: "Suche nache Artikeln aus allen Katalogen:"
       title: Neuen Lagerartikel anlegen
     show:
       change_quantity: Veränderung

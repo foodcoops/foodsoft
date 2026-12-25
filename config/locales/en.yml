@@ -49,7 +49,6 @@ en:
         tax: VAT
         unit_quantity: Unit quantity
 
-
         availability: Is article available?
         name: Name
         note: Note
@@ -402,7 +401,7 @@ en:
         title: Email problems
     ordergroups:
       destroy:
-        error: 'Ordergroup could not be marked as deleted: %{error}'
+        error: "Ordergroup could not be marked as deleted: %{error}"
         notice: Ordergroup was marked as deleted
       edit:
         title: Edit ordergroup
@@ -413,7 +412,7 @@ en:
         first_paragraph: Here you can add %{url}, and edit or delete groups.
         new_ordergroup: Add new ordergroup
         new_ordergroups: new ordergroups
-        second_paragraph: 'Consider the difference between <em>group</em> and <em>ordergroup</em>: An ordergroup has an account and can order food. In a <em>%{url}</em> (for example ''sorting group''), members coordinate with each other via tasks and messages. Users can only be in one ordergroup, but can be in multiple workgroups.'
+        second_paragraph: "Consider the difference between <em>group</em> and <em>ordergroup</em>: An ordergroup has an account and can order food. In a <em>%{url}</em> (for example 'sorting group'), members coordinate with each other via tasks and messages. Users can only be in one ordergroup, but can be in multiple workgroups."
         title: Ordergroups
         workgroup: workgroup
       new:
@@ -427,7 +426,7 @@ en:
       controller:
         sudo_done: You are now logged in as %{user}. Be careful, and do not forget to log out when done!
       destroy:
-        error: 'User could not be deleted: %{error}'
+        error: "User could not be deleted: %{error}"
         notice: User was deleted
       edit:
         title: Edit user
@@ -444,7 +443,7 @@ en:
       new:
         title: Create new user
       restore:
-        error: 'User could not be restored: %{error}'
+        error: "User could not be restored: %{error}"
         notice: User was restored
       show:
         confirm_sudo: If you continue, you will take on the identity of %{user}. Do not forget to log out when you're done!
@@ -458,7 +457,7 @@ en:
         show_email_problems: Show email problems
     workgroups:
       destroy:
-        error: 'Workgroup could not be deleted: %{error}'
+        error: "Workgroup could not be deleted: %{error}"
         notice: Workgroup was deleted
       edit:
         title: Edit workgroup
@@ -470,7 +469,7 @@ en:
         new_workgroup: Create new workgroup
         new_workgroups: new workgroups
         ordergroup: ordergroup
-        second_paragraph: 'Consider the difference between a <em>workgroup</em> and an <em>ordergroup</em>: an <em>%{url}</em> has an account and can order food. In a workgroup (for example ''sorting group''), members coordinate with each other via tasks and messages. Users can only be in one ordergroup, but can be in multiple workgroups.'
+        second_paragraph: "Consider the difference between a <em>workgroup</em> and an <em>ordergroup</em>: an <em>%{url}</em> has an account and can order food. In a workgroup (for example 'sorting group'), members coordinate with each other via tasks and messages. Users can only be in one ordergroup, but can be in multiple workgroups."
         title: Workgroups
       new:
         title: Create workgroup
@@ -498,7 +497,7 @@ en:
     create:
       notice: Category was stored
     destroy:
-      error: 'Category could not be deleted: %{message}'
+      error: "Category could not be deleted: %{message}"
     edit:
       title: Edit category
     index:
@@ -510,7 +509,7 @@ en:
       notice: Category was updated
   articles:
     article:
-      last_update: 'last updated: %{last_update} | gross: %{gross_price}'
+      last_update: "last updated: %{last_update} | gross: %{gross_price}"
     articles:
       confirm_delete: Do you really want to delete all selected articles?
       option_available: Make articles available
@@ -525,7 +524,7 @@ en:
         notice: "%{count} new articles were saved."
       error_invalid: There are errors in articles
       error_nosel: No articles selected
-      error_update: 'An error occured when updating article ''%{article}'': %{msg}'
+      error_update: "An error occured when updating article '%{article}': %{msg}"
       parse_upload:
         no_file: Please select a file to upload.
         notice: "%{count} articles were succesfully analysed."
@@ -547,10 +546,10 @@ en:
       drop: delete
       note: "%{article} is used in current orders and can not be deleted Please first ... the article from orders %{drop_link}."
     edit_all:
-      note: 'Mandatory fields are: name, unit, (net) price and order number.'
+      note: "Mandatory fields are: name, unit, (net) price and order number."
       submit: Update all articles
       title: Edit all articles from %{supplier}
-      warning: 'Warning: all articles will be updated!'
+      warning: "Warning: all articles will be updated!"
     form:
       title_edit: Edit article
       title_new: Add new article
@@ -599,7 +598,7 @@ en:
     sync:
       outlist:
         alert_used: Warning, %{article} is used in an open order. Please remove it from the order first.
-        body: 'The following articles were removed from the list and will be <b>deleted</b>:'
+        body: "The following articles were removed from the list and will be <b>deleted</b>:"
         body_ignored:
           one: One article without order number was skipped.
           other: "%{count} articles without order number were skipped."
@@ -610,7 +609,7 @@ en:
       title: Synchronize articles with external database
       unit_quantity_short: Unit quantity
       update:
-        body: 'Every article is shown twice: old values are gray, while the text fields contain updated values. Differences with the old articles are marked yellow.'
+        body: "Every article is shown twice: old values are gray, while the text fields contain updated values. Differences with the old articles are marked yellow."
         title: Update ...
         update_msg:
           one: One article needs to be updated.
@@ -776,7 +775,7 @@ en:
       tasks: Tasks
   deliveries:
     add_stock_change:
-      how_many_units: 'How many units (%{unit}) to deliver? Stock article name: %{name}.'
+      how_many_units: "How many units (%{unit}) to deliver? Stock article name: %{name}."
     create:
       notice: Delivery was created. Please don’t forget to add an invoice!
     destroy:
@@ -792,7 +791,7 @@ en:
       title_select_stock_articles: 1. Select stock articles
     index:
       confirm_delete: Are you sure?
-      new_delivery: 'Create new delivery for %{supplier} '
+      new_delivery: "Create new delivery for %{supplier} "
       title: "%{supplier}/deliveries"
     invoice_amount: Invoice amount
     invoice_net_amount: Invoice net amount
@@ -823,39 +822,39 @@ en:
       carry_over: Carry over
       expense: Outgoing
       filename: Finance report %{begin}-%{end}
-      financial_transactions: 'Transactions: %{name}'
+      financial_transactions: "Transactions: %{name}"
       general: General
       group_transactions: Transactions of the ordergroups
       income: Incoming
       invoices: Invoices
-      period: 'Period: %{begin} to %{end}'
+      period: "Period: %{begin} to %{end}"
       sum: Sum
       title: Finance report
     order_by_articles:
       filename: Order %{name}-%{date} - by articles
-      title: 'Order sorted by articles: %{name}, closed at %{date}'
+      title: "Order sorted by articles: %{name}, closed at %{date}"
     order_by_groups:
       filename: Order %{name}-%{date} - by group
       sum: Sum
-      title: 'Order sorted by group: %{name}, closed at %{date}'
+      title: "Order sorted by group: %{name}, closed at %{date}"
     order_fax:
       filename: Order %{name}-%{date} - Fax
       rows:
-      - Order Number
-      - Amount
-      - Unit
-      - Name
-      - Price/Unit
-      - Subtotal
+        - Order Number
+        - Amount
+        - Unit
+        - Name
+        - Price/Unit
+        - Subtotal
       total: Total
     order_matrix:
       filename: Order %{name}-%{date} - sorting matrix
       heading: Article overview (%{count})
-      title: 'Order sorting matrix: %{name}, closed at %{date}'
+      title: "Order sorting matrix: %{name}, closed at %{date}"
   errors:
     general: A problem has occured.
     general_again: A problem has occured. Please try again.
-    general_msg: 'A problem has occured: %{msg}'
+    general_msg: "A problem has occured: %{msg}"
     internal_server_error:
       text1: An unexpected error has occured. Sorry!
       text2: We've been notified. If this remains a problem, please tell us so.
@@ -875,16 +874,16 @@ en:
   finance:
     balancing:
       close:
-        alert: 'An error occured while accounting: %{message}'
+        alert: "An error occured while accounting: %{message}"
         notice: Order was settled succesfully, the balance of the account was updated.
       close_all_direct_with_invoice:
-        notice: '%{count} orders have been settled.'
+        notice: "%{count} orders have been settled."
       close_direct:
-        alert: 'Order can not be settled: %{message}'
+        alert: "Order can not be settled: %{message}"
         notice: Order was settled.
       confirm:
         clear: Settle
-        first_paragraph: 'When the order is settled, all group accounts will be updated.<br />The accounts will be charged as follows:'
+        first_paragraph: "When the order is settled, all group accounts will be updated.<br />The accounts will be charged as follows:"
         create_financial_link: Create a common financial link for the new transactions.
         create_foodcoop_transaction: Create a foodcoop transaction with the inverted sum (%{sum}).
         or_cancel: or back to accounting
@@ -909,14 +908,14 @@ en:
         title: Closed orders
       invoice:
         edit: Edit invoice
-        invoice_amount: 'Invoice amount:'
-        invoice_date: 'Invoice date:'
-        invoice_number: 'Invoice number:'
+        invoice_amount: "Invoice amount:"
+        invoice_date: "Invoice date:"
+        invoice_number: "Invoice number:"
         minus_refund_calculated: "- deposit charged:"
         new: create new invoice
-        new_body: 'Create an invoice for this order:'
+        new_body: "Create an invoice for this order:"
         plus_refund_credited: "+ deposit returned:"
-        refund_adjusted_amount: 'amount adjusted for refund:'
+        refund_adjusted_amount: "amount adjusted for refund:"
       new:
         alert: Attention, order was already accounted
         articles_overview: Overview of articles
@@ -947,23 +946,23 @@ en:
       summary:
         changed: Data was changed!
         duration: From %{starts} till %{ends}
-        fc_amount: 'Sales value:'
+        fc_amount: "Sales value:"
         fc_profit: FC surplus
-        gross_amount: 'Gross value:'
-        groups_amount: 'Ordergroups sum:'
-        net_amount: 'Net value:'
+        gross_amount: "Gross value:"
+        groups_amount: "Ordergroups sum:"
+        net_amount: "Net value:"
         reload: Reload summary
-        with_extra_charge: 'with extra charge:'
-        without_extra_charge: 'without extra charge:'
+        with_extra_charge: "with extra charge:"
+        without_extra_charge: "without extra charge:"
     base:
       report_form:
         submit: Create
         title: Create report
     bank_accounts:
       assign_unlinked_transactions:
-        notice: '%{count} transactions have been assigned'
+        notice: "%{count} transactions have been assigned"
       import:
-        notice: '%{count} new transactions have been imported'
+        notice: "%{count} new transactions have been imported"
         no_import_method: For this bank account no import method is configured.
         submit: Import
         title: Import bank transactions for %{name}
@@ -976,7 +975,7 @@ en:
           invalid: This payment link is not valid.
           unknown: This payment link is not known.
           used: This payment link has already been used.
-        notice: '%{count} new transactions have been imported'
+        notice: "%{count} new transactions have been imported"
     bank_transactions:
       index:
         assign_unlinked_transactions: Assign transactions
@@ -1034,13 +1033,13 @@ en:
         create:
           notice: The transaction was saved.
         create_collection:
-          alert: 'An error occured: %{error}'
+          alert: "An error occured: %{error}"
           error_note_required: Note is required!
           notice: All transactions were saved.
         destroy:
           notice: The transaction has been removed.
       index:
-        balance: 'Balance of account: %{balance}'
+        balance: "Balance of account: %{balance}"
         last_updated_at: "(last updated %{when} ago)"
         new_transaction: Create new transaction
         title: Account statement for %{name}
@@ -1148,7 +1147,7 @@ en:
   group_order_articles:
     form:
       amount_change_for: Change amount for %{article}
-      result_hint: 'Unit: %{unit}'
+      result_hint: "Unit: %{unit}"
   self_service:
     index:
       title: Self service
@@ -1269,9 +1268,9 @@ en:
       apply: Apply
   home:
     apple_bar:
-      desc: 'This shows the proportion of completed tasks to the volume of orders for your ordergroup in comparison to the average of the Foodcoop. In practice: for every %{amount} of total orders, you should execute a task!'
+      desc: "This shows the proportion of completed tasks to the volume of orders for your ordergroup in comparison to the average of the Foodcoop. In practice: for every %{amount} of total orders, you should execute a task!"
       more_info: More information
-      points: 'Your current apple points: %{points}'
+      points: "Your current apple points: %{points}"
       warning: Warning, if you have less then %{threshold} of apple points, you are not allowed to place an order!
     changes_saved: Changes saved.
     index:
@@ -1356,10 +1355,10 @@ en:
   layouts:
     email:
       footer_1_separator: "--"
-      footer_2_foodsoft: 'Foodsoft: %{url}'
-      footer_3_homepage: 'Foodcoop: %{url}'
-      footer_4_help: 'Help: %{url}'
-      help: 'Help'
+      footer_2_foodsoft: "Foodsoft: %{url}"
+      footer_3_homepage: "Foodcoop: %{url}"
+      footer_4_help: "Help: %{url}"
+      help: "Help"
     foodsoft: Foodsoft
     footer:
       revision: revision %{revision}
@@ -1446,7 +1445,7 @@ en:
 
         Your Tasks: %{user_tasks_url}
     order_result:
-      subject: 'Order closed: %{name}'
+      subject: "Order closed: %{name}"
       text0: |
         Dear %{ordergroup},
 
@@ -1463,7 +1462,7 @@ en:
 
         Kind regards from %{foodcoop}.
     order_received:
-      subject: 'Order delivery registered: %{name}'
+      subject: "Order delivery registered: %{name}"
       text0: |
         Dear %{ordergroup},
 
@@ -1499,7 +1498,7 @@ en:
 
         Greetings, your Foodsoft Team!
     upcoming_tasks:
-      nextweek: 'Tasks for the next week:'
+      nextweek: "Tasks for the next week:"
       subject: Tasks are due!
       text0: |
         Dear %{user},
@@ -1607,15 +1606,15 @@ en:
       invalid_balance: is not a valid number
   orders:
     articles:
-      article_count: 'Ordered articles:'
+      article_count: "Ordered articles:"
       prices: Net/gross price
-      prices_sum: 'Sum (net/gross price):'
+      prices_sum: "Sum (net/gross price):"
       units_full: Full units
       units_ordered: Units ordered
     create:
       notice: The order was created.
     edit:
-      title: 'Edit order: %{name}'
+      title: "Edit order: %{name}"
     edit_amount:
       field_locked_title: The distribution of this article among the ordergroups was changed manually. This field is locked to protect those changes. To redistribute and overwrite those changes, press the unlock button and change the amount.
       field_unlocked_title: The distribution of this article among the ordergroups was changed manually. When you change the amount, those manual changes will be overwritten.
@@ -1657,30 +1656,30 @@ en:
       error_nosel: At least one article must be selected. You may want to delete the order instead?
       error_starts_before_boxfill: must be after the start date (or remain empty)
       error_starts_before_ends: must be after the start date (or remain empty)
-      notice_close: 'Order: %{name}, until %{ends}'
+      notice_close: "Order: %{name}, until %{ends}"
       stock: Stock
-      warning_ordered: 'Warning: articles marked red have already been ordered within this open order. If you uncheck them here, all existing orders of these articles will be deleted. To proceed, confirm below.'
-      warning_ordered_stock: 'Warning: Articles marked red have already been ordered/purchased within this open stock order. If you uncheck them here, all existing orders/purchases of these articles will be deleted and it will not be accounted for them. Confirm below to proceed.'
+      warning_ordered: "Warning: articles marked red have already been ordered within this open order. If you uncheck them here, all existing orders of these articles will be deleted. To proceed, confirm below."
+      warning_ordered_stock: "Warning: Articles marked red have already been ordered/purchased within this open stock order. If you uncheck them here, all existing orders/purchases of these articles will be deleted and it will not be accounted for them. Confirm below to proceed."
       error_invalid: "The order contains errors."
     new:
       title: Create new order
     receive:
       add_article: Add article
       consider_member_tolerance: consider tolerance
-      notice: 'Order received: %{msg}'
+      notice: "Order received: %{msg}"
       notice_none: No new articles to receive
       paragraph: If the ordered and received amount are the same, the corresponding fields can be empty. It's still good practice to enter all fields, since this provides an easy way to verify that all articles have been checked.
       rest_to_stock: rest to stock
       submit: Receive order
-      surplus_options: 'Distribution options:'
+      surplus_options: "Distribution options:"
       title: Receiving %{order}
     send_to_supplier:
       notice: The order has been sent to the supplier.
     show:
       action_end: Close!
-      amounts: 'Net/gross sum:'
+      amounts: "Net/gross sum:"
       articles: Article overview
-      articles_ordered: 'Ordered articles:'
+      articles_ordered: "Ordered articles:"
       comments:
         title: Comments
       comments_link: Comments
@@ -1696,7 +1695,7 @@ en:
         starts: open from %{starts}
         starts_ends: open from %{starts} until %{ends}
       description2: "%{ordergroups} ordered %{article_count} articles, with a total value of %{net_sum} / %{gross_sum} (net / gross)."
-      group_orders: 'Group orders:'
+      group_orders: "Group orders:"
       search_placeholder:
         articles: Search for articles...
         default: Search for articles...
@@ -1707,7 +1706,7 @@ en:
       sort_article: Sorted in articles
       sort_group: Sorted in groups
       stock_order: Stock Order
-      title: 'Order: %{name}'
+      title: "Order: %{name}"
       warn_not_closed: Warning, order is not yet settled.
     state:
       closed: settled
@@ -1846,7 +1845,7 @@ en:
           privacy: Privacy
         article:
           supplier_id: Supplier
-    'no': 'No'
+    "no": "No"
     options:
       settings:
         profile:
@@ -1860,7 +1859,7 @@ en:
     required:
       mark: "*"
       text: required
-    'yes': 'Yes'
+    "yes": "Yes"
   stock_takings:
     create:
       notice: Inventory was created successfully.
@@ -1916,13 +1915,13 @@ en:
       new_stock_taking: Add inventory
       order_online: Put stock order online
       show_stock_takings: Inventory overview
-      stock_count: 'Number of articles:'
-      stock_worth: 'Current stock value:'
+      stock_count: "Number of articles:"
+      stock_worth: "Current stock value:"
       title: Stock (%{article_count})
       toggle_unavailable: Show/hide unavailable articles
       view_options: View options
     new:
-      search_text: 'Search for articles in all catalogues:'
+      search_text: "Search for articles in all catalogues:"
       title: Add new stock article
     show:
       change_quantity: Change

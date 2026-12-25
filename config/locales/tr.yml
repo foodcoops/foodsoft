@@ -359,7 +359,7 @@ tr:
         title: E-posta problemleri
     ordergroups:
       destroy:
-        error: 'Sipariş grubu silindi olarak işaretlenemedi: %{error}'
+        error: "Sipariş grubu silindi olarak işaretlenemedi: %{error}"
         notice: Sipariş grubu silindi olarak işaretlendi
       edit:
         title: Sipariş grubunu düzenle
@@ -370,7 +370,7 @@ tr:
         first_paragraph: Burada %{url}  grupları ekleyebilir, düzenleyebilir veya silebilirsiniz.
         new_ordergroup: Yeni sipariş grubu ekle
         new_ordergroups: yeni sipariş grupları
-        second_paragraph: '<em>Grup</em> ve <em>sipariş grubu</em> arasındaki farkı şöyle düşünün: Bir sipariş grubu bir hesaba sahiptir ve yiyecek siparişi verebilir. Bir <em>%{url}</em> (örneğin ''sınıflandırma grubu'') içindeki üyeler, görevler ve mesajlar yoluyla birbirleri arasında koordinasyon sağlar. Kullanıcılar sadece bir sipariş grubunda olabilir, ancak birden fazla çalışma grubunda olabilirler.'
+        second_paragraph: "<em>Grup</em> ve <em>sipariş grubu</em> arasındaki farkı şöyle düşünün: Bir sipariş grubu bir hesaba sahiptir ve yiyecek siparişi verebilir. Bir <em>%{url}</em> (örneğin 'sınıflandırma grubu') içindeki üyeler, görevler ve mesajlar yoluyla birbirleri arasında koordinasyon sağlar. Kullanıcılar sadece bir sipariş grubunda olabilir, ancak birden fazla çalışma grubunda olabilirler."
         title: Sipariş grupları
         workgroup: çalışma grubu
       new:
@@ -384,7 +384,7 @@ tr:
       controller:
         sudo_done: Şimdi %{user} olarak giriş yaptınız. Dikkatli olun ve işiniz bittiğinde çıkış yapmayı unutmayın!
       destroy:
-        error: 'Kullanıcı silinemedi: %{error}'
+        error: "Kullanıcı silinemedi: %{error}"
         notice: Kullanıcı silindi
       edit:
         title: Kullanıcıyı Düzenle
@@ -400,7 +400,7 @@ tr:
       new:
         title: Yeni kullanıcı oluştur
       restore:
-        error: 'Kullanıcı geri yüklenemedi: %{error}'
+        error: "Kullanıcı geri yüklenemedi: %{error}"
         notice: Kullanıcı geri yüklendi
       show:
         confirm_sudo: Devam ederseniz, %{user} kimliğine bürüneceksiniz. İşiniz bittiğinde çıkış yapmayı unutmayın!
@@ -414,7 +414,7 @@ tr:
         show_email_problems: E-posta sorunlarını göster
     workgroups:
       destroy:
-        error: 'Çalışma grubu silinemedi: %{error}'
+        error: "Çalışma grubu silinemedi: %{error}"
         notice: Çalışma grubu silindi
       edit:
         title: Çalışma grubunu düzenle
@@ -426,7 +426,7 @@ tr:
         new_workgroup: Yeni çalışma grubu oluştur
         new_workgroups: yeni çalışma grupları
         ordergroup: sipariş grubu
-        second_paragraph: '<em>Çalışma grubu</em> ve <em>sipariş grubu</em> arasındaki farkı dikkate alın: bir <em>%{url}</em> hesabı vardır ve yemek siparişi verebilir. Bir çalışma grubunda (örneğin ''sınıflandırma grubu''), üyeler görevler ve mesajlar aracılığıyla birbirleri arasında koordinasyon sağlarlar. Kullanıcılar yalnızca bir sipariş grubunda olabilir, ancak birden fazla çalışma grubunda olabilirler.'
+        second_paragraph: "<em>Çalışma grubu</em> ve <em>sipariş grubu</em> arasındaki farkı dikkate alın: bir <em>%{url}</em> hesabı vardır ve yemek siparişi verebilir. Bir çalışma grubunda (örneğin 'sınıflandırma grubu'), üyeler görevler ve mesajlar aracılığıyla birbirleri arasında koordinasyon sağlarlar. Kullanıcılar yalnızca bir sipariş grubunda olabilir, ancak birden fazla çalışma grubunda olabilirler."
         title: Çalışma Grupları
       new:
         title: Yeni çalışma grubu oluştur
@@ -454,7 +454,7 @@ tr:
     create:
       notice: Kategori kaydedildi
     destroy:
-      error: 'Kategori silinemiyor: %{message}'
+      error: "Kategori silinemiyor: %{message}"
     edit:
       title: Kategori düzenleme
     index:
@@ -466,7 +466,7 @@ tr:
       notice: Kategori güncellendi
   articles:
     article:
-      last_update: 'son güncelleme: %{last_update} | brüt: %{gross_price}'
+      last_update: "son güncelleme: %{last_update} | brüt: %{gross_price}"
     articles:
       confirm_delete: Seçilen ürünleri gerçekten silmek istiyor musunuz?
       option_available: Ürünleri uygun hale getir
@@ -481,7 +481,7 @@ tr:
         notice: "%{count} yeni ürün kaydedildi."
       error_invalid: Ürünlerde hatalar var
       error_nosel: Seçilmiş bir ürün yok
-      error_update: '%{article} ürünleri güncellerken bir hata oluştu: %{msg}'
+      error_update: "%{article} ürünleri güncellerken bir hata oluştu: %{msg}"
       parse_upload:
         no_file: Lütfen yüklemek için bir dosya seçin.
         notice: "%{count} ürün başarıyla analiz edildi."
@@ -498,10 +498,10 @@ tr:
       drop: sil
       note: "%{article} mevcut siparişlerde kullanılıyor ve silinemez. Lütfen önce ... ürünleri siparişlerden %{drop_link} kaldırın."
     edit_all:
-      note: 'Zorunlu alanlar: ad, birim, (net) fiyat ve sipariş numarası.'
+      note: "Zorunlu alanlar: ad, birim, (net) fiyat ve sipariş numarası."
       submit: Tüm ürünleri güncelle
       title: "%{supplier} tedarikçisinin tüm ürünleri düzenle"
-      warning: 'Uyarı: tüm ürünler güncellenecek!'
+      warning: "Uyarı: tüm ürünler güncellenecek!"
     form:
       title_edit: Ürün düzenle
       title_new: Yeni ürün ekle
@@ -532,7 +532,7 @@ tr:
     sync:
       outlist:
         alert_used: Uyarı, %{article} açık bir siparişte kullanılıyor. Lütfen önce siparişten kaldırın.
-        body: 'Aşağıdaki ürünler listeden çıkarıldı ve <b>silinecek</b>:'
+        body: "Aşağıdaki ürünler listeden çıkarıldı ve <b>silinecek</b>:"
         body_ignored:
           one: Sipariş numarası olmayan bir ürün atlandı.
           other: "Sipariş numarası olmayan %{count} ürün atlandı."
@@ -543,7 +543,7 @@ tr:
       title: Harici veritabanıyla ürünleri senkronize et
       unit_quantity_short: Birim miktarı
       update:
-        body: 'Her ürün iki kez gösterilir: eski değerler gri, metin alanları ise güncellenmiş değerler içerir. Eski ürünlerle farklılıklar sarı renkle işaretlenmiştir.'
+        body: "Her ürün iki kez gösterilir: eski değerler gri, metin alanları ise güncellenmiş değerler içerir. Eski ürünlerle farklılıklar sarı renkle işaretlenmiştir."
         title: Güncelle ...
         update_msg:
           one: Bir ürün güncellenmesi gerekiyor.
@@ -696,7 +696,7 @@ tr:
       tasks: Görevler
   deliveries:
     add_stock_change:
-      how_many_units: 'Kaç birim (%{unit}) teslim edilecek? Stoğun adı: %{name}.'
+      how_many_units: "Kaç birim (%{unit}) teslim edilecek? Stoğun adı: %{name}."
     create:
       notice: Teslimat oluşturuldu. Lütfen fatura eklemeyi unutmayın!
     destroy:
@@ -712,7 +712,7 @@ tr:
       title_select_stock_articles: 1. Stok ürünlerini seç
     index:
       confirm_delete: Silmek istediğinizden emin misiniz?
-      new_delivery: '%{supplier} için yeni teslimat oluştur '
+      new_delivery: "%{supplier} için yeni teslimat oluştur "
       title: "%{supplier}/teslimatlar"
     invoice_amount: Fatura tutarı
     invoice_net_amount: Fatura net tutarı
@@ -743,39 +743,39 @@ tr:
       carry_over: Devir bakiyesi
       expense: Çıkışlar
       filename: Finans raporu %{begin}-%{end}
-      financial_transactions: 'İşlemler: %{name}'
+      financial_transactions: "İşlemler: %{name}"
       general: Genel
       group_transactions: Sipariş gruplarının işlemleri
       income: Girişler
       invoices: Faturalar
-      period: 'Dönem: %{begin} - %{end}'
+      period: "Dönem: %{begin} - %{end}"
       sum: Toplam
       title: Finans raporu
     order_by_articles:
       filename: Sipariş %{name}-%{date} - ürünlere göre
-      title: '%{name} için ürünlere göre sıralanmış sipariş, %{date} tarihinde kapanmıştır'
+      title: "%{name} için ürünlere göre sıralanmış sipariş, %{date} tarihinde kapanmıştır"
     order_by_groups:
       filename: Sipariş %{name}-%{date} - gruba göre
       sum: Toplam
-      title: '%{name} için gruba göre sıralanmış sipariş, %{date} tarihinde kapanmıştır'
+      title: "%{name} için gruba göre sıralanmış sipariş, %{date} tarihinde kapanmıştır"
     order_fax:
       filename: Sipariş %{name}-%{date} - Faks
       rows:
-      - Sipariş Numarası
-      - Miktar
-      - Birim
-      - Ad
-      - Birim fiyatı
-      - Ara toplam
+        - Sipariş Numarası
+        - Miktar
+        - Birim
+        - Ad
+        - Birim fiyatı
+        - Ara toplam
       total: Toplam
     order_matrix:
       filename: Sipariş %{name}-%{date} - sıralama matrisi
       heading: Ürün genel bakışı (%{count})
-      title: '%{date} tarihinde kapatılan %{name} sipariş sıralama matrisi'
+      title: "%{date} tarihinde kapatılan %{name} sipariş sıralama matrisi"
   errors:
     general: Bir problem oluştu.
     general_again: Bir problem oluştu. Lütfen tekrar deneyin.
-    general_msg: 'Bir problem oluştu: %{msg}'
+    general_msg: "Bir problem oluştu: %{msg}"
     internal_server_error:
       text1: Beklenmeyen bir hata oluştu. Özür dileriz!
       text2: Bildirildi. Eğer sorun devam ederse, bize bildirin lütfen.
@@ -786,16 +786,16 @@ tr:
   finance:
     balancing:
       close:
-        alert: 'Muhasebe yapılırken bir hata oluştu: %{message}'
+        alert: "Muhasebe yapılırken bir hata oluştu: %{message}"
         notice: Sipariş başarıyla tamamlandı, hesap bakiyesi güncellendi.
       close_all_direct_with_invoice:
-        notice: '%{count} sipariş tamamlandı.'
+        notice: "%{count} sipariş tamamlandı."
       close_direct:
-        alert: 'Sipariş tamamlanamadı: %{message}'
+        alert: "Sipariş tamamlanamadı: %{message}"
         notice: Sipariş tamamlandı.
       confirm:
         clear: Hesapla
-        first_paragraph: 'Sipariş tamamlandığında, tüm grup hesapları güncellenecektir.<br />Hesaplar şu şekilde tahsil edilecektir:'
+        first_paragraph: "Sipariş tamamlandığında, tüm grup hesapları güncellenecektir.<br />Hesaplar şu şekilde tahsil edilecektir:"
         or_cancel: ya da muhasebeye geri dön
         title: Siparişi tamamla
       edit_note:
@@ -818,14 +818,14 @@ tr:
         title: Kapatılan siparişler
       invoice:
         edit: Faturayı düzenle
-        invoice_amount: 'Fatura tutarı:'
-        invoice_date: 'Fatura tarihi:'
-        invoice_number: 'Fatura numarası:'
+        invoice_amount: "Fatura tutarı:"
+        invoice_date: "Fatura tarihi:"
+        invoice_number: "Fatura numarası:"
         minus_refund_calculated: "- Tahsil edilen depozito:"
         new: Yeni fatura oluştur
-        new_body: 'Bu sipariş için bir fatura oluştur:'
+        new_body: "Bu sipariş için bir fatura oluştur:"
         plus_refund_credited: "+ İade edilen depozito:"
-        refund_adjusted_amount: 'iade için düzeltilen tutar:'
+        refund_adjusted_amount: "iade için düzeltilen tutar:"
       new:
         alert: Dikkat, sipariş zaten hesaba katılmış
         articles_overview: Ürünlere genel bakışı
@@ -856,29 +856,29 @@ tr:
       summary:
         changed: Veri değiştirildi!
         duration: "%{starts} ile %{ends} arası"
-        fc_amount: 'Satış değeri:'
+        fc_amount: "Satış değeri:"
         fc_profit: Foodcoop'tan artan (surplus)
-        gross_amount: 'Brüt değer:'
-        groups_amount: 'Sipariş grupları toplamı:'
-        net_amount: 'Net değer:'
+        gross_amount: "Brüt değer:"
+        groups_amount: "Sipariş grupları toplamı:"
+        net_amount: "Net değer:"
         reload: Özeti yeniden yükle
-        with_extra_charge: 'ek ücretle birlikte:'
-        without_extra_charge: 'ek ücretsiz:'
+        with_extra_charge: "ek ücretle birlikte:"
+        without_extra_charge: "ek ücretsiz:"
     bank_accounts:
       assign_unlinked_transactions:
-        notice: '%{count} işlem atanmıştır'
+        notice: "%{count} işlem atanmıştır"
       import:
-        notice: '%{count} yeni işlem içe aktarıldı'
+        notice: "%{count} yeni işlem içe aktarıldı"
         no_import_method: Bu banka hesabı için içe aktarma yöntemi yapılandırılmamıştır.
         submit: İçe aktar
-        title: '%{name} için banka işlemlerini içe aktar'
+        title: "%{name} için banka işlemlerini içe aktar"
       index:
         title: Banka Hesapları
     bank_transactions:
       index:
         assign_unlinked_transactions: İşlemleri Ata
         import_transactions: İçe Aktar
-        title: '%{name} için Banka İşlemleri (%{balance})'
+        title: "%{name} için Banka İşlemleri (%{balance})"
       show:
         add_financial_link: Finansal bağlantı ekle
         belongs_to_supplier: tedarikçiye ait
@@ -932,16 +932,16 @@ tr:
         create:
           notice: İşlem kaydedildi.
         create_collection:
-          alert: 'Bir hata oluştu: %{error}'
+          alert: "Bir hata oluştu: %{error}"
           error_note_required: Not doldurulması gereklidir!
           notice: Tüm işlemler kaydedildi.
         destroy:
           notice: İşlem kaldırıldı.
       index:
-        balance: '%{balance} hesap bakiyesi'
+        balance: "%{balance} hesap bakiyesi"
         last_updated_at: "(son güncelleme %{when} tarihinden önce)"
         new_transaction: Yeni işlem oluştur
-        title: '%{name} için hesap özeti'
+        title: "%{name} için hesap özeti"
       index_collection:
         show_groups: Hesapları yönet
         title: Finansal işlemler
@@ -951,7 +951,7 @@ tr:
         title: Yeni işlem
       new_collection:
         add_all_ordergroups: Tüm sipariş gruplarını ekle
-        add_all_ordergroups_custom_field: '%{label} etiketi ile tüm sipariş gruplarını ekle'
+        add_all_ordergroups_custom_field: "%{label} etiketi ile tüm sipariş gruplarını ekle"
         create_financial_link: Yeni işlemler için ortak finansal bağlantı oluşturun.
         create_foodcoop_transaction: Gıda kooperatifi için ters toplam tutarlı bir işlem oluşturun ("çift taraflı muhasebe" durumunda)
         new_ordergroup: Yeni sipariş grubu ekle
@@ -1035,13 +1035,13 @@ tr:
         show_tasks: Tüm Görevleri Göster
   group_order_articles:
     form:
-      amount_change_for: '%{article} için miktarı değiştirin'
-      result_hint: 'Birim: %{unit}'
+      amount_change_for: "%{article} için miktarı değiştirin"
+      result_hint: "Birim: %{unit}"
   group_orders:
     archive:
       desc: Tüm %{link} burada görüntüleyebilirsiniz.
       open_orders: Mevcut siparişler
-      title: '%{group} Siparişleri'
+      title: "%{group} Siparişleri"
       title_closed: Hesaplandı
       title_open: Hesaplanmadı/Kapatılmadı
     create:
@@ -1102,7 +1102,7 @@ tr:
         title: Yorumlar
       not_ordered: Sipariş vermediniz.
       sum: Toplam
-      title: '%{order} için sipariş sonucunuz'
+      title: "%{order} için sipariş sonucunuz"
     switch_order:
       remaining: "%{remaining} kaldı"
       title: Mevcut siparişler
@@ -1122,7 +1122,7 @@ tr:
       role_pickups: Teslimat günleri
       role_suppliers: Tedarikçiler
       show_google_maps: Google Haritalarda göster
-      sort_by: 'Şuna göre sırala: %{text}'
+      sort_by: "Şuna göre sırala: %{text}"
     deliveries:
       new_invoice: Yeni fatura
       show_invoice: Faturayı göster
@@ -1139,9 +1139,9 @@ tr:
       task_title: "%{name} (%{duration} saat)"
   home:
     apple_bar:
-      desc: 'Bu, sipariş grubunuzdaki tamamlanan görevlerin sipariş hacmi ile Foodcoop ortalaması arasındaki oranını gösterir. Uygulamada: Her %{amount} toplam sipariş için bir görev yapmalısınız!'
+      desc: "Bu, sipariş grubunuzdaki tamamlanan görevlerin sipariş hacmi ile Foodcoop ortalaması arasındaki oranını gösterir. Uygulamada: Her %{amount} toplam sipariş için bir görev yapmalısınız!"
       more_info: Daha fazla bilgi
-      points: 'Mevcut elma puanınız: %{points}'
+      points: "Mevcut elma puanınız: %{points}"
       warning: Uyarı, elma puanınız %{threshold} değerinden azsa, sipariş vermenize izin verilmez!
     changes_saved: Değişiklikler kaydedildi.
     index:
@@ -1169,7 +1169,7 @@ tr:
       invite: Yeni kişi davet et
       search: Ara ...
       title: Benim sipariş grubum
-    ordergroup_cancelled: '%{group} grubundaki üyeliğinizi iptal ettiniz.'
+    ordergroup_cancelled: "%{group} grubundaki üyeliğinizi iptal ettiniz."
     profile:
       groups:
         cancel: Grubu terk et
@@ -1226,9 +1226,9 @@ tr:
   layouts:
     email:
       footer_1_separator: "--"
-      footer_2_foodsoft: 'Foodsoft: %{url}'
-      footer_3_homepage: 'Foodcoop: %{url}'
-      footer_4_help: 'Yardım: %{url}'
+      footer_2_foodsoft: "Foodsoft: %{url}"
+      footer_3_homepage: "Foodcoop: %{url}"
+      footer_4_help: "Yardım: %{url}"
     foodsoft: Foodsoft
     footer:
       revision: revizyon %{revision}
@@ -1307,7 +1307,7 @@ tr:
 
         Görevleriniz: %{user_tasks_url}
     order_result:
-      subject: '%{name} siparişi kapatıldı'
+      subject: "%{name} siparişi kapatıldı"
       text0: |
         Sevgili %{ordergroup},
 
@@ -1324,7 +1324,7 @@ tr:
 
         %{foodcoop} adına sevgiler.
     order_received:
-      subject: '%{name} için sipariş teslimi kaydedildi'
+      subject: "%{name} için sipariş teslimi kaydedildi"
       text0: |
         Sevgili %{ordergroup},
 
@@ -1336,7 +1336,7 @@ tr:
         -- Sipariş edilen: %{ordered} x %{unit}
         -- Alınan: %{received} x %{unit}
     order_result_supplier:
-      subject: '%{name} için yeni sipariş'
+      subject: "%{name} için yeni sipariş"
       text: |
         Merhaba!
 
@@ -1348,7 +1348,7 @@ tr:
         %{user}
         %{foodcoop}
     reset_password:
-      subject: '%{username} için yeni şifre'
+      subject: "%{username} için yeni şifre"
       text: |
         Merhaba %{user},
 
@@ -1360,7 +1360,7 @@ tr:
 
         Saygılarımızla, Foodsoft Ekibi!
     upcoming_tasks:
-      nextweek: 'Gelecek hafta için görevler:'
+      nextweek: "Gelecek hafta için görevler:"
       subject: Görevler teslim edilmeli!
       text0: |
         Sayın %{user},
@@ -1465,15 +1465,15 @@ tr:
       invalid_balance: geçerli bir sayı değil
   orders:
     articles:
-      article_count: 'Sipariş edilen ürünler:'
+      article_count: "Sipariş edilen ürünler:"
       prices: Net/brüt fiyatı
-      prices_sum: 'Toplam (net/brüt fiyat):'
+      prices_sum: "Toplam (net/brüt fiyat):"
       units_full: Tam birimler
       units_ordered: Sipariş edilen birimler
     create:
       notice: Sipariş oluşturuldu.
     edit:
-      title: 'Siparişi düzenle: %{name}'
+      title: "Siparişi düzenle: %{name}"
     edit_amount:
       field_locked_title: Bu ürünün sipariş grupları arasındaki dağılımı manuel olarak değiştirildi. Bu alan, bu değişiklikleri korumak için kilitlidir. Yeni bir dağılım yapmak ve bu değişiklikleri üzerine yazmak için kilidi açın ve miktarı değiştirin.
       field_unlocked_title: Bu ürünün sipariş grupları arasındaki dağılımı manuel olarak değiştirildi. Miktarı değiştirirken, bu manuel değişiklikler üzerine yazılacaktır.
@@ -1514,29 +1514,29 @@ tr:
       error_nosel: En az bir ürün seçilmelidir. Ya da belki siparişi silmek istiyor olabilirsiniz?
       error_starts_before_boxfill: Başlangıç tarihi kutu doldurma tarihinden sonra olmalıdır (veya boş bırakılmalıdır).
       error_starts_before_ends: Başlangıç tarihi bitiş tarihinden sonra olmalıdır (veya boş bırakılmalıdır).
-      notice_close: '%{name} siparişi, %{ends} kadar.'
+      notice_close: "%{name} siparişi, %{ends} kadar."
       stock: Stok
-      warning_ordered: 'Uyarı: Kırmızı olarak işaretlenen ürünler bu açık siparişte zaten sipariş edildi. Burada işaretini kaldırırsanız, tüm bu ürünlerin mevcut siparişleri silinecektir. Devam etmek için aşağıdaki onaylayın.'
-      warning_ordered_stock: 'Uyarı: Kırmızı olarak işaretlenen ürünler bu açık stok siparişinde zaten sipariş edildi/satın alındı. Burada seçimleri kaldırırsanız, tüm bu ürünlerin mevcut siparişleri/satı nalımları silinecek ve bunlar hesaba katılmayacaktır. Devam etmek için aşağıda onay verin.'
+      warning_ordered: "Uyarı: Kırmızı olarak işaretlenen ürünler bu açık siparişte zaten sipariş edildi. Burada işaretini kaldırırsanız, tüm bu ürünlerin mevcut siparişleri silinecektir. Devam etmek için aşağıdaki onaylayın."
+      warning_ordered_stock: "Uyarı: Kırmızı olarak işaretlenen ürünler bu açık stok siparişinde zaten sipariş edildi/satın alındı. Burada seçimleri kaldırırsanız, tüm bu ürünlerin mevcut siparişleri/satı nalımları silinecek ve bunlar hesaba katılmayacaktır. Devam etmek için aşağıda onay verin."
     new:
       title: Yeni sipariş oluştur
     receive:
       add_article: Ürün ekle
       consider_member_tolerance: toleransı dikkate al
-      notice: '%{msg} siparişi alındı.'
+      notice: "%{msg} siparişi alındı."
       notice_none: Teslim alınacak yeni bir ürün yok
       paragraph: Sipariş edilen ve alınan miktar aynıysa, ilgili alanlar boş bırakılabilir. Yine de tüm alanların girilmesi iyi olur, çünkü bu, tüm ürünlerin kontrol edildiğinin anlaşılmasını sağlar.
       rest_to_stock: stokta kalanlar
       submit: Siparişi Al
-      surplus_options: 'Dağıtım Seçenekleri:'
+      surplus_options: "Dağıtım Seçenekleri:"
       title: "%{order} Siparişini Al"
     send_to_supplier:
       notice: Sipariş tedarikçiye gönderildi.
     show:
       action_end: Kapat!
-      amounts: 'Net/Brüt toplam:'
+      amounts: "Net/Brüt toplam:"
       articles: Ürün özeti
-      articles_ordered: 'Sipariş edilen üründür:'
+      articles_ordered: "Sipariş edilen üründür:"
       comments:
         title: Yorumlar
       comments_link: Yorumlar
@@ -1549,10 +1549,10 @@ tr:
       description1_order: "%{who} tarafından açılan %{supplier} siparişi, %{state},"
       description1_period:
         pickup: alınabileceği tarih %{pickup}
-        starts: '%{starts} tarihinden itibaren açık'
-        starts_ends: '%{starts} tarihinden %{ends} tarihine kadar açık'
+        starts: "%{starts} tarihinden itibaren açık"
+        starts_ends: "%{starts} tarihinden %{ends} tarihine kadar açık"
       description2: "%{ordergroups} %{article_count} adet ürün sipariş verdi, toplam değeri %{net_sum} / %{gross_sum} (net / brüt)."
-      group_orders: 'Grup siparişleri:'
+      group_orders: "Grup siparişleri:"
       search_placeholder:
         articles: Ürün ara...
         default: Arama yap...
@@ -1563,7 +1563,7 @@ tr:
       sort_article: Ürüne göre sırala
       sort_group: Gruba göre sırala
       stock_order: Stok Siparişi
-      title: '%{name} Siparişi'
+      title: "%{name} Siparişi"
       warn_not_closed: Uyarı, sipariş henüz kapatılmadı.
     state:
       closed: kapatıldı
@@ -1684,7 +1684,7 @@ tr:
           privacy: Gizlilik
         article:
           supplier_id: Tedarikçi
-      'hayir': 'Hayir'
+      "hayir": "Hayir"
     options:
       settings:
         profile:
@@ -1698,7 +1698,7 @@ tr:
     required:
       mark: "*"
       text: zorunlu
-    'yes': 'Evet'
+    "yes": "Evet"
   stock_takings:
     create:
       notice: Envanter başarıyla oluşturuldu.
@@ -1754,13 +1754,13 @@ tr:
       new_stock_taking: Envanter ekle
       order_online: Stok siparişini çevrimiçi olarak ver
       show_stock_takings: Envanter genel bakışı
-      stock_count: 'Ürün sayısı:'
-      stock_worth: 'Geçerli stok değeri:'
+      stock_count: "Ürün sayısı:"
+      stock_worth: "Geçerli stok değeri:"
       title: Stok (%{article_count})
       toggle_unavailable: Kullanılamayan ürünleri göster/gizle
       view_options: Görünüm seçenekleri
     new:
-      search_text: 'Tüm kataloglarda ürün arayın:'
+      search_text: "Tüm kataloglarda ürün arayın:"
       title: Yeni stok ürünü ekle
     show:
       change_quantity: Değiştir
@@ -1869,7 +1869,7 @@ tr:
       title_accepted: Kabul edilen görevler
       title_open: Açık görevler
     workgroup:
-      title: '%{workgroup} için görevler'
+      title: "%{workgroup} için görevler"
       title_all: Tüm grup görevleri
   ui:
     actions: İşlemler

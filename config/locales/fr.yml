@@ -211,7 +211,7 @@ fr:
     confirm: T'es sûrE de ton coup?
     ordergroups:
       destroy:
-        error: 'La cellule n''a pas pu être dissoute: %{error}'
+        error: "La cellule n'a pas pu être dissoute: %{error}"
         notice: La cellule a été supprimée
       edit:
         title: Modifier les informations sur la cellule
@@ -222,7 +222,7 @@ fr:
         first_paragraph: Sur cette page, des cellules peuvent être %{url}, modifiées ou bien dissoutes.
         new_ordergroup: Définir une nouvelle cellule
         new_ordergroups: créées
-        second_paragraph: 'Attention à bien noter la <em>différence entre une équipe et une cellule</em>: chaque membre fait partie d''une cellule, qui possède un certain crédit servant à payer les commandes, tandis qu''une <em> %{url} </em> (par exemple l''équipe distribution) s''occupe des boulots utiles à la boufcoop. Les membres appartiennent toujours à une et une seule cellule, mais peuvent faire partie de plusieurs équipes.'
+        second_paragraph: "Attention à bien noter la <em>différence entre une équipe et une cellule</em>: chaque membre fait partie d'une cellule, qui possède un certain crédit servant à payer les commandes, tandis qu'une <em> %{url} </em> (par exemple l'équipe distribution) s'occupe des boulots utiles à la boufcoop. Les membres appartiennent toujours à une et une seule cellule, mais peuvent faire partie de plusieurs équipes."
         title: Cellules
         workgroup: équipe
       new:
@@ -234,7 +234,7 @@ fr:
     search_placeholder: nom ...
     users:
       destroy:
-        error: 'La ajouter n''a pas pu être dissoute: %{error}'
+        error: "La ajouter n'a pas pu être dissoute: %{error}"
         notice: La ajouter a été supprimée
       edit:
         title: modifier les données sur le_la membre
@@ -254,7 +254,7 @@ fr:
         preference: Préférences
     workgroups:
       destroy:
-        error: 'Cette équipe n''a pas pu être supprimée: %{error}'
+        error: "Cette équipe n'a pas pu être supprimée: %{error}"
         notice: L'équipe a bien été supprimée
       edit:
         title: Modifier les données sur l'équipe
@@ -266,7 +266,7 @@ fr:
         new_workgroup: Définir une nouvelle équipe
         new_workgroups: nouvelles équipes
         ordergroup: cellule
-        second_paragraph: 'Attention à bien noter la <em>différence entre une équipe et une cellule</em>: chaque membre fait partie d''une <em>%{url}</em>, qui possède un certain crédit servant à payer les commandes, tandis qu''une équipe (par exemple l''équipe distribution) s''occupe des boulots utiles à la boufcoop. Les membres appartiennent toujours à une et une seule cellule, mais peuvent faire partie de plusieurs équipes.'
+        second_paragraph: "Attention à bien noter la <em>différence entre une équipe et une cellule</em>: chaque membre fait partie d'une <em>%{url}</em>, qui possède un certain crédit servant à payer les commandes, tandis qu'une équipe (par exemple l'équipe distribution) s'occupe des boulots utiles à la boufcoop. Les membres appartiennent toujours à une et une seule cellule, mais peuvent faire partie de plusieurs équipes."
         title: Équipes
       new:
         title: Définir une nouvelle équipe
@@ -289,7 +289,7 @@ fr:
     create:
       notice: La catégorie a bien été définie.
     destroy:
-      error: 'Cette catégorie n''a pas pu être supprimée: %{message}'
+      error: "Cette catégorie n'a pas pu être supprimée: %{message}"
     edit:
       title: Modifier la catégorie
     index:
@@ -301,7 +301,7 @@ fr:
       notice: La catégorie a été mise à jour
   articles:
     article:
-      last_update: 'dernière modification: %{last_update} | TTC: %{gross_price}'
+      last_update: "dernière modification: %{last_update} | TTC: %{gross_price}"
     articles:
       confirm_delete: Tu veux vraiment supprimer tous ces produits?
       option_available: Marquer comme disponible(s)
@@ -332,10 +332,10 @@ fr:
       drop: supprimer
       note: "%{article} apparaît dans des listes de commande en cours et ne peut donc être supprimé. Il faut d'abord %{drop_link} des listes de commande."
     edit_all:
-      note: 'Les champs obligatoires sont: le nom, l''unité, le prix HT et le numéro de commande.'
+      note: "Les champs obligatoires sont: le nom, l'unité, le prix HT et le numéro de commande."
       submit: Mettre à jour tous les produits
       title: Modifier tous les produits de %{supplier}
-      warning: 'Attention, tous les produits vont être mis à jour!'
+      warning: "Attention, tous les produits vont être mis à jour!"
     form:
       title_edit: Modifier ce produit
       title_new: Ajouter un nouveau produit
@@ -365,7 +365,7 @@ fr:
     sync:
       outlist:
         alert_used: Attention, %{article} fait partie d'une commande en cours! Il faut d'abord le supprimer de cette commande.
-        body: 'Les produits suivants ne sont plus dans la liste et seront donc <b>supprimés</b>:'
+        body: "Les produits suivants ne sont plus dans la liste et seront donc <b>supprimés</b>:"
         body_ignored:
           one: Un produit sans numéro de commande a été ignoré.
           other: "%{count} produits sans numéro de commande ont été ignorés."
@@ -376,7 +376,7 @@ fr:
       title: Synchroniser les produits avec les données de l'annuaire mutualisé
       unit_quantity_short: U/L
       update:
-        body: 'Chaque produit apparaît deux fois: les anciennes données sont rappelées en gris, et les champs du formulaire ont été préremplis avec les nouvelles valeurs. Les changements sont marqués en jaune.'
+        body: "Chaque produit apparaît deux fois: les anciennes données sont rappelées en gris, et les champs du formulaire ont été préremplis avec les nouvelles valeurs. Les changements sont marqués en jaune."
         title: Mettre à jour...
         update_msg:
           one: Un article doit être mis à jour.
@@ -422,7 +422,7 @@ fr:
       others: Autre
   deliveries:
     add_stock_change:
-      how_many_units: 'Combien d''unités (%{unit}) de l''article %{name} doivent-elles être livrées?'
+      how_many_units: "Combien d'unités (%{unit}) de l'article %{name} doivent-elles être livrées?"
     create:
       notice: Le réapprovisionnement a bien a été défini. Attention à ne pas oublier de déposer la facture correspondante!
     destroy:
@@ -430,7 +430,7 @@ fr:
     edit:
       title: Modifier le réapprovisionnement
     form:
-      confirm_foreign_supplier_reedit: 'L''article %{name} a bien été ajouté au cellier. Mais un problème a été détecté: l''article provient d''un-e autre fournisseur-e que celleui dont provient cette livraison. Modifier l''article à nouvau?'
+      confirm_foreign_supplier_reedit: "L'article %{name} a bien été ajouté au cellier. Mais un problème a été détecté: l'article provient d'un-e autre fournisseur-e que celleui dont provient cette livraison. Modifier l'article à nouvau?"
       create_from_blank: Ajouter un nouvel article quelconque
       create_stock_article: Ajouter un article au cellier
       title_fill_quantities: 2. Définir les quantités livrées
@@ -438,7 +438,7 @@ fr:
       title_select_stock_articles: 1. Choisir les produits dans le cellier
     index:
       confirm_delete: T'es sûrE de ton coup?
-      new_delivery: 'Approvisionner le cellier par %{supplier}'
+      new_delivery: "Approvisionner le cellier par %{supplier}"
       title: "%{supplier}/Réapprovisionnements"
     invoice_amount: Montant de la facture
     invoice_net_amount: Montant HT de la facture
@@ -469,21 +469,21 @@ fr:
       carry_over: Report du solde
       expense: Sorties
       filename: Rapport financier %{begin}-%{end}
-      financial_transactions: 'Transactions : %{name}'
+      financial_transactions: "Transactions : %{name}"
       general: Général
       group_transactions: Transactions des groupes de commande
       income: Entrées
       invoices: Factures
-      period: 'Période : du %{begin} au %{end}'
+      period: "Période : du %{begin} au %{end}"
       sum: Total
       title: Rapport financier
     order_by_articles:
       filename: Commande %{name}-%{date} - Trier par
-      title: 'Ordre des produits pour la commande: %{name}, clôturée le %{date}'
+      title: "Ordre des produits pour la commande: %{name}, clôturée le %{date}"
     order_by_groups:
       filename: Commande %{name}-%{date} - Répartition par cellules
       sum: prix total
-      title: 'Répartition par cellules pour la commande: %{name}, clôturée le %{date}'
+      title: "Répartition par cellules pour la commande: %{name}, clôturée le %{date}"
     order_fax:
       filename: Commande %{name}-%{date} - Fax
       rows:
@@ -496,18 +496,18 @@ fr:
     order_matrix:
       filename: Commande %{name}-%{date} - Tableau de répartition
       heading: Liste des produits (%{count})
-      title: 'Tableau de répartition pour la commande: %{name}; clôturée le %{date}'
+      title: "Tableau de répartition pour la commande: %{name}; clôturée le %{date}"
   errors:
     general: Un problème a été rencontré.
     general_again: Une erreur s'est produite. Merci de réessayer.
-    general_msg: 'Une erreur s''est produite: %{msg}'
+    general_msg: "Une erreur s'est produite: %{msg}"
   finance:
     balancing:
       close:
-        alert: 'Une erreur s''est produite lors du décompte: %{message}'
+        alert: "Une erreur s'est produite lors du décompte: %{message}"
         notice: La commande a été décomptée avec succès, et les comptes des membres ont été mis à jour.
       close_direct:
-        alert: 'Impossible de clôturer cette commande: %{message}'
+        alert: "Impossible de clôturer cette commande: %{message}"
         notice: La commande a été clôturée avec succès.
       confirm:
         clear: Terminer
@@ -527,14 +527,14 @@ fr:
         title: Commandes clôturées
       invoice:
         edit: Modifier la facture
-        invoice_amount: 'Montant de la facture:'
-        invoice_date: 'Date de la facture:'
-        invoice_number: 'Numéro de la facture:'
+        invoice_amount: "Montant de la facture:"
+        invoice_date: "Date de la facture:"
+        invoice_number: "Numéro de la facture:"
         minus_refund_calculated: "Prix de la consigne:"
         new: Saisir une nouvelle facture
-        new_body: 'Ajouter une facture pour cette commande'
+        new_body: "Ajouter une facture pour cette commande"
         plus_refund_credited: "Remboursement de la consigne"
-        refund_adjusted_amount: 'Montant recalculé en excluant les consignes'
+        refund_adjusted_amount: "Montant recalculé en excluant les consignes"
       new:
         alert: Attention, cette commande a déjà été décomptée
         articles_overview: Aperçu des produits
@@ -565,14 +565,14 @@ fr:
       summary:
         changed: Les données ont été modifiées!
         duration: von %{starts} bis %{ends}
-        fc_amount: 'Montant boufcoop:'
+        fc_amount: "Montant boufcoop:"
         fc_profit: Gain de la boufcoop
-        gross_amount: 'Montant TTC:'
-        groups_amount: 'Montant payés par les cellules:'
-        net_amount: 'Montant HT:'
+        gross_amount: "Montant TTC:"
+        groups_amount: "Montant payés par les cellules:"
+        net_amount: "Montant HT:"
         reload: Actualiser le résumé
-        with_extra_charge: 'avec supplément:'
-        without_extra_charge: 'sans supplément:'
+        with_extra_charge: "avec supplément:"
+        without_extra_charge: "sans supplément:"
     base:
       report_form:
         submit: Créer
@@ -584,11 +584,11 @@ fr:
         create:
           notice: La transaction a été sauvegardée.
         create_collection:
-          alert: 'Une erreur s''est produite: %{error}'
+          alert: "Une erreur s'est produite: %{error}"
           error_note_required: Le commentaire ne peut pas être laissé vide.
           notice: Les transactions ont été sauvegardées.
       index:
-        balance: 'Solde: %{balance}'
+        balance: "Solde: %{balance}"
         last_updated_at: "(dernière mise à jour il y a %{when})"
         new_transaction: Ajouter une nouvelle transaction
         title: Relevé de compte pour %{name}
@@ -664,7 +664,7 @@ fr:
   group_order_articles:
     form:
       amount_change_for: Modification de la quantité de %{article}
-      result_hint: 'Unité: %{unit}'
+      result_hint: "Unité: %{unit}"
   group_orders:
     archive:
       desc: Accéder à toutes les %{link}.
@@ -679,7 +679,7 @@ fr:
     errors:
       closed: La commande est déjà clôturée.
       no_member: Tu n'es encore membre d'aucune cellule.
-      notfound: ' Mauvaise adresse, ce n''est pas ta commande.'
+      notfound: " Mauvaise adresse, ce n'est pas ta commande."
     form:
       action_save: Enregistrer ta commande
       account_statement: Relevé de compte
@@ -767,7 +767,7 @@ fr:
     apple_bar:
       desc: "Ce système de glands sert à comparer la durée du travail collectif auquel ta cellule a contribué (rapportée à la quantité commandée) avec\nla moyenne du travail effectué par toutes les cellules.\nActuellement, cette moyenne est d'une heure de boulot pour %{amount} commandés."
       more_info: Plus d'informations
-      points: 'Nombre de glands: %{points}'
+      points: "Nombre de glands: %{points}"
       warning: "Attention, si ta cellule a moins de %{threshold} glands, tu ne pourras plus commander!\n(ce seuil est fixé par la coop)"
     changes_saved: Les modifications ont été sauvegardées.
     index:
@@ -841,9 +841,9 @@ fr:
       file_size_alert: Le fichier joint est trop volumineux ! La taille maximale est de 512Mb
   layouts:
     email:
-      footer_3_homepage: 'Boufcoop: %{url}'
-      footer_4_help: 'Aide: %{url}'
-      help: 'Aide'
+      footer_3_homepage: "Boufcoop: %{url}"
+      footer_4_help: "Aide: %{url}"
+      help: "Aide"
     footer:
       revision: révision %{revision}
     header:
@@ -907,7 +907,7 @@ fr:
 
         Pour voir ton agenda complet: %{user_tasks_url}
     order_result:
-      subject: 'Commande close: %{name}'
+      subject: "Commande close: %{name}"
       text0: |
         CherEs %{ordergroup},
 
@@ -931,7 +931,7 @@ fr:
 
         Message automatiquement envoyé par Foodsoft.
     upcoming_tasks:
-      nextweek: 'Agenda de la semaine prochaine:'
+      nextweek: "Agenda de la semaine prochaine:"
       subject: Tu as du boulot!
       text0: |
         CherE %{user},
@@ -953,7 +953,7 @@ fr:
     group_order:
       stock_ordergroup_name: Cellier (%{user})
     membership:
-      no_admin_delete: 'Pas moyen de quitter le navire: tu es le ou la dernièrE administratrice à bord!'
+      no_admin_delete: "Pas moyen de quitter le navire: tu es le ou la dernièrE administratrice à bord!"
     order_article:
       error_price: doit être saisi et avoir un prix à jour
     user:
@@ -1008,15 +1008,15 @@ fr:
       invalid_balance: n'est pas un nombre valide
   orders:
     articles:
-      article_count: 'Produits commandés:'
+      article_count: "Produits commandés:"
       prices: Prix TTC/HT
-      prices_sum: 'Totaux (des prix TTC/HT):'
+      prices_sum: "Totaux (des prix TTC/HT):"
       units_full: Lots complet
       units_ordered: Unités commandées
     create:
       notice: La commande a bien été définie.
     edit:
-      title: 'Modifier la commande: %{name}'
+      title: "Modifier la commande: %{name}"
     edit_amount:
       field_locked_title: La répartition de cet article entre les cellules a été modifiée manuellement, et ce champ a été verrouillé pour éviter tout nouveau changement intempestif. Si tu veux tout de même effectuer un changement, cliques d'abord sur "Déverouiller".
       field_unlocked_title: La répartition de cet article entre les cellules a été modifiée manuellement. Toute nouvelle modification entrainera une perte de la valeur enregistrée actuellement.
@@ -1051,26 +1051,26 @@ fr:
       error_closed: Cette commande a déjà été décomptée
       error_nosel: Au minimum un article doit être sélectionné.
       error_starts_before_ends: doit être postérieur à la date de début de la commande (ou bien être laissé vierge)
-      notice_close: 'Commande: %{name}, jusqu''au %{ends}'
+      notice_close: "Commande: %{name}, jusqu'au %{ends}"
       stock: Cellier
-      warning_ordered: 'Attention: les produits en rouge ont déjà été commandés par des membres. Les décocher ici entrainera leur suppression et les demandes ne pourront donc pas être satisfaites.'
-      warning_ordered_stock: 'Attention: les produits en rouge ont déjà été demandés par des membres. Les décocher ici entrainera leur suppression et les demandes ne pourront donc pas être satisfaites.'
+      warning_ordered: "Attention: les produits en rouge ont déjà été commandés par des membres. Les décocher ici entrainera leur suppression et les demandes ne pourront donc pas être satisfaites."
+      warning_ordered_stock: "Attention: les produits en rouge ont déjà été demandés par des membres. Les décocher ici entrainera leur suppression et les demandes ne pourront donc pas être satisfaites."
     new:
       title: Définir une nouvelle commande
     receive:
       add_article: Ajouter un article
       consider_member_tolerance: prendre en compte la tolérance
-      notice: 'Commande recue: %{msg}'
+      notice: "Commande recue: %{msg}"
       notice_none: Aucun nouvel article à réceptionner
       rest_to_stock: stock restant
       submit: Réceptionner la commande
-      surplus_options: 'Options de répartition:'
+      surplus_options: "Options de répartition:"
       title: Réception de la commande %{order}
     show:
       action_end: Clôturer!
-      amounts: 'Total net/brut:'
+      amounts: "Total net/brut:"
       articles: Aperçu des produits
-      articles_ordered: 'Produits commandés:'
+      articles_ordered: "Produits commandés:"
       comments:
         title: Commentaire
       comments_link: Commenaire
@@ -1083,7 +1083,7 @@ fr:
         starts: ouverte du %{starts}
         starts_ends: ouverte du %{starts} au %{ends}
       description2: "%{ordergroups} ont commandé %{article_count} articles, pour un montant total de %{net_sum} (net)/ %{gross_sum} (brut)"
-      group_orders: 'Commandes des cellules:'
+      group_orders: "Commandes des cellules:"
       search_placeholder:
         articles: Rechercher des articles...
         default: Rechercher des articles...
@@ -1092,7 +1092,7 @@ fr:
       show_invoice: Afficher la facture
       sort_article: Trié par article
       sort_group: Trié par cellules
-      title: 'Commande: %{name}'
+      title: "Commande: %{name}"
       warn_not_closed: Attention, cette commande n'a pas encore été décomptée!
     state:
       closed: décomptée
@@ -1193,7 +1193,7 @@ fr:
           privacy: Confidentialité
         article:
           supplier_id: Fournisseu-r-se
-    'no': 'Non'
+    "no": "Non"
     options:
       settings:
         profile:
@@ -1206,7 +1206,7 @@ fr:
             tr: Turc
     required:
       text: requis
-    'yes': 'Oui'
+    "yes": "Oui"
   stock_takings:
     create:
       notice: L'inventaire a été créé avec succès.
@@ -1257,13 +1257,13 @@ fr:
       new_stock_taking: Inventorier le cellier
       order_online: Définir une commande à partir du cellier
       show_stock_takings: Historique des inventaires
-      stock_count: 'Nombre d''articles:'
-      stock_worth: 'Valeur actuelle du cellier:'
+      stock_count: "Nombre d'articles:"
+      stock_worth: "Valeur actuelle du cellier:"
       title: Cellier (%{article_count})
       toggle_unavailable: Afficher/cacher les articles actuellement indisponibles
       view_options: Préférences d'affichage
     new:
-      search_text: 'Rechercher des articles dans tous les catalogues:'
+      search_text: "Rechercher des articles dans tous les catalogues:"
       title: Ajouter un article au cellier
     show:
       change_quantity: Modification

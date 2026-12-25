@@ -150,15 +150,15 @@ unece_units:
   XDH:
     name: Eurobox, CHEP-box
   XBA:
-    name: 'vat (Engels: barrel)'
+    name: "vat (Engels: barrel)"
   XBU:
-    name: 'vat (Engels: butt)'
+    name: "vat (Engels: butt)"
   XDR:
     name: trommel
   XTO:
-    name: 'vat (Engels: tun)'
+    name: "vat (Engels: tun)"
   XFI:
-    name: 'vat (Engels: firkin)'
+    name: "vat (Engels: firkin)"
   XFR:
     name: frame
   XVY:
@@ -376,7 +376,7 @@ unece_units:
   XCQ:
     name: patroon
   XKG:
-    name: 'vat (Engels: keg)'
+    name: "vat (Engels: keg)"
   XCR:
     name: krat
   X4G:
@@ -482,7 +482,7 @@ unece_units:
   XOT:
     name: octabin huls
   XHG:
-    name: 'vat (Engels: hogshead)'
+    name: "vat (Engels: hogshead)"
   XPK:
     name: verpakking
   XPC:
@@ -766,7 +766,7 @@ unece_units:
   XP2:
     name: schaal
   XTI:
-    name: 'vat (Engels: tierce)'
+    name: "vat (Engels: tierce)"
   XCK:
     name: vat
   XPT:
@@ -782,11 +782,11 @@ unece_units:
   XTW:
     name: drielaags-kartonnen pallet
   XCH:
-    name: 'kist (Engels: chest)'
+    name: "kist (Engels: chest)"
   XFO:
-    name: 'kist (Engels: footlocker)'
+    name: "kist (Engels: footlocker)"
   XTR:
-    name: 'kist (Engels: trunk)'
+    name: "kist (Engels: trunk)"
   XTU:
     name: tube
   XTV:
@@ -821,571 +821,571 @@ unece_units:
     name: decimeter
     long_name: decimeter
     symbols:
-    - dm
+      - dm
   CMT:
     name: centimeter
     long_name: centimeter
     symbols:
-    - cm
+      - cm
   4H:
     name: micrometer (micron)
     long_name: micrometer (micron)
     symbols:
-    - µm
+      - µm
   MMT:
     name: millimeter
     long_name: millimeter
     symbols:
-    - mm
+      - mm
   HMT:
     name: hectometer
     long_name: hectometer
     symbols:
-    - hm
+      - hm
   KMT:
     name: kilometer
     long_name: kilometer
     symbols:
-    - km
+      - km
   A45:
     name: decameter
     long_name: decameter
     symbols:
-    - dam
+      - dam
   INH:
     name: inch (Engels)
     long_name: inch (Engels)
     symbols:
-    - in (UK)
-    - "\""
+      - in (UK)
+      - '"'
   FOT:
     name: voet (Engels)
     long_name: voet (Engels)
     symbols:
-    - ft (UK)
-    - "'"
+      - ft (UK)
+      - "'"
   YRD:
     name: yard (Engels)
     long_name: yard (Engels)
     symbols:
-    - yd (UK)
+      - yd (UK)
   SMI:
     name: mijl (Engels)
     long_name: mijl (statute mile, Engels)
     symbols:
-    - mile (UK)
-  '77':
+      - mile (UK)
+  "77":
     name: milli-inch (Engels)
     long_name: milli-inch (Engels)
     symbols:
-    - mil (UK)
+      - mil (UK)
   MTK:
     name: vierkante meter
     long_name: vierkante meter
     symbols:
-    - m²
+      - m²
   DAA:
     name: decare
     long_name: decare
     symbols:
-    - daa
+      - daa
   KMK:
     name: vierkante kilometer
     long_name: vierkante kilometer
     symbols:
-    - km²
+      - km²
   CMK:
     name: vierkante centimeter
     long_name: vierkante centimeter
     symbols:
-    - cm²
+      - cm²
   DMK:
     name: vierkante decimeter
     long_name: vierkante decimeter
     symbols:
-    - dm²
+      - dm²
   H16:
     name: are
     long_name: vierkante decameter
     symbols:
-    - a
-    - dam²
+      - a
+      - dam²
   H18:
     name: hectare
     long_name: vierkante hectometer
     symbols:
-    - ha
-    - hm²
+      - ha
+      - hm²
   MMK:
     name: vierkante millimeter
     long_name: vierkante millimeter
     symbols:
-    - mm²
+      - mm²
   INK:
     name: vierkante inch (Engels)
     long_name: vierkante inch (Engels)
     symbols:
-    - in² (UK)
+      - in² (UK)
   FTK:
     name: vierkante voet (Engels)
     long_name: vierkante voet (Engels)
     symbols:
-    - ft² (UK)
+      - ft² (UK)
   YDK:
     name: vierkante yard (Engels)
     long_name: vierkante yard (Engels)
     symbols:
-    - yd² (UK)
+      - yd² (UK)
   MIK:
     name: vierkante mijl (Engels)
     long_name: vierkante mijl (statute mijl, Engels)
     symbols:
-    - mi² (UK)
+      - mi² (UK)
   ACR:
     name: acre (Amerikaans)
     long_name: acre (Amerikaans)
     symbols:
-    - acre (US)
+      - acre (US)
   KGM:
     name: kilogram
     long_name: kilogram
     symbols:
-    - kg
+      - kg
   HGM:
     name: hectogram
     long_name: hectogram
     symbols:
-    - hg
+      - hg
   KTN:
     name: kiloton
     long_name: kiloton
     symbols:
-    - kt
+      - kt
   DJ:
     name: decagram
     long_name: decagram
     symbols:
-    - dag
+      - dag
   DG:
     name: decigram
     long_name: decigram
     symbols:
-    - dg
+      - dg
   CGM:
     name: centigram
     long_name: centigram
     symbols:
-    - cg
+      - cg
   DTN:
     name: deciton
     long_name: deciton
     symbols:
-    - dt
+      - dt
   MGM:
     name: milligram
     long_name: milligram
     symbols:
-    - mg
+      - mg
   2U:
     name: megagram
     long_name: megagram
     symbols:
-    - Mg
+      - Mg
   MC:
     name: microgram
     long_name: microgram
     symbols:
-    - µg
+      - µg
   GRM:
     name: gram
     long_name: gram
     symbols:
-    - g
+      - g
   TNE:
     name: ton (metrisch)
     long_name: ton (metrisch)
     symbols:
-    - t
-    - tm
+      - t
+      - tm
   M86:
     name: pond (500 gr)
     long_name: pond (500 gr)
     symbols:
-    - pond
+      - pond
   LBR:
     name: pond (Engels)
     long_name: pond (Engels)
     symbols:
-    - lb (UK)
+      - lb (UK)
   GRN:
     name: grein
     long_name: grein
     symbols:
-    - grein (archaïsch)
+      - grein (archaïsch)
   ONZ:
     name: ounce (avoirdupois)
     long_name: ounce (avoirdupois)
     symbols:
-    - oz (UK)
+      - oz (UK)
   CWI:
     name: centenaar (Engels)
     long_name: centenaar (Engels)
     symbols:
-    - cwt (UK)
+      - cwt (UK)
   CWA:
     name: centenaar (Amerikaans)
     long_name: centenaar (Amerikaans)
     symbols:
-    - cwt (US)
+      - cwt (US)
   LTN:
     name: bruto ton (Engels)
     long_name: bruto of "long" ton (Engels)
     symbols:
-    - ton (UK)
+      - ton (UK)
   STI:
     name: steen (Engels)
     long_name: steen (Engels)
     symbols:
-    - st (UK)
+      - st (UK)
   STN:
     name: netto ton (Amerikaans)
     long_name: netto of "short" ton (Amerikaans)
     symbols:
-    - ton (US)
+      - ton (US)
   APZ:
     name: troy ounce
     long_name: troy ounce of apotheker's ounce
     symbols:
-    - tr oz
+      - tr oz
   F13:
     name: slug (Engels)
     long_name: slug (Engels)
     symbols:
-    - slug (UK)
+      - slug (UK)
   SEC:
     name: seconde
     long_name: seconde [tijdseenheid]
     symbols:
-    - s
+      - s
   MIN:
     name: minuut
     long_name: minuut [tijdseenheid]
     symbols:
-    - min
+      - min
   HUR:
     name: uur
     long_name: uur
     symbols:
-    - u
+      - u
   DAY:
     name: dag
     long_name: dag
     symbols:
-    - d
+      - d
   C26:
     name: milliseconde
     long_name: milliseconde
     symbols:
-    - ms
+      - ms
   WEE:
     name: week
     long_name: week
     symbols:
-    - wk
+      - wk
   MON:
     name: maand
     long_name: maand
     symbols:
-    - mnd
+      - mnd
   ANN:
     name: jaar
     long_name: jaar
     symbols:
-    - jr
+      - jr
   MTQ:
     name: kubieke meter
     long_name: kubieke meter
     symbols:
-    - m³
+      - m³
   LTR:
     name: liter
     long_name: liter
     symbols:
-    - l
+      - l
   MAL:
     name: megaliter
     long_name: megaliter
     symbols:
-    - Ml
+      - Ml
   DLT:
     name: deciliter
     long_name: deciliter
     symbols:
-    - dl
+      - dl
   4G:
     name: microliter
     long_name: microliter
     symbols:
-    - µl
+      - µl
   K6:
     name: kiloliter
     long_name: kiloliter
     symbols:
-    - kl
+      - kl
   A44:
     name: decaliter
     long_name: decaliter
     symbols:
-    - dal
+      - dal
   MMQ:
     name: kubieke millimeter
     long_name: kubieke millimeter
     symbols:
-    - mm³
+      - mm³
   CMQ:
     name: kubieke centimeter
     long_name: kubieke centimeter
     symbols:
-    - cm³
-    - cc
-    - ccm
+      - cm³
+      - cc
+      - ccm
   DMQ:
     name: kubieke decimeter
     long_name: kubieke decimeter
     symbols:
-    - dm³
+      - dm³
   MLT:
     name: milliliter
     long_name: milliliter
     symbols:
-    - ml
+      - ml
   HLT:
     name: hectoliter
     long_name: hectoliter
     symbols:
-    - hl
+      - hl
   CLT:
     name: centiliter
     long_name: centiliter
     symbols:
-    - cl
+      - cl
   DMA:
     name: kubieke decameter
     long_name: kubieke decameter
     symbols:
-    - dam³
+      - dam³
   H19:
     name: kubieke hectometer
     long_name: kubieke hectometer
     symbols:
-    - hm³
+      - hm³
   H20:
     name: kubieke kilometer
     long_name: kubieke kilometer
     symbols:
-    - km³
+      - km³
   M67:
     name: acre-foot (Amerikaans)
     long_name: acre-foot (US survey foot, Amerikaans)
     symbols:
-    - acre-ft (US)
+      - acre-ft (US)
   M68:
     name: cord (Amerikaans)
     long_name: cord (128 ft3, Amerikaans)
     symbols:
-    - cord (US)
+      - cord (US)
   M69:
     name: kubieke mijl (Engels)
     long_name: kubieke mijl (statue mile, Engels)
     symbols:
-    - mi³ (UK)
+      - mi³ (UK)
   M70:
     name: registerton
     long_name: registerton
     symbols:
-    - RT
+      - RT
   INQ:
     name: kubieke inch (Engels)
     long_name: kubieke inch (Engels)
     symbols:
-    - in³ (UK)
+      - in³ (UK)
   FTQ:
     name: kubieke voet (Engels)
     long_name: kubieke voet (Engels)
     symbols:
-    - ft³ (UK)
+      - ft³ (UK)
   YDQ:
     name: kubieke yard (Engels)
     long_name: kubieke yard (Engels)
     symbols:
-    - yd³ (UK)
+      - yd³ (UK)
   GLI:
     name: gallon (Engels)
     long_name: gallon (Engels)
     symbols:
-    - gal (UK)
+      - gal (UK)
   GLL:
     name: gallon (Amerikaans)
     long_name: gallon (Amerikaans)
     symbols:
-    - gal (US)
+      - gal (US)
   PTI:
     name: pint (Engels)
     long_name: pint (Engels)
     symbols:
-    - pt (UK)
+      - pt (UK)
   QTI:
     name: quart (Engels)
     long_name: quart (Engels)
     symbols:
-    - qt (UK)
+      - qt (UK)
   PTL:
     name: liquid pint (Amerikaans)
     long_name: liquid pint (Amerikaans)
     symbols:
-    - liq pt (US)
+      - liq pt (US)
   QTL:
     name: liquid quart (Amerikaans)
     long_name: liquid quart (Amerikaans)
     symbols:
-    - liq qt (US)
+      - liq qt (US)
   PTD:
     name: dry pint (Amerikaans)
     long_name: dry pint (Amerikaans)
     symbols:
-    - dry pt (US)
+      - dry pt (US)
   OZI:
     name: fluid ounce (Engels)
     long_name: fluid ounce (Engels)
     symbols:
-    - fl oz (UK)
+      - fl oz (UK)
   J57:
     name: barrel (brandstof, Engels)
     long_name: barrel (brandstof, Engels)
     symbols:
-    - bbl (UK)
+      - bbl (UK)
   L43:
     name: peck (Engels)
     long_name: peck (Engels)
     symbols:
-    - pk (UK)
+      - pk (UK)
   L84:
     name: ton (vracht, Engels)
     long_name: ton (vracht, Engels)
     symbols:
-    - "(UK) shipping ton"
+      - "(UK) shipping ton"
   L86:
     name: ton (vracht, Amerikaans)
     long_name: ton (vracht, Amerikaans)
     symbols:
-    - "(US) shipping ton"
+      - "(US) shipping ton"
   OZA:
     name: fluid ounce (Amerikaans)
     long_name: fluid ounce (Amerikaans)
     symbols:
-    - fl oz (US)
+      - fl oz (US)
   BUI:
     name: bushel (Engels)
     long_name: bushel (Engels)
     symbols:
-    - bushel (UK)
+      - bushel (UK)
   BUA:
     name: bushel (Amerikaans)
     long_name: bushel (Amerikaans)
     symbols:
-    - bu (US)
+      - bu (US)
   BLL:
     name: barrel (Amerikaans)
     long_name: barrel (Amerikaans)
     symbols:
-    - baller (US)
+      - baller (US)
   BLD:
     name: dry barrel (Amerikaans)
     long_name: dry barrel (Amerikaans)
     symbols:
-    - bbl (US)
+      - bbl (US)
   GLD:
     name: dry gallon (Amerikaans)
     long_name: dry gallon (Amerikaans)
     symbols:
-    - dry gal (US)
+      - dry gal (US)
   QTD:
     name: dry quart (Amerikaans)
     long_name: dry quart (Amerikaans)
     symbols:
-    - dry qt (US)
+      - dry qt (US)
   G26:
     name: kuub
     long_name: kuub
     symbols:
-    - m3
+      - m3
   G21:
     name: kop (Amerikaans)
     long_name: kop [volume eenheid] (Amerikaans)
     symbols:
-    - kop (US)
+      - kop (US)
   G24:
     name: eetlepel
     long_name: eetlepel
     symbols:
-    - el
+      - el
   G25:
     name: theelepel
     long_name: theelepel
     symbols:
-    - tl
+      - tl
   G23:
     name: peck (Amerikaans)
     long_name: peck (Amerikaans)
     symbols:
-    - pk (US)
+      - pk (US)
   JOU:
     name: joule
     long_name: joule
     symbols:
-    - J
+      - J
   J75:
     name: calorie
     long_name: calorie (gemiddeld)
     symbols:
-    - cal
+      - cal
   K51:
     name: kilocalorie
     long_name: kilocalorie (gemiddeld)
     symbols:
-    - kcal
+      - kcal
   J55:
     name: wattseconde
     long_name: wattseconde
     symbols:
-    - Ws
+      - Ws
   WHR:
     name: wattuur
     long_name: wattuur
     symbols:
-    - Wh
+      - Wh
   KWH:
     name: kilowattuur
     long_name: kilowattuur
     symbols:
-    - kWh
+      - kWh
   GWH:
     name: gigawattuur
     long_name: gigawattuur
     symbols:
-    - GWh
+      - GWh
   WTT:
     name: watt
     long_name: watt
     symbols:
-    - W
+      - W
   KWT:
     name: kilowatt
     long_name: kilowatt
     symbols:
-    - kW
+      - kW
   MAW:
     name: megawatt
     long_name: megawatt
     symbols:
-    - MW
+      - MW
