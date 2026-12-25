@@ -40,16 +40,16 @@ module ApplicationHelper
   end
 
   # Link-collection for per_page-options when using the pagination-plugin
+  # Pass options[:params] to keep other parameters (e.g. a search query) in the links.
   def items_per_page(options = {})
     per_page_options = options[:per_page_options] || [20, 50, 100, 500]
     current = options[:current] || @per_page
-    params ||= {}
+    params = options[:params] || {}
 
     links = per_page_options.map do |per_page|
-      params.merge!({ per_page: per_page })
       link_class = 'btn btn-default'
       link_class << ' disabled' if per_page == current
-      link_to(per_page, params, remote: true, class: link_class)
+      link_to(per_page, params.merge(per_page: per_page), remote: true, class: link_class)
     end
 
     if options[:wrap] == false

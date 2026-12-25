@@ -1,9 +1,12 @@
 - if pagination
-  - if Message.readable_for(current_user).count > 20
-    = items_per_page
+  - if message_threads.total_count > 20
+    = items_per_page params: { query: params[:query] }.compact_blank
   = pagination_links_remote message_threads
 
-- unless message_threads.empty?
+- if message_threads.empty?
+  - if params[:query].present?
+    %p= t('messages.messages.no_results')
+- else
   %table.table.table-striped
     %thead
       %tr

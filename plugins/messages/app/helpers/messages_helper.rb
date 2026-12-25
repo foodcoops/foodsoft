@@ -17,4 +17,12 @@ module MessagesHelper
     link_to(link_text.html_safe, new_message_path(message: messages_params), class: 'btn btn-default',
                                                                              title: I18n.t('helpers.submit.message.create'))
   end
+
+  # Address of the current message list including search and paging, so it can be shown in the
+  # browser's address bar after a list was updated via javascript (for reload and back button).
+  def current_list_path
+    path = url_for(only_path: true, format: nil)
+    query = request.query_parameters.except('_').compact_blank
+    query.empty? ? path : "#{path}?#{query.to_query}"
+  end
 end

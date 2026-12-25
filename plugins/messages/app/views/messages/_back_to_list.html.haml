@@ -1,0 +1,17 @@
+-# Links with data-back-to-list return to the list the user came from, keeping its search and page.
+-# Without such a list (e.g. when the message was opened from an email) they keep their normal target.
+- content_for :javascript do
+  :javascript
+    $(function() {
+      if (!document.referrer) return;
+      var referrer = new URL(document.referrer);
+      if (referrer.origin !== window.location.origin) return;
+
+      $('a[data-back-to-list]').each(function() {
+        var link$ = $(this);
+        var listPath = link$.data('back-to-list');
+        var isList = referrer.pathname === listPath ||
+          (link$.data('back-to-list-subpages') && referrer.pathname.indexOf(listPath + '/') === 0);
+        if (isList) link$.attr('href', referrer.pathname + referrer.search);
+      });
+    });

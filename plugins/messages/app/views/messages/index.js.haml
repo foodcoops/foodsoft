@@ -1,1 +1,3 @@
+$('form.messages-search input[name=per_page]').val('#{@per_page}');
 $('#messages').html('#{j(render('messages', messages: @messages, pagination: true))}');
+history.replaceState(history.state, '', #{raw current_list_path.to_json});

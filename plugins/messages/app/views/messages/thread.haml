@@ -19,4 +19,6 @@
 %p
   = link_to t('.reply'), new_message_path(:message => {:reply_to => thread_message.id}), class: 'btn'
   |
-  = link_to t('.all_message_threads'), message_threads_path
+  = link_to t('.all_message_threads'), message_threads_path, data: { back_to_list: message_threads_path, back_to_list_subpages: true }
+
+= render 'messages/back_to_list'

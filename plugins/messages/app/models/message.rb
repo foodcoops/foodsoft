@@ -19,6 +19,17 @@ class Message < ApplicationRecord
       .distinct
   }
 
+  # Messages whose subject or body contains the query (case-insensitive on MySQL/MariaDB).
+  # The body is stored as rich text (HTML), so markup like tag names can match as well.
+  scope :search, lambda { |query|
+    pattern = "%#{sanitize_sql_like(query)}%"
+    rich_texts = ActionText::RichText.arel_table
+    matching_bodies = ActionText::RichText.where(record_type: 'Message', name: 'body')
+                                          .where(rich_texts[:body].matches(pattern, '\\'))
+                                          .select(:record_id)
+    where(arel_table[:subject].matches(pattern, '\\').or(arel_table[:id].in(matching_bodies.arel)))
+  }
+
   validates_presence_of :message_recipients, :subject, :body
   validates_length_of :subject, in: 1..255
 
@@ -42,6 +53,12 @@ class Message < ApplicationRecord
       recipient = MessageRecipient.new message: self, user_id: user_id
       message_recipients << recipient
     end
+  end
+
+  # Ids of the threads (first messages) that contain a message readable by the user
+  # whose subject or body matches the query - either the first message itself or a reply.
+  def self.thread_ids_matching(query, user)
+    unscoped.readable_for(user).search(query).select(Arel.sql('COALESCE(messages.reply_to, messages.id)'))
   end
 
   def add_recipients(users)

@@ -1,0 +1,2 @@
+$('#message_threads').html('#{j(render('groups'))}');
+history.replaceState(history.state, '', #{raw current_list_path.to_json});

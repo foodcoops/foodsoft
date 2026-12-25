@@ -96,6 +96,7 @@ de:
     index:
       title: Nachrichten
     messages:
+      no_results: Keine Nachrichten gefunden
       reply: Antworten
     model:
       reply_header: ! '%{user} schrieb am %{when}:'
@@ -117,6 +118,9 @@ de:
       search: Suche ...
       search_user: Nach Bernutzer/in suchen
       title: Neue Nachricht
+    search:
+      placeholder: In Betreff und Nachrichtentext suchen ...
+      reset: Suche zurücksetzen
     show:
       all_messages: Nachrichten im Überblick
       change_visibility: 'Ändern'
