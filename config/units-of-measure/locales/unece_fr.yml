@@ -1,4 +1,3 @@
----
 unece_units:
   XCU:
     name: Gobelets
@@ -723,3 +722,711 @@ unece_units:
     long_name: Mégawatt
     symbols:
       - MW
+  X1A:
+    name: Fût en acier
+  X1B:
+    name: Fût en aluminium
+  X1D:
+    name: Fût en contreplaqué
+  X1F:
+    name: Conteneur souple
+  X1G:
+    name: Fibre drum
+  X1W:
+    name: Fût en bois
+  X2C:
+    name: Tonneau en bois
+  X3A:
+    name: Jerrycan en acier
+  X3H:
+    name: Jerrycan en plastique
+  X4A:
+    name: Boîte en acier
+  X4B:
+    name: Boîte en aluminium
+  X4C:
+    name: Boîte en bois naturel
+  X4D:
+    name: Caisse en contreplaqué
+  X4F:
+    name: Caisse en bois reconstitué
+  X4G:
+    name: Boîte en panneaux de fibres
+  X4H:
+    name: Boîte en plastique
+  X5H:
+    name: Sac en plastique tissé
+  X6P:
+    name: Emballage composite en verre
+  X7A:
+    name: Car case
+  X7B:
+    name: Coffret en bois
+  X8A:
+    name: Palette en bois
+  X8C:
+    name: Faisceau de bois
+  XAA:
+    name: Conteneur intermédiaire en plastique rigide pour le transport en vrac
+  XAB:
+    name: Récipient en fibre
+  XAC:
+    name: Récipient en papier
+  XAD:
+    name: Récipient en bois
+  XAF:
+    name: Palette modulaire, cadres de 80 cm * 60 cm
+  XAG:
+    name: Palette emballée sous film rétractable
+  XAH:
+    name: Palette, 100 cms * 110 cms
+  XAJ:
+    name: Cône
+  XAL:
+    name: Ball
+  XAM:
+    name: Ampoule
+  XAP:
+    name: Ampoule protégée
+  XAT:
+    name: Atomiseur
+  XAV:
+    name: Capsule
+  XB4:
+    name: Belt
+  XBB:
+    name: Bobine
+  XBC:
+    name: Bottlecrate / bottlerack
+  XBF:
+    name: Balloon
+  XBL:
+    name: Balle compressée
+  XBN:
+    name: Bale
+  XBP:
+    name: Ballon protégé
+  XBS:
+    name: Bouteille bombée
+  XBU:
+    name: Butt
+  XBV:
+    name: Bouteille bombée protégée
+  XBW:
+    name: Boîte pour liquides
+  XBY:
+    name: Planches en paquets
+  XBZ:
+    name: Bars
+  XCA:
+    name: Boîte rectangulaire
+  XCB:
+    name: Caisse de bière
+  XCC:
+    name: Baratte
+  XCD:
+    name: Boîte avec poignée et bec verseur
+  XCE:
+    name: Creel
+  XCF:
+    name: Coffer
+  XCG:
+    name: Cage
+  XCH:
+    name: Chest
+  XCI:
+    name: Canister
+  XCJ:
+    name: Coffin
+  XCL:
+    name: Coil
+  XCM:
+    name: Carte
+  XCO:
+    name: Carboy
+  XCP:
+    name: Bonbonne protégée
+  XCQ:
+    name: Cartouche
+  XCS:
+    name: Case
+  XCT:
+    name: Karton
+  XCY:
+    name: Cylindre
+  XCZ:
+    name: Canvas
+  XDA:
+    name: Caisse en plastique, multicouche
+  XDB:
+    name: Caisse en bois, multicouche
+  XDC:
+    name: Caisse en carton, multicouche
+  XDG:
+    name: Cage CHEP
+  XDI:
+    name: Fût en fer
+  XDJ:
+    name: Demijohn
+  XDK:
+    name: Caisse en carton pour vrac
+  XDL:
+    name: Caisse en vrac en plastique
+  XDM:
+    name: Caisse en bois pour marchandises en vrac
+  XDP:
+    name: Demi-jon protégé
+  XDR:
+    name: Drum
+  XDS:
+    name: Plateau en plastique, à une seule couche, sans couvercle
+  XDT:
+    name: Plateau en bois, à un seul niveau, sans couvercle
+  XDU:
+    name: Plateau en polystyrène, à une seule couche, sans couvercle
+  XDV:
+    name: Plateau en carton, à une seule couche, sans couvercle
+  XDW:
+    name: Plateau en plastique, à deux couches, sans couvercle
+  XDX:
+    name: Plateau en bois, à deux niveaux, sans couvercle
+  XDY:
+    name: Plateau en carton, deux couches, sans couvercle
+  XED:
+    name: Caisse avec fond de palette
+  XEE:
+    name: Caisse en bois avec fond de palette
+  XEF:
+    name: Caisse en carton avec fond de palette
+  XEG:
+    name: Caisse en plastique avec fond de palette
+  XEH:
+    name: Caisse métallique avec fond de palette
+  XEN:
+    name: Enveloppe
+  XFC:
+    name: Caisse à fruits
+  XFD:
+    name: Caisse à cadre
+  XFE:
+    name: Flexitank
+  XFL:
+    name: Flask
+  XFO:
+    name: Footlocker
+  XFP:
+    name: Filmpack
+  XFR:
+    name: Frame
+  XFW:
+    name: Chariot à plateau
+  XFX:
+    name: Sac conteneur souple
+  XGB:
+    name: Bouteille de gaz
+  XGL:
+    name: Récipient d'un gallon
+  XGU:
+    name: Plateau contenant des objets plats empilés horizontalement
+  XGZ:
+    name: Poutres
+  XHA:
+    name: Panier en plastique avec poignée
+  XHB:
+    name: Panier en bois avec poignée
+  XHC:
+    name: Panier en carton avec poignée
+  XHG:
+    name: Hogshead
+  XHN:
+    name: Cintre
+  XHR:
+    name: Panier de transport
+  XIA:
+    name: Emballage de présentation en bois
+  XIB:
+    name: Emballage présentoir en carton
+  XIC:
+    name: Emballage de présentation en plastique
+  XID:
+    name: Emballage présentoir en métal
+  XIE:
+    name: Show package
+  XIF:
+    name: Flow package
+  XIG:
+    name: Colis emballé dans du papier
+  XIH:
+    name: Fût en plastique
+  XIK:
+    name: Emballage en carton avec trous de préhension pour bouteilles
+  XIL:
+    name: Plateau rigide avec couvercle, empilable
+  XIN:
+    name: Lingot
+  XIZ:
+    name: Lingots
+  XJB:
+    name: Jumbo bag
+  XJC:
+    name: Jerrycan rectangulaire
+  XJG:
+    name: Jug
+  XKG:
+    name: Keg
+  XKI:
+    name: Kit
+  XLE:
+    name: Bagages
+  XLG:
+    name: Log
+  XLT:
+    name: Lot
+  XLV:
+    name: Liftvan
+  XLZ:
+    name: Grumes
+  XMA:
+    name: Caisse métallique
+  XMB:
+    name: Multiply bag
+  XMC:
+    name: Caisse à lait
+  XME:
+    name: Conteneur métallique
+  XMR:
+    name: Récipient métallique
+  XMS:
+    name: Sac à parois multiples
+  XMT:
+    name: Mat
+  XMW:
+    name: Récipient emballé dans du plastique
+  XMX:
+    name: Boîte d'allumettes
+  XNA:
+    name: Non disponible
+  XNE:
+    name: Non emballé
+  XNF:
+    name: Unité individuelle non emballée
+  XNG:
+    name: Plusieurs unités non emballées
+  XNS:
+    name: Nest
+  XNU:
+    name: Filet de tubes en plastique
+  XNV:
+    name: Filet tubulaire en textile
+  XO1:
+    name: Cage à deux côtés sur roulettes avec sangle de fixation
+  XO2:
+    name: Chariot
+  XO3:
+    name: Palette à usage unique ISO 0 - 1/2 EURO Pallet
+  XO4:
+    name: Palette à usage unique ISO 1 - 1/1 EURO Pallet
+  XO5:
+    name: Palette à usage unique ISO 2 - 2/1 EURO Pallet
+  XO6:
+    name: Palette aux dimensions exceptionnelles
+  XO7:
+    name: Palette en bois  40 cm x 80 cm
+  XO8:
+    name: Palette en plastique SRS 60 cm x 80 cm
+  XO9:
+    name: Palette en plastique SRS 80 cm x 120 cm
+  XOA:
+    name: Palette CHEP, 40 cm x 60 cm
+  XOB:
+    name: Palette CHEP, 80 cm x 120 cm
+  XOC:
+    name: Palette CHEP, 100 cm x 120 cm
+  XOD:
+    name: Palette, AS 4068-1993
+  XOE:
+    name: Palette, ISO T11
+  XOF:
+    name: Plateforme
+  XOG:
+    name: Palette ISO 0 - 1/2 EURO Pallet
+  XOH:
+    name: Palette ISO 1 - 1/1 EURO Pallet
+  XOI:
+    name: Palette ISO 2 – 2/1 EURO Pallet
+  XOJ:
+    name: 1/4 de palette EURO
+  XOL:
+    name: 1/8 de palette EURO
+  XOM:
+    name: Palette synthétique ISO 1
+  XON:
+    name: Palette synthétique ISO 2
+  XOP:
+    name: Palette de grossiste
+  XOQ:
+    name: Palette 80 x 100 cm
+  XOR:
+    name: Palette 60 x 100 cm
+  XOT:
+    name: Octabin
+  XOU:
+    name: Conteneur extérieur
+  XOX:
+    name: Palette à roulettes avec rebord surélevé (81 x 67 x 135)
+  XOY:
+    name: Palette à roulettes avec rebord surélevé (81 x 72 x 135)
+  XOZ:
+    name: Palette à roulettes avec rebord surélevé (81 x 60 x 16)
+  XP1:
+    name: Palette CHEP 60 cm x 80 cm
+  XP3:
+    name: Palette LPR 60 cm x 80 cm
+  XP4:
+    name: Palette LPR 80 cm x 120 cm
+  XPB:
+    name: Caisse-palette
+  XPD:
+    name: Palette modulaire, cadres de 80 cm × 100 cm
+  XPE:
+    name: Palette modulaire, cadres de 80 cm × 120 cm
+  XPF:
+    name: Pen
+  XPG:
+    name: Plate
+  XPH:
+    name: Pitcher
+  XPI:
+    name: Pipe
+  XPJ:
+    name: Punnet
+  XPL:
+    name: Pail
+  XPN:
+    name: Plank
+  XPO:
+    name: Pouch
+  XPV:
+    name: Pipes
+  XPY:
+    name: Plaques
+  XPZ:
+    name: Planches
+  XQA:
+    name: Fût en acier, couvercle non amovible
+  XQB:
+    name: Fût en acier, couvercle amovible
+  XQC:
+    name: Fût en aluminium, couvercle non amovible
+  XQD:
+    name: Fût en aluminium, couvercle amovible
+  XQF:
+    name: Fût en plastique, couvercle non amovible
+  XQG:
+    name: Fût en plastique, couvercle amovible
+  XQH:
+    name: Fût en bois, type à bonde
+  XQJ:
+    name: Tonneau en bois, couvercle amovible
+  XQK:
+    name: Jerrycan en acier, bouchon non amovible
+  XQL:
+    name: Jerrycan en acier, bouchon amovible
+  XQM:
+    name: Jerrican en plastique, bouchon non amovible
+  XQN:
+    name: Jerrycan en plastique, bouchon amovible
+  XQP:
+    name: Caisse en bois, bois naturel, ordinaire
+  XQQ:
+    name: Caisse en bois, en bois naturel, avec des parois étanches à la 
+      poussière
+  XQR:
+    name: Boîte en plastique expansé
+  XQS:
+    name: Boîte en plastique rigide
+  XRD:
+    name: Rod
+  XRG:
+    name: Ring
+  XRJ:
+    name: Porte-cintres
+  XRK:
+    name: Rack
+  XRL:
+    name: Reel
+  XRO:
+    name: Roll
+  XRT:
+    name: Rednet
+  XRZ:
+    name: Rods
+  XSB:
+    name: Slab
+  XSD:
+    name: Spindle
+  XSE:
+    name: Sea chest
+  XSI:
+    name: Skid
+  XSK:
+    name: Boîtier squelette
+  XSL:
+    name: Slipsheet
+  XSM:
+    name: Tôle
+  XSO:
+    name: Spool
+  XSP:
+    name: Feuille d'emballage en plastique
+  XSS:
+    name: Boîtier en acier
+  XSU:
+    name: Valise
+  XSV:
+    name: Enveloppe en acier
+  XSW:
+    name: Emballé sous film rétractable
+  XSY:
+    name: Sleeve
+  XSZ:
+    name: Feuilles
+  XT1:
+    name: Tablet
+  XTB:
+    name: Tub
+  XTC:
+    name: Coffre à thé
+  XTD:
+    name: Tube pliable
+  XTE:
+    name: Pneu
+  XTG:
+    name: Conteneur-citerne
+  XTI:
+    name: Tierce
+  XTK:
+    name: Réservoir rectangulaire
+  XTL:
+    name: Bac avec couvercle
+  XTN:
+    name: Boîte en fer-blanc
+  XTO:
+    name: Tun
+  XTR:
+    name: Trunk
+  XTS:
+    name: Truss
+  XTT:
+    name: Tote bag
+  XTV:
+    name: Tube avec buse
+  XTW:
+    name: Palette Triwall
+  XTY:
+    name: Réservoir
+  XTZ:
+    name: Tubes
+  XUC:
+    name: Non en cage
+  XVG:
+    name: Gaz en vrac
+  XVI:
+    name: Vial
+  XVK:
+    name: Vanpack
+  XVL:
+    name: Liquide en vrac
+  XVN:
+    name: Véhicule
+  XVO:
+    name: Grandes particules en vrac solides (« nodules »)
+  XVP:
+    name: Emballé sous vide
+  XVQ:
+    name: Gaz liquéfié en vrac
+  XVR:
+    name: Particules granulaires en vrac solide («grains»)
+  XVS:
+    name: Ferraille en vrac
+  XVY:
+    name: Particules fines en vrac solides (« poudres »)
+  XWB:
+    name: Wickerbottle
+  XWC:
+    name: Conteneur intermédiaire en acier pour le transport en vrac
+  XWD:
+    name: Conteneur intermédiaire en vrac en aluminium
+  XWF:
+    name: Conteneur métallique intermédiaire pour vrac
+  XWG:
+    name: Conteneur intermédiaire pour vrac en acier, sous pression > 10 kPa
+  XWH:
+    name: Conteneur intermédiaire en vrac en aluminium, sous pression > 10 kPa
+  XWJ:
+    name: Conteneur intermédiaire métallique pour vrac, pression 10 kPa
+  XWK:
+    name: Conteneur intermédiaire en acier pour liquides en vrac
+  XWL:
+    name: Conteneur intermédiaire en aluminium pour liquides en vrac
+  XWM:
+    name: Conteneur intermédiaire métallique pour liquides en vrac
+  XWN:
+    name: Conteneur intermédiaire en vrac en plastique tissé sans 
+      revêtement/doublure
+  XWP:
+    name: Conteneur intermédiaire en vrac en plastique tissé, revêtu
+  XWQ:
+    name: Conteneur intermédiaire pour vrac en plastique tressé avec revêtement
+  XWR:
+    name: Conteneur intermédiaire en vrac en plastique tissé, revêtu et doté 
+      d’une doublure
+  XWS:
+    name: Conteneur intermédiaire pour vrac en film plastique
+  XWT:
+    name: Conteneur intermédiaire pour vrac de textiles sans revêtement ni 
+      doublure
+  XWU:
+    name: Conteneur intermédiaire pour vrac en bois naturel avec revêtement 
+      intérieur
+  XWV:
+    name: Conteneur intermédiaire pour vrac en textile, revêtu
+  XWW:
+    name: Conteneur intermédiaire pour vrac textile avec revêtement
+  XWX:
+    name: Conteneur intermédiaire pour vrac en textile, revêtu et muni d’une 
+      doublure
+  XWY:
+    name: Conteneur intermédiaire pour vrac en contreplaqué avec revêtement 
+      intérieur
+  XWZ:
+    name: Conteneur intermédiaire pour vrac en bois reconstitué avec revêtement 
+      intérieur
+  XXA:
+    name: Sac en plastique tissé sans revêtement intérieur/doublure
+  XXB:
+    name: Sac en plastique tissé, résistant au tamisage
+  XXC:
+    name: Sac en plastique tissé, résistant à l'eau
+  XXD:
+    name: Sachet en film plastique
+  XXF:
+    name: Sac en textile sans doublure intérieure
+  XXG:
+    name: Sac en tissu, résistant au tamisage
+  XXH:
+    name: Sac en tissu, résistant à l'eau
+  XXJ:
+    name: Sac en papier à parois multiples
+  XXK:
+    name: Sac en papier à parois multiples, résistant à l'eau
+  XYA:
+    name: Récipient en plastique dans un emballage composite avec fût en acier
+  XYB:
+    name: Récipient en plastique dans un emballage composite de caisses en acier
+  XYC:
+    name: Récipient en plastique dans un emballage composite de fût en aluminium
+  XYD:
+    name: Récipient en plastique dans un emballage composite avec caisse en 
+      aluminium
+  XYF:
+    name: Récipient en plastique dans un emballage composite avec caisse en bois
+  XYG:
+    name: Récipient en plastique dans un emballage composite constitué d'un fût 
+      en contreplaqué
+  XYH:
+    name: Récipient en plastique dans un emballage composite avec boîte en 
+      contreplaqué
+  XYJ:
+    name: Récipient en plastique dans un emballage composite à fût en fibres
+  XYK:
+    name: Récipient en plastique dans un emballage composite avec boîte en 
+      carton
+  XYL:
+    name: Récipient en plastique dans un emballage composite comprenant un fût 
+      en plastique
+  XYM:
+    name: Récipient en plastique dans un emballage composite constitué d'une 
+      boîte en plastique rigide
+  XYN:
+    name: Récipient en verre dans un emballage composite avec fût en acier
+  XYP:
+    name: Récipient en verre dans une caisse en acier, emballage composite
+  XYQ:
+    name: Récipient en verre dans un emballage composite à base de fût en 
+      aluminium
+  XYR:
+    name: Récipient en verre dans un emballage composite avec caisse en 
+      aluminium
+  XYS:
+    name: Récipient en verre dans un emballage composite avec caisse en bois
+  XYT:
+    name: Récipient en verre dans un emballage composite constitué d’un fût en 
+      contreplaqué
+  XYV:
+    name: Récipient en verre dans un panier en osier, emballage composite
+  XYW:
+    name: Récipient en verre dans un emballage composite à fût en fibre
+  XYX:
+    name: Récipient en verre dans un emballage composite avec boîte en carton 
+      aggloméré
+  XYY:
+    name: Récipient en verre dans un emballage composite en plastique expansible
+  XYZ:
+    name: Récipient en verre dans un emballage composite en plastique rigide
+  XZA:
+    name: Conteneur intermédiaire en vrac en papier à parois multiples
+  XZB:
+    name: Grand sac
+  XZC:
+    name: Conteneur intermédiaire en papier pour le transport en vrac, à parois 
+      multiples, résistant à l'eau
+  XZD:
+    name: Conteneur intermédiaire en vrac en plastique rigide, avec équipement 
+      structurel, matières solides
+  XZF:
+    name: Conteneur intermédiaire en vrac en plastique rigide, autonome, pour 
+      matières solides
+  XZG:
+    name: Conteneur intermédiaire en vrac en plastique rigide, avec équipement 
+      structurel, sous pression
+  XZH:
+    name: Conteneur intermédiaire pour vrac en plastique rigide, autonome, sous 
+      pression
+  XZJ:
+    name: Conteneur intermédiaire en vrac en plastique rigide, avec équipement 
+      structurel, pour liquides
+  XZK:
+    name: Conteneur intermédiaire de vrac en plastique rigide, autonome, pour 
+      liquides
+  XZL:
+    name: Conteneur intermédiaire composite pour vrac, plastique rigide, solides
+  XZM:
+    name: Conteneur intermédiaire composite pour vrac, plastique souple, 
+      matières solides
+  XZN:
+    name: Conteneur intermédiaire pour vrac composite, en plastique rigide, sous
+      pression
+  XZP:
+    name: Conteneur intermédiaire composite pour vrac, en plastique souple, sous
+      pression
+  XZQ:
+    name: Conteneur intermédiaire en vrac en matériau composite, plastique 
+      rigide, liquides
+  XZR:
+    name: Conteneur intermédiaire composite pour vrac, plastique souple, 
+      liquides
+  XZS:
+    name: Conteneur intermédiaire pour vrac en matériau composite
+  XZT:
+    name: Conteneur intermédiaire pour vrac en carton pressé
+  XZU:
+    name: Conteneur intermédiaire souple pour vrac
+  XZV:
+    name: Conteneur intermédiaire pour vrac en métal, autre qu'en acier
+  XZW:
+    name: Conteneur intermédiaire pour vrac en bois naturel
+  XZX:
+    name: Conteneur intermédiaire pour vrac en contreplaqué
+  XZY:
+    name: Conteneur intermédiaire pour vrac en bois reconstitué
