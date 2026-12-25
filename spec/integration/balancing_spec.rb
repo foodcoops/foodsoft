@@ -7,8 +7,8 @@ feature 'settling an order', :js do
   let(:supplier) { create(:supplier) }
   let(:article) { create(:article, supplier: supplier, unit_quantity: 1) }
   let(:order) { create(:order, supplier: supplier, article_ids: [article.id]) } # need to ref article
-  let(:go1) { create(:group_order, order: order) }
-  let(:go2) { create(:group_order, order: order) }
+  let(:go1) { create(:group_order, order: order, ordergroup: create(:ordergroup, name: 'Zulu household')) }
+  let(:go2) { create(:group_order, order: order, ordergroup: create(:ordergroup, name: 'Alpha household')) }
   let(:oa) { order.order_articles.find_by_article_version_id(article.latest_article_version.id) }
   let(:goa1) { create(:group_order_article, group_order: go1, order_article: oa) }
   let(:goa2) { create(:group_order_article, group_order: go2, order_article: oa) }
@@ -50,6 +50,14 @@ feature 'settling an order', :js do
       expect(find("#r_#{goa1.id}").value.to_f).to eq(3)
       expect(page).to have_css("#r_#{goa2.id}")
       expect(find("#r_#{goa2.id}").value.to_f).to eq(1)
+    end
+  end
+
+  it 'sorts household rows alphabetically by rendered name' do
+    click_link article.name
+    within("#group_order_articles_#{oa.id}") do
+      row_names = all('tr[id^="group_order_article_"]').map { |row| row.find('td:nth-child(2)').text }
+      expect(row_names).to eq(['Alpha household', 'Zulu household'])
     end
   end
 
