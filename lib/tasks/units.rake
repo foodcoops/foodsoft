@@ -28,14 +28,14 @@ namespace :units do
       unit['conversion'] = {}
       unit['conversion']['unit'] = base_unit
 
-      unit['Symbol'] = '' if unit['Symbol'] == unit['CommonCode']
+      unit.delete 'Symbol' if unit['Symbol'].blank? || unit['Symbol'] == unit['CommonCode']
 
       power_of_ten = potency.match(/^10 *?([⁰-⁹⁻¹²³]+)$/)&.[](1)
       power_of_ten = superscript_to_number(power_of_ten) unless power_of_ten.nil?
 
       base_unit_multiplier = multiplier
       base_unit_multiplier *= (10**power_of_ten) unless power_of_ten.nil?
-      unit['conversion']['factor'] = base_unit_multiplier.to_s.to_f
+      unit['conversion']['factor'] = base_unit_multiplier.to_s.to_f if fixed_conversion_factor.present?
       is_base_unit = base_unit.present? && potency.blank? && multiplier == 1
 
       base_unit_entries << unit if is_base_unit

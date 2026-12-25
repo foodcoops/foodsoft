@@ -4,134 +4,106 @@
   LevelAndCategory: '3.9'
   Name: lift
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: '05'
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.9'
   Name: small spray
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: '06'
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.9'
   Name: heat lot
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: '08'
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.9'
   Name: group
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: '10'
   Description: 'A unit of count defining the number of groups (group: set of items
     classified together).'
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.9'
   Name: outfit
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: '11'
   Description: 'A unit of count defining the number of outfits (outfit: a complete
     set of equipment / materials / objects used for a specific purpose).'
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.9'
   Name: ration
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: '13'
   Description: 'A unit of count defining the number of rations (ration: a single portion
     of provisions).'
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.9'
   Name: shot
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: '14'
   Description: A unit of liquid measure, especially related to spirits.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.9'
   Name: stick, military
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: '15'
   Description: 'A unit of count defining the number of military sticks (military stick:
     bombs or paratroops released in rapid succession from an aircraft).'
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.3'
   Name: hundred fifteen kg drum
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: '16'
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.3'
   Name: hundred lb drum
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: '17'
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.3'
   Name: fiftyfive gallon (US) drum
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: '18'
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.4'
   Name: tank truck
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: '19'
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.4'
   Name: twenty foot container
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: '20'
   Description: A unit of count defining the number of shipping containers that measure
     20 foot in length.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.4'
   Name: forty foot container
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: '21'
   Description: A unit of count defining the number of shipping containers that measure
     40 foot in length.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: 1M
   Name: decilitre per gram
@@ -158,12 +130,10 @@
   LevelAndCategory: '3.1'
   Name: theoretical pound
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: '24'
   Description: A unit of mass defining the expected mass of material expressed as
     the number of pounds.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: 1M
   Name: gram per square centimetre
@@ -179,21 +149,17 @@
   LevelAndCategory: '3.1'
   Name: actual ton
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: '26'
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.1'
   Name: theoretical ton
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: '27'
   Description: A unit of mass defining the expected mass of material, expressed as
     the number of tons.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '1'
   Name: kilogram per square metre
@@ -212,35 +178,28 @@
   Symbol: lb/kft²
   CommonCode: '29'
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.5'
   Name: horse power day per air dry metric ton
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: '30'
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.9'
   Name: catch weight
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: '31'
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.5'
   Name: kilogram per air dry metric ton
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: '32'
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: 1M
   Name: kilopascal square metre per gram
@@ -282,8 +241,7 @@
   Symbol: ft³/(min/ft²)
   CommonCode: '36'
   Description: Conversion factor required
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '2'
   Name: ounce per square foot
@@ -302,8 +260,7 @@
   Symbol: oz/(ft²/cin)
   CommonCode: '38'
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: 1M
   Name: millilitre per second
@@ -330,104 +287,82 @@
   LevelAndCategory: '3.3'
   Name: super bulk bag
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: '43'
   Description: Use UN/ECE Recommendation 21 (refer to Note 2 in the spreadsheet introduction,
     1st sheet).
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.3'
   Name: fivehundred kg bulk bag
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: '44'
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.3'
   Name: threehundred kg bulk bag
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: '45'
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.3'
   Name: fifty lb bulk bag
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: '46'
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.3'
   Name: fifty lb bag
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: '47'
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.4'
   Name: bulk car load
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: '48'
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.1'
   Name: theoretical kilogram
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: '53'
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.1'
   Name: theoretical tonne
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: '54'
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.9'
   Name: sitas
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: '56'
   Description: A unit of area for tin plate equal to a surface area of 100 square
     metres.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.9'
   Name: mesh
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: '57'
   Description: A unit of count defining the number of strands per inch as a measure
     of the fineness of a woven product.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.1'
   Name: net kilogram
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: '58'
   Description: A unit of mass defining the total number of kilograms after deductions.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.7'
   Name: part per million
@@ -441,7 +376,6 @@
   LevelAndCategory: '3.7'
   Name: percent weight
   ConversionFactor: 1 x 10⁻²
-  Symbol: ''
   CommonCode: '60'
   Description: A unit of proportion equal to 10⁻².
   conversion:
@@ -459,25 +393,20 @@
   LevelAndCategory: '3.7'
   Name: percent per 1000 hour
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: '62'
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.9'
   Name: failure rate in time
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: '63'
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: D
   LevelAndCategory: '3.1'
   Name: pound per square inch, gauge
   ConversionFactor: 7,030 696 x 10² kg/m²
-  Symbol: ''
   CommonCode: '64'
   Description: ''
   conversion:
@@ -499,38 +428,30 @@
   LevelAndCategory: '3.9'
   Name: test specific scale
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: '69'
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.9'
   Name: volt ampere per pound
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: '71'
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.9'
   Name: watt per pound
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: '72'
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.9'
   Name: ampere tum per centimetre
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: '73'
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: 1S
   Name: millipascal
@@ -651,11 +572,9 @@
   LevelAndCategory: '3.9'
   Name: Saybold universal second
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: '90'
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '2'
   Name: stokes
@@ -671,11 +590,9 @@
   LevelAndCategory: '3.9'
   Name: calorie per cubic centimetre
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: '92'
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.5'
   Name: calorie per gram
@@ -691,174 +608,136 @@
   LevelAndCategory: '3.9'
   Name: curl unit
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: '94'
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.4'
   Name: twenty thousand gallon (US) tankcar
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: '95'
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.4'
   Name: ten thousand gallon (US) tankcar
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: '96'
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.3'
   Name: ten kg drum
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: '97'
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.3'
   Name: fifteen kg drum
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: '98'
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.5'
   Name: car mile
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: 1A
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.5'
   Name: car count
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: 1B
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.5'
   Name: locomotive count
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: 1C
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.5'
   Name: caboose count
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: 1D
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.5'
   Name: empty car
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: 1E
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.5'
   Name: train mile
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: 1F
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.5'
   Name: fuel usage gallon (US)
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: 1G
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.5'
   Name: caboose mile
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: 1H
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.9'
   Name: fixed rate
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: 1I
   Description: A unit of quantity expressed as a predetermined or set rate for usage
     of a facility or service.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.5'
   Name: ton mile
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: 1J
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.5'
   Name: locomotive mile
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: 1K
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.5'
   Name: total car count
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: 1L
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.5'
   Name: total car mile
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: 1M
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.8'
   Name: quarter mile
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: 1X
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '1'
   Name: radian per second
@@ -990,8 +869,7 @@
   Symbol: kbyte
   CommonCode: 2P
   Description: A unit of information equal to 10³ (1000) bytes.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: 1S
   Name: kilobecquerel
@@ -1030,18 +908,15 @@
   Symbol: Mg/h
   CommonCode: 2V
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.3'
   Name: bin
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: 2W
   Description: Use UN/ECE Recommendation 21 (refer to Note 2 in the spreadsheet introduction,
     1st sheet).
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: 1M
   Name: metre per minute
@@ -1092,67 +967,53 @@
   LevelAndCategory: '3.9'
   Name: manmonth
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: 3C
   Description: A unit of count defining the number of months for a person or persons
     to perform an undertaking.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.9'
   Name: pound per pound of product
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: 3E
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.9'
   Name: pound per piece of product
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: 3G
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.9'
   Name: kilogram per kilogram of product
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: 3H
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.9'
   Name: kilogram per piece of product
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: 3I
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.3'
   Name: bobbin
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: 4A
   Description: Use UN/ECE Recommendation 21 (refer to Note 2 in the spreadsheet introduction,
     1st sheet).
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.9'
   Name: cap
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: 4B
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '2'
   Name: centistokes
@@ -1168,11 +1029,9 @@
   LevelAndCategory: '3.2'
   Name: twenty pack
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: 4E
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: 1M
   Name: microlitre
@@ -1218,8 +1077,7 @@
   Symbol: Mbyte
   CommonCode: 4L
   Description: A unit of information equal to 10⁶ (1000000) bytes.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: 1M
   Name: milligram per hour
@@ -1344,58 +1202,46 @@
   LevelAndCategory: '3.9'
   Name: batch
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: 5B
   Description: 'A unit of count defining the number of batches (batch: quantity of
     material produced in one operation or number of animals or persons coming at once).'
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.9'
   Name: gallon(US) per thousand
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: 5C
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.9'
   Name: MMSCF/day
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: 5E
   Description: A unit of volume equal to one million (1000000) cubic feet of gas per
     day.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.9'
   Name: pound per thousand
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: 5F
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.9'
   Name: pump
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: 5G
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.9'
   Name: stage
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: 5H
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '2'
   Name: standard cubic foot
@@ -1416,39 +1262,31 @@
   LevelAndCategory: '3.5'
   Name: hydraulic horse power
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: 5J
   Description: A unit of power defining the hydraulic horse power delivered by a fluid
     pump depending on the viscosity of the fluid.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.9'
   Name: count per minute
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: 5K
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.9'
   Name: seismic level
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: 5P
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.9'
   Name: seismic line
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: 5Q
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: D
   LevelAndCategory: '2'
   Name: 15 °C calorie
@@ -1863,8 +1701,7 @@
   Description: A unit of mass defining the difference between the weight of a ship
     when completely empty and its weight when completely loaded, expressed as the
     number of tons.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: 1M
   Name: decalitre
@@ -1900,8 +1737,7 @@
   CommonCode: A47
   Description: A unit of yarn density. One decitex equals a mass of 1 gram per 10
     kilometres of length.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '2'
   Name: degree Rankine
@@ -1920,8 +1756,7 @@
   CommonCode: A49
   Description: A unit of yarn density. One denier equals a mass of 1 gram per 9 kilometres
     of length.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '1'
   Name: ampere square metre
@@ -2036,12 +1871,10 @@
   LevelAndCategory: '3.9'
   Name: 8-part cloud cover
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: A59
   Description: 'A unit of count defining the number of eighth-parts as a measure of
     the celestial dome cloud coverage.,Synonym: OKTA , OCTA'
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '1'
   Name: ampere per square metre kelvin squared
@@ -2227,13 +2060,11 @@
   LevelAndCategory: '3.4'
   Name: freight ton
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: A75
   Description: A unit of information typically used for billing purposes, defined
     as either the number of metric tons or the number of cubic metres, whichever is
     the larger.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: 1S
   Name: gal
@@ -2250,29 +2081,23 @@
   LevelAndCategory: '3.5'
   Name: Gaussian CGS (Centimetre-Gram-Second system) unit of displacement
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: A77
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: D
   LevelAndCategory: '3.5'
   Name: Gaussian CGS (Centimetre-Gram-Second system) unit of electric current
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: A78
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: D
   LevelAndCategory: '3.5'
   Name: Gaussian CGS (Centimetre-Gram-Second system) unit of electric charge
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: A79
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '1'
   Name: ampere second
@@ -2288,38 +2113,30 @@
   LevelAndCategory: '3.5'
   Name: Gaussian CGS (Centimetre-Gram-Second system) unit of electric field strength
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: A80
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: D
   LevelAndCategory: '3.5'
   Name: Gaussian CGS (Centimetre-Gram-Second system) unit of electric polarization
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: A81
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: D
   LevelAndCategory: '3.5'
   Name: Gaussian CGS (Centimetre-Gram-Second system) unit of electric potential
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: A82
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: D
   LevelAndCategory: '3.5'
   Name: Gaussian CGS (Centimetre-Gram-Second system) unit of magnetization
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: A83
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: 1S
   Name: gigacoulomb per cubic metre
@@ -2384,11 +2201,9 @@
   LevelAndCategory: '3.9'
   Name: rate
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: A9
   Description: A unit of quantity expressed as a rate for usage of a facility or service.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: 1S
   Name: gigawatt
@@ -2486,18 +2301,15 @@
   Symbol: bit
   CommonCode: A99
   Description: A unit of information equal to one binary digit.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.9'
   Name: ball
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: AA
   Description: 'A unit of count defining the number of balls (ball: object formed
     in the shape of sphere).'
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.9'
   Name: bulk pack
@@ -2505,8 +2317,7 @@
   Symbol: pk
   CommonCode: AB
   Description: A unit of count defining the number of items per bulk pack.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '2'
   Name: acre
@@ -2522,12 +2333,10 @@
   LevelAndCategory: '3.2'
   Name: activity
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: ACT
   Description: 'A unit of count defining the number of activities (activity: a unit
     of work or action).'
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.6'
   Name: byte
@@ -2535,8 +2344,7 @@
   Symbol: byte
   CommonCode: AD
   Description: A unit of information equal to 8 bits.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '1'
   Name: ampere per metre
@@ -2552,31 +2360,25 @@
   LevelAndCategory: '3.5'
   Name: additional minute
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: AH
   Description: A unit of time defining the number of minutes in addition to the referenced
     minutes.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.5'
   Name: average minute per call
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: AI
   Description: A unit of count defining the number of minutes for the average interval
     of a call.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.9'
   Name: cop
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: AJ
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '2'
   Name: fathom
@@ -2592,21 +2394,17 @@
   LevelAndCategory: '3.5'
   Name: access line
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: AL
   Description: A unit of count defining the number of telephone access lines.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.3'
   Name: ampoule
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: AM
   Description: Use UN/ECE Recommendation 21 (refer to Note 2 in the spreadsheet introduction,
     1st sheet).
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: 1M
   Name: ampere hour
@@ -2646,11 +2444,9 @@
   LevelAndCategory: '3.1'
   Name: aluminium pound only
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: AP
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '2'
   Name: troy ounce or apothecary ounce
@@ -2665,20 +2461,16 @@
   LevelAndCategory: '3.9'
   Name: anti-hemophilic factor (AHF) unit
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: AQ
   Description: A unit of measure for blood potency (US).
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.3'
   Name: suppository
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: AR
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: D
   LevelAndCategory: '2.0'
   Name: are
@@ -2694,31 +2486,25 @@
   LevelAndCategory: '3.9'
   Name: assortment
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: AS
   Description: 'A unit of count defining the number of assortments (assortment: set
     of items grouped in a mixed collection).'
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.5'
   Name: alcoholic strength by mass
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: ASM
   Description: A unit of mass defining the alcoholic strength of a liquid.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.5'
   Name: alcoholic strength by volume
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: ASU
   Description: A unit of volume defining the alcoholic strength of a liquid (e.g.
     spirit, wine, beer, etc), often at a specific temperature.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '1'
   Name: standard atmosphere
@@ -2747,41 +2533,33 @@
   LevelAndCategory: '3.3'
   Name: capsule
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: AV
   Description: Use UN/ECE Recommendation 21 (refer to Note 2 in the spreadsheet introduction,
     1st sheet).
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.3'
   Name: powder filled vial
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: AW
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '2'
   Name: american wire gauge
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: AWG
   Description: A unit of distance used for measuring the diameter of small tubes or
     wires such as the outer diameter of hypotermic or suture needles.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.9'
   Name: assembly
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: AY
   Description: 'A unit of count defining the number of assemblies (assembly: items
     that consist of component parts).'
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '2'
   Name: British thermal unit (international table) per pound
@@ -2800,8 +2578,7 @@
   Symbol: BTU/ft³
   CommonCode: B0
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.5'
   Name: barrel (US) per day
@@ -2820,8 +2597,7 @@
   Symbol: bit/s
   CommonCode: B10
   Description: A unit of information equal to one binary digit per second.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '1'
   Name: joule per kilogram kelvin
@@ -2892,12 +2668,10 @@
   LevelAndCategory: '3.9'
   Name: credit
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: B17
   Description: A unit of count defining the number of entries made to the credit side
     of an account.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '1'
   Name: joule second
@@ -2913,21 +2687,17 @@
   LevelAndCategory: '3.7'
   Name: digit
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: B19
   Description: A unit of information defining the quantity of numerals used to form
     a number.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.9'
   Name: bunk
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: B2
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '1'
   Name: joule square metre per kilogram
@@ -3040,11 +2810,9 @@
   LevelAndCategory: '3.1'
   Name: batting pound
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: B3
   Description: A unit of mass defining the number of pounds of wadded fibre.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.6'
   Name: gibibit
@@ -3052,8 +2820,7 @@
   Symbol: Gibit
   CommonCode: B30
   Description: A unit of information equal to 2³⁰ bits (binary digits).
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '1'
   Name: kilogram metre per second
@@ -3160,12 +2927,10 @@
   LevelAndCategory: '3.5'
   Name: barrel, imperial
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: B4
   Description: A unit of volume used to measure beer.  One beer barrel equals 36 imperial
     gallons.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: D
   LevelAndCategory: '2'
   Name: kilogram-force per square metre
@@ -3281,11 +3046,9 @@
   LevelAndCategory: '3.9'
   Name: billet
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: B5
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: 1S
   Name: kiloohm metre
@@ -3401,11 +3164,9 @@
   LevelAndCategory: '3.9'
   Name: bun
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: B6
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '1'
   Name: lumen per square metre
@@ -3500,8 +3261,7 @@
   Symbol: Gbit
   CommonCode: B68
   Description: A unit of information equal to 10⁹ bits (binary digits).
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: 1S
   Name: megacoulomb per cubic metre
@@ -3517,12 +3277,10 @@
   LevelAndCategory: '3.9'
   Name: cycle
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: B7
   Description: 'A unit of count defining the number of cycles (cycle: a recurrent
     period of definite duration).'
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: 1S
   Name: megacoulomb per square metre
@@ -3652,8 +3410,7 @@
   Symbol: Gbit/s
   CommonCode: B80
   Description: A unit of information equal to 10⁹ bits (binary digits) per second.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '1'
   Name: reciprocal metre squared reciprocal second
@@ -3669,11 +3426,9 @@
   LevelAndCategory: '3.1'
   Name: inch per linear foot
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: B82
   Description: A unit of length defining the number of inches per linear foot.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '1'
   Name: metre to the fourth power
@@ -3755,11 +3510,9 @@
   LevelAndCategory: '3.9'
   Name: batt
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: B9
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: 1S
   Name: microhenry
@@ -3887,32 +3640,26 @@
   LevelAndCategory: '3.5'
   Name: base box
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: BB
   Description: A unit of area of 112 sheets of tin mil products (tin plate, tin free
     steel or black plate) 14 by 20 inches, or 31,360 square inches.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.3'
   Name: board
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: BD
   Description: Use UN/ECE Recommendation 21 (refer to Note 2 in the spreadsheet introduction,
     1st sheet).
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.3'
   Name: bundle
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: BE
   Description: Use UN/ECE Recommendation 21 (refer to Note 2 in the spreadsheet introduction,
     1st sheet).
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.5'
   Name: board foot
@@ -3921,32 +3668,26 @@
   CommonCode: BFT
   Description: 'A unit of volume defining the number of cords (cord: a stack of firewood
     of 128 cubic feet).'
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.3'
   Name: bag
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: BG
   Description: Use UN/ECE Recommendation 21 (refer to Note 2 in the spreadsheet introduction,
     1st sheet).
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.9'
   Name: brush
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: BH
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '2'
   Name: brake horse power
   ConversionFactor: 7,457 x 10² W
-  Symbol: ''
   CommonCode: BHP
   Description: ''
   conversion:
@@ -3959,7 +3700,6 @@
   LevelAndCategory: '3.7'
   Name: billion (EUR)
   ConversionFactor: 10¹²
-  Symbol: ''
   CommonCode: BIL
   Description: 'Synonym: trillion (US)'
   conversion:
@@ -3968,32 +3708,26 @@
   LevelAndCategory: '3.3'
   Name: bucket
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: BJ
   Description: Use UN/ECE Recommendation 21 (refer to Note 2 in the spreadsheet introduction,
     1st sheet).
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.3'
   Name: basket
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: BK
   Description: Use UN/ECE Recommendation 21 (refer to Note 2 in the spreadsheet introduction,
     1st sheet).
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.3'
   Name: bale
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: BL
   Description: Use UN/ECE Recommendation 21 (refer to Note 2 in the spreadsheet introduction,
     1st sheet).
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '2'
   Name: dry barrel (US)
@@ -4030,26 +3764,21 @@
   LevelAndCategory: '3.3'
   Name: bottle
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: BO
   Description: Use UN/ECE Recommendation 21 (refer to Note 2 in the spreadsheet introduction,
     1st sheet).
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.5'
   Name: hundred board foot
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: BP
   Description: A unit of volume equal to one hundred board foot.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.1'
   Name: beats per minute
   ConversionFactor: 1.667 x 10-2 /s
-  Symbol: ''
   CommonCode: BPM
   Description: The number of beats per minute.
   conversion:
@@ -4071,22 +3800,18 @@
   LevelAndCategory: '3.3'
   Name: bar [unit of packaging]
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: BR
   Description: Use UN/ECE Recommendation 21 (refer to Note 2 in the spreadsheet introduction,
     1st sheet).
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.3'
   Name: bolt
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: BT
   Description: Use UN/ECE Recommendation 21 (refer to Note 2 in the spreadsheet introduction,
     1st sheet).
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '2'
   Name: British thermal unit (international table)
@@ -4134,49 +3859,39 @@
   LevelAndCategory: '3.9'
   Name: base weight
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: BW
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.3'
   Name: box
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: BX
   Description: Use UN/ECE Recommendation 21 (refer to Note 2 in the spreadsheet introduction,
     1st sheet).
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.8'
   Name: million BTUs
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: BZ
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.5'
   Name: call
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: C0
   Description: 'A unit of count defining the number of calls (call: communication
     session or visitation).'
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.9'
   Name: composite product pound (total weight)
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: C1
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: 1S
   Name: millifarad
@@ -4292,11 +4007,9 @@
   LevelAndCategory: '3.5'
   Name: carset
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: C2
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: 1S
   Name: millinewton
@@ -4314,8 +4027,7 @@
   Symbol: Kibit
   CommonCode: C21
   Description: A unit of information equal to 2¹⁰ (1024) bits (binary digits).
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: 1S
   Name: millinewton per metre
@@ -4505,8 +4217,7 @@
   Symbol: kbit
   CommonCode: C37
   Description: A unit of information equal to 10³ (1000) bits (binary digits).
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '1'
   Name: mole per litre
@@ -4533,11 +4244,9 @@
   LevelAndCategory: '3.5'
   Name: carload
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: C4
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: 1S
   Name: nanocoulomb
@@ -4644,11 +4353,9 @@
   LevelAndCategory: '3.9'
   Name: cost
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: C5
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '1'
   Name: neper
@@ -4754,20 +4461,16 @@
   LevelAndCategory: '1'
   Name: octave
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: C59
   Description: A unit used in music to describe the ratio in frequency between notes.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.9'
   Name: cell
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: C6
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: 1S
   Name: ohm centimetre
@@ -4871,13 +4574,11 @@
   LevelAndCategory: '1'
   Name: phon
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: C69
   Description: A unit of subjective sound loudness. A sound has loudness p phons if
     it seems to the listener to be equal in loudness to the sound of a pure tone of
     frequency 1 kilohertz and strength p decibels.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '2'
   Name: centipoise
@@ -4973,11 +4674,9 @@
   LevelAndCategory: '3.1'
   Name: pound gage
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: C77
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '2'
   Name: pound-force
@@ -4996,8 +4695,7 @@
   CommonCode: C79
   Description: A unit of accumulated energy of 1000 volt amperes over a period of
     one hour.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: 1S
   Name: millicoulomb per kilogram
@@ -5122,13 +4820,11 @@
   LevelAndCategory: '3.9'
   Name: coil group
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: C9
   Description: 'A unit of count defining the number of coil groups (coil group: groups
     of items arranged by lengths of those items placed in a joined sequence of concentric
     circles).'
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '1'
   Name: reciprocal joule per cubic metre
@@ -5246,22 +4942,18 @@
   LevelAndCategory: '3.3'
   Name: can
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: CA
   Description: Use UN/ECE Recommendation 21 (refer to Note 2 in the spreadsheet introduction,
     1st sheet).
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.4'
   Name: carrying capacity in metric ton
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: CCT
   Description: A unit of mass defining the carrying capacity, expressed as the number
     of metric tons.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '1'
   Name: candela
@@ -5289,7 +4981,6 @@
   LevelAndCategory: '3.7'
   Name: hundred
   ConversionFactor: '100'
-  Symbol: ''
   CommonCode: CEN
   Description: A unit of count defining the number of units in multiples of 100.
   conversion:
@@ -5298,12 +4989,10 @@
   LevelAndCategory: '3.9'
   Name: card
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: CG
   Description: 'A unit of count defining the number of units of card (card: thick
     stiff paper or cardboard).'
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: 1M
   Name: centigram
@@ -5319,31 +5008,25 @@
   LevelAndCategory: '3.4'
   Name: container
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: CH
   Description: Use UN/ECE Recommendation 21 (refer to Note 2 in the spreadsheet introduction,
     1st sheet).
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.9'
   Name: cone
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: CJ
   Description: Use UN/ECE Recommendation 21 (refer to Note 2 in the spreadsheet introduction,
     1st sheet).
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.9'
   Name: connector
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: CK
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '1'
   Name: coulomb per kilogram
@@ -5359,22 +5042,18 @@
   LevelAndCategory: '3.3'
   Name: coil
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: CL
   Description: Use UN/ECE Recommendation 21 (refer to Note 2 in the spreadsheet introduction,
     1st sheet).
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.8'
   Name: hundred leave
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: CLF
   Description: A unit of count defining the number of leaves, expressed in units of
     one hundred leaves.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: 1S
   Name: centilitre
@@ -5433,17 +5112,14 @@
   LevelAndCategory: 3.2,3.8
   Name: hundred pack
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: CNP
   Description: 'A unit of count defining the number of hundred-packs (hundred-pack:
     set of one hundred items packaged together).'
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.5'
   Name: cental (UK)
   ConversionFactor: 45,359 237 kg
-  Symbol: ''
   CommonCode: CNT
   Description: A unit of mass equal to one hundred weight (US).
   conversion:
@@ -5454,12 +5130,10 @@
   LevelAndCategory: '3.3'
   Name: carboy
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: CO
   Description: Use UN/ECE Recommendation 21 (refer to Note 2 in the spreadsheet introduction,
     1st sheet).
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '1'
   Name: coulomb
@@ -5475,56 +5149,45 @@
   LevelAndCategory: '3.9'
   Name: cartridge
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: CQ
   Description: Use UN/ECE Recommendation 21 (refer to Note 2 in the spreadsheet introduction,
     1st sheet).
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.3'
   Name: crate
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: CR
   Description: Use UN/ECE Recommendation 21 (refer to Note 2 in the spreadsheet introduction,
     1st sheet).
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.3'
   Name: case
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: CS
   Description: Use UN/ECE Recommendation 21 (refer to Note 2 in the spreadsheet introduction,
     1st sheet).
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.3'
   Name: carton
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: CT
   Description: Use UN/ECE Recommendation 21 (refer to Note 2 in the spreadsheet introduction,
     1st sheet).
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.1'
   Name: content gram
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: CTG
   Description: A unit of mass defining the number of grams of a named item in a product.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.5'
   Name: metric carat
   ConversionFactor: 200 mg
-  Symbol: ''
   CommonCode: CTM
   Description: ''
   conversion:
@@ -5534,22 +5197,18 @@
   LevelAndCategory: '3.1'
   Name: content ton (metric)
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: CTN
   Description: A unit of mass defining the number of metric tons of a named item in
     a product.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.3'
   Name: cup
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: CU
   Description: Use UN/ECE Recommendation 21 (refer to Note 2 in the spreadsheet introduction,
     1st sheet).
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '2'
   Name: curie
@@ -5564,12 +5223,10 @@
   LevelAndCategory: '3.3'
   Name: cover
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: CV
   Description: Use UN/ECE Recommendation 21 (refer to Note 2 in the spreadsheet introduction,
     1st sheet).
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '2'
   Name: hundred pound (cwt) / hundred weight (US)
@@ -5596,21 +5253,17 @@
   LevelAndCategory: '3.3'
   Name: cylinder
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: CY
   Description: Use UN/ECE Recommendation 21 (refer to Note 2 in the spreadsheet introduction,
     1st sheet).
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.9'
   Name: combo
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: CZ
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.1'
   Name: kilowatt hour per hour
@@ -5619,17 +5272,14 @@
   CommonCode: D03
   Description: A unit of accumulated energy of a thousand watts over a period of one
     hour.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.2'
   Name: lot [unit of weight]
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: D04
   Description: A unit of weight equal to about 1/2 ounce or 15 grams.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '1'
   Name: reciprocal second per steradian
@@ -5659,8 +5309,7 @@
   Symbol: Mibit
   CommonCode: D11
   Description: A unit of information equal to 2²⁰ (1048576) bits (binary digits).
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '1'
   Name: siemens square metre per mole
@@ -5688,21 +5337,17 @@
   LevelAndCategory: '3.8'
   Name: thousand linear yard
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: D14
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '1'
   Name: sone
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: D15
   Description: A unit of subjective sound loudness. One sone is the loudness of a
     pure tone of frequency one kilohertz and strength 40 decibels.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '2'
   Name: square centimetre per erg
@@ -5795,12 +5440,10 @@
   LevelAndCategory: '3.9'
   Name: pen gram (protein)
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: D23
   Description: A unit of count defining the number of grams of amino acid prescribed
     for parenteral/enteral therapy.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '1'
   Name: square metre per steradian
@@ -5849,11 +5492,9 @@
   LevelAndCategory: '3.9'
   Name: syphon
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: D28
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: 1S
   Name: terahertz
@@ -5937,8 +5578,7 @@
   Symbol: Mbit
   CommonCode: D36
   Description: A unit of information equal to 10⁶ (1000000) bits (binary digits).
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: D
   LevelAndCategory: '2'
   Name: calorie (thermochemical) per gram kelvin
@@ -5976,7 +5616,6 @@
   LevelAndCategory: '3.8'
   Name: thousand litre
   ConversionFactor: m³
-  Symbol: ''
   CommonCode: D40
   Description: ''
   conversion:
@@ -6257,58 +5896,46 @@
   LevelAndCategory: '3.9'
   Name: book
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: D63
   Description: 'A unit of count defining the number of books (book: set of items bound
     together or written document of a material whole).'
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.9'
   Name: block
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: D64
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.9'
   Name: round
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: D65
   Description: 'A unit of count defining the number of rounds (round: A circular or
     cylindrical object).'
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.9'
   Name: cassette
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: D66
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.9'
   Name: dollar per hour
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: D67
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.7'
   Name: number of words
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: D68
   Description: A unit of count defining the number of words.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '2'
   Name: inch to the fourth power
@@ -6324,11 +5951,9 @@
   LevelAndCategory: '3.9'
   Name: sandwich
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: D7
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: D
   LevelAndCategory: '2'
   Name: calorie (international table)
@@ -6425,26 +6050,21 @@
   Symbol: MJ/s
   CommonCode: D78
   Description: A unit of accumulated energy equal to one million joules per second.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.3'
   Name: beam
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: D79
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.7'
   Name: draize score
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: D8
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: 1S
   Name: microwatt
@@ -6564,11 +6184,9 @@
   LevelAndCategory: '3.1'
   Name: cubic metre (net)
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: D90
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '2'
   Name: rem
@@ -6583,11 +6201,9 @@
   LevelAndCategory: '3.9'
   Name: band
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: D92
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '1'
   Name: second per cubic metre
@@ -6625,39 +6241,31 @@
   LevelAndCategory: '3.1'
   Name: pound gross
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: D96
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.4'
   Name: pallet/unit load
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: D97
   Description: Use UN/ECE Recommendation 21 (refer to Note 2 in the spreadsheet introduction,
     1st sheet).
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.1'
   Name: mass pound
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: D98
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.3'
   Name: sleeve
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: D99
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: 1M
   Name: decare
@@ -6673,11 +6281,9 @@
   LevelAndCategory: '3.2'
   Name: ten day
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: DAD
   Description: A unit of time defining the number of days in multiples of 10.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '1'
   Name: day
@@ -6694,21 +6300,17 @@
   LevelAndCategory: '3.1'
   Name: dry pound
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: DB
   Description: A unit of mass defining the number of pounds of a product, disregarding
     the water content of the product.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.9'
   Name: disk (disc)
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: DC
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '1'
   Name: degree [unit of angle]
@@ -6724,21 +6326,17 @@
   LevelAndCategory: '3.9'
   Name: deal
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: DE
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.8'
   Name: decade
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: DEC
   Description: 'A unit of count defining the number of decades (decade: quantity equal
     to 10 or time equal to 10 years).'
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: 1M
   Name: decigram
@@ -6754,11 +6352,9 @@
   LevelAndCategory: '3.3'
   Name: dispenser
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: DI
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: 1M
   Name: decagram
@@ -6817,12 +6413,10 @@
   LevelAndCategory: '3.1'
   Name: standard kilolitre
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: DMO
   Description: A unit of volume defining the number of kilolitres of a product at
     a temperature of 15 degrees Celsius, especially in relation to hydrocarbon oils.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: 1S
   Name: cubic decimetre
@@ -6865,56 +6459,45 @@
   LevelAndCategory: '3.2'
   Name: dozen piece
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: DPC
   Description: 'A unit of count defining the number of pieces in multiples of 12 (piece:
     a single item, article or exemplar).'
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.2'
   Name: dozen pair
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: DPR
   Description: 'A unit of count defining the number of pairs in multiples of 12 (pair:
     item described by two''s).'
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.4'
   Name: displacement tonnage
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: DPT
   Description: A unit of mass defining the volume of sea water a ship displaces, expressed
     as the number of tons.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.6'
   Name: data record
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: DQ
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.3'
   Name: drum
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: DR
   Description: Use UN/ECE Recommendation 21 (refer to Note 2 in the spreadsheet introduction,
     1st sheet).
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.5'
   Name: dram (US)
   ConversionFactor: 3,887 935 g
-  Symbol: ''
   CommonCode: DRA
   Description: 'Synonym: drachm (UK), troy dram'
   conversion:
@@ -6924,7 +6507,6 @@
   LevelAndCategory: '3.5'
   Name: dram (UK)
   ConversionFactor: 1,771 745 g
-  Symbol: ''
   CommonCode: DRI
   Description: 'Synonym: avoirdupois dram'
   conversion:
@@ -6934,17 +6516,14 @@
   LevelAndCategory: '3.2'
   Name: dozen roll
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: DRL
   Description: A unit of count defining the number of rolls, expressed in twelve roll
     units.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.5'
   Name: drachm (UK)
   ConversionFactor: 3,887 935 g
-  Symbol: ''
   CommonCode: DRM
   Description: ''
   conversion:
@@ -6954,21 +6533,17 @@
   LevelAndCategory: '3.9'
   Name: display
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: DS
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.1'
   Name: dry ton
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: DT
   Description: A unit of mass defining the number of tons of a product, disregarding
     the water content of the product.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: 1M,3.5
   Name: decitonne
@@ -6994,7 +6569,6 @@
   LevelAndCategory: '3.5'
   Name: pennyweight
   ConversionFactor: 1,555 174 g
-  Symbol: ''
   CommonCode: DWT
   Description: ''
   conversion:
@@ -7015,11 +6589,9 @@
   LevelAndCategory: '3.9'
   Name: directory book
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: DY
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.7'
   Name: dozen
@@ -7033,12 +6605,10 @@
   LevelAndCategory: '3.2'
   Name: dozen pack
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: DZP
   Description: 'A unit of count defining the number of packs in multiples of 12 (pack:
     standard packaging unit).'
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: 1M
   Name: newton per square centimetre
@@ -7059,8 +6629,7 @@
   CommonCode: E07
   Description: A unit of accumulated energy of a million watts over a period of one
     hour.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.1'
   Name: megawatt per hertz
@@ -7069,8 +6638,7 @@
   CommonCode: E08
   Description: A unit of energy expressed as the load change in million watts that
     will cause a frequency shift of one hertz.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: 1M
   Name: milliampere hour
@@ -7091,13 +6659,11 @@
   CommonCode: E10
   Description: A unit of measure used in meteorology and engineering to measure the
     demand for heating or cooling over a given period of days.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: D
   LevelAndCategory: '3.5'
   Name: gigacalorie
   ConversionFactor: 10⁹ cal
-  Symbol: ''
   CommonCode: E11
   Description: A unit of heat energy equal to one thousand million calories.
   conversion:
@@ -7107,11 +6673,9 @@
   LevelAndCategory: '3.9'
   Name: mille
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: E12
   Description: A unit of count defining the number of cigarettes in units of 1000.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '2'
   Name: kilocalorie (international table)
@@ -7176,7 +6740,6 @@
   LevelAndCategory: '3.1'
   Name: ping
   ConversionFactor: 3,305 m²
-  Symbol: ''
   CommonCode: E19
   Description: A unit of area equal to 3.3 square metres.
   conversion:
@@ -7187,11 +6750,9 @@
   LevelAndCategory: '3.9'
   Name: belt
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: E2
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.6'
   Name: megabit per second
@@ -7200,88 +6761,71 @@
   CommonCode: E20
   Description: A unit of information equal to 10⁶ (1000000) bits (binary digits) per
     second.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.7'
   Name: shares
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: E21
   Description: 'A unit of count defining the number of shares (share: a total or portion
     of the parts into which a business entity’s capital is divided).'
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.4'
   Name: TEU
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: E22
   Description: A unit of count defining the number of twenty-foot equivalent units
     (TEUs) as a measure of containerized cargo capacity.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.7'
   Name: tyre
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: E23
   Description: A unit of count defining the number of tyres (a solid or air-filled
     covering placed around a wheel rim to form a soft contact with the road, absorb
     shock and provide traction).
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.9'
   Name: active unit
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: E25
   Description: A unit of count defining the number of active units within a substance.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.9'
   Name: dose
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: E27
   Description: 'A unit of count defining the number of doses (dose: a definite quantity
     of a medicine or drug).'
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.1'
   Name: air dry ton
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: E28
   Description: A unit of mass defining the number of tons of a product, disregarding
     the water content of the product.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.4'
   Name: trailer
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: E3
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.7'
   Name: strand
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: E30
   Description: 'A unit of count defining the number of strands (strand: long, thin,
     flexible, single thread, strip of fibre, constituent filament or multiples of
     the same, twisted together).'
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.1'
   Name: square metre per litre
@@ -7289,8 +6833,7 @@
   Symbol: m²/l
   CommonCode: E31
   Description: A unit of count defining the number of square metres per litre.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.1'
   Name: litre per hour
@@ -7306,7 +6849,6 @@
   LevelAndCategory: '3.1'
   Name: foot per thousand
   ConversionFactor: 3,048 x 10⁻⁴ m
-  Symbol: ''
   CommonCode: E33
   Description: A unit of count defining the number of feet per thousand units.
   conversion:
@@ -7320,8 +6862,7 @@
   Symbol: Gbyte
   CommonCode: E34
   Description: A unit of information equal to 10⁹ bytes.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.6'
   Name: terabyte
@@ -7329,8 +6870,7 @@
   Symbol: Tbyte
   CommonCode: E35
   Description: A unit of information equal to 10¹² bytes.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.6'
   Name: petabyte
@@ -7338,26 +6878,21 @@
   Symbol: Pbyte
   CommonCode: E36
   Description: A unit of information equal to 10¹⁵ bytes.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.6'
   Name: pixel
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: E37
   Description: 'A unit of count defining the number of pixels (pixel: picture element).'
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.6'
   Name: megapixel
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: E38
   Description: A unit of count equal to 10⁶ (1000000) pixels (picture elements).
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.6'
   Name: dots per inch
@@ -7366,17 +6901,14 @@
   CommonCode: E39
   Description: A unit of information defining the number of dots per linear inch as
     a measure of the resolution or sharpness of a graphic image.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.1'
   Name: gross kilogram
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: E4
   Description: A unit of mass defining the total number of kilograms before deductions.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.7'
   Name: part per hundred thousand
@@ -7431,8 +6963,7 @@
   CommonCode: E44
   Description: A unit of torsion defining the torque kilogram-force metre per square
     centimetre.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: 1S
   Name: milliohm
@@ -7470,103 +7001,81 @@
   LevelAndCategory: '3.5'
   Name: service unit
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: E48
   Description: 'A unit of count defining the number of service units (service unit:
     defined period / property / facility / utility of supply).'
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.5'
   Name: working day
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: E49
   Description: 'A unit of count defining the number of working days (working day:
     a day on which work is ordinarily performed).'
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.1'
   Name: metric long ton
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: E5
   Description: Use ton (UK) or long ton (US) (common code LTN)
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.5'
   Name: accounting unit
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: E50
   Description: A unit of count defining the number of accounting units.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.5'
   Name: job
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: E51
   Description: A unit of count defining the number of jobs.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.5'
   Name: run foot
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: E52
   Description: A unit of count defining the number feet per run.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.5'
   Name: test
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: E53
   Description: A unit of count defining the number of tests.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.5'
   Name: trip
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: E54
   Description: A unit of count defining the number of trips.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.5'
   Name: use
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: E55
   Description: A unit of count defining the number of times an object is used.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.5'
   Name: well
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: E56
   Description: A unit of count defining the number of wells.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.5'
   Name: zone
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: E57
   Description: A unit of count defining the number of zones.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.6'
   Name: exabit per second
@@ -7574,8 +7083,7 @@
   Symbol: Ebit/s
   CommonCode: E58
   Description: A unit of information equal to 10¹⁸ bits (binary digits) per second.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.6'
   Name: exbibyte
@@ -7583,8 +7091,7 @@
   Symbol: Eibyte
   CommonCode: E59
   Description: A unit of information equal to 2⁶⁰ bytes.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.6'
   Name: pebibyte
@@ -7592,8 +7099,7 @@
   Symbol: Pibyte
   CommonCode: E60
   Description: A unit of information equal to 2⁵⁰ bytes.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.6'
   Name: tebibyte
@@ -7601,8 +7107,7 @@
   Symbol: Tibyte
   CommonCode: E61
   Description: A unit of information equal to 2⁴⁰ bytes.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.6'
   Name: gibibyte
@@ -7610,8 +7115,7 @@
   Symbol: Gibyte
   CommonCode: E62
   Description: A unit of information equal to 2³⁰ bytes.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.6'
   Name: mebibyte
@@ -7619,8 +7123,7 @@
   Symbol: Mibyte
   CommonCode: E63
   Description: A unit of information equal to 2²⁰ bytes.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.6'
   Name: kibibyte
@@ -7628,8 +7131,7 @@
   Symbol: Kibyte
   CommonCode: E64
   Description: A unit of information equal to 2¹⁰ bytes.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.6'
   Name: exbibit per metre
@@ -7637,8 +7139,7 @@
   Symbol: Eibit/m
   CommonCode: E65
   Description: A unit of information equal to 2⁶⁰ bits (binary digits) per metre.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.6'
   Name: exbibit per square metre
@@ -7647,8 +7148,7 @@
   CommonCode: E66
   Description: A unit of information equal to 2⁶⁰ bits (binary digits) per square
     metre.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.6'
   Name: exbibit per cubic metre
@@ -7656,8 +7156,7 @@
   Symbol: Eibit/m³
   CommonCode: E67
   Description: A unit of information equal to 2⁶⁰ bits (binary digits) per cubic metre.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.6'
   Name: gigabyte per second
@@ -7665,8 +7164,7 @@
   Symbol: Gbyte/s
   CommonCode: E68
   Description: A unit of information equal to 10⁹ bytes per second.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.6'
   Name: gibibit per metre
@@ -7674,8 +7172,7 @@
   Symbol: Gibit/m
   CommonCode: E69
   Description: A unit of information equal to 2³⁰ bits (binary digits) per metre.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.6'
   Name: gibibit per square metre
@@ -7684,8 +7181,7 @@
   CommonCode: E70
   Description: A unit of information equal to 2³⁰ bits (binary digits) per square
     metre.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.6'
   Name: gibibit per cubic metre
@@ -7693,8 +7189,7 @@
   Symbol: Gibit/m³
   CommonCode: E71
   Description: A unit of information equal to 2³⁰ bits (binary digits) per cubic metre.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.6'
   Name: kibibit per metre
@@ -7702,8 +7197,7 @@
   Symbol: Kibit/m
   CommonCode: E72
   Description: A unit of information equal to 2¹⁰ bits (binary digits) per metre.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.6'
   Name: kibibit per square metre
@@ -7712,8 +7206,7 @@
   CommonCode: E73
   Description: A unit of information equal to 2¹⁰ bits (binary digits) per square
     metre.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.6'
   Name: kibibit per cubic metre
@@ -7721,8 +7214,7 @@
   Symbol: Kibit/m³
   CommonCode: E74
   Description: A unit of information equal to 2¹⁰ bits (binary digits) per cubic metre.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.6'
   Name: mebibit per metre
@@ -7730,8 +7222,7 @@
   Symbol: Mibit/m
   CommonCode: E75
   Description: A unit of information equal to 2²⁰ bits (binary digits) per metre.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.6'
   Name: mebibit per square metre
@@ -7740,8 +7231,7 @@
   CommonCode: E76
   Description: A unit of information equal to 2²⁰ bits (binary digits) per square
     metre.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.6'
   Name: mebibit per cubic metre
@@ -7749,8 +7239,7 @@
   Symbol: Mibit/m³
   CommonCode: E77
   Description: A unit of information equal to 2²⁰ bits (binary digits) per cubic metre.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.6'
   Name: petabit
@@ -7758,8 +7247,7 @@
   Symbol: Pbit
   CommonCode: E78
   Description: A unit of information equal to 10¹⁵ bits (binary digits).
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.6'
   Name: petabit per second
@@ -7767,8 +7255,7 @@
   Symbol: Pbit/s
   CommonCode: E79
   Description: A unit of information equal to 10¹⁵ bits (binary digits) per second.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.6'
   Name: pebibit per metre
@@ -7776,8 +7263,7 @@
   Symbol: Pibit/m
   CommonCode: E80
   Description: A unit of information equal to 2⁵⁰ bits (binary digits) per metre.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.6'
   Name: pebibit per square metre
@@ -7786,8 +7272,7 @@
   CommonCode: E81
   Description: A unit of information equal to 2⁵⁰ bits (binary digits) per square
     metre.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.6'
   Name: pebibit per cubic metre
@@ -7795,8 +7280,7 @@
   Symbol: Pibit/m³
   CommonCode: E82
   Description: A unit of information equal to 2⁵⁰ bits (binary digits) per cubic metre.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.6'
   Name: terabit
@@ -7804,8 +7288,7 @@
   Symbol: Tbit
   CommonCode: E83
   Description: A unit of information equal to 10¹² bits (binary digits).
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.6'
   Name: terabit per second
@@ -7813,8 +7296,7 @@
   Symbol: Tbit/s
   CommonCode: E84
   Description: A unit of information equal to 10¹² bits (binary digits) per second.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.6'
   Name: tebibit per metre
@@ -7822,8 +7304,7 @@
   Symbol: Tibit/m
   CommonCode: E85
   Description: A unit of information equal to 2⁴⁰ bits (binary digits) per metre.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.6'
   Name: tebibit per cubic metre
@@ -7831,8 +7312,7 @@
   Symbol: Tibit/m³
   CommonCode: E86
   Description: A unit of information equal to 2⁴⁰ bits (binary digits) per cubic metre.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.6'
   Name: tebibit per square metre
@@ -7841,8 +7321,7 @@
   CommonCode: E87
   Description: A unit of information equal to 2⁴⁰ bits (binary digits) per square
     metre.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.6'
   Name: bit per metre
@@ -7850,8 +7329,7 @@
   Symbol: bit/m
   CommonCode: E88
   Description: A unit of information equal to 1 bit (binary digit) per metre.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.6'
   Name: bit per square metre
@@ -7859,8 +7337,7 @@
   Symbol: bit/m²
   CommonCode: E89
   Description: A unit of information equal to 1 bit (binary digit) per square metre.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.1'
   Name: reciprocal centimetre
@@ -7975,58 +7452,46 @@
   LevelAndCategory: '3.2'
   Name: each
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: EA
   Description: A unit of count defining the number of items regarded as separate units.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.9'
   Name: electronic mail box
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: EB
   Description: A unit of count defining the number of electronic mail boxes.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.9'
   Name: each per month
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: EC
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.2'
   Name: eleven pack
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: EP
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.1'
   Name: equivalent gallon
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: EQ
   Description: A unit of volume defining the number of gallons of product produced
     from concentrate.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.9'
   Name: envelope
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: EV
   Description: Use UN/ECE Recommendation 21 (refer to Note 2 in the spreadsheet introduction,
     1st sheet).
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.6'
   Name: bit per cubic metre
@@ -8034,8 +7499,7 @@
   Symbol: bit/m³
   CommonCode: F01
   Description: A unit of information equal to 1 bit (binary digit) per cubic metre.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: 1M
   Name: kelvin per kelvin
@@ -8113,11 +7577,9 @@
   LevelAndCategory: '3.8'
   Name: thousand cubic foot per day
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: F1
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: 1M
   Name: kelvin per hour
@@ -8852,7 +8314,6 @@
   LevelAndCategory: '2'
   Name: water horse power
   ConversionFactor: 7,460 43 x 10² W
-  Symbol: ''
   CommonCode: F80
   Description: A unit of power defining the amount of power required to move a given
     volume of water against acceleration of gravity to a specified elevation (pressure
@@ -8958,11 +8419,9 @@
   LevelAndCategory: '3.9'
   Name: fibre per cubic centimetre of air
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: F9
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: 1M
   Name: newton metre per ampere
@@ -9098,20 +8557,16 @@
   LevelAndCategory: '3.9'
   Name: field
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: FB
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.1'
   Name: fibre metre
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: FBM
   Description: A unit of length defining the number of metres of individual fibre.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.8'
   Name: thousand cubic foot
@@ -9119,44 +8574,35 @@
   Symbol: kft³
   CommonCode: FC
   Description: A unit of volume equal to one thousand cubic foot.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.9'
   Name: million particle per cubic foot
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: FD
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.5'
   Name: track foot
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: FE
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.8'
   Name: hundred cubic metre
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: FF
   Description: A unit of volume equal to one hundred cubic metres.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.9'
   Name: transdermal patch
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: FG
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: 1S
   Name: micromole
@@ -9172,7 +8618,6 @@
   LevelAndCategory: '3.8'
   Name: failures in time
   ConversionFactor: 2,777 78 × 10⁻¹³ s⁻¹
-  Symbol: ''
   CommonCode: FIT
   Description: A unit of count defining the number of failures that can be expected
     over a specified time interval. Failure rates of semiconductor components are
@@ -9184,12 +8629,10 @@
   LevelAndCategory: '3.1'
   Name: flake ton
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: FL
   Description: 'A unit of mass defining the number of tons of a flaked substance (flake:
     a small flattish fragment).'
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.8'
   Name: million cubic foot
@@ -9197,8 +8640,7 @@
   Symbol: Mft³
   CommonCode: FM
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '2'
   Name: foot
@@ -10032,11 +9474,9 @@
   LevelAndCategory: '3.9'
   Name: microfiche sheet
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: G7
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: 1M
   Name: cubic metre per hour kelvin
@@ -10377,30 +9817,24 @@
   LevelAndCategory: '3.7'
   Name: gram per 100 gram
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: GC
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.1'
   Name: gross barrel
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: GD
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.1'
   Name: gram, dry weight
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: GDW
   Description: A unit of mass defining the number of grams of a product, disregarding
     the water content of the product.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '2'
   Name: pound per gallon (US)
@@ -10433,13 +9867,11 @@
   Description: 'A unit of mass defining the number of grams of a fissile isotope (fissile
     isotope: an isotope whose nucleus is able to be split when irradiated with low
     energy neutrons).'
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.7'
   Name: great gross
   ConversionFactor: '1728'
-  Symbol: ''
   CommonCode: GGR
   Description: A unit of count defining the number of units in multiples of 1728 (12
     x 12 x 12).
@@ -10449,11 +9881,9 @@
   LevelAndCategory: '3.8'
   Name: half gallon (US)
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: GH
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.5'
   Name: gill (US)
@@ -10474,12 +9904,10 @@
   LevelAndCategory: '3.1'
   Name: gram, including container
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: GIC
   Description: A unit of mass defining the number of grams of a product, including
     its container.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.5'
   Name: gill (UK)
@@ -10500,12 +9928,10 @@
   LevelAndCategory: '3.1'
   Name: gram, including inner packaging
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: GIP
   Description: A unit of mass defining the number of grams of a product, including
     its inner packaging materials.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: 1S
   Name: gram per millilitre
@@ -10522,11 +9948,9 @@
   LevelAndCategory: '3.7'
   Name: gram per kilogram
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: GK
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: 1S
   Name: gram per litre
@@ -10602,11 +10026,9 @@
   LevelAndCategory: '3.1'
   Name: gross gallon
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: GN
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '1'
   Name: milligram per square metre
@@ -10678,24 +10100,20 @@
   LevelAndCategory: '3.4'
   Name: gross register ton
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: GRT
   Description: A unit of mass equal to the total cubic footage before deductions,
     where 1 register ton is equal to 100 cubic feet. Refer International Convention
     on tonnage measurement of ships.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: D
   LevelAndCategory: 3.1,3.4
   Name: gross ton
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: GT
   Description: 'A unit of mass equal to 2240 pounds. Refer International Convention
     on Tonnage measurement of Ships.,Synonym: ton (UK) or long ton (US) (common code
     LTN)'
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: 1S
   Name: gigajoule
@@ -10710,11 +10128,9 @@
   LevelAndCategory: '3.5'
   Name: gallon per thousand cubic foot
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: GW
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: 1S
   Name: gigawatt hour
@@ -10730,20 +10146,16 @@
   LevelAndCategory: '3.1'
   Name: gross yard
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: GY
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.9'
   Name: gage system
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: GZ
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: 1M
   Name: henry per kiloohm
@@ -10829,11 +10241,9 @@
   LevelAndCategory: '3.9'
   Name: half page – electronic
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: H1
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: 1M
   Name: reciprocal hour
@@ -10939,11 +10349,9 @@
   LevelAndCategory: '3.8'
   Name: half litre
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: H2
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: 1S
   Name: cubic kilometre
@@ -10964,11 +10372,9 @@
   LevelAndCategory: '3.2'
   Name: blank
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: H21
   Description: A unit of count defining the number of blanks.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '2.0'
   Name: volt square inch per pound-force
@@ -11503,8 +10909,7 @@
   Symbol: "%/mo"
   CommonCode: H71
   Description: A unit of proportion, equal to 0.01, in relation to a month.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.7'
   Name: percent per hectobar
@@ -11513,8 +10918,7 @@
   CommonCode: H72
   Description: A unit of proportion, equal to 0.01, in relation to 100-fold of the
     unit bar.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.7'
   Name: percent per decakelvin
@@ -11569,8 +10973,7 @@
   CommonCode: H77
   Description: A unit of measure used to describe the breadth of electronic assemblies
     as an installation standard or mounting dimension.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: D
   LevelAndCategory: '2'
   Name: conventional centimetre of water
@@ -11662,12 +11065,10 @@
   LevelAndCategory: '3.8'
   Name: piece
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: H87
   Description: 'A unit of count defining the number of pieces (piece: a single item,
     article or exemplar).'
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: 1S
   Name: megaohm kilometre
@@ -11792,11 +11193,9 @@
   LevelAndCategory: '3.9'
   Name: hank
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: HA
   Description: A unit of length, typically for yarn.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: D
   LevelAndCategory: '2.0'
   Name: hectare
@@ -11824,27 +11223,22 @@
   LevelAndCategory: '3.2'
   Name: hundred boxes
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: HBX
   Description: A unit of count defining the number of boxes in multiples of one hundred
     box units.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.7'
   Name: hundred count
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: HC
   Description: A unit of count defining the number of units counted in multiples of
     100.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.7'
   Name: half dozen
   ConversionFactor: '6'
-  Symbol: ''
   CommonCode: HD
   Description: ''
   conversion:
@@ -11853,40 +11247,32 @@
   LevelAndCategory: '3.1'
   Name: hundred kilogram, dry weight
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: HDW
   Description: A unit of mass defining the number of hundred kilograms of a product,
     disregarding the water content of the product.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.5'
   Name: hundredth of a carat
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: HE
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.5'
   Name: head
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: HEA
   Description: 'A unit of count defining the number of heads (head: a person or animal
     considered as one of a number).'
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.8'
   Name: hundred foot
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: HF
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: 1M
   Name: hectogram
@@ -11902,30 +11288,24 @@
   LevelAndCategory: '3.8'
   Name: hundred cubic foot
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: HH
   Description: A unit of volume equal to one hundred cubic foot.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.8'
   Name: hundred sheet
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: HI
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.7'
   Name: hundred international unit
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: HIU
   Description: A unit of count defining the number of international units in multiples
     of 100.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: D
   LevelAndCategory: '2'
   Name: metric horse power
@@ -11943,30 +11323,24 @@
   LevelAndCategory: '3.8'
   Name: hundred kilogram
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: HK
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.1'
   Name: hundred kilogram, net mass
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: HKM
   Description: A unit of mass defining the number of hundred kilograms of a product,
     after deductions.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.8'
   Name: hundred foot (linear)
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: HL
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: 1S
   Name: hectolitre
@@ -12002,8 +11376,7 @@
   Symbol: Mm³
   CommonCode: HMQ
   Description: A unit of volume equal to one million cubic metres.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: 1M
   Name: hectometre
@@ -12031,11 +11404,9 @@
   LevelAndCategory: '3.8'
   Name: hundred troy ounce
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: HO
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: D
   LevelAndCategory: '2'
   Name: conventional millimetre of water
@@ -12052,29 +11423,23 @@
   LevelAndCategory: '3.1'
   Name: hectolitre of pure alcohol
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: HPA
   Description: A unit of volume equal to one hundred litres of pure alcohol.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.8'
   Name: hundred square foot
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: HS
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.8'
   Name: half hour
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: HT
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '1'
   Name: hertz
@@ -12102,11 +11467,9 @@
   LevelAndCategory: '3.8'
   Name: hundred yard
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: HY
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '2'
   Name: inch pound (pound inch)
@@ -12122,56 +11485,44 @@
   LevelAndCategory: '3.9'
   Name: count per inch
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: IC
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.9'
   Name: person
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: IE
   Description: A unit of count defining the number of persons.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.1'
   Name: inches of water
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: IF
   Description: Use inch of water (common code F78)
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.9'
   Name: column inch
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: II
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.5'
   Name: inch per minute
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: IL
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.9'
   Name: impression
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: IM
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '2'
   Name: inch
@@ -12214,30 +11565,24 @@
   LevelAndCategory: '3.9'
   Name: insurance policy
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: IP
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.5'
   Name: international sugar degree
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: ISD
   Description: A unit of measure defining the sugar content of a solution, expressed
     in degrees.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.9'
   Name: count per centimetre
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: IT
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '2'
   Name: inch per second
@@ -12254,11 +11599,9 @@
   LevelAndCategory: '3.7'
   Name: international unit per gram
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: IUG
   Description: A unit of count defining the number of international units per gram.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '2'
   Name: inch per second squared
@@ -12303,8 +11646,7 @@
   CommonCode: J13
   Description: 'A unit of relative density as a measure of how heavy or light a petroleum
     liquid is compared to water (API: American Petroleum Institute).'
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.5'
   Name: degree Baume (origin scale)
@@ -12313,8 +11655,7 @@
   CommonCode: J14
   Description: A traditional unit of relative density for liquids. Named after Antoine
     Baumé.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.5'
   Name: degree Baume (US heavy)
@@ -12322,8 +11663,7 @@
   Symbol: "°Bé (US heavy)"
   CommonCode: J15
   Description: A unit of relative density for liquids heavier than water.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.5'
   Name: degree Baume (US light)
@@ -12331,8 +11671,7 @@
   Symbol: "°Bé (US light)"
   CommonCode: J16
   Description: A unit of relative density for liquids lighter than water.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.5'
   Name: degree Balling
@@ -12341,8 +11680,7 @@
   CommonCode: J17
   Description: A unit of density as a measure of sugar content, especially of beer
     wort. Named after Karl Balling.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.5'
   Name: degree Brix
@@ -12351,8 +11689,7 @@
   CommonCode: J18
   Description: A unit of proportion used in measuring the dissolved sugar-to-water
     mass ratio of a liquid. Named after Adolf Brix.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '2'
   Name: degree Fahrenheit hour square foot per British thermal unit (thermochemical)
@@ -12454,8 +11791,7 @@
   CommonCode: J27
   Description: A unit of density as a measure of sugar content of must, the unfermented
     liqueur from which wine is made. Named after Ferdinand Oechsle.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '2'
   Name: degree Rankine per hour
@@ -12494,8 +11830,7 @@
   CommonCode: J31
   Description: A unit of density for liquids that are heavier than water.  1 degree
     Twaddle represents a difference in specific gravity of 0.005.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '2'
   Name: micropoise
@@ -12555,8 +11890,7 @@
   CommonCode: J38
   Description: A unit of signal transmission speed equal to one signalling event per
     second.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '2'
   Name: British thermal unit (mean)
@@ -13211,11 +12545,9 @@
   LevelAndCategory: '3.4'
   Name: jumbo
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: JB
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '1'
   Name: joule per kelvin
@@ -13231,12 +12563,10 @@
   LevelAndCategory: '3.3'
   Name: jug
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: JG
   Description: Use UN/ECE Recommendation 21 (refer to Note 2 in the spreadsheet introduction,
     1st sheet).
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: 1S
   Name: megajoule per kilogram
@@ -13263,20 +12593,16 @@
   LevelAndCategory: '3.5'
   Name: pipeline joint
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: JNT
   Description: A count of the number of pipeline joints.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.9'
   Name: joint
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: JO
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '1'
   Name: joule
@@ -13292,40 +12618,32 @@
   LevelAndCategory: '3.1'
   Name: hundred metre
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: JPS
   Description: A unit of count defining the number of 100 metre lengths.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.3'
   Name: jar
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: JR
   Description: Use UN/ECE Recommendation 21 (refer to Note 2 in the spreadsheet introduction,
     1st sheet).
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.7'
   Name: number of jewels
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: JWL
   Description: 'A unit of count defining the number of jewels (jewel: precious stone).'
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.5'
   Name: kilowatt demand
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: K1
   Description: A unit of measure defining the power load measured at predetermined
     intervals.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '2'
   Name: ounce (US fluid) per hour
@@ -13442,12 +12760,10 @@
   LevelAndCategory: '3.5'
   Name: kilovolt ampere reactive demand
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: K2
   Description: A unit of measure defining the reactive power demand equal to one kilovolt
     ampere of reactive power.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '2'
   Name: reciprocal cubic foot
@@ -13555,8 +12871,7 @@
   CommonCode: K3
   Description: A unit of measure defining the accumulated reactive energy equal to
     one kilovolt ampere of reactive power per hour.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '2'
   Name: gallon (US liquid) per second
@@ -14310,12 +13625,10 @@
   LevelAndCategory: '3.9'
   Name: cake
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: KA
   Description: 'A unit of count defining the number of cakes (cake: object shaped
     into a flat, compact mass).'
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: 1M
   Name: katal
@@ -14332,11 +13645,9 @@
   LevelAndCategory: '3.9'
   Name: kilocharacter
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: KB
   Description: A unit of information equal to 10³ (1000) characters.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: 1M
   Name: kilobar
@@ -14356,17 +13667,14 @@
   Symbol: kg C₅ H₁₄ClNO
   CommonCode: KCC
   Description: A unit of mass equal to one thousand grams of choline chloride.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.9'
   Name: kilogram decimal
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: KD
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.1'
   Name: kilogram drained net weight
@@ -14375,8 +13683,7 @@
   CommonCode: KDW
   Description: A unit of mass defining the net number of kilograms of a product, disregarding
     the liquid content of the product.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '1'
   Name: kelvin
@@ -14393,21 +13700,17 @@
   LevelAndCategory: '3.9'
   Name: kilopacket
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: KF
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.3'
   Name: keg
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: KG
   Description: Use UN/ECE Recommendation 21 (refer to Note 2 in the spreadsheet introduction,
     1st sheet).
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '1'
   Name: kilogram
@@ -14437,8 +13740,7 @@
   Symbol: kg H₂O₂
   CommonCode: KHY
   Description: A unit of mass equal to one thousand grams of hydrogen peroxide.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: 1S
   Name: kilohertz
@@ -14454,7 +13756,6 @@
   LevelAndCategory: '3.1'
   Name: kilogram per millimetre width
   ConversionFactor: 10³ kg/m
-  Symbol: ''
   CommonCode: KI
   Description: ''
   conversion:
@@ -14465,31 +13766,25 @@
   LevelAndCategory: '3.1'
   Name: kilogram, including container
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: KIC
   Description: A unit of mass defining the number of kilograms of a product, including
     its container.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.1'
   Name: kilogram, including inner packaging
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: KIP
   Description: A unit of mass defining the number of kilograms of a product, including
     its inner packaging materials.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.6'
   Name: kilosegment
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: KJ
   Description: A unit of information equal to 10³ (1000) segments.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: 1S
   Name: kilojoule
@@ -14516,12 +13811,10 @@
   LevelAndCategory: '3.5'
   Name: lactic dry material percentage
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: KLK
   Description: A unit of proportion defining the percentage of dry lactic material
     in a product.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: 1M
   Name: kilolux
@@ -14540,8 +13833,7 @@
   Symbol: kg met.am.
   CommonCode: KMA
   Description: A unit of mass equal to one thousand grams of methylamine.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: 1S
   Name: kilometre per hour
@@ -14596,8 +13888,7 @@
   Symbol: kg N
   CommonCode: KNI
   Description: A unit of mass equal to one thousand grams of nitrogen.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: 1S
   Name: kilonewton per square metre
@@ -14612,11 +13903,9 @@
   LevelAndCategory: '3.1'
   Name: kilogram named substance
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: KNS
   Description: A unit of mass equal to one kilogram of a named substance.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '1'
   Name: knot
@@ -14633,13 +13922,11 @@
   LevelAndCategory: '3.9'
   Name: milliequivalence caustic potash per gram of product
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: KO
   Description: A unit of count defining the number of milligrams of potassium hydroxide
     per gram of product as a measure of the concentration of potassium hydroxide in
     the product.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: 1S
   Name: kilopascal
@@ -14660,8 +13947,7 @@
   CommonCode: KPH
   Description: A unit of mass equal to one thousand grams of potassium hydroxide (caustic
     potash).
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.1'
   Name: kilogram of potassium oxide
@@ -14669,18 +13955,15 @@
   Symbol: kg K₂O
   CommonCode: KPO
   Description: A unit of mass equal to one thousand grams of potassium oxide.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.1'
   Name: kilogram of phosphorus pentoxide (phosphoric anhydride)
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: KPP
   Description: A unit of mass equal to one thousand grams of phosphorus pentoxide
     phosphoric anhydride.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '2'
   Name: kiloroentgen
@@ -14695,11 +13978,9 @@
   LevelAndCategory: '3.8'
   Name: thousand pound per square inch
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: KS
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.1'
   Name: kilogram of substance 90 % dry
@@ -14708,8 +13989,7 @@
   CommonCode: KSD
   Description: A unit of mass equal to one thousand grams of a named substance that
     is 90% dry.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.1'
   Name: kilogram of sodium hydroxide (caustic soda)
@@ -14718,17 +13998,14 @@
   CommonCode: KSH
   Description: A unit of mass equal to one thousand grams of sodium hydroxide (caustic
     soda).
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.2'
   Name: kit
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: KT
   Description: 'A unit of count defining the number of kits (kit: tub, barrel or pail).'
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: 1S
   Name: kilometre
@@ -14758,8 +14035,7 @@
   Symbol: kg U
   CommonCode: KUR
   Description: A unit of mass equal to one thousand grams of uranium.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: 1S
   Name: kilovolt - ampere
@@ -14824,18 +14100,15 @@
   Symbol: kW/year
   CommonCode: KWY
   Description: killowatt year
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: "¦"
   LevelAndCategory: '2'
   Name: Kilowatt hour per normalized cubic metre
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: KWN
   Description: Kilowatt hour per normalized cubic metre (temperature 0°C and pressure
     1013.25 millibars ).
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.1'
   Name: kilogram of tungsten trioxide
@@ -14843,18 +14116,15 @@
   Symbol: kg WO₃
   CommonCode: KWO
   Description: A unit of mass equal to one thousand grams of tungsten trioxide.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: "¦"
   LevelAndCategory: '2'
   Name: Kilowatt hour per standard cubic metre
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: KWS
   Description: Kilowatt hour per standard cubic metre (temperature 15°C and pressure
     1013.25 millibars).
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: 1S
   Name: kilowatt
@@ -15876,12 +15146,10 @@
   LevelAndCategory: '3.5'
   Name: lactose excess percentage
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: LAC
   Description: A unit of proportion defining the percentage of lactose in a product
     that exceeds a defined percentage level.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '2'
   Name: pound
@@ -15897,7 +15165,6 @@
   LevelAndCategory: '3.5'
   Name: troy pound (US)
   ConversionFactor: 373,241 7 g
-  Symbol: ''
   CommonCode: LBT
   Description: ''
   conversion:
@@ -15907,11 +15174,9 @@
   LevelAndCategory: '3.1'
   Name: linear centimetre
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: LC
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: 1M
   Name: litre per day
@@ -15927,133 +15192,105 @@
   LevelAndCategory: '3.9'
   Name: lite
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: LE
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.5'
   Name: leaf
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: LEF
   Description: A unit of count defining the number of leaves.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.1'
   Name: linear foot
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: LF
   Description: A unit of count defining the number of feet (12-inch) in length of
     a uniform width object.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.1'
   Name: labour hour
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: LH
   Description: A unit of time defining the number of labour hours.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.1'
   Name: linear inch
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: LI
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.9'
   Name: large spray
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: LJ
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.9'
   Name: link
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: LK
   Description: A unit of distance equal to 0.01 chain.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.1'
   Name: linear metre
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: LM
   Description: A unit of count defining the number of metres in length of a uniform
     width object.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.9'
   Name: length
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: LN
   Description: A unit of distance defining the linear extent of an item measured from
     end to end.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.9'
   Name: lot [unit of procurement]
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: LO
   Description: 'A unit of count defining the number of lots (lot: a collection of
     associated items).'
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.1'
   Name: liquid pound
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: LP
   Description: A unit of mass defining the number of pounds of a liquid substance.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.1'
   Name: litre of pure alcohol
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: LPA
   Description: A unit of volume equal to one litre of pure alcohol.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.9'
   Name: layer
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: LR
   Description: A unit of count defining the number of layers.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.9'
   Name: lump sum
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: LS
   Description: A unit of count defining the number of whole or a complete monetary
     amounts.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '2'
   Name: ton (UK) or long ton (US)
@@ -16085,11 +15322,9 @@
   LevelAndCategory: '3.1'
   Name: metric ton, lubricating oil
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: LUB
   Description: A unit of mass defining the number of metric tons of lubricating oil.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '1'
   Name: lumen
@@ -16116,30 +15351,24 @@
   LevelAndCategory: '3.1'
   Name: linear yard per pound
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: LX
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.1'
   Name: linear yard
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: LY
   Description: A unit of count defining the number of 36-inch units in length of a
     uniform width object.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.6'
   Name: magnetic tape
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: M0
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: 1M
   Name: milligram per litre
@@ -16258,8 +15487,7 @@
   Description: An empirical measure for describing wind speed based mainly on observed
     sea conditions. The Beaufort scale indicates the wind speed by numbers that typically
     range from 0 for calm, to 12 for hurricane.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '2'
   Name: reciprocal megakelvin or megakelvin to the power minus one
@@ -16480,11 +15708,9 @@
   LevelAndCategory: '3.9'
   Name: monetary value
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: M4
   Description: A unit of measure expressed as a monetary amount.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '2'
   Name: yard per second squared
@@ -17053,7 +16279,6 @@
   LevelAndCategory: '2'
   Name: ton, assay
   ConversionFactor: 2,916 667 x 10⁻² kg
-  Symbol: ''
   CommonCode: M85
   Description: Non SI-conforming unit of the mass used in the mineralogy to determine
     the concentration of precious metals in ore according to the mass of the precious
@@ -17115,8 +16340,7 @@
   Symbol: MBTU/kft³
   CommonCode: M9
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '2'
   Name: kilopound per hour
@@ -17246,11 +16470,9 @@
   LevelAndCategory: '3.9'
   Name: machine per unit
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: MA
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.1'
   Name: megavolt ampere reactive hour
@@ -17259,8 +16481,7 @@
   CommonCode: MAH
   Description: A unit of electrical reactive power defining the total amount of reactive
     power across a power system.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: 1M
   Name: megalitre
@@ -17297,8 +16518,7 @@
   Description: A unit of electrical reactive power represented by a current of one
     thousand amperes flowing due a potential difference of one thousand volts where
     the sine of the phase angle between them is 1.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: 1S
   Name: megawatt
@@ -17318,21 +16538,17 @@
   LevelAndCategory: '3.5'
   Name: thousand standard brick equivalent
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: MBE
   Description: A unit of count defining the number of one thousand brick equivalent
     units.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.5'
   Name: thousand board foot
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: MBF
   Description: A unit of volume equal to one thousand board foot.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: 1S
   Name: millibar
@@ -17370,21 +16586,17 @@
   LevelAndCategory: '3.1'
   Name: air dry metric ton
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: MD
   Description: A unit of count defining the number of metric tons of a product, disregarding
     the water content of the product.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.1'
   Name: milligram per square foot per side
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: MF
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: 1S
   Name: milligram
@@ -17421,7 +16633,6 @@
   LevelAndCategory: '3.7'
   Name: thousand
   ConversionFactor: 10³
-  Symbol: ''
   CommonCode: MIL
   Description: ''
   conversion:
@@ -17442,7 +16653,6 @@
   LevelAndCategory: '3.7'
   Name: million
   ConversionFactor: 10⁶
-  Symbol: ''
   CommonCode: MIO
   Description: ''
   conversion:
@@ -17451,12 +16661,10 @@
   LevelAndCategory: '3.7'
   Name: million international unit
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: MIU
   Description: A unit of count defining the number of international units in multiples
     of 10⁶.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.5'
   Name: milligram per square inch
@@ -17464,13 +16672,11 @@
   Symbol: mg/in²
   CommonCode: MK
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.7'
   Name: milliard
   ConversionFactor: 10⁹
-  Symbol: ''
   CommonCode: MLD
   Description: 'Synonym: billion (US)'
   conversion:
@@ -17533,12 +16739,10 @@
   LevelAndCategory: '3.1'
   Name: kilogram, dry weight
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: MND
   Description: A unit of mass defining the number of kilograms of a product, disregarding
     the water content of the product.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '2'
   Name: month
@@ -17567,7 +16771,6 @@
   LevelAndCategory: '3.8'
   Name: thousand metre
   ConversionFactor: 10³m
-  Symbol: ''
   CommonCode: MQ
   Description: ''
   conversion:
@@ -17612,12 +16815,10 @@
   LevelAndCategory: '3.3'
   Name: mat
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: MT
   Description: Use UN/ECE Recommendation 21 (refer to Note 2 in the spreadsheet introduction,
     1st sheet).
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '1'
   Name: square metre
@@ -17672,11 +16873,9 @@
   LevelAndCategory: '3.7'
   Name: number of mults
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: MV
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: 1S
   Name: megavolt - ampere
@@ -17704,12 +16903,10 @@
   LevelAndCategory: '3.9'
   Name: pen calorie
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: N1
   Description: A unit of count defining the number of calories prescribed daily for
     parenteral/enteral therapy.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '2.0'
   Name: pound foot per second
@@ -17851,11 +17048,9 @@
   LevelAndCategory: '3.9'
   Name: number of lines
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: N2
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '2'
   Name: kip per square inch
@@ -17985,7 +17180,6 @@
   LevelAndCategory: '3.5'
   Name: print point
   ConversionFactor: 0,013 8 in (approx)
-  Symbol: ''
   CommonCode: N3
   Description: ''
   conversion:
@@ -18839,66 +18033,52 @@
   LevelAndCategory: '3.7'
   Name: number of articles
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: NAR
   Description: 'A unit of count defining the number of articles (article: item).'
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.4'
   Name: barge
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: NB
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.7'
   Name: number of bobbins
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: NBB
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.5'
   Name: car
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: NC
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.7'
   Name: number of cells
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: NCL
   Description: 'A unit of count defining the number of cells (cell: an enclosed or
     circumscribed space, cavity, or volume).'
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.1'
   Name: net barrel
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: ND
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.1'
   Name: net litre
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: NE
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '1'
   Name: newton
@@ -18915,38 +18095,30 @@
   LevelAndCategory: '3.9'
   Name: message
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: NF
   Description: A unit of count defining the number of messages.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.1'
   Name: net gallon (us)
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: NG
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.5'
   Name: message hour
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: NH
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.1'
   Name: net imperial gallon
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: NI
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.8'
   Name: nil
@@ -18954,41 +18126,33 @@
   Symbol: "()"
   CommonCode: NIL
   Description: A unit of count defining the number of instances of nothing.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.7'
   Name: number of international units
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: NIU
   Description: A unit of count defining the number of international units.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.7'
   Name: number of screens
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: NJ
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.4'
   Name: load
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: NL
   Description: 'A unit of volume defining the number of loads (load: a quantity of
     items carried or processed at one time).'
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: "¦"
   LevelAndCategory: '2'
   Name: Normalised cubic metre
   ConversionFactor: m3
-  Symbol: ''
   CommonCode: NM3
   Description: Normalised cubic metre (temperature 0°C and pressure 1013.25 millibars
     )
@@ -19016,35 +18180,28 @@
   LevelAndCategory: '3.7'
   Name: number of packs
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: NMP
   Description: 'A unit of count defining the number of packs (pack: a collection of
     objects packaged together).'
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.5'
   Name: train
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: NN
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.7'
   Name: number of parcels
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: NPL
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: D
   LevelAndCategory: '3.7'
   Name: number of pairs
   ConversionFactor: use pair
-  Symbol: ''
   CommonCode: NPR
   Description: 'A unit of count defining the number of pairs (pair: item described
     by two''s).'
@@ -19056,17 +18213,14 @@
   LevelAndCategory: '3.7'
   Name: number of parts
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: NPT
   Description: 'A unit of count defining the number of parts (part: component of a
     larger entity).'
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: D
   LevelAndCategory: '2'
   Name: mho
   ConversionFactor: S
-  Symbol: ''
   CommonCode: NQ
   Description: ''
   conversion:
@@ -19077,7 +18231,6 @@
   LevelAndCategory: '2'
   Name: micromho
   ConversionFactor: 10⁻⁶ S
-  Symbol: ''
   CommonCode: NR
   Description: ''
   conversion:
@@ -19088,33 +18241,27 @@
   LevelAndCategory: '3.7'
   Name: number of rolls
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: NRL
   Description: Use UN/ECE Recommendation 21 (refer to Note 2 in the spreadsheet introduction,
     1st sheet).
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.4'
   Name: net ton
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: NT
   Description: A unit of mass equal to 2000 pounds, see ton (US).  Refer International
     Convention on tonnage measurement of Ships.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: D
   LevelAndCategory: '3.4'
   Name: net register ton
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: NTT
   Description: A unit of mass equal to the total cubic footage after deductions, where
     1 register ton is equal to 100 cubic feet. Refer International Convention on tonnage
     measurement of Ships.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '1'
   Name: newton metre
@@ -19130,11 +18277,9 @@
   LevelAndCategory: '3.4'
   Name: vehicle
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: NV
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.7'
   Name: part per thousand
@@ -19148,62 +18293,50 @@
   LevelAndCategory: '3.5'
   Name: pound per air dry metric ton
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: NY
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.9'
   Name: panel
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: OA
   Description: 'A unit of count defining the number of panels (panel: a distinct,
     usually rectangular, section of a surface).'
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.1'
   Name: ozone depletion equivalent
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: ODE
   Description: A unit of mass defining the ozone depletion potential in kilograms
     of a product relative to the calculated depletion for the reference substance,
     Trichlorofluoromethane (CFC-11).
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.1'
   Name: ODS Grams
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: ODG
   Description: A unit of measure calculated by multiplying the mass of the substance
     in grams and the ozone-depleting potential for the substance.,
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.1'
   Name: ODS Kilograms
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: ODK
   Description: A unit of measure calculated by multiplying the mass of the substance
     in kilograms and the ozone-depleting potential for the substance.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.1'
   Name: ODS Milligrams
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: ODM
   Description: A unit of measure calculated by multiplying the mass of the substance
     in milligrams and the ozone-depleting potential for the substance.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '1'
   Name: ohm
@@ -19241,11 +18374,9 @@
   LevelAndCategory: '3.2'
   Name: two pack
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: OP
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '2'
   Name: oscillations per minute
@@ -19262,21 +18393,17 @@
   LevelAndCategory: '3.1'
   Name: overtime hour
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: OT
   Description: A unit of time defining the number of overtime hours.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: D
   LevelAndCategory: '3.1'
   Name: ounce av
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: OZ
   Description: A unit of measure equal to 1/16 of a pound or about 28.3495 grams (av
     = avoirdupois). Use ounce (common code ONZ).
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '2'
   Name: fluid ounce (US)
@@ -19313,11 +18440,9 @@
   LevelAndCategory: '3.9'
   Name: page - electronic
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: P0
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.7'
   Name: percent
@@ -19573,11 +18698,9 @@
   LevelAndCategory: '3.2'
   Name: three pack
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: P3
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '2.0'
   Name: lambert
@@ -19700,11 +18823,9 @@
   LevelAndCategory: '3.2'
   Name: four pack
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: P4
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '2.0'
   Name: langley
@@ -19832,12 +18953,10 @@
   LevelAndCategory: '3.2'
   Name: five pack
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: P5
   Description: 'A unit of count defining the number of five-packs (five-pack: set
     of five items packaged together).'
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: 1S
   Name: weber metre
@@ -19954,11 +19073,9 @@
   LevelAndCategory: '3.2'
   Name: six pack
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: P6
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: 1M
   Name: nanogray per minute
@@ -20074,11 +19191,9 @@
   LevelAndCategory: '3.2'
   Name: seven pack
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: P7
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '2.0'
   Name: sievert per hour
@@ -20192,11 +19307,9 @@
   LevelAndCategory: '3.2'
   Name: eight pack
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: P8
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: 1M
   Name: millipascal per metre
@@ -20313,11 +19426,9 @@
   LevelAndCategory: '3.2'
   Name: nine pack
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: P9
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.5'
   Name: pound-force inch per inch
@@ -20420,8 +19531,7 @@
   CommonCode: P98
   Description: Unit of the equilibrium constant on the basis of the pressure(ISO 80000-9:2009,
     9-35.a).
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.5'
   Name: mole per cubiv metre to the power sum of stoichiometric numbers
@@ -20430,18 +19540,15 @@
   CommonCode: P99
   Description: Unit of the equilibrium constant on the basis of the concentration
     (ISO 80000-9:2009, 9-36.a).
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.3'
   Name: packet
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: PA
   Description: Use UN/ECE Recommendation 21 (refer to Note 2 in the spreadsheet introduction,
     1st sheet).
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '1'
   Name: pascal
@@ -20458,104 +19565,84 @@
   LevelAndCategory: '3.8'
   Name: pair inch
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: PB
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.9'
   Name: pad
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: PD
   Description: 'A unit of count defining the number of pads (pad: block of paper sheets
     fastened together at one end).'
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.1'
   Name: pound equivalent
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: PE
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.3'
   Name: pallet (lift)
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: PF
   Description: Use UN/ECE Recommendation 21 (refer to Note 2 in the spreadsheet introduction,
     1st sheet).
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.1'
   Name: proof litre
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: PFL
   Description: A unit of volume equal to one litre of proof spirits, or the alcohol
     equivalent thereof. Used for measuring the strength of distilled alcoholic liquors,
     expressed as a percentage of the alcohol content of a standard mixture at a specific
     temperature.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.3'
   Name: plate
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: PG
   Description: Use UN/ECE Recommendation 21 (refer to Note 2 in the spreadsheet introduction,
     1st sheet).
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.1'
   Name: proof gallon
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: PGL
   Description: A unit of volume equal to one gallon of proof spirits, or the alcohol
     equivalent thereof. Used for measuring the strength of distilled alcoholic liquors,
     expressed as a percentage of the alcohol content of a standard mixture at a specific
     temperature.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.5'
   Name: pitch
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: PI
   Description: A unit of count defining the number of characters that fit in a horizontal
     inch.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.3'
   Name: pack
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: PK
   Description: 'Use UN/ECE Recommendation 21 (refer to Note 2 in the spreadsheet introduction,
     1st sheet).,Synonym: package'
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.3'
   Name: pail
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: PL
   Description: Use UN/ECE Recommendation 21 (refer to Note 2 in the spreadsheet introduction,
     1st sheet).
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.5'
   Name: degree Plato
@@ -20564,26 +19651,21 @@
   CommonCode: PLA
   Description: A unit of proportion defining the sugar content of a product, especially
     in relation to beer.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.1'
   Name: pound percentage
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: PM
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.1'
   Name: pound net
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: PN
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '2'
   Name: pound per inch of length
@@ -20603,13 +19685,11 @@
   CommonCode: PQ
   Description: A unit of quantity defining the degree of thickness of a bound publication,
     expressed as the number of pages per inch of thickness.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.7'
   Name: pair
   ConversionFactor: '2'
-  Symbol: ''
   CommonCode: PR
   Description: 'A unit of count defining the number of pairs (pair: item described
     by two''s).'
@@ -20695,57 +19775,45 @@
   LevelAndCategory: '3.5'
   Name: portion
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: PTN
   Description: A quantity of allowance of food allotted to, or enough for, one person.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.3'
   Name: tray / tray pack
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: PU
   Description: Use UN/ECE Recommendation 21 (refer to Note 2 in the spreadsheet introduction,
     1st sheet).
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.8'
   Name: half pint (US)
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: PV
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.1'
   Name: pound per inch of width
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: PW
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.5'
   Name: peck dry (US)
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: PY
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.5'
   Name: peck dry (UK)
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: PZ
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.5'
   Name: joule per tesla
@@ -20799,8 +19867,7 @@
   Description: Logarithmic unit for information equal to the content of decision of
     a sentence of two mutually exclusive events, expressed as a logarithm to base
     2.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.6'
   Name: hartley
@@ -20810,8 +19877,7 @@
   Description: Logarithmic unit for information equal to the content of decision of
     a sentence of ten mutually exclusive events, expressed as a logarithm to base
     10.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.6'
   Name: natural unit of information
@@ -21086,7 +20152,6 @@
   LevelAndCategory: '2.0'
   Name: Standard cubic metre per day
   ConversionFactor: 1.15741 × 10-5 m3/s
-  Symbol: ''
   CommonCode: Q37
   Description: Standard cubic metre (temperature 15°C and pressure 1013.25 millibars
     ) per day
@@ -21099,7 +20164,6 @@
   LevelAndCategory: '2.0'
   Name: Standard cubic metre per hour
   ConversionFactor: 2.77778 × 10-4 m3/s
-  Symbol: ''
   CommonCode: Q38
   Description: Standard cubic metre (temperature 15°C and pressure 1013.25 millibars
     ) per hour
@@ -21110,7 +20174,6 @@
   LevelAndCategory: '2.0'
   Name: Normalized cubic metre per day
   ConversionFactor: 1.15741 × 10-5 m3/s
-  Symbol: ''
   CommonCode: Q39
   Description: Normalized cubic metre (temperature 0°C and pressure 1013.25 millibars
     ) per day
@@ -21123,7 +20186,6 @@
   LevelAndCategory: '2.0'
   Name: Normalized cubic metre per hour
   ConversionFactor: 2.77778 × 10-4 m3/s
-  Symbol: ''
   CommonCode: Q40
   Description: Normalized cubic metre (temperature 0°C and pressure 1013.25 millibars
     ) per hour
@@ -21134,66 +20196,53 @@
   LevelAndCategory: '2.0'
   Name: Joule per normalised cubic metre
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: Q41
   Description: Joule per normalised cubic metre (temperature 0°C and pressure 1013.25
     millibars).
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: "¦"
   LevelAndCategory: '2.0'
   Name: Joule per standard cubic metre
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: Q42
   Description: Joule per standard cubic metre (temperature 15°C and pressure 1013.25
     millibars).
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.9'
   Name: meal
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: Q3
   Description: 'A unit of count defining the number of meals (meal: an amount of food
     to be eaten on a single occasion).'
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.5'
   Name: page - facsimile
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: QA
   Description: A unit of count defining the number of facsimile pages.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.8'
   Name: quarter (of a year)
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: QAN
   Description: A unit of time defining the number of quarters (3 months).
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.5'
   Name: page - hardcopy
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: QB
   Description: 'A unit of count defining the number of hardcopy pages (hardcopy page:
     a page rendered as printed or written output on paper, film, or other permanent
     medium).'
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.7'
   Name: quarter dozen
   ConversionFactor: '3'
-  Symbol: ''
   CommonCode: QD
   Description: ''
   conversion:
@@ -21202,7 +20251,6 @@
   LevelAndCategory: '3.8'
   Name: quarter hour
   ConversionFactor: 900 s
-  Symbol: ''
   CommonCode: QH
   Description: ''
   conversion:
@@ -21214,11 +20262,9 @@
   LevelAndCategory: '3.8'
   Name: quarter kilogram
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: QK
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.5'
   Name: quire
@@ -21227,8 +20273,7 @@
   CommonCode: QR
   Description: 'A unit of count for paper, expressed as the number of quires (quire:
     a number of paper sheets, typically 25).'
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: D
   LevelAndCategory: '2'
   Name: quart (US)
@@ -21308,7 +20353,6 @@
   LevelAndCategory: '3.5'
   Name: pica
   ConversionFactor: 4,217 518 x 10⁻³ m
-  Symbol: ''
   CommonCode: R1
   Description: 'A unit of count defining the number of picas. (pica: typographical
     length equal to 12 points or 4.22 mm (approx.)).'
@@ -21331,7 +20375,6 @@
   LevelAndCategory: '3.8'
   Name: thousand cubic metre
   ConversionFactor: 10³m³
-  Symbol: ''
   CommonCode: R9
   Description: A unit of volume equal to one thousand cubic metres.
   conversion:
@@ -21347,107 +20390,85 @@
   LevelAndCategory: '3.3'
   Name: rack
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: RA
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.3'
   Name: rod
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: RD
   Description: Use UN/ECE Recommendation 21 (refer to Note 2 in the spreadsheet introduction,
     1st sheet).
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.3'
   Name: ring
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: RG
   Description: Use UN/ECE Recommendation 21 (refer to Note 2 in the spreadsheet introduction,
     1st sheet).
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.1'
   Name: running or operating hour
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: RH
   Description: A unit of time defining the number of hours of operation.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.3'
   Name: roll metric measure
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: RK
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.3'
   Name: reel
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: RL
   Description: Use UN/ECE Recommendation 21 (refer to Note 2 in the spreadsheet introduction,
     1st sheet).
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.5'
   Name: ream
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: RM
   Description: 'A unit of count for paper, expressed as the number of reams (ream:
     a large quantity of paper sheets, typically 500).'
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.5'
   Name: ream metric measure
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: RN
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.3'
   Name: roll
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: RO
   Description: Use UN/ECE Recommendation 21 (refer to Note 2 in the spreadsheet introduction,
     1st sheet).
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.9'
   Name: room
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: ROM
   Description: A unit of count defining the number of rooms.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.5'
   Name: pound per ream
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: RP
   Description: 'A unit of mass for paper, expressed as pounds per ream. (ream: a large
     quantity of paper, typically 500 sheets).'
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '1'
   Name: revolutions per minute
@@ -21474,31 +20495,25 @@
   LevelAndCategory: '3.9'
   Name: reset
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: RS
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.4'
   Name: revenue ton mile
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: RT
   Description: 'A unit of information typically used for billing purposes, expressed
     as the number of revenue tons (revenue ton: either a metric ton or a cubic metres,
     whichever is the larger), moved over a distance of one mile.'
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.9'
   Name: run
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: RU
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '2'
   Name: square foot per second
@@ -21525,62 +20540,49 @@
   LevelAndCategory: '3.8'
   Name: sixty fourths of an inch
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: S5
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.9'
   Name: session
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: S6
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.9'
   Name: storage unit
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: S7
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.9'
   Name: standard advertising unit
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: S8
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.3'
   Name: sack
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: SA
   Description: Use UN/ECE Recommendation 21 (refer to Note 2 in the spreadsheet introduction,
     1st sheet).
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.8'
   Name: half year (6 months)
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: SAN
   Description: A unit of time defining the number of half years (6 months).
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.7'
   Name: score
   ConversionFactor: '20'
-  Symbol: ''
   CommonCode: SCO
   Description: A unit of count defining the number of units in multiples of 20.
   conversion:
@@ -21589,7 +20591,6 @@
   LevelAndCategory: '3.5'
   Name: scruple
   ConversionFactor: 1,295 982 g
-  Symbol: ''
   CommonCode: SCR
   Description: ''
   conversion:
@@ -21599,20 +20600,16 @@
   LevelAndCategory: '3.1'
   Name: solid pound
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: SD
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.9'
   Name: section
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: SE
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '1'
   Name: second [unit of time]
@@ -21629,30 +20626,24 @@
   LevelAndCategory: '3.2'
   Name: set
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: SET
   Description: 'A unit of count defining the number of sets (set: a number of objects
     grouped together).'
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.9'
   Name: segment
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: SG
   Description: A unit of information equal to 64000 bytes.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: D
   LevelAndCategory: '3.4'
   Name: shipping ton
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: SHT
   Description: A unit of mass defining the number of tons for shipping.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '1'
   Name: siemens
@@ -21668,26 +20659,21 @@
   LevelAndCategory: '3.4'
   Name: split tank truck
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: SK
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.3'
   Name: slipsheet
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: SL
   Description: Use UN/ECE Recommendation 21 (refer to Note 2 in the spreadsheet introduction,
     1st sheet).
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: "¦"
   LevelAndCategory: '2'
   Name: Standard cubic metre
   ConversionFactor: m3
-  Symbol: ''
   CommonCode: SM3
   Description: Standard cubic metre (temperature 15°C and pressure 1013.25 millibars
     )
@@ -21726,89 +20712,71 @@
   LevelAndCategory: '3.3'
   Name: spool
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: SO
   Description: Use UN/ECE Recommendation 21 (refer to Note 2 in the spreadsheet introduction,
     1st sheet).
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.9'
   Name: shelf package
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: SP
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.9'
   Name: square
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: SQ
   Description: 'A unit of count defining the number of squares (square: rectangular
     shape).'
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.1'
   Name: square, roofing
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: SQR
   Description: A unit of count defining the number of squares of roofing materials,
     measured in multiples of 100 square feet.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.9'
   Name: strip
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: SR
   Description: 'A unit of count defining the number of strips (strip: long narrow
     piece of an object).'
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.3'
   Name: sheet metric measure
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: SS
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.5'
   Name: short standard (7200 matches)
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: SST
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.3'
   Name: sheet
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: ST
   Description: Use UN/ECE Recommendation 21 (refer to Note 2 in the spreadsheet introduction,
     1st sheet).
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.9'
   Name: stick
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: STC
   Description: 'A unit of count defining the number of sticks (stick: slender and
     often cylindrical piece of a substance).'
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '2'
   Name: stone (UK)
@@ -21824,22 +20792,18 @@
   LevelAndCategory: '3.9'
   Name: stick, cigarette
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: STK
   Description: A unit of count defining the number of cigarettes in the smallest unit
     for stock-taking and/or duty computation.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.1'
   Name: standard litre
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: STL
   Description: A unit of volume defining the number of litres of a product at a temperature
     of 15 degrees Celsius, especially in relation to hydrocarbon oils.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '2'
   Name: ton (US) or short ton (UK/US)
@@ -21855,103 +20819,82 @@
   LevelAndCategory: '3.9'
   Name: straw
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: STW
   Description: 'A unit of count defining the number of straws (straw: a slender tube
     used for sucking up liquids).'
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.9'
   Name: skid
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: SV
   Description: Use UN/ECE Recommendation 21 (refer to Note 2 in the spreadsheet introduction,
     1st sheet).
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.9'
   Name: skein
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: SW
   Description: 'A unit of count defining the number of skeins (skein: a loosely-coiled
     bundle of yarn or thread).'
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.4'
   Name: shipment
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: SX
   Description: 'A unit of count defining the number of shipments (shipment: an amount
     of goods shipped or transported).'
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.9'
   Name: syringe
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: SYR
   Description: 'A unit of count defining the number of syringes (syringe: a small
     device for pumping, spraying and/or injecting liquids through a small aperture).'
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.5'
   Name: telecommunication line in service
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: T0
   Description: A unit of count defining the number of lines in service.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.8'
   Name: thousand pound gross
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: T1
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.8'
   Name: thousand piece
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: T3
   Description: 'A unit of count defining the number of pieces in multiples of 1000
     (piece: a single item, article or exemplar).'
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.8'
   Name: thousand bag
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: T4
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.8'
   Name: thousand casing
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: T5
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.8'
   Name: thousand gallon (US)
   ConversionFactor: 3,785 412 m³
-  Symbol: ''
   CommonCode: T6
   Description: ''
   conversion:
@@ -21967,29 +20910,23 @@
   LevelAndCategory: '3.8'
   Name: thousand impression
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: T7
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.8'
   Name: thousand linear inch
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: T8
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.8'
   Name: tenth cubic foot
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: TA
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: 1M
   Name: kiloampere hour (thousand ampere hour)
@@ -22005,7 +20942,6 @@
   LevelAndCategory: '3.5'
   Name: total acid number
   ConversionFactor: 'mg KOH/g '
-  Symbol: ''
   CommonCode: TAN
   Description: A unit of chemistry defining the amount of potassium hydroxide (KOH)
     in milligrams that is needed to neutralize the acids in one gram of oil. It is
@@ -22018,16 +20954,13 @@
   LevelAndCategory: '3.4'
   Name: truckload
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: TC
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.8'
   Name: therm
   ConversionFactor: 10⁵ x  1 055,056 J
-  Symbol: ''
   CommonCode: TD
   Description: ''
   conversion:
@@ -22037,68 +20970,54 @@
   LevelAndCategory: '3.3'
   Name: tote
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: TE
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.8'
   Name: ten square yard
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: TF
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.8'
   Name: thousand square inch
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: TI
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.1'
   Name: metric ton, including container
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: TIC
   Description: A unit of mass defining the number of metric tons of a product, including
     its container.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.1'
   Name: metric ton, including inner packaging
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: TIP
   Description: A unit of mass defining the number of metric tons of a product, including
     its inner packaging materials.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.8'
   Name: thousand square centimetre
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: TJ
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.4'
   Name: tank, rectangular
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: TK
   Description: Use UN/ECE Recommendation 21 (refer to Note 2 in the spreadsheet introduction,
     1st sheet).
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.4'
   Name: tonne kilometre
@@ -22115,31 +21034,25 @@
   LevelAndCategory: '3.8'
   Name: thousand foot (linear)
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: TL
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.5'
   Name: kilogram of imported meat, less offal
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: TMS
   Description: A unit of mass equal to one thousand grams of imported meat, disregarding
     less valuable by-products such as the entrails.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.3'
   Name: tin
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: TN
   Description: Use UN/ECE Recommendation 21 (refer to Note 2 in the spreadsheet introduction,
     1st sheet).
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: 1S
   Name: tonne (metric ton)
@@ -22155,16 +21068,13 @@
   LevelAndCategory: '3.2'
   Name: ten pack
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: TP
   Description: A unit of count defining the number of items in multiples of 10.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.1'
   Name: teeth per inch
   ConversionFactor: 0.0254 /m
-  Symbol: ''
   CommonCode: TPI
   Description: The number of teeth per inch.
   conversion:
@@ -22174,21 +21084,17 @@
   LevelAndCategory: '3.8'
   Name: ten pair
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: TPR
   Description: 'A unit of count defining the number of pairs in multiples of 10 (pair:
     item described by two''s).'
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.8'
   Name: thousand foot
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: TQ
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.8'
   Name: thousand cubic metre per day
@@ -22204,16 +21110,13 @@
   LevelAndCategory: '3.8'
   Name: ten square foot
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: TR
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.7'
   Name: trillion (EUR)
   ConversionFactor: 10¹⁸
-  Symbol: ''
   CommonCode: TRL
   Description: ''
   conversion:
@@ -22222,73 +21125,58 @@
   LevelAndCategory: '3.8'
   Name: thousand square foot
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: TS
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.1'
   Name: tonne of substance 90 % dry
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: TSD
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.1'
   Name: ton of steam per hour
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: TSH
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.9'
   Name: ten set
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: TST
   Description: 'A unit of count defining the number of sets in multiples of 10 (set:
     a number of objects grouped together).'
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.8'
   Name: thousand linear metre
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: TT
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.9'
   Name: ten thousand sticks
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: TTS
   Description: 'A unit of count defining the number of sticks in multiples of 10000
     (stick: slender and often cylindrical piece of a substance).'
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.3'
   Name: tube
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: TU
   Description: Use UN/ECE Recommendation 21 (refer to Note 2 in the spreadsheet introduction,
     1st sheet).
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.8'
   Name: thousand kilogram
   ConversionFactor: 10³kg
-  Symbol: ''
   CommonCode: TV
   Description: ''
   conversion:
@@ -22299,41 +21187,33 @@
   LevelAndCategory: '3.8'
   Name: thousand sheet
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: TW
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.4'
   Name: tank, cylindrical
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: TY
   Description: Use UN/ECE Recommendation 21 (refer to Note 2 in the spreadsheet introduction,
     1st sheet).
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.9'
   Name: treatment
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: U1
   Description: 'A unit of count defining the number of treatments (treatment: subjection
     to the action of a chemical, physical or biological agent).'
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.9'
   Name: tablet
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: U2
   Description: 'A unit of count defining the number of tablets (tablet: a small flat
     or compressed solid object).'
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: D
   LevelAndCategory: '2'
   Name: torr
@@ -22350,25 +21230,20 @@
   LevelAndCategory: '3.5'
   Name: telecommunication line in service average
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: UB
   Description: A unit of count defining the average number of lines in service.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.5'
   Name: telecommunication port
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: UC
   Description: A unit of count defining the number of network access ports.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.8'
   Name: tenth minute
   ConversionFactor: 6 s
-  Symbol: ''
   CommonCode: UD
   Description: ''
   conversion:
@@ -22380,7 +21255,6 @@
   LevelAndCategory: '3.8'
   Name: tenth hour
   ConversionFactor: 360 s
-  Symbol: ''
   CommonCode: UE
   Description: ''
   conversion:
@@ -22392,29 +21266,23 @@
   LevelAndCategory: '3.5'
   Name: usage per telecommunication line average
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: UF
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.8'
   Name: ten thousand yard
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: UH
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.8'
   Name: million unit
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: UM
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.9'
   Name: volt - ampere per kilogram
@@ -22430,12 +21298,10 @@
   LevelAndCategory: '3.3'
   Name: vial
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: VI
   Description: Use UN/ECE Recommendation 21 (refer to Note 2 in the spreadsheet introduction,
     1st sheet).
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '1'
   Name: volt
@@ -22453,50 +21319,40 @@
   LevelAndCategory: '3.7'
   Name: percent volume
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: VP
   Description: A measure of concentration, typically expressed as the percentage volume
     of a solute in a solution.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.3'
   Name: bulk
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: VQ
   Description: Use UN/ECE Recommendation 21 (refer to Note 2 in the spreadsheet introduction,
     1st sheet).
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.9'
   Name: visit
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: VS
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.1'
   Name: wet kilo
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: W2
   Description: A unit of mass defining the number of kilograms of a product, including
     the water content of the product.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.8'
   Name: two week
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: W4
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.9'
   Name: watt per kilogram
@@ -22512,17 +21368,14 @@
   LevelAndCategory: '3.1'
   Name: wet pound
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: WB
   Description: A unit of mass defining the number of pounds of a material, including
     the water content of the material.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.5'
   Name: cord
   ConversionFactor: 3,63 m³
-  Symbol: ''
   CommonCode: WCD
   Description: A unit of volume used for measuring lumber. One board foot equals 1/12
     of a cubic foot.
@@ -22539,12 +21392,10 @@
   LevelAndCategory: '3.1'
   Name: wet ton
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: WE
   Description: A unit of mass defining the number of tons of a material, including
     the water content of the material.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '1'
   Name: weber
@@ -22572,20 +21423,16 @@
   LevelAndCategory: '3.1'
   Name: wine gallon
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: WG
   Description: A unit of volume equal to 231 cubic inches.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.9'
   Name: wheel
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: WH
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '1'
   Name: watt hour
@@ -22601,29 +21448,23 @@
   LevelAndCategory: '3.9'
   Name: weight per square inch
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: WI
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.1'
   Name: working month
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: WM
   Description: A unit of time defining the number of working months.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.3'
   Name: wrap
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: WR
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.5'
   Name: standard
@@ -22658,11 +21499,9 @@
   LevelAndCategory: '3.1'
   Name: millilitre of water
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: WW
   Description: A unit of volume equal to the number of millilitres of water.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '2'
   Name: Gunter's chain
@@ -22705,11 +21544,9 @@
   LevelAndCategory: '3.8'
   Name: hundred linear yard
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: YL
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '2'
   Name: yard
@@ -22725,101 +21562,79 @@
   LevelAndCategory: '3.8'
   Name: ten yard
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: YT
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.4'
   Name: lift van
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: Z1
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.9'
   Name: hanging container
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: Z11
   Description: A unit of count defining the number of hanging containers.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.3'
   Name: chest
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: Z2
   Description: Use UN/ECE Recommendation 21 (refer to Note 2 in the spreadsheet introduction,
     1st sheet).
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.3'
   Name: cask
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: Z3
   Description: Use UN/ECE Recommendation 21 (refer to Note 2 in the spreadsheet introduction,
     1st sheet).
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.3'
   Name: hogshead
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: Z4
   Description: Use UN/ECE Recommendation 21 (refer to Note 2 in the spreadsheet introduction,
     1st sheet).
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.9'
   Name: lug
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: Z5
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.5'
   Name: conference point
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: Z6
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: X
   LevelAndCategory: '3.9'
   Name: newspage agate line
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: Z8
   Description: ''
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.5'
   Name: page
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: ZP
   Description: A unit of count defining the number of pages.
-  conversion:
-    factor: 1.0
+  conversion: {}
 - Status: ''
   LevelAndCategory: '3.9'
   Name: mutually defined
   ConversionFactor: ''
-  Symbol: ''
   CommonCode: ZZ
   Description: A unit of measure as agreed in common between two or more parties.
-  conversion:
-    factor: 1.0
+  conversion: {}
