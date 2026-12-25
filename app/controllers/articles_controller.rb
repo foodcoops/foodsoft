@@ -2,10 +2,10 @@ class ArticlesController < ApplicationController
   before_action :authenticate_article_meta, :find_supplier
 
   before_action :load_article, only: %i[edit update]
-  before_action :load_article_units, only: %i[edit update new create]
+  before_action :load_article_units, only: %i[edit update new create copy]
   before_action :load_article_categories, only: %i[edit new edit_all copy migrate_units update_all]
   before_action :new_empty_article_ratio,
-                only: %i[edit edit_all migrate_units update new create parse_upload sync update_synchronized]
+                only: %i[edit edit_all copy migrate_units update new create parse_upload sync update_synchronized]
 
   def index
     sort = if params['sort']
