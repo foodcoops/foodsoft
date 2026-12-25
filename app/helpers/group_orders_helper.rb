@@ -45,9 +45,13 @@ module GroupOrdersHelper
     { group_order_article: goa, quantity: quantity, tolerance: tolerance, result: result, sub_total: sub_total }
   end
 
-  def get_missing_units_css_class(quantity_missing, article_version)
+  # Returns the css class for the background of an article row in the order form:
+  # 'missing-none' (green) when nothing is missing and the group ordered something,
+  # 'missing-few' (yellow) / 'missing-many' (red) when units are missing to fill a pack,
+  # '' otherwise. Keep in sync with setRowStyle in group-order-form.js.
+  def get_missing_units_css_class(quantity_missing, article_version, quantity)
     if quantity_missing == 0
-      ''
+      quantity > 0 ? 'missing-none' : ''
     elsif quantity_missing <= article_version.group_order_granularity
       'missing-few'
     else
