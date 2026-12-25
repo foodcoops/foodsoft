@@ -675,7 +675,7 @@ unece_units:
     name: Shrinkwrapped
   XSE:
     name: Sea chest
-  XSX:
+  SET:
     name: Set
   XIE:
     name: Show package
@@ -923,15 +923,17 @@ unece_units:
     - dm²
     - sq dm
   H16:
-    name: square decametre
+    name: are
     long_name: square decametre
     symbols:
+    - a
     - dam²
     - sq dam
   H18:
-    name: square hectometre
+    name: hectare
     long_name: square hectometre
     symbols:
+    - ha
     - hm²
     - sq hm
   MMK:
@@ -945,16 +947,6 @@ unece_units:
     long_name: circular mil
     symbols:
     - cmil
-  ARE:
-    name: are
-    long_name: are
-    symbols:
-    - a
-  HAR:
-    name: hectare
-    long_name: hectare
-    symbols:
-    - ha
   INK:
     name: square inch
     long_name: square inch

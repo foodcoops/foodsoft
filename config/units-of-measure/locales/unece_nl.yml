@@ -665,7 +665,7 @@ unece_units:
     name: in krimpfolie
   XSE:
     name: overzeese kist
-  XSX:
+  SET:
     name: set
   XIE:
     name: display-verpakking
@@ -905,30 +905,22 @@ unece_units:
     symbols:
     - dm²
   H16:
-    name: vierkante decameter
+    name: are
     long_name: vierkante decameter
     symbols:
+    - a
     - dam²
   H18:
-    name: vierkante hectometer
+    name: hectare
     long_name: vierkante hectometer
     symbols:
+    - ha
     - hm²
   MMK:
     name: vierkante millimeter
     long_name: vierkante millimeter
     symbols:
     - mm²
-  ARE:
-    name: are
-    long_name: are
-    symbols:
-    - a
-  HAR:
-    name: hectare
-    long_name: hectare
-    symbols:
-    - ha
   INK:
     name: vierkante inch (Engels)
     long_name: vierkante inch (Engels)

@@ -1,9 +1,13 @@
-namespace :units do
+namespace :units do # rubocop:disable Metrics/BlockLength
   task clean_unece20_source: :environment do
     base_unit_entries = []
 
     un_ece_20_units = YAML.safe_load(ERB.new(File.read(File.expand_path('config/units-of-measure/un-ece-20.yml',
                                                                         Rails.root))).result)
+
+    # Exclude deprecated and deleted units:
+    un_ece_20_units.reject! { |unit| %w[D X].include?(unit['Status']) }
+
     re = /^(?:([, 0-9]*)(?: x )!?)?([, 0-9⁰-⁹⁻¹²³]*)?(.*)?$/
     un_ece_20_units.each do |unit|
       fixed_conversion_factor = fix_conversion_factor(unit['ConversionFactor'])
