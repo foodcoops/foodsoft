@@ -25,6 +25,15 @@ es:
         unit_quantity: Cantidad de unidades
         unit_quantity_short: C.U.
         units: Unidades
+        id: Foodsoft-ID
+        custom_unit: Unidad personalizada
+        supplier_order_unit: Se puede pedir al proveedor por (unidad)
+        ratios_to_supplier_order_unit: Contenido
+        minimum_order_quantity: Cantidad mínima de pedido
+        billing_unit: facturado por (unidad)
+        group_order_granularity: Los socios pueden hacer pedidos por (cantidad)
+        group_order_unit: Los socios pueden hacer pedidos por (unidad)
+        price_unit: por (unidad de precio)
       article_category:
         description: Importar nombres
         name: Nombre
@@ -33,12 +42,25 @@ es:
         price: Precio (neto)
         tax: IVA
         unit_quantity: Cantidad de unidades
+        availability: ¿Está disponible el artículo?
+        name: Nombre
+        note: Nota
+        origin: Origen
+        manufacturer: Fabricante
+        order_number: Número de pedido
+        article_category: Categoría
+        supplier_order_unit: Se puede pedir al proveedor a través de
+        group_order_granularity: Disponible para los socios en
+        billing_unit: Se facturará por
+        price_unit: Unidad de precio
+        minimum_order_quantity: Cantidad mínima de pedido
       bank_account:
         balance: Saldo
         bank_gateway: Pasarela bancaria
         description: Descripción
         iban: IBAN
         name: Nombre
+        import_start_date: Fecha de inicio de la importación
       bank_gateway:
         authorization: Cabecera-Autorización
         name: Nombre
@@ -147,6 +169,7 @@ es:
         units_to_order: Unidades pedidas
         units_to_order_short: Pedido
         update_global_price: Actualizar el precio globalmente
+        article_version: Artículo
       order_comment:
         text: Añade comentario a este pedido ...
       ordergroup:
@@ -193,6 +216,10 @@ es:
         phone2: teléfono 2
         shared_sync_method: Cómo sincronizar
         url: Web
+        remote_auto_sync: Realizar la sincronización automáticamente (diariamente)
+        remote_order_method: Método de pedido
+        remote_order_url: URL del pedido
+        supplier_remote_source: Fuente remota del proveedor
       supplier_category:
         name: Nombre
         description: Descripción
@@ -237,6 +264,11 @@ es:
         role_pickups: Fecha de recogida
         role_suppliers: Proveedores
         user_tokens: Miembros
+      article_unit:
+        code: Código de unidad según la recomendación de la Comisión Económica de las Naciones Unidas (UNECE)
+        code_short: Código
+        symbol: Símbolo
+        description: Descripción
     errors:
       has_many_left: todavía está asociado con un %{collection}!
       models:
@@ -245,6 +277,8 @@ es:
             name:
               taken: ese nombre ya está cogido
               taken_with_unit: nombre y unidad ya están en uso
+            minimum_order_quantity:
+              only_integer: Debe ser un número entero si la unidad de pedido del proveedor es «pieza».
         supplier:
           attributes:
             shared_sync_method:
@@ -253,6 +287,8 @@ es:
           attributes:
             done:
               exclusion: las tareas completadas no se puede repetir
+        bank_account:
+          invalid_start_date: Debe ser una fecha válida, por ejemplo, 15/01/2024
     models:
       article: Artículo
       article_category: Categoría
@@ -277,6 +313,7 @@ es:
       task: Tarea
       user: Usuario
       workgroup: Grupo de trabajo
+      article_version: Artículo
   admin:
     access_to: acceder a
     base:
@@ -301,6 +338,7 @@ es:
       form:
         title_edit: Editar cuenta bancaria
         title_new: Añadir nueva cuenta bancaria
+        hint_import_start_date: Desde dónde debe empezar el banco a enviar las transacciones. Solo se aplica mientras aún no se haya importado nada de esta cuenta; déjalo en blanco para que se utilicen los últimos 12 meses.
     bank_gateways:
       form:
         title_edit: Editar pasarela bancaria
@@ -487,6 +525,7 @@ es:
       parse_upload:
         no_file: Elige un archivo para subir.
         notice: "%{count} artículos fueron analizados con éxito."
+        articles_without_order_number: Los artículos %{count} no tenían número de pedido, por lo que se han ignorado.
       update_all:
         notice: Se han actualizado todos los artículos y precios.
       update_sel:
@@ -496,6 +535,10 @@ es:
         notice_unavail: Todos los artículos seleccionados se han marcado como no disponibles.
       update_sync:
         notice: Se han actualizado todos los artículos y precios.
+      sync:
+        exceeds_shared_supplier_article_sync_limit: El proveedor remoto tiene demasiados artículos para sincronizarse con la configuración actual («%{sync_method}»); por favor, configura el sistema para que utilice «%{import_sync_method}» en su lugar.
+      complete_units_migration:
+        notice: Artículos migrados correctamente
     destroy_active_article:
       drop: eliminar
       note: "%{article} está siendo utilizado en pedidos activos y no se puede borrar. Por favor, primero ... el artículo de los pedidos %{drop_link}."
@@ -507,6 +550,7 @@ es:
     form:
       title_edit: Editar artículo
       title_new: Añadir un nuevo artículo
+      per: por
     index:
       change_supplier: Cambiar proveedor
       download: Descargar artículos
@@ -524,6 +568,7 @@ es:
       search_placeholder: Nombre ...
       title: Artículo de %{supplier} (%{count})
       upload: Subir artículos
+      migrate_units: Migrar unidades de artículos antiguas
     model:
       error_in_use: "%{article} no puede borrarse porque el artículo es parte de un pedido actual!"
       error_nosel: No has elegido ningún artículo
@@ -562,6 +607,8 @@ es:
       file_label: Por favor elige un archivo compatible
       options:
         outlist_absent: Borrar artículos que no están en el archivo subido.
+        activate_unit_migration: Vuelve a activar la migración de unidades.
+        delete_unavailable: Elimina los artículos que no estén disponibles.
       sample:
         juices: Jugos
         nuts: Nueces
@@ -575,6 +622,20 @@ es:
       text_1: 'Aquí puedes subir una hoja de cálculo para actualizar los artículos de %{supplier}. Se aceptan los formatos Excel (xls, xlsx) y OpenOffice (ods), al igual que archivos CSV (con columnas separadas por ";" con codificación UTF-8). Solo se importará la primera hoja y las columnas deben estar en el siguiente orden:'
       text_2: Las hileras que se muestran aquí son ejemplos. Cuando hay una "x" en la primera columna, el artículo se sacará de la lista. Esto te permite editar la hoja de cálculo y rápidamente sacar muchos artículos a la vez, por ejemplo cuando los artículos ya no están disponibles con el proveedor. La categoría se hará coincidir con tu lista de categorías de Foodsoft (tanto por nombre de categoría como nombre de importación).
       title: Subir artículos de %{supplier}
+    prepare_units_migration:
+      explanation: "Es muy recomendable descargar una copia de seguridad antes de continuar:\n"
+      title: Migrar los artículos de %{supplier}
+      download: Descargar copia de seguridad de los artículos
+      migrate_units: Siguiente paso
+    migrate_units:
+      title: Migrar los artículos de %{supplier}
+      explanation: "Con esto se intentará migrar los artículos a su nuevo formato, más versátil. Si lo consideras oportuno, puedes adaptar los cambios sugeridos antes de continuar.\n"
+      column_headers:
+        apply: Convertir
+        original_plaintext_unit: Unidad de texto sin formato original
+        affected_articles: Artículos afectados
+        contains: Contiene
+      run_migration: Ejecutar la migración ahora
   bank_account_connector:
     confirm: Por favor, confirme el código %{code}.
     fields:
@@ -627,6 +688,9 @@ es:
       use_nick: Muestra y utiliza apodos en lugar de nombres reales. Cuando activas esto debes chequear que todos los usuarios tengan apodo.
       use_self_service: Cuando está activado, los miembros pueden usar las funciones de balance seleccionadas por sí mismos.
       webstats_tracking_code: Código de seguimiento para analíticas web (como Piwik o Google analytics). Dejar en blanco si no usa estas analíticas.
+      tolerance_is_costly: Cuando está activada, la tolerancia se incluye en el precio total de una orden de miembro abierta.
+      use_financial_links: Cuando esté activada, se mostrarán opciones para crear vínculos financieros, que permiten agrupar transacciones financieras, facturas y movimientos bancarios relacionados. Además, se mostrarán opciones para crear transacciones de la cooperativa alimentaria (transacciones que no están asignadas a ningún grupo de pedidos, pero que sirven como asientos de contrapartida en la contabilidad por partida doble).
+      profile_data_public_by_default: Al crear un nuevo usuario, las opciones de privacidad «El número de teléfono, el correo electrónico y el nombre son visibles para los demás miembros» aparecerán marcadas por defecto. Si los apodos están desactivados, el nombre será visible en cualquier caso.
     keys:
       applepear_url: Enlace de ayuda para el sistema de puntos-manzana
       charge_members_manually: Cambia los miembros manualmente
@@ -685,6 +749,9 @@ es:
       use_nick: Usa apodos
       use_self_service: Usar auto servicio
       webstats_tracking_code: Código de seguimiento
+      tolerance_is_costly: La tolerancia sale cara
+      use_financial_links: Utiliza los enlaces financieros y las transacciones de Foodcoop
+      profile_data_public_by_default: Datos del perfil visibles para los demás de forma predeterminada
     tabs:
       applications: Aplicaciones
       foodcoop: Cooperativa
@@ -785,6 +852,7 @@ es:
     not_found:
       text: Esta página parece no existir. ¡Lo sentimos!
       title: Página no encontrada
+    step_error: Introduce un número >=%{min}, que sea un múltiplo de %{granularity}.
   finance:
     balancing:
       close:
@@ -800,6 +868,8 @@ es:
         first_paragraph: "Cuando el pedido se cierre se actualizarán todas las cuentas del grupo. <br />Las cuentas serán cargadas así:"
         or_cancel: o vuelve a contabilidad
         title: Cierra el pedido
+        create_financial_link: Crea un enlace financiero común para las nuevas transacciones.
+        create_foodcoop_transaction: Crea una transacción de Foodcoop con la suma invertida (%{sum}).
       edit_note:
         title: Editar nota de pedido
       edit_results_by_articles:
@@ -881,6 +951,7 @@ es:
         assign_unlinked_transactions: Asignar transacciones
         import_transactions: Importar
         title: Transacciones bancarias para %{name} (%{balance})
+        import_transactions_reconfigured: Reconfigurar e importar
       show:
         add_financial_link: Añadir enlace financiero
         belongs_to_supplier: pertenece al proveedor
@@ -929,6 +1000,8 @@ es:
         new_financial_transaction: Nueva transacción financiera
         title: Enlace financiero %{number}
         type: Tipo
+        remove_from_link: Eliminar del enlace
+        remove_from_link_confirm: Esto no eliminará la transacción, sino que solo la eliminará del enlace. ¿Deseas continuar?
     financial_transactions:
       controller:
         create:
@@ -944,6 +1017,7 @@ es:
         last_updated_at: "(última actualización hace %{when})"
         new_transaction: Crea nueva transacción
         title: Balance de cuentas para %{name}
+        title_foodcoop: Extracto de cuenta de Foodcoop
       index_collection:
         show_groups: Manejar cuentas
         title: Transacciones financieras
@@ -996,6 +1070,13 @@ es:
         invoices_sum: Total suma
         invoices_text: Referencia
         title: Facturas impagas
+        pay: Pagar las facturas seleccionadas
+      controller:
+        pay:
+          multiple_bank_gateways: Las facturas seleccionadas corresponden a más de una pasarela bancaria; por favor, abónalas por separado.
+          no_gateway_for_invoices: Ninguna de las facturas seleccionadas puede pagarse a través de una pasarela bancaria.
+          no_invoices: Selecciona al menos una factura.
+          payment_pending: Ya se ha enviado al banco el pago correspondiente a las facturas seleccionadas.
     ordergroups:
       index:
         new_financial_link: Nuevo enlace financiero
@@ -1008,6 +1089,14 @@ es:
         new_transaction: Nueva transacción
     update:
       notice: La factura ha sido actualizada
+    bank_gateways:
+      callback:
+        error:
+          expired: Este enlace de pago ha caducado.
+          invalid: Este enlace de pago no es válido.
+          unknown: No se conoce este enlace de pago.
+          used: Este enlace de pago ya se ha utilizado.
+        notice: "%{count}: se han importado nuevas transacciones"
   foodcoop:
     ordergroups:
       index:
@@ -1068,6 +1157,7 @@ es:
       units: Unidades
       units_full: Unidades llenas
       units_total: Total de unidades
+      hide_article_info: Continuar
     index:
       closed_orders:
         more: más...
@@ -1139,6 +1229,11 @@ es:
     tasks:
       required_users: "Aún se necesitan %{count} miembros!"
       task_title: "%{name} (%{duration}h)"
+    unit_conversion_fields:
+      title: Convertir unidades
+      disabled_title: La unidad no se puede convertir
+      cancel: Cancelar
+      apply: Solicitar
   home:
     apple_bar:
       desc: "Esto muestra la proporción de tareas completadas respecto al volumen de pedidos de tu grupo de pedido en comparación con el promedio en Foodcoop. En práctica: por cada %{amount} de pedidos totales, tú deberías hacer una tarea!"
@@ -1241,6 +1336,7 @@ es:
       ordergroup: Mis grupos de pedido
       profile: Edita perfil
       reference_calculator: Calculador de referencia
+      demo_mode: ¡Modo de demostración!
     logo: "<span>food</span>soft"
   lib:
     render_pdf:
@@ -1387,6 +1483,9 @@ es:
 
 
         Saludos de %{foodcoop}.
+    failure_in_unattended_bank_import:
+      subject: ¡Error al importar «%{bankgateway}» de bankgateway!
+      text: "Estimado %{user}:\n\nEres el usuario no supervisado de la tarea de importación de la pasarela bancaria «%{bankgateway}» que ha fallado.\n"
   messages_mailer:
     foodsoft_message:
       footer: |
@@ -1430,6 +1529,7 @@ es:
       stock: Existencias
       suppliers: Proveedores/artículos
       title: Artículos
+      article_units: Unidades de artículo
     dashboard: Escritorio
     finances:
       accounts: Administrar cuentas
@@ -1447,6 +1547,7 @@ es:
       ordering: Hacer pedido!
       pickups: Días de recogida
       title: Pedidos
+      self_service: Autoservicio
     tasks: Tareas
     workgroups: Grupos de trabajo
   number:
@@ -1492,6 +1593,7 @@ es:
       name: Nombre
       number: Número
       to_address: Dirección de envío
+      unit: Unidad
     finish:
       notice: El pedido ha sido cerrado.
     form:
@@ -1522,6 +1624,7 @@ es:
       stock: Existencias
       warning_ordered: "Cuidado: los artículos marcados en rojo ya han sido pedidos en este pedido abierto. Si los deseleccionas aquí, todos los pedidos actuales de estos artículos se borrarán. Para proceder, confirma abajo."
       warning_ordered_stock: "Cuidado: Los artículos marcados en rojo ya han sido pedidos en este pedido de stock. Si los deseleccionas aquí, todos los pedidos y compras de estos artículos se borrarán y no estarán en la contabilidad. Para proceder, confirma abajo."
+      error_invalid: El pedido contiene errores.
     new:
       title: Crea nuevo pedido
     receive:
@@ -1611,6 +1714,13 @@ es:
     articles_by:
       price: Precio total
       price_sum: Suma
+      ordered_in_total: Total de pedidos
+      received_in_total: Recibido en total
+      received_negative_diff: He recibido muy poco
+      received_positive_diff: He recibido demasiado
+      fetched_negative_diff: Se ha recogido menos de lo pedido
+      fetched_positive_diff: He recogido más de lo que había pedido
+      corrections_details_header: Correcciones detalladas realizadas hasta ahora
     group:
       access: Acceso a
       activated: activado
@@ -1649,6 +1759,15 @@ es:
       messagegroups: Únete o sal de los mensajes de grupo
     workgroup_members:
       title: Membresías de grupo
+    article_fields_units:
+      custom_unit: Personalizado
+      unit: Unidad
+      unit_ratios: Contenido
+      add_ratio: Añadir contenido
+      warn_about_needless_custom_unit: Evita utilizar unidades personalizadas de texto sin formato cuando haya unidades adecuadas en el menú desplegable. (Seleccionar unidades del menú desplegable garantiza la interoperabilidad con otros sistemas y permite convertirlas automáticamente a otras unidades.)
+    article_unit_ratio:
+      remove: Eliminar contenido
+      per: por
   simple_form:
     error_notification:
       default_message: Se han encontrado errores. Por favor, compruebe el formulario.
@@ -1667,6 +1786,8 @@ es:
           price: "<ul><li>Los cambios de precio están prohibidos.</li><li>Si es totalmente necesario, %{stock_article_copy_link}.</li></ul>"
       supplier:
         min_order_quantity: La cantidad mínima que se puede pedir será mostrada durante el proceso de pedido y debería motivar que se pida el producto.
+        remote_order_method: Cómo se puede enviar automáticamente el pedido al proveedor.
+        remote_order_url: Una URL como «ftp://user:password@example.org».
       task:
         duration: Cuánto se tarda en hacer la tarea, 1-3 horas.
         required_users: Cuánta gente se necesitará en total?
@@ -1807,12 +1928,17 @@ es:
       last_orders: Últimos pedidos
       new_delivery: Nuevo envío
       show_deliveries: Muestra todos
+      share: Compartir
+      remove_share: Eliminar el recurso compartido
+      confirm_remove_share: ¿De verdad quieres dejar de compartir los artículos de este proveedor? (Si más adelante decides volver a compartirlos, tendrás que reenviar el nuevo enlace a todos los suscriptores que consideres que deberían tener acceso.)
     update:
       notice: Se ha actualizado el proveedor/a
     import_search_results:
       action_import: importar
       already_imported: importado
       not_found: No se han encontrado articulos
+    remote_order_methods:
+      email: Correo electrónico
   tasks:
     accept:
       notice: Has aceptado la tarea
@@ -1915,3 +2041,49 @@ es:
   time:
     formats:
       foodsoft_datetime: "%d/%b/%Y %H:%M"
+  bank_gateway_connector:
+    insecure_gateway_url: La pasarela bancaria no está configurada con HTTPS.
+    invalid_gateway_url: La pasarela bancaria no está configurada con una URL válida.
+    invalid_result_url: La pasarela bancaria ha devuelto una referencia inválida.
+    no_location: La pasarela bancaria no ha devuelto una redirección.
+  feedback:
+    create:
+      notice: Tu comentario se ha enviado correctamente. ¡Muchas gracias!
+    new:
+      first_paragraph: ¿Has encontrado un error? ¿Tienes sugerencias? ¿Ideas? ¿Comentarios? Nos encantaría conocer tu opinión.
+      second_paragraph: Ten en cuenta que el equipo de Foodsoft solo se encarga del mantenimiento del software. Si tienes alguna pregunta sobre la organización de tu Foodcoop, ponte en contacto con la persona de contacto correspondiente.
+      send: Enviar
+      title: Enviar comentarios
+  foodsoft_file:
+    invalid_unit: «%{unit}» no es una unidad válida (artículo %{article})
+  self_service:
+    index:
+      title: Autoservicio
+      availability: Disponibilidad
+      transactions: Transacciones
+    pickup:
+      availability: Disponibilidad
+      fetched: Recogido
+    transactions:
+      date: Fecha
+      amount: Valor
+      transaction_text: Texto de la transacción
+  article_units:
+    index:
+      search: Buscar unidad/símbolo
+      only_recommended: Solo recomendado
+    rows:
+      request_translation: No hay ninguna traducción disponible para esta unidad. Si crees que esta unidad podría ser de utilidad general, haz clic aquí para crear una nueva incidencia en GitHub.
+    create_link:
+      add: Añadir
+    destroy_link:
+      delete: Eliminar
+      confirm: ¿De verdad quieres eliminar esta unidad de artículo? (Los artículos existentes que utilicen esta unidad no se modificarán, pero no será posible utilizarla en artículos nuevos.)
+    create:
+      success: Se ha añadido correctamente la unidad de artículo %{name}.
+    destroy:
+      success: La unidad de artículo %{name} se ha eliminado correctamente.
+  supplier_shares:
+    share_link:
+      not_shared: Actualmente, los artículos del proveedor no se comparten con nadie.
+      share_link_copied_to_clipboard: El enlace para compartir se ha copiado en el portapapeles.

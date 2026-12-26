@@ -25,6 +25,15 @@ tr:
         unit_quantity: Birim miktarı
         unit_quantity_short: B.M.
         units: Birimler
+        id: Foodsoft-ID
+        custom_unit: Özel birim
+        supplier_order_unit: tedarikçiden (adet) bazında sipariş edilebilir
+        ratios_to_supplier_order_unit: İçindekiler
+        minimum_order_quantity: Asgari sipariş miktarı
+        billing_unit: (birim başına) faturalandırılır
+        group_order_granularity: üyeler (miktar) başına sipariş verebilirler
+        group_order_unit: üyeler (adet) bazında sipariş verebilirler
+        price_unit: (birim fiyat) başına
       article_category:
         description: İthalat isimleri
         name: Adı
@@ -39,6 +48,7 @@ tr:
         description: Açıklama
         iban: IBAN
         name: Adı
+        import_start_date: İthalat başlangıç tarihi
       bank_gateway:
         authorization: Yetkilendirme başlığı
         name: Adı
@@ -147,6 +157,7 @@ tr:
         units_to_order: Sipariş edilen birimler
         units_to_order_short: Sipariş edildi
         update_global_price: Mevcut fiyatı tüm siparişlerde güncelle
+        article_version: Makale
       order_comment:
         text: Bu siparişe yorum ekle ...
       ordergroup:
@@ -193,6 +204,10 @@ tr:
         phone2: Telefon 2
         shared_sync_method: Nasıl senkronize edilir
         url: Ana sayfa
+        remote_auto_sync: Senkronizasyonu otomatik olarak gerçekleştir (günlük)
+        remote_order_method: Sipariş yöntemi
+        remote_order_url: Sipariş URL'si
+        supplier_remote_source: Tedarikçinin uzak kaynağı
       supplier_category:
         name: Adı
         description: Açıklama
@@ -225,6 +240,7 @@ tr:
         workgroup:
           one: Çalışma grubu
           other: Çalışma grupları
+        attachment: Ek
       workgroup:
         description: Açıklama
         name: Adı
@@ -236,6 +252,28 @@ tr:
         role_pickups: Teslim günleri
         role_suppliers: Tedarikçiler
         user_tokens: Üyeler
+      article_unit:
+        code: Birleşmiş Milletler Ekonomik Komisyonu’nun (UNECE) tavsiyesine göre birim kodu
+        code_short: Kod
+        symbol: Sembol
+        description: Açıklama
+      article_version:
+        deposit: Para yatırma
+        price: Fiyat (net)
+        tax: KDV
+        unit_quantity: Birim miktarı
+        availability: Bu makale mevcut mu?
+        name: Adı
+        note: Not
+        origin: Kaynak
+        manufacturer: Üretici
+        order_number: Sipariş numarası
+        article_category: Kategori
+        supplier_order_unit: "Tedarikçiden şu şekilde sipariş edilebilir:"
+        group_order_granularity: "Aşağıdaki ülkelerdeki üyelerimiz için sipariş edilebilir:"
+        billing_unit: "Şu şekilde faturalandırılacaktır:"
+        price_unit: Fiyat birimi
+        minimum_order_quantity: Asgari sipariş miktarı
     errors:
       has_many_left: Bu %{collection} ile hala ilişkili!
       models:
@@ -244,6 +282,8 @@ tr:
             name:
               taken: isim zaten alınmış
               taken_with_unit: isim ve birim zaten alınmış
+            minimum_order_quantity:
+              only_integer: Tedarikçinin sipariş birimi “adet” ise, bu değer bir tamsayı olmalıdır
         supplier:
           attributes:
             shared_sync_method:
@@ -252,6 +292,8 @@ tr:
           attributes:
             done:
               exclusion: tamamlanmış görevler tekrarlanamaz
+        bank_account:
+          invalid_start_date: geçerli bir tarih olmalıdır; örneğin 2024-01-15
     models:
       article: Ürün
       article_category: Kategori
@@ -276,6 +318,7 @@ tr:
       task: Görev
       user: Kullanıcı
       workgroup: Çalışma grubu
+      article_version: Makale
   admin:
     access_to: Erişim sağla
     base:
@@ -300,6 +343,7 @@ tr:
       form:
         title_edit: Banka hesabını düzenle
         title_new: Yeni banka hesabı ekle
+        hint_import_start_date: Bankanın işlem göndermeye başlaması gereken tarih. Yalnızca bu hesaptan henüz hiçbir veri içe aktarılmamışsa geçerlidir; son 12 aya dönülmesini istiyorsanız bu alanı boş bırakın.
     bank_gateways:
       form:
         title_edit: Banka geçidini düzenle
@@ -391,6 +435,7 @@ tr:
       form:
         create_ordergroup: Aynı adı taşıyan bir sipariş grubu oluşturun ve kullanıcıyı ekleyin.
         send_welcome_mail: Kullanıcıya hoş geldiniz e-postası gönderin.
+        attachment_hint: Yalnızca JPEG, PNG ve PDF formatları kabul edilir.
       index:
         first_paragraph: Burada %{url}, düzenleyebilir ve silebilirsiniz.
         new_user: Yeni kullanıcı oluşturabilir
@@ -485,6 +530,7 @@ tr:
       parse_upload:
         no_file: Lütfen yüklemek için bir dosya seçin.
         notice: "%{count} ürün başarıyla analiz edildi."
+        articles_without_order_number: "%{count} makalelerinde sipariş numarası bulunmadığından, bunlar göz ardı edildi."
       update_all:
         notice: Tüm ürünler ve fiyatlar güncellendi.
       update_sel:
@@ -494,6 +540,10 @@ tr:
         notice_unavail: Tüm seçili ürünler uygun değil olarak ayarlandı.
       update_sync:
         notice: Tüm ürünler ve fiyatlar güncellendi.
+      sync:
+        exceeds_shared_supplier_article_sync_limit: Uzak tedarikçinin mevcut yapılandırma ('%{sync_method}') ile senkronize edilecek çok fazla ürünü bulunmaktadır; lütfen bunun yerine '%{import_sync_method}' kullanacak şekilde yapılandırın.
+      complete_units_migration:
+        notice: Makaleler başarıyla aktarıldı
     destroy_active_article:
       drop: sil
       note: "%{article} mevcut siparişlerde kullanılıyor ve silinemez. Lütfen önce ... ürünleri siparişlerden %{drop_link} kaldırın."
@@ -505,6 +555,7 @@ tr:
     form:
       title_edit: Ürün düzenle
       title_new: Yeni ürün ekle
+      per: her
     index:
       change_supplier: Tedarikçi değiştir
       download: Ürünleri indir
@@ -522,6 +573,7 @@ tr:
       search_placeholder: Ad ...
       title: "%{supplier} ürünleri (%{count})"
       upload: Ürünleri yükle
+      migrate_units: Eski makale birimlerini taşıma
     model:
       error_in_use: "%{article}, bir mevcut siparişin parçası olduğu için silinemiyor!"
       error_nosel: Hiçbir ürün seçmediniz
@@ -560,6 +612,8 @@ tr:
       file_label: Lütfen uyumlu bir dosya seçin
       options:
         outlist_absent: Yüklenen dosyada olmayan ürünleri sil.
+        activate_unit_migration: Birim taşıma özelliğini yeniden etkinleştirin.
+        delete_unavailable: Erişilemeyen makaleleri silin.
       sample:
         juices: Meyve suları
         nuts: Kuruyemişler
@@ -573,6 +627,20 @@ tr:
       text_1: '%{supplier} ürünlerini güncellemek için bir elektronik tablo yükleyebilirsiniz. Excel (xls, xlsx) ve OpenOffice (ods) tabloları kabul edilir, virgülle ayrılmış dosyalar da kabul edilir (csv, utf-8 kodlamalı "; " ile ayrılmış sütunlar). Sadece ilk sayfa içe aktarılacak ve sütunlar aşağıdaki sıraya göre olmalıdır:'
       text_2: Burada gösterilen satırlar örneklerdir. İlk sütunda "x" olduğunda, ürün listeden çıkarılır ve silinir. Bu, örneğin tedarikçiyle ürünler müsait olmadığında birçok ürünü hızlı bir şekilde kaldırmak için elektronik tabloyu düzenlemenize ve çıkarmanıza izin verir. Kategori, Foodsoft kategori listenize eşleştirilecek (hem kategori adı hem de içe aktarma adlarıyla).
       title: "%{supplier} ürünlerini yükle"
+    prepare_units_migration:
+      explanation: "Devam etmeden önce bir yedekleme dosyasını indirmeniz şiddetle tavsiye edilir:\n"
+      title: "%{supplier} tablosundaki kayıtları taşıyın"
+      download: Makalelerin yedeklemesini indir
+      migrate_units: Bir sonraki adım
+    migrate_units:
+      title: "%{supplier} tablosundaki kayıtları taşıyın"
+      explanation: "Bu işlem, makaleleri yeni ve daha çok yönlü biçimine aktarmaya çalışacaktır. İsterseniz, devam etmeden önce önerilen değişiklikleri uygulayabilirsiniz.\n"
+      column_headers:
+        apply: Dönüştür
+        original_plaintext_unit: Orijinal düz metin birimi
+        affected_articles: Etkilenen makaleler
+        contains: İçindekiler
+      run_migration: Göç işlemini şimdi çalıştır
   bank_account_connector:
     confirm: Lütfen %{code} kodunu onaylayın.
     fields:
@@ -625,6 +693,9 @@ tr:
       use_nick: Gerçek adlar yerine takma adları göster ve kullan. Bu seçeneği etkinleştirdiğinizde, her kullanıcının bir takma adı olup olmadığını kontrol edin.
       use_self_service: Seçili dengeleme (balancing) işlevlerini üyeler kendileri kullanabilirler.
       webstats_tracking_code: Web analitiği için takip kodu (Piwik veya Google analytics gibi). Takip etmek istemiyorsanız boş bırakın.
+      tolerance_is_costly: Etkinleştirildiğinde, tolerans, açık üye emrinin toplam fiyatına dahil edilir.
+      use_financial_links: Bu özellik etkinleştirildiğinde, ilgili finansal işlemleri, faturaları ve banka işlemlerini gruplandırabilen finansal bağlantı oluşturma seçenekleri görüntülenecektir. Ayrıca, foodcoop işlemleri oluşturma seçenekleri de görüntülenecektir (bu işlemler herhangi bir sipariş grubuna atanmamıştır, ancak çift kayıtlı muhasebe için dengeleme kayıtları işlevi görür).
+      profile_data_public_by_default: Yeni bir kullanıcı oluşturulurken, “Telefon numarası / E-posta / Ad, diğer üyeler tarafından görülebilir” gizlilik seçenekleri varsayılan olarak işaretli olacaktır. Takma adlar devre dışı bırakılmış olsa bile, ad her halükarda görünür olacaktır.
     keys:
       applepear_url: Elma sistemi yardım URL'si
       charge_members_manually: Üyeleri manuel olarak şarj et
@@ -683,6 +754,9 @@ tr:
       use_nick: Takma ad kullan
       use_self_service: Kendi kendine (self service) hizmet kullan
       webstats_tracking_code: Takip kodu
+      disable_members_overview: Üye listesini devre dışı bırak
+      use_financial_links: Finansal bağlantıları ve Foodcoop işlemlerini kullanın
+      profile_data_public_by_default: Profil verileri varsayılan olarak başkaları tarafından görülebilir
     tabs:
       applications: Uygulamalar
       foodcoop: Foodcoop
@@ -783,6 +857,7 @@ tr:
     not_found:
       text: Bu sayfa mevcut değil, üzgünüz!
       title: Sayfa bulunamadı
+    step_error: "%{granularity} değerinin katı olan ve >=%{min} değerine eşit veya daha büyük bir sayı girin."
   finance:
     balancing:
       close:
@@ -798,6 +873,8 @@ tr:
         first_paragraph: "Sipariş tamamlandığında, tüm grup hesapları güncellenecektir.<br />Hesaplar şu şekilde tahsil edilecektir:"
         or_cancel: ya da muhasebeye geri dön
         title: Siparişi tamamla
+        create_financial_link: Yeni işlemler için ortak bir finansal bağlantı oluşturun.
+        create_foodcoop_transaction: Tersine çevrilmiş tutarla (%{sum}) bir foodcoop işlemi oluşturun.
       edit_note:
         title: Sipariş notunu düzenle
       edit_results_by_articles:
@@ -879,6 +956,7 @@ tr:
         assign_unlinked_transactions: İşlemleri Ata
         import_transactions: İçe Aktar
         title: "%{name} için Banka İşlemleri (%{balance})"
+        import_transactions_reconfigured: Yeniden yapılandırma ve içe aktarma
       show:
         add_financial_link: Finansal bağlantı ekle
         belongs_to_supplier: tedarikçiye ait
@@ -927,6 +1005,8 @@ tr:
         new_financial_transaction: Yeni finansal işlem
         title: Finansal bağlantı %{number}
         type: Tip
+        remove_from_link: Bağlantıdan kaldır
+        remove_from_link_confirm: Bu işlem, işlemi silmez; yalnızca bağlantıdan kaldırır. Devam etmek istiyor musunuz?
     financial_transactions:
       controller:
         create:
@@ -942,6 +1022,7 @@ tr:
         last_updated_at: "(son güncelleme %{when} tarihinden önce)"
         new_transaction: Yeni işlem oluştur
         title: "%{name} için hesap özeti"
+        title_foodcoop: Foodcoop hesap özeti
       index_collection:
         show_groups: Hesapları yönet
         title: Finansal işlemler
@@ -994,6 +1075,13 @@ tr:
         invoices_sum: Toplam tutar
         invoices_text: Referans
         title: Ödenmemiş faturalar
+        pay: Seçilen faturaları ödemek
+      controller:
+        pay:
+          multiple_bank_gateways: Seçilen faturalar birden fazla banka ödeme ağ geçidine aittir; lütfen bunları ayrı ayrı ödeyin.
+          no_gateway_for_invoices: Seçilen faturaların hiçbiri banka ödeme ağ geçidi üzerinden ödenemez.
+          no_invoices: Lütfen en az bir fatura seçin.
+          payment_pending: Seçilen faturalar için yapılan ödeme halihazırda bankaya gönderilmiştir.
     ordergroups:
       index:
         new_financial_link: Yeni finansal bağlantı ekle
@@ -1006,6 +1094,14 @@ tr:
         new_transaction: Yeni işlem
     update:
       notice: Fatura güncellendi
+    bank_gateways:
+      callback:
+        error:
+          expired: Bu ödeme bağlantısının süresi dolmuştur.
+          invalid: Bu ödeme bağlantısı geçerli değil.
+          unknown: Bu ödeme bağlantısı bilinmiyor.
+          used: Bu ödeme bağlantısı daha önce kullanıldı.
+        notice: "%{count} yeni işlemler içe aktarıldı"
   foodcoop:
     ordergroups:
       index:
@@ -1066,6 +1162,7 @@ tr:
       units: Birimler
       units_full: Dolu birimler
       units_total: Toplam birimler
+      hide_article_info: Devam et
     index:
       closed_orders:
         more: daha fazla...
@@ -1137,6 +1234,11 @@ tr:
     tasks:
       required_users: "%{count} üye daha gerekiyor!"
       task_title: "%{name} (%{duration} saat)"
+    unit_conversion_fields:
+      title: Birimleri dönüştür
+      disabled_title: Birim dönüştürülemez
+      cancel: İptal et
+      apply: Başvur
   home:
     apple_bar:
       desc: "Bu, sipariş grubunuzdaki tamamlanan görevlerin sipariş hacmi ile Foodcoop ortalaması arasındaki oranını gösterir. Uygulamada: Her %{amount} toplam sipariş için bir görev yapmalısınız!"
@@ -1229,6 +1331,7 @@ tr:
       footer_2_foodsoft: "Foodsoft: %{url}"
       footer_3_homepage: "Foodcoop: %{url}"
       footer_4_help: "Yardım: %{url}"
+      help: Yardım
     foodsoft: Foodsoft
     footer:
       revision: revizyon %{revision}
@@ -1238,6 +1341,7 @@ tr:
       ordergroup: Benim sipariş grubum
       profile: Profili düzenle
       reference_calculator: Referans Hesaplayıcı
+      demo_mode: Demo modu!
     logo: "<span>food</span>soft"
   lib:
     render_pdf:
@@ -1384,6 +1488,9 @@ tr:
 
 
         %{foodcoop} adına saygılarımızla.
+    failure_in_unattended_bank_import:
+      subject: bankgateway "%{bankgateway}" içe aktarma işlemi başarısız oldu!
+      text: "Sayın %{user},\n\nHata veren \"%{bankgateway}\" adlı banka ağ geçidi içe aktarma işinin gözetimsiz kullanıcısı sizsiniz.\n"
   messages_mailer:
     foodsoft_message:
       footer: |
@@ -1409,6 +1516,7 @@ tr:
       error_price: belirtilmeli ve geçerli bir fiyata sahip olmalıdır
     user:
       no_ordergroup: sıfır sipariş grubu
+      invalid_mime: geçersiz bir MIME türü içeriyor (%{mime})
     group_order_article:
       order_closed: Sipariş kapatıldı ve değiştirilemez.
   navigation:
@@ -1426,6 +1534,7 @@ tr:
       stock: Stok
       suppliers: Tedarikçiler/ürünler
       title: Ürünler
+      article_units: Ürün birimleri
     dashboard: Kontrol Paneli
     finances:
       accounts: Hesapları Yönet
@@ -1443,6 +1552,7 @@ tr:
       ordering: Sipariş Ver!
       pickups: Teslim Günleri
       title: Siparişler
+      self_service: Self-servis
     tasks: Görevler
     workgroups: Çalışma Grupları
   number:
@@ -1488,6 +1598,7 @@ tr:
       name: İsim
       number: Numara
       to_address: Gönderim adresi
+      unit: Birim
     finish:
       notice: Sipariş kapatıldı.
     form:
@@ -1518,6 +1629,7 @@ tr:
       stock: Stok
       warning_ordered: "Uyarı: Kırmızı olarak işaretlenen ürünler bu açık siparişte zaten sipariş edildi. Burada işaretini kaldırırsanız, tüm bu ürünlerin mevcut siparişleri silinecektir. Devam etmek için aşağıdaki onaylayın."
       warning_ordered_stock: "Uyarı: Kırmızı olarak işaretlenen ürünler bu açık stok siparişinde zaten sipariş edildi/satın alındı. Burada seçimleri kaldırırsanız, tüm bu ürünlerin mevcut siparişleri/satı nalımları silinecek ve bunlar hesaba katılmayacaktır. Devam etmek için aşağıda onay verin."
+      error_invalid: Siparişte hatalar var.
     new:
       title: Yeni sipariş oluştur
     receive:
@@ -1607,6 +1719,13 @@ tr:
     articles_by:
       price: Toplam fiyat
       price_sum: Toplam
+      ordered_in_total: Toplam sipariş miktarı
+      received_in_total: Toplamda alınan
+      received_negative_diff: Çok az alındı
+      received_positive_diff: Çok fazla geldi
+      fetched_negative_diff: Sipariş edilenden daha az teslim alındı
+      fetched_positive_diff: Sipariş edilenden fazlası teslim alındı
+      corrections_details_header: Şu ana kadar yapılan ayrıntılı düzeltmeler
     group:
       access: Erişim
       activated: aktifleştirildi
@@ -1645,6 +1764,15 @@ tr:
       messagegroups: Mesaj gruplarına katılın veya ayrılın
     workgroup_members:
       title: Grup üyelikleri
+    article_fields_units:
+      custom_unit: Özel
+      unit: Birim
+      unit_ratios: İçindekiler
+      add_ratio: İçerik ekle
+      warn_about_needless_custom_unit: Açılır menüde uygun birimler varken, özel düz metin birimlerini kullanmaktan kaçının. (Açılır menüden birim seçmek, diğer sistemlerle uyumluluğu sağlar ve bu birimlerin otomatik olarak başka birimlere dönüştürülmesini mümkün kılar.)
+    article_unit_ratio:
+      remove: İçeriği kaldır
+      per: her
   simple_form:
     error_notification:
       default_message: Hatalar bulundu. Lütfen formu kontrol edin.
@@ -1663,6 +1791,8 @@ tr:
           price: "<ul><li>Fiyat değişiklikleri yasaktır.</li><li>Gerektiğinde, %{stock_article_copy_link}.</li></ul>"
       supplier:
         min_order_quantity: Sipariş vermek için gerekli minimum miktar sipariş sırasında gösterilir ve sipariş vermenizi teşvik etmelidir.
+        remote_order_method: Siparişin tedarikçiye nasıl otomatik olarak gönderilebileceği.
+        remote_order_url: '"ftp://user:password@example.org" gibi bir URL.'
       task:
         duration: Görev ne kadar sürede tamamlanacak, 1-3 saat
         required_users: Toplam kaç kullanıcıya ihtiyaç var?
@@ -1698,7 +1828,8 @@ tr:
     required:
       mark: "*"
       text: zorunlu
-    "yes": "Evet"
+    yes: "Evet"
+    no: Hayır
   stock_takings:
     create:
       notice: Envanter başarıyla oluşturuldu.
@@ -1803,12 +1934,17 @@ tr:
       last_orders: Son siparişler
       new_delivery: Yeni teslimat
       show_deliveries: Tümünü göster
+      share: Paylaş
+      remove_share: Paylaşımı kaldır
+      confirm_remove_share: Bu tedarikçinin makalelerini paylaşmayı gerçekten durdurmak istiyor musunuz? (Daha sonra tekrar paylaşmaya karar verirseniz, erişim hakkı olması gerektiğini düşündüğünüz tüm abonelere yeni bağlantıyı yeniden göndermeniz gerekecektir.)
     update:
       notice: Tedarikçi güncellendi
     import_search_results:
       action_import: İçe aktar
       already_imported: içe aktarıldı
       not_found: Ürün bulunamadı
+    remote_order_methods:
+      email: E-posta
   tasks:
     accept:
       notice: Görevi kabul ettiniz
@@ -1911,3 +2047,49 @@ tr:
   time:
     formats:
       foodsoft_datetime: "%d.%b.%Y %H:%M"
+  bank_gateway_connector:
+    insecure_gateway_url: Banka ağ geçidi https ile yapılandırılmamış.
+    invalid_gateway_url: Banka ağ geçidi, geçerli bir URL ile yapılandırılmamış.
+    invalid_result_url: Banka ağ geçidi, kullanılamaz bir referans döndürdü.
+    no_location: Banka ağ geçidi bir yönlendirme geri döndürmedi.
+  feedback:
+    create:
+      notice: Geri bildiriminiz başarıyla gönderildi. Çok teşekkürler!
+    new:
+      first_paragraph: Bir hata mı buldunuz? Önerileriniz mi var? Fikirleriniz mi var? Yorumlarınız mı var? Her türlü geri bildiriminizi memnuniyetle dinleriz.
+      second_paragraph: Foodsoft Ekibi’nin yalnızca yazılımın bakımından sorumlu olduğunu lütfen unutmayın. Foodcoop’unuzun organizasyonuyla ilgili sorularınız için lütfen ilgili irtibat kişisiyle iletişime geçin.
+      send: Gönder
+      title: Geri bildirimde bulunun
+  foodsoft_file:
+    invalid_unit: '"%{unit}" geçerli bir birim değildir (makale: %{article})'
+  self_service:
+    index:
+      title: Self-servis
+      availability: Stok Durumu
+      transactions: İşlemler
+    pickup:
+      availability: Stok Durumu
+      fetched: Alındı
+    transactions:
+      date: Tarih
+      amount: Değer
+      transaction_text: İşlem metni
+  article_units:
+    index:
+      search: Birim/sembol araması
+      only_recommended: Yalnızca tavsiye edilir
+    rows:
+      request_translation: Bu birim için mevcut bir çeviri bulunmamaktadır. Bu birimin yaygın olarak kullanılabileceğini düşünüyorsanız, yeni bir GitHub sorunu oluşturmak için buraya tıklayın.
+    create_link:
+      add: Ekle
+    destroy_link:
+      delete: Sil
+      confirm: Bu madde birimini gerçekten kaldırmak istiyor musunuz? (Bu birimi kullanan mevcut maddeler değişmeyecek, ancak yeni maddelerde bu birimi kullanmak mümkün olmayacaktır.)
+    create:
+      success: "%{name} ürün birimi başarıyla eklendi."
+    destroy:
+      success: "%{name} adlı makale birimi başarıyla kaldırıldı."
+  supplier_shares:
+    share_link:
+      not_shared: Tedarikçinin ürünleri şu anda kimseyle paylaşılmamaktadır.
+      share_link_copied_to_clipboard: Paylaşım bağlantısı panoya kopyalandı.
