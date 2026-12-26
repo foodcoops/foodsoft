@@ -25,6 +25,15 @@ nl:
         unit_quantity: Colligrootte
         unit_quantity_short: Colli
         units: Eenheden
+        id: Foodsoft-ID
+        custom_unit: Aangepaste eenheid
+        supplier_order_unit: te bestellen bij de leverancier per (stuk)
+        ratios_to_supplier_order_unit: Inhoud
+        minimum_order_quantity: Minimale bestelhoeveelheid
+        billing_unit: gefactureerd per (eenheid)
+        group_order_granularity: leden kunnen per (aantal) bestellen
+        group_order_unit: leden kunnen per (eenheid) bestellen
+        price_unit: per (prijseenheid)
       article_category:
         description: Namen importeren
         name: Naam
@@ -33,6 +42,18 @@ nl:
         price: Nettoprijs
         tax: BTW
         unit_quantity: Colligrootte
+        availability: Is het artikel beschikbaar?
+        name: Naam
+        note: Opmerking
+        origin: Herkomst
+        manufacturer: Fabrikant
+        order_number: Bestelnummer
+        article_category: Categorie
+        supplier_order_unit: Te bestellen bij de leverancier via
+        group_order_granularity: Te bestellen voor leden in
+        billing_unit: Wordt in rekening gebracht per
+        price_unit: Prijseenheid
+        minimum_order_quantity: Minimale bestelhoeveelheid
       bank_account:
         import_start_date: Startdatum voor import
         balance: Tegoed
@@ -148,6 +169,7 @@ nl:
         units_to_order: Bestelde eenheden
         units_to_order_short: Besteld
         update_global_price: Huidige prijs overal bijwerken
+        article_version: Artikel
       order_comment:
         text: Commentaar voor deze bestelling toevoegen…
       ordergroup:
@@ -195,6 +217,9 @@ nl:
         remote_auto_sync: Synchronisatie automatisch uitvoeren (dagelijks)
         shared_sync_method: Hoe synchroniseren
         url: Homepage
+        remote_order_method: Bestelwijze
+        remote_order_url: Bestel-URL
+        supplier_remote_source: Externe leverancier
       supplier_category:
         name: Naam
         description: Beschrijving
@@ -239,6 +264,11 @@ nl:
         role_pickups: Ophaaldagen
         role_suppliers: Leveranciers
         user_tokens: Leden
+      article_unit:
+        code: Eenheidscode volgens de aanbeveling van de Economische Commissie van de Verenigde Naties (UNECE)
+        code_short: Code
+        symbol: Symbool
+        description: Beschrijving
     errors:
       has_many_left: is nog met een %{collection} verbonden!
       models:
@@ -249,6 +279,8 @@ nl:
             name:
               taken: naam bestaat al
               taken_with_unit: de combinatie van naam en eenheid bestaat al
+            minimum_order_quantity:
+              only_integer: Moet een geheel getal zijn als de besteleenheid van de leverancier ‘per stuk’ is
         supplier:
           attributes:
             shared_sync_method:
@@ -281,6 +313,7 @@ nl:
       task: Taak
       user: Gebruiker
       workgroup: Werkgroep
+      article_version: Artikel
   admin:
     access_to: toegang tot
     base:
@@ -326,7 +359,7 @@ nl:
         schedule_title: Bestelrooster
       tab_security:
         default_roles_title: Toegang tot
-        default_roles_paragraph: 'Ieder lid van de foodcoop heeft standaard toegang tot de volgende onderdelen:'
+        default_roles_paragraph: "Ieder lid van de foodcoop heeft standaard toegang tot de volgende onderdelen:"
       tab_tasks:
         periodic_title: Periodieke taken
       tabs:
@@ -365,7 +398,7 @@ nl:
         title: E-mailproblemen
     ordergroups:
       destroy:
-        error: 'Huishouden kon niet als verwijderd gemarkeerd worden: %{error}'
+        error: "Huishouden kon niet als verwijderd gemarkeerd worden: %{error}"
         notice: Huishouden is gemarkeerd als verwijderd
       edit:
         title: Huishouden bewerken
@@ -376,7 +409,7 @@ nl:
         first_paragraph: Hier kun je %{url} toevoegen, bewerken en verwijderen.
         new_ordergroup: een nieuw huishouden
         new_ordergroups: nieuwe huishoudens
-        second_paragraph: 'Let op het onderscheid tussen <em>werkgroep</em> en <em>huishouden</em>: een huishouden heeft een rekening en kan bestellen; in een <em>%{url}</em> (bijv. sorteergroep) werken leden samen om taken te vervullen. Leden kunnen slechts lid zijn van één huishouden, maar van meerdere werkgroepen.'
+        second_paragraph: "Let op het onderscheid tussen <em>werkgroep</em> en <em>huishouden</em>: een huishouden heeft een rekening en kan bestellen; in een <em>%{url}</em> (bijv. sorteergroep) werken leden samen om taken te vervullen. Leden kunnen slechts lid zijn van één huishouden, maar van meerdere werkgroepen."
         title: Huishoudens
         workgroup: werkgroep
       new:
@@ -390,7 +423,7 @@ nl:
       controller:
         sudo_done: Je bent nu aangemeld als %{user}. Wees voorzichtig, en vergeet niet af te melden als je klaar bent!
       destroy:
-        error: 'Gebruiker kon niet verwijderd worden: %{error}'
+        error: "Gebruiker kon niet verwijderd worden: %{error}"
         notice: Gebruiker is verwijderd
       edit:
         title: Lid bewerken
@@ -407,7 +440,7 @@ nl:
       new:
         title: Nieuwe gebruiker toevoegen
       restore:
-        error: 'Gebruiker kon niet opnieuw actief gemaakt worden: %{error}'
+        error: "Gebruiker kon niet opnieuw actief gemaakt worden: %{error}"
         notice: Gebruiker is opnieuw actief
       show:
         confirm_sudo: Als je doorgaat, neem je de identiteit aan van gebruiker %{user}. Vergeet hierna niet af te melden!
@@ -421,7 +454,7 @@ nl:
         show_email_problems: E-mailproblemen bekijken
     workgroups:
       destroy:
-        error: 'Werkgroep kon niet verwijderd worden: %{error}'
+        error: "Werkgroep kon niet verwijderd worden: %{error}"
         notice: Werkgroep is verwijderd
       edit:
         title: Werkgroep bewerken
@@ -433,7 +466,7 @@ nl:
         new_workgroup: Nieuwe werkgroep
         new_workgroups: nieuwe werkgroepen
         ordergroup: huishouden
-        second_paragraph: 'Let op het verschil tussen een <em>groep</em> en een <em>huishouden</em>: een <em>%{url}</em> heeft een tegoed en kan bestellen. In een werkgroep (bijv. ''sorteergroep'') organiseren zich de leden met behulp van taken en berichten. Gebruikers kunnen slechts lid zijn van één huishouden, maar van meerdere werkgroepen.'
+        second_paragraph: "Let op het verschil tussen een <em>groep</em> en een <em>huishouden</em>: een <em>%{url}</em> heeft een tegoed en kan bestellen. In een werkgroep (bijv. 'sorteergroep') organiseren zich de leden met behulp van taken en berichten. Gebruikers kunnen slechts lid zijn van één huishouden, maar van meerdere werkgroepen."
         title: Werkgroepen
       new:
         title: Werkgroep toevoegen
@@ -461,7 +494,7 @@ nl:
     create:
       notice: Categorie is opgeslagen
     destroy:
-      error: 'Categorie kon niet gewist worden: %{message}'
+      error: "Categorie kon niet gewist worden: %{message}"
     edit:
       title: Categorie bewerken
     index:
@@ -473,7 +506,7 @@ nl:
       notice: Categorie is bijgewerkt.
   articles:
     article:
-      last_update: 'laatst bijgewerkt: %{last_update} | bruto: %{gross_price}'
+      last_update: "laatst bijgewerkt: %{last_update} | bruto: %{gross_price}"
     articles:
       confirm_delete: Weet je zeker dat je alle artikelen wilt verwijderen?
       option_available: Artikelen beschikbaar maken
@@ -488,10 +521,11 @@ nl:
         notice: "Er zijn %{count} nieuwe artikelen opgeslagen."
       error_invalid: Er zijn artikelen die een fout hebben
       error_nosel: Geen artikelen geselecteerd
-      error_update: 'Er trad een fout op bij het bijwerken van artikel ''%{article}'': %{msg}'
+      error_update: "Er trad een fout op bij het bijwerken van artikel '%{article}': %{msg}"
       parse_upload:
         no_file: Een bestand om te uploaden kiezen.
         notice: "%{count} artikelen zijn geanalyseerd"
+        articles_without_order_number: De artikelen met %{count} hadden geen bestelnummer en werden daarom genegeerd.
       update_all:
         notice: Alle artikelen en prijzen zijn bijgewerkt.
       update_sel:
@@ -501,17 +535,22 @@ nl:
         notice_unavail: Alle geselecteerde artikelen zijn onbeschikbaar gemaakt.
       update_sync:
         notice: Alle artikelen en prijzen zijn bijgewerkt.
+      sync:
+        exceeds_shared_supplier_article_sync_limit: De externe leverancier heeft te veel artikelen om te worden gesynchroniseerd met de huidige configuratie ('%{sync_method}'). Stel de configuratie zo in dat in plaats daarvan '%{import_sync_method}' wordt gebruikt.
+      complete_units_migration:
+        notice: Artikelen zijn succesvol gemigreerd
     destroy_active_article:
       drop: verwijderen
       note: "%{article} is deel van een lopende bestelling en kan niet verwijderd worden. Het artikel graag eerst uit de bestelling(en) %{drop_link}."
     edit_all:
-      note: 'Verplichte velden zijn: Naam, eenheid, (netto) prijs en bestelnummer.'
+      note: "Verplichte velden zijn: Naam, eenheid, (netto) prijs en bestelnummer."
       submit: Alle artikelen bijwerken
       title: Alle artikelen van %{supplier} bewerken
-      warning: 'Let op, alle artikelen worden bijgewerkt!'
+      warning: "Let op, alle artikelen worden bijgewerkt!"
     form:
       title_edit: Artikel bewerken
       title_new: Nieuw artikel toevoegen
+      per: per
     index:
       change_supplier: Leverancier wisselen
       download: Artikelen downloaden
@@ -529,6 +568,7 @@ nl:
       search_placeholder: Naam…
       title: Artikelen van %{supplier} (%{count})
       upload: Artikelen uploaden
+      migrate_units: Oude artikelgroepen migreren
     model:
       error_in_use: "%{article} kan niet gewist worden, want deze is deel van een lopende bestelling!"
       error_nosel: Je hebt geen artikelen geselecteerd
@@ -539,7 +579,7 @@ nl:
     sync:
       outlist:
         alert_used: Opgelet, %{article} wordt gebruikt in een lopende bestelling. Haal het eerst uit de bestelling.
-        body: 'De volgende artikelen zijn uit de lijst gehaald en worden <b>verwijderd</b>:'
+        body: "De volgende artikelen zijn uit de lijst gehaald en worden <b>verwijderd</b>:"
         body_ignored:
           one: Er is één artikel zonder artikelnummer overgeslagen.
           other: "%{count} artikelen zonder artikelnummer zijn overgeslagen."
@@ -550,7 +590,7 @@ nl:
       title: Artikelen met externe database synchroniseren
       unit_quantity_short: Colli
       update:
-        body: 'Ieder artikel wordt tweemaal getoond: oude waarden zijn grijs, en de tekstvelden bevatten de nieuwe waarden. Verschillen met de oude artikelen zijn geel gemarkeerd.'
+        body: "Ieder artikel wordt tweemaal getoond: oude waarden zijn grijs, en de tekstvelden bevatten de nieuwe waarden. Verschillen met de oude artikelen zijn geel gemarkeerd."
         title: Bijwerken…
         update_msg:
           one: Er moet één artikel bijgewerkt worden.
@@ -567,6 +607,8 @@ nl:
       file_label: Kies een compatibel bestand uit
       options:
         outlist_absent: Artikelen die niet in het bestand voorkomen, verwijderen.
+        activate_unit_migration: Schakel de migratie van eenheden opnieuw in.
+        delete_unavailable: Verwijder artikelen die niet beschikbaar zijn.
       sample:
         juices: Sappen
         nuts: Noten
@@ -580,6 +622,20 @@ nl:
       text_1: 'Hier kun je een spreadsheet uploaden om de artikelen van %{supplier} bij te werken. Spreadsheets van zowel Excel (xls, xlsx) als OpenOffice (ods) worden gelezen, evenals csv-bestanden (kolommen gescheiden door ";", utf-8 encoding). Alleen de eerste sheet wordt geïmporteerd, en kolommen worden verwacht in deze volgorde:'
       text_2: De rijen hier getoond zijn voorbeelden. Een “x” in de eerste kolom geeft aan dat het artikel niet meer beschikbaar is en zal worden verwijderd. Hiermee kun je snel meerdere artikelen tegelijk verwijderen. De categorie wordt vergeleken met de categorielijst van Foodsoft (zowel met de categorienaam als de bijbehorende importnamen).
       title: Artikelen uploaden voor %{supplier}
+    prepare_units_migration:
+      explanation: "Het wordt ten zeerste aangeraden om eerst een back-up te maken voordat u verdergaat:\n"
+      title: Artikelen uit %{supplier} migreren
+      download: Back-up van artikelen downloaden
+      migrate_units: Volgende stap
+    migrate_units:
+      title: Artikelen uit %{supplier} migreren
+      explanation: "Hiermee wordt geprobeerd de artikelen naar hun nieuwe, veelzijdigere indeling te migreren. Je kunt de voorgestelde wijzigingen aanpassen voordat je verdergaat, als je dat nodig acht.\n"
+      column_headers:
+        apply: Omrekenen
+        original_plaintext_unit: Oorspronkelijke eenheid in leesbare tekst
+        affected_articles: Betrokken artikelen
+        contains: Bevat
+      run_migration: Migratie nu uitvoeren
   bank_account_connector:
     confirm: Code %{code} bevestigen.
     fields:
@@ -639,6 +695,7 @@ nl:
       profile_data_public_by_default: Wanneer een nieuwe gebruiker wordt aangemaakt, worden de privacy opties "Telefoonnummer / E-mail / Naam is zichtbaar voor andere leden", standaard geactiveerd. Als de "Bijnaam" optie niet actief is, wordt de "Naam" altijd getoond.
       use_self_service: Wanneer dit aan staat, kan iedereen zelf financiële transacties toevoegen.
       webstats_tracking_code: Tracking code voor bezoeker statistieken (zoals Piwik of Google analytics). Leeg laten als geen tracking gewenst is.
+      tolerance_is_costly: Indien deze optie is ingeschakeld, wordt de tolerantie meegenomen in de totale prijs van een openstaande order van een lid.
     keys:
       applepear_url: Appelsysteem uitleg URL
       charge_members_manually: Leden handmatig afrekenen
@@ -698,6 +755,8 @@ nl:
       use_nick: Bijnamen gebruiken
       use_self_service: Zelf-service
       webstats_tracking_code: Tracking code
+      use_financial_links: Gebruik financiële koppelingen en transacties via de voedselcoöperatie
+      profile_data_public_by_default: Profielgegevens zijn standaard zichtbaar voor anderen
     tabs:
       applications: Apps
       foodcoop: Foodcoop
@@ -711,7 +770,7 @@ nl:
       tasks: Taken
   deliveries:
     add_stock_change:
-      how_many_units: 'Hoeveel eenheden (%{unit}) leveren? Voorraadartikel: %{name}.'
+      how_many_units: "Hoeveel eenheden (%{unit}) leveren? Voorraadartikel: %{name}."
     create:
       notice: Levering is aangemaakt. Vergeet niet een factuur toe te voegen!
     destroy:
@@ -727,7 +786,7 @@ nl:
       title_select_stock_articles: 1. Kies voorraadartikelen
     index:
       confirm_delete: Zeker weten?
-      new_delivery: 'Nieuwe levering maken voor %{supplier}'
+      new_delivery: "Nieuwe levering maken voor %{supplier}"
       title: "%{supplier} leveringen"
     invoice_amount: Factuurbedrag
     invoice_net_amount: Netto factuurbedrag
@@ -758,21 +817,21 @@ nl:
       carry_over: Saldooverdracht
       expense: Uitgaven
       filename: Financieel overzicht %{begin}-%{end}
-      financial_transactions: 'Transacties: %{name}'
+      financial_transactions: "Transacties: %{name}"
       general: Algemeen
       group_transactions: Transacties van de bestelgroepen
       income: Ontvangsten
       invoices: Facturen
-      period: 'Periode: %{begin} tot %{end}'
+      period: "Periode: %{begin} tot %{end}"
       sum: Totaal
       title: Financieel overzicht
     order_by_articles:
       filename: Bestelling %{name}-%{date} - Artikellijst
-      title: 'Artikellijst van bestelling: %{name}, gesloten op %{date}'
+      title: "Artikellijst van bestelling: %{name}, gesloten op %{date}"
     order_by_groups:
       filename: Bestelling %{name}-%{date} - Huishoudenslijst
       sum: Som
-      title: 'Huishoudenslijst van bestelling: %{name}, gesloten op %{date}'
+      title: "Huishoudenslijst van bestelling: %{name}, gesloten op %{date}"
     order_fax:
       filename: Bestelling %{name}-%{date} - Fax
       rows:
@@ -786,11 +845,11 @@ nl:
     order_matrix:
       filename: Bestelling %{name}-%{date} - Sorteermatrix
       heading: Artikeloverzicht (%{count})
-      title: 'Sorteermatrix van bestelling: %{name}, gesloten op %{date}'
+      title: "Sorteermatrix van bestelling: %{name}, gesloten op %{date}"
   errors:
     general: Er is een probleem opgetreden.
     general_again: Er is een fout opgetreden. Probeer het opnieuw.
-    general_msg: 'Er is een probleem opgetreden: %{msg}'
+    general_msg: "Er is een probleem opgetreden: %{msg}"
     internal_server_error:
       text1: Een onverwachte fout is opgetreden. Sorry!
       text2: We zijn op de hoogte gesteld. Als het probleem blijft bestaan, neem dan gerust contact op.
@@ -798,21 +857,24 @@ nl:
     not_found:
       text: Deze pagina bestaat niet, sorry!
       title: Pagina niet gevonden
+    step_error: Voer een getal in dat groter is dan of gelijk is aan %{min} en dat een veelvoud is van %{granularity}.
   finance:
     balancing:
       close:
-        alert: 'Er trad een fout op bij het afrekenen: %{message}'
+        alert: "Er trad een fout op bij het afrekenen: %{message}"
         notice: Bestelling is succesvol afgerekend, de tegoeden van de leden zijn bijgewerkt.
       close_all_direct_with_invoice:
-        notice: '%{count} bestellingen zijn afgerekend.'
+        notice: "%{count} bestellingen zijn afgerekend."
       close_direct:
-        alert: 'Bestelling kan niet afgerekend worden: %{message}'
+        alert: "Bestelling kan niet afgerekend worden: %{message}"
         notice: Bestelling is afgerekend.
       confirm:
         clear: Afrekenen
-        first_paragraph: 'Wanneer de bestelling afgerekend wordt, worden alle tegoeden van huishoudens bijgewerkt.<br />De tegoeden worden als volgt belast:'
+        first_paragraph: "Wanneer de bestelling afgerekend wordt, worden alle tegoeden van huishoudens bijgewerkt.<br />De tegoeden worden als volgt belast:"
         or_cancel: of terug naar balans
         title: Bestelling afrekenen
+        create_financial_link: Maak een gemeenschappelijke financiële koppeling aan voor de nieuwe transacties.
+        create_foodcoop_transaction: Maak een Foodcoop-transactie aan met het omgekeerde bedrag (%{sum}).
       edit_note:
         title: Bewerk ordernotitie
       edit_results_by_articles:
@@ -833,14 +895,14 @@ nl:
         title: Gesloten bestellingen
       invoice:
         edit: Factuur bewerken
-        invoice_amount: 'Factuurbedrag:'
-        invoice_date: 'Factuurdatum:'
-        invoice_number: 'Factuurnummer:'
+        invoice_amount: "Factuurbedrag:"
+        invoice_date: "Factuurdatum:"
+        invoice_number: "Factuurnummer:"
         minus_refund_calculated: "- statiegeld berekend:"
         new: factuur toevoegen
-        new_body: 'Een factuur aan deze bestelling toevoegen:'
+        new_body: "Een factuur aan deze bestelling toevoegen:"
         plus_refund_credited: "+ statiegeld teruggekregen:"
-        refund_adjusted_amount: 'bedrag gecorrigeerd voor statiegeld:'
+        refund_adjusted_amount: "bedrag gecorrigeerd voor statiegeld:"
       new:
         alert: Opgelet, bestelling is al afgerekend
         articles_overview: Artikeloverzicht
@@ -871,19 +933,19 @@ nl:
       summary:
         changed: Waarden zijn gewijzigd!
         duration: Van %{starts} tot %{ends}
-        fc_amount: 'Verkoopwaarde:'
+        fc_amount: "Verkoopwaarde:"
         fc_profit: FC overschot
-        gross_amount: 'Bruto waarde:'
-        groups_amount: 'Totaal huishoudens:'
-        net_amount: 'Netto waarde:'
+        gross_amount: "Bruto waarde:"
+        groups_amount: "Totaal huishoudens:"
+        net_amount: "Netto waarde:"
         reload: Samenvatting verversen
-        with_extra_charge: 'inclusief marge:'
-        without_extra_charge: 'zonder marge:'
+        with_extra_charge: "inclusief marge:"
+        without_extra_charge: "zonder marge:"
     bank_accounts:
       assign_unlinked_transactions:
-        notice: '%{count} transacties hebben een link toegewezen gekregen'
+        notice: "%{count} transacties hebben een link toegewezen gekregen"
       import:
-        notice: '%{count} nieuwe transacties zijn geïmporteerd'
+        notice: "%{count} nieuwe transacties zijn geïmporteerd"
         no_import_method: Voor deze bankrekening is geen importmethode geconfigureerd.
         submit: Importeren
         title: Importeer banktransacties voor %{name}
@@ -896,7 +958,7 @@ nl:
           invalid: Deze koppeling is niet geldig.
           unknown: Deze koppeling is niet bekend.
           used: Deze koppeling is al gebruikt.
-        notice: '%{count} nieuwe transacties zijn geïmporteerd'
+        notice: "%{count} nieuwe transacties zijn geïmporteerd"
     bank_transactions:
       index:
         assign_unlinked_transactions: Transacties toewijzen
@@ -958,13 +1020,13 @@ nl:
         create:
           notice: De transactie is opgeslagen.
         create_collection:
-          alert: 'Er is een fout opgetreden: %{error}'
+          alert: "Er is een fout opgetreden: %{error}"
           error_note_required: Notitie ontbreekt.
           notice: Alle transacties zijn opgeslagen.
         destroy:
           notice: De transactie is verwijderd.
       index:
-        balance: 'Tegoed: %{balance}'
+        balance: "Tegoed: %{balance}"
         last_updated_at: "(laatst bijgewerkt %{when} geleden)"
         new_transaction: Nieuwe transactie toevoegen
         title: Rekeningoverzicht voor %{name}
@@ -1027,6 +1089,7 @@ nl:
         invoices_sum: Totale som
         invoices_text: Referentie
         title: Onbetaalde rekeningen
+        pay: Geselecteerde facturen betalen
     ordergroups:
       index:
         new_financial_link: Nieuwe financiële link
@@ -1069,7 +1132,7 @@ nl:
   group_order_articles:
     form:
       amount_change_for: Hoeveelheid %{article}
-      result_hint: 'Eenheid: %{unit}'
+      result_hint: "Eenheid: %{unit}"
   group_orders:
     archive:
       desc: Bekijk hier alle %{link}.
@@ -1099,6 +1162,7 @@ nl:
       units: Eenheden
       units_full: Volle eenheden
       units_total: Totaal aantal
+      hide_article_info: Doorgaan
     index:
       closed_orders:
         more: meer...
@@ -1170,11 +1234,16 @@ nl:
     tasks:
       required_users: "Nog %{count} leden nodig!"
       task_title: "%{name} (%{duration}u)"
+    unit_conversion_fields:
+      title: Eenheden omrekenen
+      disabled_title: Eenheid kan niet worden omgerekend
+      cancel: Annuleren
+      apply: Solliciteren
   home:
     apple_bar:
       desc: "Deze balk laat zien hoeveel taken je gedaan hebt per bestelhoeveelheid, vergeleken met het gemiddelde van de foodcoop.\nPraktisch: voor iedere %{amount} aan totale bestellingen moet je een taak te doen!"
       more_info: Meer informatie
-      points: 'Appelpuntenstand: %{points}'
+      points: "Appelpuntenstand: %{points}"
       warning: Opgelet, als je minder dan %{threshold} appelpunten hebt, kun je geen bestelling plaatsen!
     changes_saved: Wijzigingen opgeslagen.
     index:
@@ -1259,10 +1328,10 @@ nl:
   layouts:
     email:
       footer_1_separator: "--"
-      footer_2_foodsoft: 'Foodsoft: %{url}'
-      footer_3_homepage: 'Foodcoop: %{url}'
-      footer_4_help: 'Help: %{url}'
-      help: 'Help'
+      footer_2_foodsoft: "Foodsoft: %{url}"
+      footer_3_homepage: "Foodcoop: %{url}"
+      footer_4_help: "Help: %{url}"
+      help: "Help"
     foodsoft: Foodsoft
     footer:
       revision: revisie %{revision}
@@ -1272,6 +1341,7 @@ nl:
       ordergroup: Mijn huishouden
       profile: Profiel aanpassen
       reference_calculator: Referentie calculator
+      demo_mode: Demomodus!
     logo: "<span>food</span>soft"
   lib:
     render_pdf:
@@ -1288,7 +1358,7 @@ nl:
       error_invite_invalid: Deze uitnodiging is niet (meer) geldig.
       error_token_invalid: Onjuist of verlopen token. Probeer het opnieuw.
       reset_password:
-        notice: 'Als je e-mailadres hier is geregistreerd, krijg je een bericht met een link om je wachtwoord opnieuw in te stellen. Tip: kijk ook in je spam-folder.'
+        notice: "Als je e-mailadres hier is geregistreerd, krijg je een bericht met een link om je wachtwoord opnieuw in te stellen. Tip: kijk ook in je spam-folder."
       update_password:
         notice: Je wachtwoord is veranderd. Nu kun je weer inloggen.
     forgot_password:
@@ -1338,7 +1408,7 @@ nl:
 
         Jouw taken: %{user_tasks_url}
     order_result:
-      subject: 'Bestelling gesloten: %{name}'
+      subject: "Bestelling gesloten: %{name}"
       text0: |
         Beste %{ordergroup}.
 
@@ -1355,7 +1425,7 @@ nl:
 
         Vriendelijke groet van %{foodcoop}.
     order_received:
-      subject: 'Ontvangst geregistreerd: %{name}'
+      subject: "Ontvangst geregistreerd: %{name}"
       text0: |
         Beste %{ordergroup}.
 
@@ -1390,7 +1460,7 @@ nl:
 
         Groeten van je foodcoop!
     upcoming_tasks:
-      nextweek: 'Taken voor komende week:'
+      nextweek: "Taken voor komende week:"
       subject: Er is een taak te doen!
       text0: |
         Beste %{user},
@@ -1413,6 +1483,9 @@ nl:
 
 
         Vriendelijke groeten van %{foodcoop}.
+    failure_in_unattended_bank_import:
+      subject: bankgateway "%{bankgateway}" importeren mislukt!
+      text: "Beste %{user},\n\nu bent de gebruiker zonder toezicht voor de importtaak van de bankgateway \"%{bankgateway}\" die is mislukt.\n"
   messages_mailer:
     foodsoft_message:
       footer: |
@@ -1456,6 +1529,7 @@ nl:
       stock: Voorraad
       suppliers: Leveranciers/producten
       title: Producten
+      article_units: Artikelonderdelen
     dashboard: Dashboard
     finances:
       accounts: Ledenbetalingen
@@ -1473,6 +1547,7 @@ nl:
       ordering: Plaats bestelling!
       pickups: Ophaaldagen
       title: Bestellingen
+      self_service: Zelfbediening
     tasks: Taken
     workgroups: Werkgroepen
   number:
@@ -1495,15 +1570,15 @@ nl:
       invalid_balance: is geen geldig nummer
   orders:
     articles:
-      article_count: 'Bestelde artikelen:'
+      article_count: "Bestelde artikelen:"
       prices: Netto/bruto prijs
-      prices_sum: 'Totaal (netto/bruto prijs):'
+      prices_sum: "Totaal (netto/bruto prijs):"
       units_full: Volle eenheden
       units_ordered: Bestelde eenheden
     create:
       notice: De bestelling is aangemaakt.
     edit:
-      title: 'Bestelling aanpassen: %{name}'
+      title: "Bestelling aanpassen: %{name}"
     edit_amount:
       field_locked_title: De verdeling van dit artikel over de huishoudens is handmatig aangepast, daarom is dit veld beschermd. Om dit artikel toch te herverdelen en de handmatige wijzigingen teniet te doen kun je op de knop met het slot drukken.
       field_unlocked_title: De verdeling van dit artikel over de huishoudens is handmatig aangepast. Als je de hoeveelheid hier verandert, worden deze handmatige aanpassingen overschreven.
@@ -1518,6 +1593,7 @@ nl:
       name: Naam
       number: Nummer
       to_address: Verzendadres
+      unit: Eenheid
     finish:
       notice: De bestelling is gesloten.
     form:
@@ -1544,29 +1620,30 @@ nl:
       error_nosel: Er moet minstens één artikel geselecteerd zijn. Mogelijk wil je de bestelling verwijderen?
       error_starts_before_boxfill: moet na de startdatum zijn (of leeg blijven)
       error_starts_before_ends: moet na de startdatum zijn (of niet ingevuld worden)
-      notice_close: 'Bestelling: %{name}, tot %{ends}'
+      notice_close: "Bestelling: %{name}, tot %{ends}"
       stock: Voorraad
-      warning_ordered: 'Opgelet: rood gemarkeerde artikelen zijn al besteld door leden. Als je ze hier deselecteert, worden alle bestaande ledenbestellingen van deze artikelen verwijderd. Bevestig onderaan om hiermee verder te gaan.'
-      warning_ordered_stock: 'Opgelet: rood gemarkeerde artikelen zijn al besteld of gekocht door leden. Als je ze hier deselecteert, worden alle bestaande ledenbestellingen/-aankopen van deze artikelen verwijderd, en worden ze niet afgerekend. Bevestig onderaan om hiermee verder te gaan.'
+      warning_ordered: "Opgelet: rood gemarkeerde artikelen zijn al besteld door leden. Als je ze hier deselecteert, worden alle bestaande ledenbestellingen van deze artikelen verwijderd. Bevestig onderaan om hiermee verder te gaan."
+      warning_ordered_stock: "Opgelet: rood gemarkeerde artikelen zijn al besteld of gekocht door leden. Als je ze hier deselecteert, worden alle bestaande ledenbestellingen/-aankopen van deze artikelen verwijderd, en worden ze niet afgerekend. Bevestig onderaan om hiermee verder te gaan."
+      error_invalid: De bestelling bevat fouten.
     new:
       title: Nieuwe bestelling openen
     receive:
       add_article: Artikel toevoegen
       consider_member_tolerance: verdelen over tolerantie van leden
-      notice: 'Bestelling ontvangen: %{msg}'
+      notice: "Bestelling ontvangen: %{msg}"
       notice_none: Geen nieuwe artikelen te ontvangen
       paragraph: Als de bestelde en ontvangen hoeveelheid hetzelfde zijn, kan het veld leeg blijven. Het is nog steeds een goed idee om alles in te vullen, zodat je achteraf kunt zien of alles is gecontroleerd.
       rest_to_stock: naar voorraad
       submit: Bestelling ontvangen
-      surplus_options: 'Overschot:'
-      title: 'Ontvangen: %{order}'
+      surplus_options: "Overschot:"
+      title: "Ontvangen: %{order}"
     send_to_supplier:
       notice: De bestelling is naar de leverancier verzonden.
     show:
       action_end: Sluiten!
-      amounts: 'Totaal netto/bruto:'
+      amounts: "Totaal netto/bruto:"
       articles: Artikeloverzicht
-      articles_ordered: 'Bestelde artikelen:'
+      articles_ordered: "Bestelde artikelen:"
       comments:
         title: Commentaar
       comments_link: Commentaar
@@ -1582,7 +1659,7 @@ nl:
         starts: open van %{starts}
         starts_ends: open van %{starts} tot %{ends}
       description2: "%{ordergroups} hebben %{article_count} artikelen besteld met een totale waarde van %{net_sum} / %{gross_sum} (netto / bruto)."
-      group_orders: 'Ledenbestellingen:'
+      group_orders: "Ledenbestellingen:"
       search_placeholder:
         articles: Artikelen zoeken...
         default: Artikelen zoeken...
@@ -1593,7 +1670,7 @@ nl:
       sort_article: Per artikel
       sort_group: Per huishouden
       stock_order: Voorraadbestelling
-      title: 'Bestelling: %{name}'
+      title: "Bestelling: %{name}"
       warn_not_closed: Opgelet, bestelling is nog niet afgerekend.
     state:
       closed: afgerekend
@@ -1637,6 +1714,13 @@ nl:
     articles_by:
       price: Totaalprijs
       price_sum: Som
+      ordered_in_total: Totaal besteld
+      received_in_total: Totaal ontvangen
+      received_negative_diff: Te weinig ontvangen
+      received_positive_diff: Te veel ontvangen
+      fetched_negative_diff: Er is minder opgehaald dan besteld
+      fetched_positive_diff: Meer opgehaald dan besteld
+      corrections_details_header: Gedetailleerde correcties tot nu toe
     group:
       access: Toegang tot
       activated: actief
@@ -1675,12 +1759,21 @@ nl:
       messagegroups: Aan- en afmelden voor berichtengroepen
     workgroup_members:
       title: Groepsleden
+    article_fields_units:
+      custom_unit: Op maat
+      unit: Eenheid
+      unit_ratios: Inhoud
+      add_ratio: Inhoud toevoegen
+      warn_about_needless_custom_unit: Gebruik geen zelfgedefinieerde eenheden in platte tekst als er geschikte eenheden in de keuzelijst staan. (Door eenheden uit de keuzelijst te kiezen, wordt de uitwisselbaarheid met andere systemen gewaarborgd en kunnen deze automatisch naar andere eenheden worden omgerekend.)
+    article_unit_ratio:
+      remove: Inhoud verwijderen
+      per: per
   simple_form:
     error_notification:
       default_message: Problemen gevonden, controleer alsjeblieft de invoer.
     hints:
       article:
-        unit: 'Bijv.: KG of 1L of 500g'
+        unit: "Bijv.: KG of 1L of 500g"
       article_category:
         description: komma-gescheiden lijst van namen die herkend worden bij uploaden/synchroniseren
       order_article:
@@ -1693,6 +1786,8 @@ nl:
           price: "<ul><li>De prijs mag niet aangepast worden.</li><li>Indien nodig, %{stock_article_copy_link}.</li></ul>"
       supplier:
         min_order_quantity: De minimum bestelhoeveelheid wordt getoond bij het bestellen en is bedoeld om leden te motiveren genoeg te bestellen.
+        remote_order_method: Hoe de bestelling automatisch naar de leverancier kan worden verzonden.
+        remote_order_url: Een URL zoals „ftp://user:password@example.org“.
       task:
         duration: Hoe lang de taak duurt, 1-3 uur.
         required_users: Hoeveel mensen zijn in totaal nodig?
@@ -1714,7 +1809,7 @@ nl:
           privacy: Privacy
         article:
           supplier_id: Leverancier
-    'no': 'Nee'
+    no: "Nee"
     options:
       settings:
         profile:
@@ -1728,7 +1823,7 @@ nl:
     required:
       mark: "*"
       text: verplicht
-    'yes': 'Ja'
+    yes: "Ja"
   stock_takings:
     create:
       notice: Inventaris is opgenomen.
@@ -1784,13 +1879,13 @@ nl:
       new_stock_taking: Inventaris nemen
       order_online: Voorraadbestelling openen
       show_stock_takings: Inventarisoverzicht
-      stock_count: 'Aantal artikelen:'
-      stock_worth: 'Waarde van huidige voorraad:'
+      stock_count: "Aantal artikelen:"
+      stock_worth: "Waarde van huidige voorraad:"
       title: Voorraad (%{article_count})
       toggle_unavailable: Niet beschikbare artikelen tonen/verbergen
       view_options: Weergave
     new:
-      search_text: 'Artikelen zoeken in alle catalogi:'
+      search_text: "Artikelen zoeken in alle catalogi:"
       title: Nieuw voorraadartikel maken
     show:
       change_quantity: Verandering
@@ -1833,12 +1928,17 @@ nl:
       last_orders: Recente bestellingen
       new_delivery: Levering aanmaken
       show_deliveries: Alle leveringen tonen
+      share: Delen
+      remove_share: Deel verwijderen
+      confirm_remove_share: Wil je echt stoppen met het delen van de artikelen van deze leverancier? (Als je later besluit om ze weer te gaan delen, moet je de nieuwe link opnieuw versturen naar alle abonnees die volgens jou toegang zouden moeten hebben.)
     update:
       notice: Leverancier is bijgewerkt
     import_search_results:
       action_import: importeren
       already_imported: geïmporteerd
       not_found: Geen artikelen gevonden
+    remote_order_methods:
+      email: E-mail
   tasks:
     accept:
       notice: Je hebt de taak geaccepteerd
@@ -1941,3 +2041,44 @@ nl:
   time:
     formats:
       foodsoft_datetime: "%d-%m-%Y %H:%M"
+  feedback:
+    create:
+      notice: Je feedback is succesvol verzonden. Hartelijk dank!
+    new:
+      first_paragraph: Heb je een fout ontdekt? Heb je suggesties, ideeën of recensies? We horen graag je feedback.
+      second_paragraph: Houd er rekening mee dat het Foodsoft-team uitsluitend verantwoordelijk is voor het onderhoud van de software. Voor vragen over de organisatie van uw Foodcoop kunt u contact opnemen met de betreffende contactpersoon.
+      send: Verzenden
+      title: Geef feedback
+  foodsoft_file:
+    invalid_unit: '"%{unit}" is geen geldige eenheid (artikel %{article})'
+  self_service:
+    index:
+      title: Zelfbediening
+      availability: Beschikbaarheid
+      transactions: Transacties
+    pickup:
+      availability: Beschikbaarheid
+      fetched: Opgehaald
+    transactions:
+      date: Datum
+      amount: Waarde
+      transaction_text: Transactietekst
+  article_units:
+    index:
+      search: Zoeken naar eenheid/symbool
+      only_recommended: Alleen aanbevolen
+    rows:
+      request_translation: Er is geen vertaling beschikbaar voor deze module. Als je denkt dat deze module voor veel mensen van nut kan zijn, klik dan hier om een nieuwe GitHub-issue aan te maken.
+    create_link:
+      add: Toevoegen
+    destroy_link:
+      delete: Verwijderen
+      confirm: Wil je deze artikelunit echt verwijderen? (Bestaande artikelen waarin deze unit wordt gebruikt, blijven ongewijzigd, maar het zal niet meer mogelijk zijn om deze unit voor nieuwe artikelen te gebruiken.)
+    create:
+      success: De artikelunit %{name} is succesvol toegevoegd.
+    destroy:
+      success: Het artikel %{name} is succesvol verwijderd.
+  supplier_shares:
+    share_link:
+      not_shared: De artikelen van de leverancier worden momenteel met niemand gedeeld.
+      share_link_copied_to_clipboard: De link om te delen is naar het klembord gekopieerd.
