@@ -16,6 +16,16 @@
   color: var(--vp-c-text-2);
 }
 
+.page-footer {
+  margin-top: 32px;
+  font-size: 13px;
+  color: var(--vp-c-text-2);
+}
+
+.page-footer a {
+  text-decoration: underline;
+}
+
 /* Pages use several level 1 headings as sections, so they must stay below the page title */
 .vp-doc h1 {
   margin: 48px 0 16px;
@@ -92,12 +102,15 @@
   padding-left: 26px;
 }
 
+.VPSidebarItem .sidebar-icon {
+  margin-left: -26px;
+}
+
 .sidebar-icon {
   display: inline-block;
   width: 18px;
   height: 18px;
   margin-right: 8px;
-  margin-left: -26px;
   vertical-align: -4px;
   fill: currentColor;
 }
