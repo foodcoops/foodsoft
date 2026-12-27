@@ -53,7 +53,7 @@ The language menu appears as soon as there is more than one language.
 | `/foodsoft/preview-1170/` | Proposed changes | Pushing docs changes to the branch `docs-preview/1170` |
 
 - The docs of a release never change. Corrections are published with the next release.
-- To show changes to others before they are merged, push them to a preview branch: `git push origin HEAD:docs-preview/<name>`. Delete that branch when you no longer need it. The preview disappears with the next deployment.
+- To show changes to others before they are merged, push them to a preview branch: `git push origin HEAD:docs-preview/<name>`. Slashes in the name become hyphens in the address. Delete that branch when you no longer need it. The preview disappears with the next deployment.
 - If `master` or a release fails to build, nothing is deployed and the published site stays as it is.
 
 Every deployment builds all versions. To do this locally, run `git fetch --tags origin` and then the following command in the main folder of the repository. It builds what is on `origin`, not your local changes:

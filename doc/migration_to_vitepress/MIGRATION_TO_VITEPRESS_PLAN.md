@@ -186,7 +186,7 @@ This also applies to preview branches, except that Docker Hub only runs for `mas
 The trial deployment runs directly in `foodcoops/foodsoft`, from a `docs-preview/**` branch. The author of this plan is a maintainer there and does the first two steps beforehand. Environments may require the admin role. The workflow should still run on a fork without changes. List these steps in the final report:
 
 - Settings > Pages: the source must be "GitHub Actions".
-- Settings > Environments > `github-pages`: allow deployments from `master`, from `docs-preview/**` branches and from `v*` tags. On 2026-12-27, only `master` and `feat/user-docs` were allowed, so GitHub would reject the preview.
+- Settings > Environments > `github-pages`: allow deployments from the branches `master`, `docs-preview/*` and `docs-preview/*/*`, and from the tags `v*`. Unlike in workflow files, wildcards do not match `/` here, not even `**`, so a branch such as `docs-preview/1170/Move-docs` needs the rule with two wildcards. On 2026-12-27, only `master` and `feat/user-docs` were allowed, so GitHub would reject the preview.
 - The first deployment, including the first preview, replaces what is currently online at https://foodcoops.net/foodsoft/ (the result of PR #1214). This is fine: those docs are abandoned, and apart from search engine results and two forum threads linking to the start page, no public links to them were found. Their old page addresses (`/foodsoft/de/...html`) will no longer work.
 - If the Ruby workflows are ever made required checks, pull requests that only change docs will be blocked, because skipped workflows never report a result.
 
