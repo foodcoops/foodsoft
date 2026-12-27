@@ -1,0 +1,75 @@
+# Lets people edit the user docs through Pages CMS (https://pagescms.org/docs/configuration/).
+# Only what is listed here can be edited there. Each branch uses its own copy of this file.
+media:
+  - name: images
+    label: Bilder
+    input: doc/user/public/uploads-de
+    output: /uploads-de
+    categories: [image]
+    rename: safe
+
+content:
+  - name: pages-de
+    label: Seiten (Deutsch)
+    type: collection
+    path: doc/user/de
+    format: yaml-frontmatter
+    filename:
+      template: "{primary}.md"
+      field: create
+    view:
+      primary: title
+      fields: [title, description]
+      foldersFirst: true
+    # Both would leave broken links behind, and then the docs can no longer be published
+    operations:
+      rename: false
+      delete: false
+    fields:
+      - name: title
+        label: Titel
+        type: string
+        required: true
+      - name: description
+        label: Beschreibung
+        type: string
+      - name: body
+        label: Inhalt
+        type: rich-text
+        options:
+          media: images
+          html:
+            embeds:
+              providers: [youtube]
+
+  - name: menu-de
+    label: Menü (Deutsch)
+    type: file
+    path: doc/user/.vitepress/sidebar/de.json
+    format: json
+    list: true
+    operations:
+      delete: false
+    fields:
+      - &text { name: text, label: Text, type: string, required: true }
+      - &icon { name: icon, label: Symbol, type: string, description: "Name einer Datei in doc/user/.vitepress/sidebar/icons, ohne .svg" }
+      - &link { name: link, label: Link, type: string, description: "z.B. /de/documentation/usage/order" }
+      - name: items
+        label: Einträge
+        type: object
+        list: true
+        fields:
+          - *text
+          - *icon
+          - *link
+          - { name: collapsed, label: Untermenü zugeklappt, type: boolean }
+          - name: items
+            label: Untermenü
+            type: object
+            list: true
+            fields: [*text, *icon, *link]
+
+settings:
+  content:
+    # Keep front matter fields that are not listed above
+    merge: true
