@@ -160,6 +160,7 @@ Finish with a short report: source commit, fixed and remaining broken links, eve
 
 **Not** part of this plan, but keep it in mind so that it does not take much effort later:
 
-1. Translate the docs into other languages, using this project's locales and code to find the right terms.
-2. Allow editing the docs through Sveltia CMS. This is another reason to keep pages as plain Markdown, with simple front matter and no Vue components.
-3. (Unlikely) Add a third-party commenting feature to the pages.
+1. Using further prompts and sources, the missing 5.0 docs should be added to the current German documentation.
+2. Translate the docs into other languages, using this project's locales and code to find the right terms.
+3. Allow editing the docs through Sveltia CMS or PagesCMS. This is another reason to keep pages as plain Markdown, with simple front matter and no Vue components.
+4. (Unlikely) Add a third-party commenting feature to the pages.
