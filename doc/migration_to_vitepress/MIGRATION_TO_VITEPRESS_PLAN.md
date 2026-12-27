@@ -93,7 +93,7 @@ These links are already broken in the source. Fix them only where the target is 
 - Translate the VitePress interface texts to German.
 - Use `cleanUrls: true` and the built-in local search.
 - Do not hard-code `base`. The build passes it in (see step 2), because it differs per version and between forks, and would change with a custom domain.
-- Show the version being viewed in the navigation bar, with a link to the overview of all versions.
+- Show the version being viewed in the navigation bar, with a link to the overview of all versions. The build passes them in as `DOCS_VERSION` and `DOCS_OVERVIEW_URL` (full URL). Without them, the version menu is hidden.
 - Keep the dead link check on. Only ignore `localhost` URLs.
 
 ### Navigation
@@ -200,7 +200,7 @@ The wiki content is licensed under CC BY-SA, not under Foodsoft's AGPL, and stay
 
 - [ ] Running `convert.mjs` twice gives the same result.
 - [ ] `npm ci` and the build succeed in `doc/user`, with the dead link check on.
-- [ ] A script has compared every migrated page with its page on docs-new.foodcoops.at (inside `<main>`): same text, same heading anchors, same images. The only accepted differences are the videos, fixed links and emojis, which the wiki renders as images.
+- [ ] `compare.mjs` has compared every migrated page with its page on docs-new.foodcoops.at (inside `<main>`): same text, same heading anchors, same images. The only accepted differences are the videos, fixed links and emojis, which the wiki renders as images, and two places in `admin/orders` where the wiki swallows square brackets.
 - [ ] All links to anchors within the docs point to an existing heading. VitePress does not check this itself. Anchors that are already broken in the wiki, such as those in `admin/foodsoft-5.md`, stay as they are and are listed in the final report.
 - [ ] The sidebar has the same groups, order, labels and icons as the wiki's menu, plus the added pages. Every page is in it.
 - [ ] All images load when the site is served under a base path such as `/foodsoft/master/`.
