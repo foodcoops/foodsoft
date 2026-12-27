@@ -2,7 +2,7 @@
 import { useData } from 'vitepress'
 import DefaultTheme from 'vitepress/theme'
 
-const { frontmatter } = useData()
+const { frontmatter, theme } = useData()
 </script>
 
 <template>
@@ -13,6 +13,10 @@ const { frontmatter } = useData()
         <h1>{{ frontmatter.title }}</h1>
         <p v-if="frontmatter.description">{{ frontmatter.description }}</p>
       </header>
+    </template>
+    <template #doc-after>
+      <!-- VitePress only shows its own footer on pages without a sidebar -->
+      <footer v-if="theme.footer?.message" class="page-footer" v-html="theme.footer.message" />
     </template>
   </DefaultTheme.Layout>
 </template>

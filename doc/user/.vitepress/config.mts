@@ -43,6 +43,9 @@ export default defineConfig({
         nav: versionNav('Version', 'Alle Versionen'),
         sidebar: loadSidebar('de'),
         outline: { level: [1, 3], label: 'Auf dieser Seite' },
+        footer: {
+          message: 'Texte und Bilder: CC BY-SA, von den Autorinnen und Autoren der <a href="https://docs-new.foodcoops.at/de/home">Foodsoft Dokumentation</a>'
+        },
         docFooter: { prev: 'Vorherige Seite', next: 'Nächste Seite' },
         darkModeSwitchLabel: 'Erscheinungsbild',
         lightModeSwitchTitle: 'Zum hellen Design wechseln',

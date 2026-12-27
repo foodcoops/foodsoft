@@ -14,6 +14,8 @@ A food cooperative is a group of people that buy food from suppliers of their ow
 
 If you're a food coop considering to use foodsoft, please have a look at the [wiki page for foodcoops](https://github.com/foodcoops/foodsoft/wiki/For-foodcoops). When you'd like to experiment with or develop foodsoft, you can read [how to set it up](https://github.com/foodcoops/foodsoft/blob/master/doc/SETUP_DEVELOPMENT.md) on your own computer.
 
+The [user documentation](https://foodcoops.net/foodsoft/) (in German) explains how to use and administer Foodsoft. See [doc/user](doc/user/README.md) for how to improve it.
+
 More information about using this software and contributing can be found on the [wiki](https://github.com/foodcoops/foodsoft/wiki).
 
 Roadmap
@@ -67,5 +69,7 @@ topic at the [forum](https://forum.foodcoops.net).
 
 Please see [LICENSE](LICENSE.md) for the full and authoritative text. Some
 bundled third-party components have [other licenses](vendor/README.md).
+The texts and images of the [user documentation](doc/user/README.md#license) are
+licensed under CC BY-SA instead of the AGPL.
 
 Thanks to [Icons8](http://icons8.com/) for letting us use their icons.
