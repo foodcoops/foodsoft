@@ -156,7 +156,7 @@ A Pages deployment always replaces the whole site, so every deployment builds al
 1. Check out `master` with all branches and tags, also when a tag triggered the run. Only if a preview branch triggered it, check out that branch, because the build script may not be on `master` yet.
 2. Collect `master`, all `v*` tags and all `docs-preview/**` branches, as far as they contain `doc/user/package.json`. Before the migration is merged, this leaves out `master`. Other tags such as `latest-release` or `show` are ignored.
 3. For each of them, export that ref to a temporary folder, then run `npm ci` and the VitePress build there with `--base <pages base path>/<version>/`. Take the base path from `actions/configure-pages`.
-4. Generate the overview page.
+4. Generate the overview page, and a `404.html` that links to it. Both are in English, because they are shared by all languages.
 5. Deploy with `actions/upload-pages-artifact` and `actions/deploy-pages`.
 
 Put steps 2 to 4 into a script in `doc/user/scripts/`, so that they can be run locally too. If `master` or a release fails to build, the whole run must fail and the published site stays as it is. A broken preview must not block the others: skip it with a warning, unless its own push triggered the run. Allow only one deployment at a time and do not cancel a running one.
