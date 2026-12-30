@@ -10,7 +10,7 @@ tr:
   config:
     hints:
       documents_allowed_extension: İzin verilen dosya uzantılarının boşluklarla ayrılmış bir listesi.
-      use_documents: Gıda kooperatifi menüsüne temel bir belge paylaşım sayfası ekleyin.
+      use_documents: Foodcoop menüsüne temel bir belge paylaşım sayfası ekleyin.
     keys:
       documents_allowed_extension: İzin verilen uzantılar
       use_documents: Belgeleri etkinleştir

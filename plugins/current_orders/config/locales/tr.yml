@@ -1,7 +1,7 @@
 tr:
   config:
     hints:
-      use_current_orders: Şimdiki_siparişler eklentisini aktif et. Sipariş izni olan üyelerin, Siparişler menüsünde üç yeni ekran kullanarak birden çok siparişte üye miktarlarını değiştirmesine olanak tanır. Özellikle teslim alma günleri için faydalıdır.
+      use_current_orders: current_orders eklentisini etkinleştir. Sipariş yetkisi olan üyelerin, Siparişler menüsündeki üç yeni ekranla birden çok siparişte üye miktarlarını değiştirmesine olanak tanır. Özellikle teslim günleri için faydalıdır.
     keys:
       use_current_orders: Ekstra dağıtım ekranları
   current_orders:
@@ -68,6 +68,10 @@ tr:
   js:
     current_orders:
       articles:
-        above: '%{count} adet mevcut stoktan fazla'
+        above: "%{count} fazla<br>mevcut olandan"
         below: '%{count} adet mevcut stokta kaldı'
         equal: Tümü dağıtıldı
+  group_orders:
+    show:
+      articles:
+        no_articles: Sipariş edilen ürün yok

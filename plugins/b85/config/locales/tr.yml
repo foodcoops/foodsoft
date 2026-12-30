@@ -1,0 +1,14 @@
+tr:
+  suppliers:
+    remote_order_methods:
+      ftp_b85: FTP (BNN/B85)
+  orders:
+    model:
+      error_not_ftp_uploadable: Tedarikçinin sipariş yöntemi “FTP”, ancak seçilen ürünler sipariş biçiminin ölçütlerini karşılamıyor (en fazla 13 karakterlik mevcut sipariş numarası, tedarikçi birimi için mevcut dönüşüm, koli büyüklüğü ve sipariş miktarı 10.000'den küçük).
+  activerecord:
+    errors:
+      models:
+        supplier:
+          attributes:
+            remote_order_method:
+              no_open_orders: yalnızca açık sipariş yokken değiştirilebilir

@@ -1,0 +1,42 @@
+tr:
+  payments:
+    mollie:
+      new:
+        title: Hesabınıza para yükleyin
+        no_ordergroup: Bir sipariş grubunun üyesi olmanız gerekir
+      create:
+        invalid_amount: Geçersiz tutar
+      form:
+        amount_pay: Ödenecek tutar
+        submit: Çevrimiçi öde
+        financial_transaction_type: Finansal işlem türü
+        fee: Uygun işlem ücretini seçin
+        payment_method: Ödeme yöntemi
+      controller:
+        result:
+          notice: Hesabınıza %{amount} yüklendi.
+          failed: Ödeme başarısız oldu.
+          wait: Ödeme alındığında hesabınıza yüklenecektir.
+        transaction_note: "%{method} ödemesi"
+  config:
+    hints:
+      use_mollie: Üyelerin, Mollie ile çevrimiçi ödeme yaparak sipariş gruplarının Foodsoft hesabına para yüklemesine izin ver.
+      mollie:
+        api_key: API anahtarını Mollie panelinde bulabilirsiniz. Burada canlı API anahtarını kullanın (veya bir demo kurulumu için test API anahtarını).
+        financial_transaction_type: Mollie ödemelerine atanacak finansal işlem türü.
+        charge_fees: Mollie'nin uyguladığı işlem ücretlerini sipariş gruplarına yansıt. Şu anda yalnızca EUR için kullanılabilir.
+        currency: Mollie'nin kullanacağı para birimi (ISO kodu)
+        default_amount: Sipariş grubunun hesabına yüklenecek varsayılan tutar.
+    keys:
+      use_mollie: Mollie kullan
+      mollie:
+        api_key: API anahtarı
+        financial_transaction_type: Finansal işlem türü
+        charge_fees: İşlem ücretlerini yansıt
+        currency: Para birimi
+        default_amount: Varsayılan tutar
+  home:
+    index:
+      credit_your_account: Hesabınıza para yükleyin
+    ordergroup:
+      credit_your_account: Hesabınıza para yükleyin

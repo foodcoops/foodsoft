@@ -17,7 +17,7 @@ tr:
           workgroup: Bir iş grubunun üyelerine gönder
         send_to_all: Tüm üyelere gönder
         subject: Konu
-        workgroup_id: İş Grubu
+        workgroup_id: Çalışma Grubu
       messagegroup:
         description: Açıklama
         name: Ad
@@ -32,6 +32,24 @@ tr:
     users:
       show:
         send_message: Mesaj gönder
+    messagegroups:
+      index:
+        title: Mesaj grupları
+        first_paragraph: Burada Foodsoft mesaj gruplarını yönetebilirsiniz. Mesaj gruplarını düzenleyebilir, kaldırabilir veya %{url}.
+        second_paragraph: " "
+        new_messagegroup: Ekle
+        new_messagegroups: yenilerini ekleyebilirsiniz
+      new:
+        title: Yeni mesaj grubu
+      edit:
+        title: Mesaj grubunu düzenle
+      show:
+        title: Mesaj grubu %{name}
+        send_message: Mesaj gönder
+      destroy:
+        error: "Mesaj grubu silinemedi: %{error}"
+        notice: Mesaj grubu silindi
+    confirm: "%{name} öğesini gerçekten silmek istiyor musunuz?"
   config:
     hints:
       mailing_list: Tüm üyelere için mesajlaşma sistemi yerine kullanılabilecek posta listesi e-posta adresi.
@@ -73,7 +91,7 @@ tr:
   messages:
     actionbar:
       message_threads: Konu olarak göster
-      messagegroups: Gruplara abone ol
+      messagegroups: Mesaj gruplarına katıl
       messages: Liste olarak göster
       new: Yeni mesaj
     create:
@@ -141,6 +159,9 @@ tr:
         Yanıt: %{reply_url}
         Mesajı çevrimiçi görüntüle: %{msg_url}
         Mesajlaşma seçenekleri:: %{profile_url}
+      reply: Yanıtla
+      see_message_online: Mesajı çevrimiçi görüntüle
+      messaging_options: Mesaj seçenekleri
       footer_group: |
         Gruba gönderildi: %{group}
   navigation:
