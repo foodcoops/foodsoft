@@ -30,7 +30,7 @@ Branch: `docs-preview/1170/Move-docs-to-vitepress`
 
 **STOP:** Florian reviews the changes.
 
-## 3. Separate the Austrian content
+## 3. Separate the Austrian content (done)
 
 The Austrian fork (`foodcoopsat/foodsoft`) will publish its own docs and add this content again. Upstream should be useful in any country. This comes before the 5.x texts, so that those are written neutrally from the start.
 
@@ -51,7 +51,7 @@ For the fork, separate Austrian pages are better than edits within the shared pa
 
 **STOP:** Florian reviews the overview of what was moved, replaced and kept.
 
-## 4. Document Foodsoft 5
+## 4. Document Foodsoft 5 (done)
 
 1. List what has changed for users since 4.x, from the changelog, the code and the running app, and which pages are affected. **STOP:** Florian checks the list.
 2. Prepare the screenshots: German sample data, and a script that takes them, so that they can be repeated for other languages and for the final 5.0. Not every image is a screenshot of the Foodsoft; some show phpMyAdmin, for example.
