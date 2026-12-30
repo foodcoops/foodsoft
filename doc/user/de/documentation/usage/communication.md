@@ -18,9 +18,7 @@ Die Foodsoft bietet die Funktion, Nachrichten an Foodcoop-Mitglieder per E-Mail 
 
 Wenn nicht anders eingestellt (siehe [Mein Profil](/de/documentation/usage/profile-ordergroup)), bekommst du Foodsoft-Nachrichten per E-Mail zugestellt.
 
-Am Ende jeder dieser E-Mails findest du folgende Links, die dich in die Foodsoft führen:
-
-![nachrichten-links.png](/uploads-de/usage-communication-nachrichten-links.png)
+Am Ende jeder dieser E-Mails findest du die Links *Antworten*, *Nachricht online einsehen* und *Nachrichten-Einstellungen*, die dich in die Foodsoft führen.
 
 Um auf Nachrichten zu antworten, gibt es zwei Möglichkeiten:
 1. Über die **Antwortfunktion deines E-Mail-Programms**, deiner E-Mail-App bzw. deines E-Mail-Webinterfaces - so wie du normalerweise E-Mails beantwortest. Beachte bitte, dass deine Antwort in reinen Text umgewandelt wird, also Formatierungen verloren gehen, und Grafiken und Anhänge nicht übermittelt werden. Antworten auf Nachrichten, die an mehrere oder an alle geschickt wurden, gehen nur an die Absenderin (nicht an alle, die die Nachricht bekommen haben). Möchtest du deine Antwort an mehrere (alle) schicken, musst du die zweite Möglichkeit benutzen.
@@ -60,9 +58,9 @@ Versuche, Nachrichten nur an jene zu schicken, die es auch wirklich betrifft. Di
 - **An die Mitglieder einer Bestellgruppe schicken**
 - **An die Mitglieder einer Nachrichtengruppe schicken**: Jede kann sich in den Nachrichtengruppen selbst ein- und austragen. Neue Nachrichtengruppen können nur von Foodsoft-Administratorinnen deiner Foodcoop eingerichtet werden (siehe [Benutzerinnenverwaltung](/de/documentation/admin/users)).
 - **An die Mitglieder schicken, die bei einer Bestellung etwas bestellt haben**: wähle die Bestellung anhand von Lieferantin und Datum aus. Es sind nur die neuesten Bestellungen auswählbar. Foodsoft-Administratorinnen können über die Bestellverwaltung auch Bestellerinnen von älteren Bestellungen kontaktieren.
-- **Privat - Nachricht erscheint nicht im Foodsoft-Posteingang**: wähle diese Option an, wenn du möchtest, dass deine Nachricht von anderen in der Foodsoft nicht gesehen werden kann. Wenn du diese Option nicht anwählst, können alle Foodcoop-Mitglieder deine Nachricht sehen, egal an wen du sie geschickt hast.
+- **Nachricht erscheint nicht im Foodsoft Posteingang**: wähle diese Option an, wenn deine Nachricht privat ist und du möchtest, dass sie außer dir und den Empfängerinnen niemand in der Foodsoft sehen kann. Wenn du diese Option nicht anwählst, können alle Foodcoop-Mitglieder deine Nachricht sehen, egal an wen du sie geschickt hast.
 
-> Foodsoft-Nachrichten sind in der Foodsoft unter *Foodcoop \> Nachrichten* grundsätzlich für alle Mitglieder einsehbar (außer beim Versenden wird „Privat“ angeklickt). Daher kann es vorkommen, dass du von einem anderen (nicht adressierten) Mitglied eine Antwort erhältst, das deine Nachricht in der Foodsoft gesehen hat.
+> Foodsoft-Nachrichten sind in der Foodsoft unter *Foodcoop \> Nachrichten* grundsätzlich für alle Mitglieder einsehbar (außer beim Versenden wird *Nachricht erscheint nicht im Foodsoft Posteingang* angeklickt). Du kannst die Sichtbarkeit deiner Nachrichten auch später noch ändern, indem du die Nachricht öffnest und auf *Ändern* klickst. Daher kann es vorkommen, dass du von einem anderen (nicht adressierten) Mitglied eine Antwort erhältst, das deine Nachricht in der Foodsoft gesehen hat.
 {.is-info}
 
 ### Betreff
@@ -74,15 +72,16 @@ Versuche, einen möglichst treffenden Betreff für deine Nachricht zu wählen. W
 
 ### Nachrichtentext verfassen
 
-Foodsoft-Nachrichten können nur aus **reinem (unformatiertem) Text** bestehen. Textformatierungen wie fett oder kursiv gedruckter Text, Listen, Tabellen oder eingefügte Grafiken sind nicht möglich bzw. werden ignoriert.
+Über die Schaltflächen oberhalb des Textfelds kannst du deinen Text formatieren: fett, kursiv und durchgestrichen, Überschriften, Zitate, Listen und Links. Fahre mit der Maus über eine Schaltfläche, um zu sehen, wofür sie da ist.
 
-Bei einer Antwort wird der ursprüngliche Text als Zitat mit `>` am Zeilenanfang eingefügt. Schreibe deinen Text darüber und achte darauf, dass er deutlich vom Zitattext abgetrennt ist.
+Um einen **Link** einzufügen, markiere den Text, der anklickbar sein soll, klicke auf das Ketten-Symbol und gib die Adresse ein.
 
-> **Links** beginnend mit http:// oder https:// werden von den meisten E-Mail-Programmen automatisch erkannt und anklickbar dargestellt. Wird die Nachricht in der Foodsoft betrachtet, sind Links allerdings nicht anklickbar - du kannst sie in diesem Fall kopieren und in der Adresszeile deines Webbrowsers einfügen.
+Über das **Büroklammer-Symbol** kannst du Bilder und andere Dateien einfügen. Bilder werden im Text angezeigt, andere Dateien als Link zum Herunterladen.
+
+> Die Dateien selbst werden nicht mit der E-Mail mitgeschickt, sondern in der Foodsoft gespeichert, die E-Mail enthält nur Links darauf. Dateien, die deine Foodcoop länger braucht, legst du besser unter [Foodcoop \> Dokumente](/de/documentation/usage/sharedocuments) ab und verschickst den Link darauf.
 {.is-info}
 
-> Foodsoft-Nachrichten können **keine Anhänge** (Attachments) enthalten. Grafiken und PDF-Dokumente können jedoch z.B. im Bereich [Foodcoop \> Dokumente](/de/documentation/usage/sharedocuments) hochgeladen und der Link darauf versendet werden.
-{.is-info}
+Bei einer Antwort wird der ursprüngliche Text als Zitat eingefügt. Schreibe deinen Text darüber und achte darauf, dass er deutlich vom Zitat abgetrennt ist.
 
 ## Nachrichtengruppen
 

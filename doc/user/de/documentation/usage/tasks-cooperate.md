@@ -12,7 +12,7 @@ Foodcoops funktionieren meist nur durch die freiwillige und unentgeltliche Mitar
 
 # Aufgaben
 
-Wenn diese Funktion von deiner Foodcoop verwendet wird, findest du eine Liste der aktuell anstehenden Aufgaben in der Foodsoft [am Dashboard unter *Offene Aufgaben*](/de/documentation/usage/navigation):
+Wenn diese Funktion von deiner Foodcoop verwendet wird, findest du eine Liste der aktuell anstehenden Aufgaben in der Foodsoft [auf der Übersichtsseite unter *Offene Aufgaben*](/de/documentation/usage/navigation):
 
 ![aufgaben-offen.png](/uploads-de/usage-tasks-cooperate-aufgaben-offen.png)
 
@@ -22,7 +22,7 @@ sowie dort unter *Alle Aufgaben anzeigen* oder im Menü [Foodcoop \> Aufgaben](/
 
 ## Aufgabe übernehmen
 
-Bitte unterstütze deine Foodcoop, indem du Aufgaben übernimmst. Du erkennst, dass für eine Aufgabe noch jemand benötigt wird, wenn in der Spalte *Wer machts? (Wie viele werden noch benötigt?)* ein rotes Feld mit der Zahl der noch benötigten Personen aufscheint. Grün dargestellte Personen haben sich selbst für die Aufgabe gemeldet, rot dargestellte sind von jemand anderem eingetragen worden und haben dies noch nicht bestätigt.
+Bitte unterstütze deine Foodcoop, indem du Aufgaben übernimmst. Du erkennst, dass für eine Aufgabe noch jemand benötigt wird, wenn in der Spalte *Wer machts? (Wie viele werden noch benötigt?)* ein graues Feld mit der Zahl der noch benötigten Personen aufscheint. Grün dargestellte Personen haben sich selbst für die Aufgabe gemeldet, rot dargestellte sind von jemand anderem eingetragen worden und haben dies noch nicht bestätigt.
 
 Der Titel der Aufgabe sollte von deinen Kolleginnen der Foodcoop, die die Aufgaben angelegt haben, selbsterklärend gewählt worden sein. In Klammern ist der geschätzte Zeitaufwand in Stunden (h) angegeben.
 
@@ -64,8 +64,8 @@ Wenn du Unterstützung von Kolleginnen deiner Foodcoop brauchst, kannst du auch 
 ## Aufgabenlisten
 
 Es gibt verschiedene Ansichten der Aufgabenliste, die jeweils eine etwas andere Auswahl der Aufgaben darstellen:
-- **Offene Aufgaben** (Dashboard): zukünftige Aufgaben, für die noch Personen benötigt werden. Sobald die erforderliche Personenzahl erreicht ist, oder das Datum der Aufgabe in der Vergangenheit liegt, werden Aufgaben nicht mehr angezeigt.
-- **Alle Aufgaben** (Dashboard > Alle Aufgaben anzeigen, Foodcoop > Aufgaben > Alle Aufgaben): vergangene und bevorstehende Aufgaben, die noch nicht als erledigt markiert wurden
+- **Offene Aufgaben** (Übersichtsseite): zukünftige Aufgaben, für die noch Personen benötigt werden. Sobald die erforderliche Personenzahl erreicht ist, oder das Datum der Aufgabe in der Vergangenheit liegt, werden Aufgaben nicht mehr angezeigt.
+- **Alle Aufgaben** (Übersichtsseite > Alle Aufgaben anzeigen, Foodcoop > Aufgaben > Alle Aufgaben): vergangene und bevorstehende Aufgaben, die noch nicht als erledigt markiert wurden
 - **Meine Aufgaben** (Foodcoop > Aufgaben > Meine Aufgaben): bevorstehende Aufgaben, die ich übernommen habe
 - **Erledigte Aufgaben** (Archiv) (Foodcoop > Aufgaben > Erledigte Aufgaben)
 
@@ -137,7 +137,7 @@ Quelle: https://github.com/foodcoops/foodsoft/wiki/%C3%84pfel-u.-Birnen
 
 ## Erforderliche Apfelpunkte und Bestellstopp
 
-> In der neuen Version der Foodsoft (ab 4.0) gibt es die Möglichkeit, einen Bestellstopp für Bestellgruppen zu erwirken, deren Äpfelzahl eine bestimmte Grenze unterschreitet. Davon ausgenommen sind
+> Es gibt die Möglichkeit, einen Bestellstopp für Bestellgruppen zu erwirken, deren Äpfelzahl eine bestimmte Grenze unterschreitet. Davon ausgenommen sind
 >
 > * neue Bestellgruppen (weniger als 6 Bestellungen insgesamt)
 > * 'inaktive' Bestellgruppen (weniger als 3 Bestellungen in den letzten 6 Monaten)

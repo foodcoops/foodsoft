@@ -133,6 +133,10 @@ In der Foodsoft hast du ein virtuelles Konto mit Guthaben. Im **Kasten links** s
 ## Kontoauszug
 Im rechten Bereich siehst du einen **Kontoauszug** mit den Buchungen deines Foodsoft-Kontos. Nur abgerechnete Bestellungen scheinen hier auf.
 
+![Meine Bestellgruppe mit Kontoauszug](/uploads-de/usage-profile-ordergroup-kontoauszug.png)
+
+Wenn deine Foodcoop die [Selbstbedienung](/de/documentation/usage/order#selbstbedienung) verwendet, kannst du dort auch selbst Buchungen eintragen, z.B. für zurückgegebenes Pfand.
+
 > Wird in deiner Foodcoop die Abrechnung nicht über die Foodsoft durchgeführt, steht beim Kontostand ein „fiktiver“, stets gleich bleibender Wert. Das ist notwendig, damit du in der Foodsoft überhaupt bestellen kannst. Erkundige dich in diesem Fall in deiner Foodcoop, wie du dein Guthaben verwaltest, und wie die Abrechnung funktioniert.
 {.is-info}
 
@@ -163,9 +167,7 @@ Je nachdem, welche Zwecke für Überweisungen deine Foodcoop vorgesehen hat, sie
 
 Tippe in das Betrag-Feld und gib den gewünschten Betrag ein. Die Knöpfe *Pfeil nach oben/unten* rechts vom Eingabefeld erhöhen bzw. verringern den Betrag mit jedem Drücken um einen Cent. Die Betrag-Felder für Zwecke, die du nicht benötigst, lässt du am besten leer. Du kannst aber auch in einer Überweisung gleichzeitig mehrere Zwecke eintragen und die Summe der einzelnen Beträge überweisen.
 
-Unter den Zwecken und Betragsfeldern siehst du den **Gesamtbetrag**, die **Zahlungsreferenz** und die **IBAN**, die du bei deiner E-Banking-Überweisung eingibst. Je nachdem, wie deine Bank es benannt hat, gibst du die Zahlungsreferenz z.B. unter "Zahlungsreferenz" oder "Verwendungszweck" ein. In diesem Beispiel erkennt das E-Banking automatisch, ob es sich um eine Zahlungsreferenz oder einen Verwendungszweck handelt, und das Feld heißt "Betreff":
-
-![usage_profile-ordergroup_zr-rechner2.png](/uploads-de/usage-profile-ordergroup-zr-rechner2.png)
+Unter den Zwecken und Betragsfeldern siehst du den **Gesamtbetrag**, die **Zahlungsreferenz** und die **IBAN**, die du bei deiner E-Banking-Überweisung eingibst. Je nachdem, wie deine Bank es benannt hat, gibst du die Zahlungsreferenz z.B. unter "Zahlungsreferenz" oder "Verwendungszweck" ein. Bei manchen Banken gibt es dafür nur ein gemeinsames Feld, z.B. "Betreff".
 
 > Es ist nicht notwendig, zusätzlich zur Zahlungsreferenz noch weitere Informationen anzuführen, aber es ist möglich, solange der zusätzliche Text durch ein Leerzeichen von der Zahlungsreferenz getrennt ist.
 {.is-info}

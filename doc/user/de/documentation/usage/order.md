@@ -26,9 +26,6 @@ Während Webshops meist nach Produktkategorien geordnet sind, ist die Foodsoft n
 
 Im folgenden Abschnitt siehst du, wie die Bestellungen dieses Beispiels in der Foodsoft aussehen.
 
-> Passender Screenshot muss noch erstellt werden, sobald es möglich ist, in der Foodsoft-Demoinstanz wieder Bestellungen anzulegen.
-{.is-danger}
-
 # Bestellungen: Überblicksseite
 
 Die Überblicksseite der Bestellungen erreichst du über das [Menü Bestellungen > Bestellen!](/de/documentation/usage/navigation).
@@ -97,7 +94,7 @@ Abgerechnete Bestellungen sind üblicherweise jene, bei denen die Lieferantin de
 ## Bestellungen bearbeiten
 
 1. Auf die Bestellung der Lieferantin klicken
-1. Die Bestellmengen mit den Schaltflächen + und - anpassen
+1. Die Bestellmengen anpassen: mit den Schaltflächen + und - oder indem du die Menge direkt in das Feld eintippst
 1. Die Bestellung speichern
 
 ![usage_order_bestellen2.png](/uploads-de/usage-order-bestellen2.png)
@@ -113,7 +110,10 @@ Danach siehst du zusammenfassend eine Übersicht über die Artikel, die du beste
 > Über das **Suchfeld** kannst du bei umfangreichen Produktlisten oft schneller das gewünschte Produkt finden. Meist reicht es, ein paar Buchstaben einzugeben. Es werden dann nur die Artikel angezeigt, die den Suchtext enthalten.
 {.is-info}
 
-> Es können immer nur **ganzzahlige Vielfache der Einheit** eines Artikels bestellt werden, z.B. 2 x Karotten 500 g = 1000 g. Manche Artikel wie z.B. Krautköpfe werden nach Stück bestellt, variieren aber im Gewicht von Stück zu Stück. Erkundige dich, wie deine Foodcoop damit umgeht!
+> In der Spalte **Einheit** siehst du, worauf sich Menge und Preis beziehen, z.B. auf ein Glas mit 720 g oder auf 1 kg. Manche Artikel wie z.B. Krautköpfe werden nach Stück bestellt, variieren aber im Gewicht von Stück zu Stück. Erkundige dich, wie deine Foodcoop damit umgeht!
+{.is-info}
+
+> Bei manchen Artikeln kannst du auch **Teilmengen** bestellen, z.B. 0,5 kg Karotten. In welchen Schritten das möglich ist, legt deine Foodcoop für jeden Artikel fest. Die Schaltflächen + und - verändern die Menge um jeweils einen Schritt. Gibst du eine Menge ein, die nicht möglich ist, zeigt dir die Foodsoft einen Hinweis an.
 {.is-info}
 
 > Wenn es deine Foodcoop verwendet, kann so wie im Beispiel eine Bestellung **Lager** dabei sein. Das sind Artikel, die du aus dem Lager deiner Foodcoop bestellen kannst. Falls einzelne Artikel nicht bestellbar sind, ist der Lagerstand erschöpft. Es kann auch sein, dass Artikel noch im Lager sind, aber bereits von anderen Foodcoop-Mitgliedern bestellt sind.
@@ -122,17 +122,22 @@ Danach siehst du zusammenfassend eine Übersicht über die Artikel, die du beste
 > Wenn dein **verfügbares Guthaben** erschöpft ist, kannst du nicht mehr bestellen. Lade rechtzeitig dein Guthaben auf.
 {.is-warning}
 
+### Mengen umrechnen
+
+Du möchtest 2 kg Kürbis, aber der Kürbis wird nach Stück bestellt? Klicke auf die Schaltfläche mit den zwei Pfeilen rechts neben der Menge. Dort kannst du eine andere Einheit auswählen und deine Menge eingeben. Darunter siehst du, wie viel das in der Einheit des Artikels ist. Mit *Anwenden* wird die umgerechnete Menge in deine Bestellung übernommen.
+
+![Einheiten umrechnen](/uploads-de/usage-order-einheiten-umrechnen.png)
+
+> Zur Auswahl stehen nur Einheiten, die deine Foodcoop für diesen Artikel angegeben hat. Achte darauf, dass das Ergebnis eine Menge ist, die du bestellen kannst, also z.B. keine halben Kürbisse.
+{.is-info}
+
 ### Bestellen am Smartphone
 
-Sobald ein Artikel ausgewählt ist, indem die Anzahl der bestellten Einheiten verändert wurde, verschwindet auf Smartphones der Button *Bestellung speichern*. Du kannst den Speichern-Button wieder sichtbar machen, indem du:
-- ins Weiße rechts über den Artikeln tippst, oder
-- auf eine der grau hinterlegten Kategorie-Überschriften tippst:
+Der Button *Bestellung speichern* befindet sich am Smartphone in der Leiste am unteren Bildschirmrand:
 
 ![usage_order_bestellen-smartphone.png](/uploads-de/usage-order-bestellen-smartphone.png){width=400}
 
-> Fehlerbeschreibung auf der Foodsoft-Entwicklungsplattform:
-> https://github.com/foodcoops/foodsoft/issues/665
-{.is-danger}
+Sobald du die Menge eines Artikels bearbeitest, werden an dieser Stelle Infos zum Artikel angezeigt, die den Button verdecken. Tippe auf *Fortfahren >>*, um sie zu schließen. Danach kannst du deine Bestellung speichern.
 
 ## Bestellungen stornieren
 
@@ -157,6 +162,8 @@ Manche Lieferantinnen liefern nur, wenn eine gewisse Mindestbestellmenge erreich
 
 Nur wenn am Ende der Bestellung die Mindestmenge erreicht wurde, wird die Bestellung auch an die Lieferantin abgeschickt. Ansonsten kommt die Bestellung nicht zustande. Die Foodsoft informiert dich leider nicht automatisch über das Ergebnis, aber du kannst deine Kollegin in eurer Foodcoop, die die Bestellungen anlegt bzw. für die Lieferantin zuständig ist, bitten, die betroffenen Bestellgruppen im Fall einer nicht zustande gekommenen Bestellung zu informieren.
 
+Auch für einzelne Artikel kann eine Mindestbestellmenge festgelegt sein. Wie viel noch fehlt, bis sie erreicht ist, siehst du beim Artikel in der Spalte *Fehlend*. Wird die Menge bis zum Ende der Bestellung nicht erreicht, wird nur dieser Artikel nicht bestellt, die anderen Artikel der Bestellung sind davon nicht betroffen.
+
 ## Gebindegrößen und Toleranz
 
 Manche Lieferantinnen liefern keine einzelnen Packungen, sondern nur ganze Gebinde, die wir aber unter uns aufteilen können. Ähnlich ist es bei Waren, die lose in einer Großpackung bestellt werden, aus der sich dann jede Bestellgruppe ihre bestellte Menge herausschöpft. Durch die Bestellungen der Bestellgruppen wird die Gebindegröße wahrscheinlich nicht genau erreicht.
@@ -169,7 +176,9 @@ Manche Lieferantinnen liefern keine einzelnen Packungen, sondern nur ganze Gebin
 >
 > Das kann man mit der Toleranz angeben: Wie viele Einheiten würde man zusätzlich maximal nehmen, damit die Anzahl aufgeht?
 
-Geht die Anzahl im Moment nicht auf, ist die Zeile rötlich eingefärbt und unter „Fehlend“ wird angezeigt, wie viele Einheiten aktuell noch bis zum nächsten vollen Gebinde fehlen. → Bei der Menge und Toleranz stehen jeweils zwei Zahlen (hier „0 + 0“):
+Geht die Anzahl im Moment nicht auf, ist die Zeile rot oder gelb eingefärbt (gelb, wenn nur noch wenig fehlt) und unter „Fehlend“ wird angezeigt, wie viele Einheiten aktuell noch bis zum nächsten vollen Gebinde fehlen. Sobald du etwas bestellst und die Anzahl aufgeht, wird die Zeile grün. Das Feld für die Toleranz gibt es nur bei Artikeln, bei denen sie eine Rolle spielt.
+
+Bei der Menge und Toleranz stehen jeweils zwei Zahlen (z.B. „0 + 0“):
 
 - Die erste Zahl gibt die Anzahl Stück an, die man aktuell auch erhalten würde (für sich selbst).
 - Die zweite könnte man zusätzlich bekommen, wenn sich die Bestellung verändert.
@@ -228,9 +237,34 @@ Wenn die Funktion „Abholtage“ für dich oder für alle freigegeben ist (sieh
 
 ## Abholen: zu viel oder zu wenig bekommen?
 
-Wenn du etwas vermisst, was du bestellt hast, die gelieferte Menge nicht mit der bestellten übereinstimmt, oder für dich etwas bereitgestellt ist, das du nicht bestellt hast, ist es in vielen Foodcoops erforderlich, dass du das in irgendeiner Form bekannt gibst, z.B. indem du es in eine Liste im Lagerraum einträgst.
+Wenn du etwas vermisst, was du bestellt hast, die gelieferte Menge nicht mit der bestellten übereinstimmt, oder für dich etwas bereitgestellt ist, das du nicht bestellt hast, ist es in vielen Foodcoops erforderlich, dass du das in irgendeiner Form bekannt gibst, z.B. indem du es in eine Liste im Lagerraum oder über die Selbstbedienung in der Foodsoft einträgst.
 
-> In Zukunft wird es auch möglich sein, diese Infos über eine Foodsoft-App am Smartphone einzugeben (Stand Februar 2021)
+## Selbstbedienung
+
+Wenn deine Foodcoop die Selbstbedienung aktiviert hat, kannst du selbst in der Foodsoft eintragen, was du tatsächlich mitgenommen hast. Du findest sie im Menü unter *Bestellungen \> Selbstbedienung*. Die Seite hat zwei Bereiche, *Abholung* und *Transaktionen*. Darüber siehst du dein verfügbares Guthaben und deinen Kontostand.
+
+> Wenn der Menüpunkt bei dir nicht aufscheint, verwendet deine Foodcoop die Selbstbedienung nicht. Erkundige dich, wo du Abweichungen stattdessen einträgst. Administratorinnen können sie in den [Einstellungen](/de/documentation/admin/settings#finanzen-1) aktivieren.
 {.is-info}
 
-...
+### Abholung
+
+Hier siehst du deine Bestellungen, die von der Lieferantin geliefert und in Empfang genommen, aber noch nicht abgerechnet wurden:
+
+![Selbstbedienung: Abholung](/uploads-de/usage-order-selbstbedienung.png)
+
+- **Bestellt**: deine bestellte Menge und Toleranz
+- **Verfügbarkeit**: wie viel von diesem Artikel übrig ist, wenn sich alle das nehmen, was für sie eingetragen ist. Grüne Zeile: es ist noch etwas übrig. Rote Zeile mit negativer Zahl: es ist zu wenig für alle da.
+- **Abgeholt**: die Menge, die dir verrechnet wird. Ändere sie, wenn du mehr oder weniger mitgenommen hast.
+- **Artikel hinzufügen**: Wähle unterhalb der Liste einen Artikel aus, den du mitgenommen, aber nicht bestellt hast.
+
+> Deine Änderungen werden sofort gespeichert und verändern den Betrag, den du für die Bestellung bezahlst. Trage daher nur ein, was du wirklich mitgenommen hast.
+{.is-warning}
+
+### Transaktionen
+
+Hier kannst du einen Betrag auf das Foodsoft-Konto deiner Bestellgruppe buchen, z.B. für Pfand, das du zurückbekommst. Gib den Betrag und einen Buchungstext ein, aus dem hervorgeht, worum es geht, und klicke auf *Kontotransaktion erstellen*. Soll der Betrag von deinem Guthaben abgezogen werden, gib ihn mit einem Minus davor ein.
+
+![Selbstbedienung: Transaktionen](/uploads-de/usage-order-selbstbedienung-transaktionen.png)
+
+> Kläre in deiner Foodcoop, wofür ihr solche Buchungen verwendet. Du kannst sie nachher nicht selbst löschen. Falls du dich vertippt hast, wende dich an die Personen, die in deiner Foodcoop für die Finanzen zuständig sind.
+{.is-warning}

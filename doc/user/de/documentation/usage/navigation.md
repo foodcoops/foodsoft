@@ -9,18 +9,18 @@ description: >-
 
 Eine **Foodcoop** (Lebensmittelkooperative) ist der Zusammenschluss von Personen und Haushalten, die selbstorganisiert bevorzugt biologische Produkte direkt von lokalen Bauernhöfen, Gärtnereien, Bäckereien, Imkereien etc. beziehen.
 
-Die **Foodsoft** dient dazu, die Verwaltungsaufgaben für Foodcoops zu vereinfachen und zu automatisieren. Die zentrale Aufgabe der Foodsoft ist es, Bestellungen der Foodcoop-Mitglieder aufzunehmen, an die Lieferantinnen zu übermitteln und für die Mitglieder Bestelllisten zur Verfügung zu stellen, damit beim Abholen jedes Mitglied weiß, was es bestellt hat. Darüber hinaus können über die Foodsoft Informationen ausgetauscht, Nachrichten an Mitglieder und Gruppen versendet, sowie die gesamte Abrechnung durchgeführt werden. Bei der Foodsoft handelt es sich um eine Webanwendung, die mit jedem [Web-Browser](https://de.wikipedia.org/wiki/Webbrowser) wie z.B. Firefox, Chrome, MS Edge oder Internet Explorer aufrufbar sein sollte. Du kannst also von überall aus, wo du einen Webbrowser und einen Internetzugang hast, die Foodsoft aufrufen. Momentan funktioniert die Anwendung nur auf Desktop-Rechnern und Laptops einwandfrei. Die Bedienungsfreundlichkeit auf Mobilgeräten wie Smartphones und Tablets ist etwas eingeschränkt, soll aber in Zukunft verbessert werden.
+Die **Foodsoft** dient dazu, die Verwaltungsaufgaben für Foodcoops zu vereinfachen und zu automatisieren. Die zentrale Aufgabe der Foodsoft ist es, Bestellungen der Foodcoop-Mitglieder aufzunehmen, an die Lieferantinnen zu übermitteln und für die Mitglieder Bestelllisten zur Verfügung zu stellen, damit beim Abholen jedes Mitglied weiß, was es bestellt hat. Darüber hinaus können über die Foodsoft Informationen ausgetauscht, Nachrichten an Mitglieder und Gruppen versendet, sowie die gesamte Abrechnung durchgeführt werden. Bei der Foodsoft handelt es sich um eine Webanwendung, die mit jedem [Web-Browser](https://de.wikipedia.org/wiki/Webbrowser) wie z.B. Firefox, Chrome, Safari oder MS Edge aufrufbar sein sollte. Du kannst also von überall aus, wo du einen Webbrowser und einen Internetzugang hast, die Foodsoft aufrufen. Das funktioniert auch auf Mobilgeräten wie Smartphones und Tablets, auf einem größeren Bildschirm sind viele Seiten aber übersichtlicher.
 
 Die folgende Dokumentation beschreibt grundsätzlich alle Funktionen, die in der Foodsoft zur Verfügung stehen. Einige Foodcoops nutzen jedoch nicht alle dieser Funktionen. Manchmal scheinen diese Funktionen dadurch gar nicht auf und müssten erst aktiviert werden, manchmal sind sie auch sichtbar, obwohl sie nicht benutzt werden. Wenn du den Eindruck hast, dass es für euch eine Erleichterung wäre, bestimmte Funktionen doch zu verwenden, schlage es in deiner Foodcoop vor. Falls ihr selbst Probleme beim Einrichten habt, findet sich sicher jemand aus einer anderen Foodcoop, der euch dabei helfen kann.
 
 # Foodsoft: Aufruf und Anmeldung
 
-Die Foodsoft wird über einen Web-Browser wie Firefox, Chrome, Internet Explorer o.ä. über eine Webadresse aufgerufen, z.B. `https://app.foodcoops.net/<foodcoopname>`.
+Die Foodsoft wird über einen Web-Browser wie Firefox, Chrome, Safari o.ä. über eine Webadresse aufgerufen, z.B. `https://app.foodcoops.net/<foodcoopname>`.
 
 > `<foodcoopname>` ist dabei der Name deiner Foodcoop. Je nachdem, auf welchem Server die Foodsoft deiner Foodcoop läuft, kann auch der Anfang der Adresse anders lauten. Üblicherweise bekommst du die vollständige Webadresse von deiner Foodcoop mit den Zugangsdaten.
 {.is-info}
 
-Am besten funktioniert die Foodsoft auf einem PC oder Laptop. Für Smartphones ist sie derzeit nicht perfekt geeignet, an einer Foodsoft-App wird gearbeitet (Stand Februar 2021). Fürs Bestellen gibt es einen Trick, der unter [Bestellen am Smartphone](/de/documentation/usage/order#bestellen-am-smartphone) beschrieben ist.
+Am übersichtlichsten ist die Foodsoft auf einem PC oder Laptop, du kannst sie aber auch am Smartphone verwenden. Was du dabei beachten solltest, steht unter [Bestellen am Smartphone](/de/documentation/usage/order#bestellen-am-smartphone).
 
 > Für den Login sind eine E-Mail-Adresse und ein Passwort erforderlich. Beides solltest du von deiner Foodcoop erfahren, die einen Zugang für dich angelegt hat.
 {.is-info}
@@ -31,9 +31,9 @@ Im folgenden Video-Tutorial der Foodcoop Fresskorb erfährst du, wie du dich das
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/UKMVAJCIOi4" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
-# Startseite (Dashboard)
+# Startseite (Übersichtsseite)
 
-Das Dashboard, also die Seite, die dir nach dem Login angezeigt wird und die über das Menü über den Eintrag „Dashboard“ erreichbar ist, beinhaltet folgende Bereiche, von oben nach unten:
+Die Übersichtsseite (auch „Dashboard“ genannt) wird dir nach dem Login angezeigt und ist über das Menü über den Eintrag „Übersichtsseite“ erreichbar. Sie beinhaltet folgende Bereiche, von oben nach unten:
 
   - gegebenenfalls Infos deiner Foodcoop (siehe [administrativer Teil](/de/documentation/admin), wie das eingerichtet werden kann)
   - [Offene Aufgaben](/de/documentation/usage/tasks-cooperate): wo wird meine Mitarbeit benötigt? – falls die Aufgaben-Funktion verwendet wird
@@ -52,7 +52,7 @@ Je nach Breite deines Displays bzw. Browser-Fensters sieht das Menü unterschied
 
 Bei einem breiten Display wie z.B. am PC oder Laptop sieht es so aus:
 
-![menues-standard.gif](/uploads-de/usage-navigation-menues-standard.gif)
+![menues-standard.png](/uploads-de/usage-navigation-menues-standard.png)
 
 ## Schmales Display
 
@@ -64,15 +64,11 @@ Hier klappt das Menü erst auf, wenn du auf den eingekreisten Button klickst:
 
 ![menu3schmal-ausgeklappt.png](/uploads-de/usage-navigation-menu3schmal-ausgeklappt.png)
 
-Hier noch das Ganze in animierter Form:
-
-![menues-standard-schmal.gif](/uploads-de/usage-navigation-menues-standard-schmal.gif)
-
 ## Menü
 
 Das Menü hat folgende Struktur. Erklärungen zu den Menüpunkten sind über die jeweiligen Links erreichbar:
 
-  - Dashboard
+  - Übersichtsseite
 
   - Foodcoop
 
@@ -92,6 +88,7 @@ Das Menü hat folgende Struktur. Erklärungen zu den Menüpunkten sind über die
   - [Bestellungen](/de/documentation/usage/order)
 
       - Bestellen!
+      - *[Selbstbedienung](/de/documentation/usage/order#selbstbedienung) (falls in deiner Foodcoop aktiviert)*
       - Meine Bestellungen
       - *Abholtage (falls in deiner Foodcoop aktiviert)*
 
@@ -107,18 +104,16 @@ Rechts oberhalb des Menüs (bei breitem Display) oder unterhalb des Foodsoft-Log
 ![menu1breit.png](/uploads-de/usage-navigation-menu1breit.png)
 
   - [(Dein Name) – hier kannst du dein Profil und deine Bestellgruppe verwalten](/de/documentation/usage/profile-ordergroup)
-     (im Bild steht "Max TEST"):
+     (im Bild steht "Susi Auer"):
 
       - Profil bearbeiten
       - Meine Bestellgruppe
       - *Zahlungsreferenz-Rechner (falls in deiner Foodcoop aktiviert)*
       - Abmelden
 
-  - (Einen Link zur Homepage deiner Foodcoop)
+  - (Einen Link zur Homepage deiner Foodcoop, im Bild "Beispiel")
 
   - Hilfe
-
-  - Feedback
 
 ## Direkt zu...
 
@@ -136,10 +131,10 @@ An vielen Stellen in der Foodsoft werden Informationen in Form von Listen darges
 ![listen-navigation.png](/uploads-de/usage-navigation-listen-navigation.png)
 
 - Blättern:
-  - Seite 1, 2, 3, ..., aktuelle Seitennummer ist grau hinterlegt
+  - Seite 1, 2, 3, ..., aktuelle Seitennummer ist blau hinterlegt
   - eine Seite vor/zurück blättern: < bzw. >
   - Erste/letzte Seite: << bzw. >>
-- Anzahl der Ergebnisse pro Seite ändern (20 (=Standardwert), 50, 100, 200, 500)
+- Anzahl der Ergebnisse pro Seite ändern (20 (=Standardwert), 50, 100, 500)
 - Suchfunktion (nicht immer verfügbar)
   - Falls nicht vorhanden: Anzahl der Ergebnisse pro Seite auf Maximum (500) stellen und Browser-Suche verwenden
 
