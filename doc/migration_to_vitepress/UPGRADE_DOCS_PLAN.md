@@ -99,9 +99,9 @@ The fork must be able to take over later changes from upstream without merge con
    | --- | --- | --- |
    | Austrian information | Goes to an Austrian page, updated for Foodsoft 5 | Services of the IG FoodCoops, their server, demo and forum, founding guide, supported banks and their setup, VAT rates, deposit on bottles |
    | Only an address or a name in an example | Stated once on the Austrian overview page: which addresses to use instead of `foodsoft.example.org` | `app.foodcoops.at` in URLs |
-   | Not added again | Listed with the reason | Real names of members and suppliers, unfinished notes, links that no longer work |
+   | Not added again | Listed with the reason | Real names of members and suppliers, unfinished notes |
 
-   Check what may be outdated: addresses of the services, forum links, VAT rates, supported banks. Images go to `doc/user/public/uploads-austria/`.
+   Keep the addresses of services and the links as they are, even if they no longer work. Someone else will update them later. Images go to `doc/user/public/uploads-austria/`.
 4. **English pages** in `doc/user/en/austria/`, translated from the German ones, with the terms from `TERMS.md`.
 5. **Check:** the docs build with and without `fork.json`. `git diff --diff-filter=a <docs branch>` must be empty, which means that the branch only adds files. Try a merge after changing German, English and Dutch pages on a test branch.
 6. **STOP:** Florian reviews.
