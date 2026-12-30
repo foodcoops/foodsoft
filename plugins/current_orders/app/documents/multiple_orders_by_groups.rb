@@ -51,7 +51,7 @@ class MultipleOrdersByGroups < OrderPdf
       rows.unshift [
         OrderArticle.human_attribute_name(:article),
         Article.human_attribute_name(:supplier),
-        I18n.t('documents.order_by_groups.rows')[3],
+        Article.human_attribute_name(:fc_price_short),
         Article.human_attribute_name(:unit),
         I18n.t('shared.articles.ordered'),
         I18n.t('shared.articles.received'),

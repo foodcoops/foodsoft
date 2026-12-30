@@ -31,7 +31,7 @@
       // add article
       $('#group_order_article_order_article_id').select2({
         placeholder: '#{j t('orders.receive.add_article')}',
-        formatNoMatches: function(term) { return '#{j t('.no_articles_available')}';}
+        formatNoMatches: function(term) { return '#{j t('orders.edit_amounts.no_articles_available')}';}
       });
       $(document).on('GroupOrderArticle#create', function(e) {
         var base_unit = $('#articles_by_groups_table').data('base-unit');

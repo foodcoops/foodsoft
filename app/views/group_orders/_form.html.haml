@@ -204,7 +204,7 @@
             %td= heading_helper(Ordergroup, :available_funds) + ':'
             %td.currency= number_to_currency(@ordering_data[:available_funds])
         %tr
-          %td= t('.new_funds') + ':'
+          %td= t(FoodsoftConfig[:charge_members_manually] ? '.new_funds' : '.new_available_funds') + ':'
           %td.currency
             %strong
               %span#new_balance= number_to_currency(old_balance - @group_order.price)

@@ -7,7 +7,7 @@
       - if order.stockit?
         %th= t '.units_ordered'
       - else
-        %th= 'Members'
+        %th= t '.ordered_by_members'
         %th= t '.units_full'
     - total_net, total_gross, counter = 0, 0, 0
   %tbody.list

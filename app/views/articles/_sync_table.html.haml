@@ -46,14 +46,14 @@
           %td{:style => highlight_new(attrs, :origin)}= form.text_field 'origin', class: 'form-control'
           %td{:style => highlight_new(attrs, :supplier_order_unit)}
             .d-flex.gap-1.align-items-center
-              = form.input :supplier_order_unit, as: :select, collection: @article_units, label: false, value: changed_article.supplier_order_unit, include_blank: t('.custom_unit'), input_html: {class: 'form-control w-150'}, wrapper: false
+              = form.input :supplier_order_unit, as: :select, collection: @article_units, label: false, value: changed_article.supplier_order_unit, include_blank: t('shared.article_fields_units.custom_unit'), input_html: {class: 'form-control w-150'}, wrapper: false
               = form.input :unit, input_html: {class: 'form-control ml-1 w-150'}, label: false, wrapper: false
               %div.btn-link.toggle-extra-units.text-decoration-none.default-values
                 = fa_icon :cog, style: highlight_new(attrs, [:article_unit_ratio_attributes, :minimum_order_quantity, :billing_unit, :group_order_unit, :group_order_granularity])
             %div.extra-unit-fields.form-horizontal
               .form-group.d-flex.w-full
                 %label.col-sm-3.control-label{for: 'unit_ratios'}
-                  = "Unit ratios"
+                  = t('shared.article_fields_units.unit_ratios')
                 %table#fc_base_price{:class => "col-sm-9 "}
                   %tbody
                     - ratios = changed_article.article_unit_ratios
@@ -61,7 +61,7 @@
                   %tfoot
                     %tr
                       %td{:colspan => 9, :style => 'padding-left: 15px; padding-bottom: 16px; padding-top: 16px'}
-                        = link_to t('.add_ratio'), '#', 'data-add-ratio' => true, class: 'btn btn-primary', title: "add ratio"
+                        = link_to t('shared.article_fields_units.add_ratio'), '#', 'data-add-ratio' => true, class: 'btn btn-primary', title: t('shared.article_fields_units.add_ratio')
                     - unless changed_article.new_record?
                       %tr{style: 'color: grey;'}
                         %td{:colspan => 6}
@@ -71,17 +71,17 @@
                               = "#{ratio.quantity} x #{ArticleUnitsLib.get_translated_name_for_code(ratio.unit)}"
                               = t 'articles.form.per'
                               = ArticleUnitsLib.get_translated_name_for_code(article.supplier_order_unit)
-              = form.input :minimum_order_quantity, class: 'form form-control', label: "Mininum order quantity" do
+              = form.input :minimum_order_quantity, class: 'form form-control', label: ArticleVersion.human_attribute_name(:minimum_order_quantity) do
                 .form
                   .input-group
-                    = form.input_field :minimum_order_quantity, class: 'form-control', style: highlight_new(attrs, :minimum_order_quantity), title: "total minimum order quantity for this article"
+                    = form.input_field :minimum_order_quantity, class: 'form-control', style: highlight_new(attrs, :minimum_order_quantity), title: t('shared.article_fields_units.minimum_order_quantity_title')
                     %span.input-group-addon
                   - unless changed_article.new_record?
                     %p.help-block{style: 'color: grey;'}=article.minimum_order_quantity.to_s
               = form.input :billing_unit, hint: changed_article.new_record? ? nil : ArticleUnitsLib.get_translated_name_for_code(article.billing_unit || article.supplier_order_unit), hint_html: {style: 'color: grey;'}, as: :select, collection: [], input_html: {'data-initial-value': changed_article.billing_unit, class: 'form-control', style: highlight_new(attrs, :billing_unit)}, include_blank: false
               .overflow-hidden.form-group
                 %label.control-label.col-sm-3{for: 'article_version_group_order_granularity'}
-                  = "Allow orders per"
+                  = ArticleVersion.human_attribute_name(:group_order_granularity)
                 .col-sm-9.d-flex
                   .input-group.unit-wrapper
                     = form.input_field :group_order_granularity, class: 'form-control mr-2', step: 0.001, style: highlight_new(attrs, :group_order_granularity).to_s + '; width: 150px;'
