@@ -1,5 +1,5 @@
 ---
-title: Foodsoft Entwicklung
+title: Foodsoft-Entwicklung
 description: Hinweise und Anleitungen zur kooperativen Weiterentwicklung der Foodsoft
 ---
 
@@ -7,6 +7,6 @@ description: Hinweise und Anleitungen zur kooperativen Weiterentwicklung der Foo
 
 Hinweise und Anleitungen zur kooperativen (Weiter-)Entwicklung der Foodsoft.
 
-- [Erste Schritte](/de/documentation/development/first-steps)Foodsoft Installation und Entwicklung
-- [Leitfaden Dokumentation](/de/documentation/development/howtowrite)Leitfaden zur Bearbeitung von Beiträgen dieser Foodosoft Dokumentation
+- [Erste Schritte](/de/documentation/development/first-steps)Foodsoft-Installation und Entwicklung
+- [Leitfaden Dokumentation](/de/documentation/development/howtowrite)Leitfaden zur Bearbeitung von Beiträgen dieser Foodsoft-Dokumentation
 {.links-list}

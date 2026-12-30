@@ -1,11 +1,11 @@
 [
   {
-    "text": "Wilkommen",
+    "text": "Willkommen",
     "icon": "hand-heart",
     "link": "/de/"
   },
   {
-    "text": "Foodsoft Anwendung",
+    "text": "Foodsoft-Anwendung",
     "items": [
       {
         "text": "Starten und Navigieren",
@@ -49,7 +49,7 @@
     "link": "/de/documentation/usage"
   },
   {
-    "text": "Foodsoft Adminstration",
+    "text": "Foodsoft-Administration",
     "items": [
       {
         "text": "Überblick",
@@ -127,22 +127,22 @@
         "link": "/de/documentation/admin/lists"
       },
       {
-        "text": "Javascripts zur Anpassung von Foodsoft-Seiten",
+        "text": "JavaScripts zur Anpassung von Foodsoft-Seiten",
         "link": "/de/documentation/admin/setting-javascripts"
       },
       {
-        "text": "Foodsoft Demoinstallationen",
+        "text": "Foodsoft-Demoinstallationen",
         "link": "/de/documentation/admin/foodsoft-demo"
       },
       {
-        "text": "Foodsoft Server",
+        "text": "Foodsoft-Server",
         "link": "/de/documentation/admin/request-foodsoftinstance"
       }
     ],
     "link": "/de/documentation/admin"
   },
   {
-    "text": "Foodsoft Entwicklung",
+    "text": "Foodsoft-Entwicklung",
     "items": [
       {
         "text": "Erste Schritte",
@@ -150,7 +150,7 @@
         "link": "/de/documentation/development/first-steps"
       },
       {
-        "text": "Dokumentation  Leitfaden",
+        "text": "Leitfaden für die Dokumentation",
         "icon": "book-open-page-variant",
         "link": "/de/documentation/development/howtowrite"
       }
@@ -161,7 +161,7 @@
     "text": "Archiv",
     "items": [
       {
-        "text": "Foodsoft Administration",
+        "text": "Foodsoft-Administration",
         "link": "/de/archive/fs-admin"
       }
     ]

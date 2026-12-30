@@ -38,7 +38,7 @@ export default defineConfig({
       label: 'Deutsch',
       lang: 'de',
       link: '/de/',
-      title: 'Foodsoft Dokumentation',
+      title: 'Foodsoft-Dokumentation',
       themeConfig: {
         nav: versionNav('Version', 'Alle Versionen'),
         sidebar: loadSidebar('de'),
