@@ -1716,7 +1716,7 @@ fr:
       show_invoice: Afficher la facture
       sort_article: Trié par article
       sort_group: Trié par cellules
-      stock_order: Commande depuis le cellier
+      stock_order: Commande pour le cellier
       title: "Commande: %{name}"
       warn_not_closed: Attention, cette commande n'a pas encore été décomptée!
     state:

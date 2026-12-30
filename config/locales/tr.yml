@@ -1732,7 +1732,7 @@ tr:
       show_invoice: Faturayı göster
       sort_article: Ürüne göre sırala
       sort_group: Gruba göre sırala
-      stock_order: Stok Siparişi
+      stock_order: Stok için sipariş
       title: "%{name} Siparişi"
       warn_not_closed: Uyarı, sipariş henüz mahsup edilmedi.
     state:

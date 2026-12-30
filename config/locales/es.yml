@@ -1732,7 +1732,7 @@ es:
       show_invoice: Muestra factura
       sort_article: Ordenado por artículos
       sort_group: Ordenado por grupos
-      stock_order: Pedido de stock
+      stock_order: Pedido para el stock
       title: "Pedido: %{name}"
       warn_not_closed: Cuidado, el pedido todavía no está liquidado.
     state:
