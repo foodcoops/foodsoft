@@ -6,60 +6,62 @@ en:
         availability: Is article available?
         availability_short: avail.
         deposit: Deposit
-        fc_price: FoodCoop price
-        fc_price_desc: Price including taxes, deposit and Foodcoop-charge.
+        fc_price: Foodcoop price
+        fc_price_desc: Price including VAT, deposit and foodcoop markup.
         fc_price_short: FC price
-        fc_share: FoodCoop margin
-        fc_share_short: FC margin
+        fc_share: Foodcoop markup
+        fc_share_short: FC markup
         gross_price: Gross price
-        id: Foodsoft id
-        manufacturer: Manufacturer
+        id: Foodsoft ID
+        manufacturer: Producer
         name: Name
         note: Note
         order_number: Order number
         order_number_short: Nr.
         origin: Origin
-        price: Price (net)
+        price: Net price
         supplier: Supplier
         tax: VAT
         unit: Unit
         custom_unit: Custom unit
-        unit_quantity: Unit quantity
-        unit_quantity_short: U.Q.
-        units: Units
-        supplier_order_unit: orderable from supplier per (unit)
-        ratios_to_supplier_order_unit: Content
+        unit_quantity: Supplier unit
+        unit_quantity_short: Sup. unit
+        units: Packs
+        supplier_order_unit: Orderable from supplier in (unit)
+        ratios_to_supplier_order_unit: Contents
         minimum_order_quantity: Minimum order quantity
-        billing_unit: billed per (unit)
-        group_order_granularity: members can order per (amount)
-        group_order_unit: members can order per (unit)
+        billing_unit: Billed by (unit)
+        group_order_granularity: Orderable for members in (amount)
+        group_order_unit: Orderable for members in (unit)
         price_unit: per (price unit)
+        original_unit: Original unit
 
       article_unit:
         code: Unit code according to the recommendation of the United Nations Economic Commission (UNECE)
         code_short: Code
         symbol: Symbol
         description: Description
+        name: Name
       article_category:
         description: Import names
         name: Name
       article_version:
         deposit: Deposit
-        price: Price (net)
+        price: Net price
         tax: VAT
-        unit_quantity: Unit quantity
+        unit_quantity: Pack size
 
         availability: Is article available?
         name: Name
         note: Note
         origin: Origin
-        manufacturer: Manufacturer
+        manufacturer: Producer
         order_number: Order number
         article_category: Category
 
-        supplier_order_unit: Orderable from supplier per
+        supplier_order_unit: Orderable from supplier in
         group_order_granularity: Orderable for members in
-        billing_unit: Will be billed per
+        billing_unit: Billed by
         price_unit: Price unit
         minimum_order_quantity: Minimum order quantity
       bank_account:
@@ -72,7 +74,7 @@ en:
       bank_gateway:
         authorization: Authorization-Header
         name: Name
-        unattended_user: Unattended user
+        unattended_user: User for the automatic import
         url: URL
       bank_transaction:
         amount: Amount
@@ -80,12 +82,13 @@ en:
         external_id: External ID
         financial_link: Financial link
         iban: IBAN
-        reference: Referenz
+        reference: Payment reference
         text: Description
       delivery:
         date: Delivery date
         note: Note
         supplier: Supplier
+        amount: Amount
       document:
         created_at: Created at
         created_by: Created by
@@ -100,18 +103,25 @@ en:
         note: Note
         ordergroup: Ordergroup
         user: Entered by
+        payment_amount: Amount paid
+        payment_fee: Transaction fee
+        payment_method: Payment method
+        payment_plugin: Payment provider
+        payment_state: Payment state
       financial_transaction_class:
         ignore_for_account_balance: Ignore for account balance
         name: Name
       financial_transaction_type:
-        bank_account: Bank Account
+        bank_account: Bank account
         name: Name
         financial_transaction_class: Financial transaction class
-        name_short: Short Name
+        name_short: Short name
       group_order:
         ordergroup: Ordergroup
         price: Order sum
         updated_by: Last ordered by
+        total: Total sum
+        transport: Transport costs
       group_order_article:
         ordered: Ordered
         quantity: Amount
@@ -125,31 +135,32 @@ en:
         attachment: Attachment
         created_at: Created at
         created_by: Created by
-        date: Billing date
+        date: Invoice date
         delete_attachment: Delete attachment
         deliveries: Stock delivery
         deposit: Deposit charged
         deposit_credit: Deposit returned
         financial_link: Financial link
-        net_amount: Amount adjusted for refund
+        net_amount: Amount adjusted for deposit
         note: Note
         number: Number
         orders: Order
         paid_on: Paid on
         supplier: Supplier
+        total: Total sum
       mail_delivery_status:
         created_at: Time
         email: Email
         message: Message
       order:
-        boxfill: Fill boxes after
+        boxfill: Box-fill phase from
         closed_by: Settled by
         created_by: Created by
         end_action: End action
         end_actions:
           auto_close: Close the order
           auto_close_and_send: Close the order and send it to the supplier
-          auto_close_and_send_min_quantity: Close the order and send it to the supplier if the minimum quantity has been reached
+          auto_close_and_send_min_quantity: Close the order and send it to the supplier if the minimum order value has been reached
           no_end_action: No automatic action
         ends: Ends at
         name: Supplier
@@ -173,11 +184,12 @@ en:
         missing_units_short: Missing
         quantity: Desired amount
         quantity_short: Desired
-        units_received: Received units
-        units_received_short: Received
+        units_received: Delivered units
+        units_received_short: Delivered
         units_to_order: Ordered units
         units_to_order_short: Ordered
         update_global_price: Globally update current price
+        total_price: Total price
       order_comment:
         text: Add comment to this order ...
       ordergroup:
@@ -190,14 +202,18 @@ en:
         contact_person: Contact person
         contact_phone: Phone
         description: Description
-        ignore_apple_restriction: Ignore order stop by apple points restriction
+        ignore_apple_restriction: Ignore order stop due to too few apple points
         last_order: Last order
         last_user_activity: Last activity
         name: Name
         user_tokens: Members
+        break_end: End of break
+        break_start: Start of break
+        created_on: Created at
+        id: ID
       stock_article:
         available: Available
-        price: Price
+        price: Net price
         quantity: In stock
         quantity_available: Available quantity
         quantity_available_short: Avail.
@@ -215,19 +231,21 @@ en:
         fax: Fax
         iban: IBAN
         is_subscribed: subscribed?
-        min_order_quantity: Minimum order quantity
-        min_order_quantity_short: Min. quantity
+        min_order_quantity: Minimum order value
+        min_order_quantity_short: Min. value
         name: Name
         note: Note
         order_howto: How to order
         phone: Phone
         phone2: Phone 2
-        remote_auto_sync: Perform synchronization automatically (daily)
+        remote_auto_sync: Synchronise automatically (daily)
         remote_order_method: Order method
         remote_order_url: Order URL
-        supplier_remote_source: Supplier remote source
-        shared_sync_method: How to synchronize
+        supplier_remote_source: Synchronisation source
+        shared_sync_method: Synchronisation method
         url: Homepage
+        share_link: Share link
+        supplier_category: Supplier category
       supplier_category:
         name: Name
         description: Description
@@ -240,7 +258,7 @@ en:
         done: Done?
         due_date: Due date
         duration: Duration
-        name: Activity
+        name: Task
         required_users: People required
         user_list: Responsible users
         workgroup: Workgroup
@@ -257,10 +275,11 @@ en:
         ordergroup: Ordergroup
         password: Password
         password_confirmation: Repeat password
-        phone: Telephone
+        phone: Phone
         workgroup:
           one: Workgroup
           other: Workgroups
+        id: ID
       workgroup:
         description: Description
         name: Name
@@ -272,6 +291,9 @@ en:
         role_pickups: Pickup days
         role_suppliers: Suppliers
         user_tokens: Members
+      financial_link:
+        id: ID
+        note: Note
     errors:
       has_many_left: is still associated with a %{collection}!
       models:
@@ -283,7 +305,7 @@ en:
               taken: name is already taken
               taken_with_unit: name and unit are already taken
             minimum_order_quantity:
-              only_integer: Must be an integer if supplier order unit is a piece unit
+              only_integer: Must be an integer if the supplier unit is a piece unit
         supplier:
           attributes:
             shared_sync_method:
@@ -311,7 +333,7 @@ en:
         one: Ordergroup
         other: Ordergroups
       stock_article: Stock article
-      stock_taking: Stock taking
+      stock_taking: Stocktaking
       supplier: Supplier
       supplier_category: Supplier category
       task: Task
@@ -373,7 +395,7 @@ en:
     finances:
       index:
         bank_accounts: Bank accounts
-        first_paragraph: Here you can manage the financial transaction classes and the corresponding financial transaction types. Every financial transaction has a type, which you have to select at every transaction, if you created more than one type. The financial transaction classes can be use to group the financial transaction types and will be shown as additional columns in the account overview, if there have been created more than one.
+        first_paragraph: Here you can manage the financial transaction classes and the corresponding financial transaction types. Every financial transaction has a type, which you have to select for every transaction if you created more than one type. The financial transaction classes can be used to group the financial transaction types and will be shown as additional columns in the account overview if more than one has been created.
         new_bank_account: Add new bank account
         new_financial_transaction_class: Add new financial transaction class
         new_bank_gateway: Add new bank gateway
@@ -381,6 +403,7 @@ en:
         transaction_types: Financial transaction types
         supplier_categories: Supplier categories
         new_supplier_category: New supplier category
+        bank_gateways: Bank gateways
       transaction_types:
         name: Name
         new_financial_transaction_type: Add new financial transaction type
@@ -493,6 +516,7 @@ en:
       error_members_only: This action is only available to members of the group!
       error_minimum_balance: Sorry, your account balance is below the minimum of %{min}.
       error_token: Access denied (invalid token)!
+      error_not_enabled: This feature is not enabled (%{config}).
   article_categories:
     create:
       notice: Category was stored
@@ -517,20 +541,20 @@ en:
       option_not_available: Make articles unavailable
       option_select: Select action ...
       price_netto: Price
-      unit_quantity_desc: Unit quantity
-      unit_quantity_short: U.Q.
+      unit_quantity_desc: Supplier unit
+      unit_quantity_short: Sup. unit
     controller:
       create_from_upload:
         notice: "%{count} new articles were saved."
       error_invalid: There are errors in articles
       error_nosel: No articles selected
-      error_update: "An error occured when updating article '%{article}': %{msg}"
+      error_update: "An error occurred when updating article '%{article}': %{msg}"
       parse_upload:
         no_file: Please select a file to upload.
         notice: "%{count} articles were succesfully analysed."
         articles_without_order_number: "%{count} articles had no order number, so they were ignored."
       sync:
-        exceeds_shared_supplier_article_sync_limit: The remote supplier has too many articles to be synchronized with the current configuration ('%{sync_method}'), please configure to use '%{import_sync_method}' instead.
+        exceeds_shared_supplier_article_sync_limit: The supplier has too many articles to synchronise them with the current setting ("%{sync_method}"). Please choose "%{import_sync_method}" instead.
       update_all:
         notice: All articles and prices were updated.
       update_sel:
@@ -543,10 +567,10 @@ en:
       complete_units_migration:
         notice: Articles successfully migrated
     destroy_active_article:
-      drop: delete
-      note: "%{article} is used in current orders and can not be deleted Please first ... the article from orders %{drop_link}."
+      drop: remove
+      note: "%{article} is used in open orders and cannot be deleted. Please %{drop_link} the article from the orders first."
     edit_all:
-      note: "Mandatory fields are: name, unit, (net) price and order number."
+      note: "Mandatory fields are: name, unit, net price and order number."
       submit: Update all articles
       title: Edit all articles from %{supplier}
       warning: "Warning: all articles will be updated!"
@@ -558,7 +582,7 @@ en:
       change_supplier: Change supplier
       download: Download articles
       edit_all: Edit all
-      migrate_units: Migrate old article units
+      migrate_units: Migrate old articles
       ext_db:
         import: Import article
         sync: Synchronise
@@ -581,15 +605,15 @@ en:
     migrate_units:
       title: Migrate articles of %{supplier}
       explanation: |
-        This will try to migrate articles to their new, more versatile format. You may adapt the suggested changes before continuing if you see fit.
+        The articles will now be migrated to the new, more versatile units. Adapt the suggestions if necessary before you continue.
       column_headers:
-        apply: Convert
-        original_plaintext_unit: Original plaintext unit
+        apply: Migrate
+        original_plaintext_unit: Original unit (free text)
         affected_articles: Affected articles
-        contains: Contains
-      run_migration: Run migration now
+        contains: Contents
+      run_migration: Migrate now
     model:
-      error_in_use: "%{article} can not be deleted because the article is part of a current order!"
+      error_in_use: "%{article} cannot be deleted because the article is part of an open order!"
       error_nosel: You have selected no articles
     parse_upload:
       body: "<p><i>Please verify the articles.</i></p> <p><i>Warning, at the moment there is no check for duplicate articles.</i></p>"
@@ -605,11 +629,11 @@ en:
         body_skip: No articles to delete.
         title: Remove from list ...
       price_short: Price
-      submit: Synchronize all
-      title: Synchronize articles with external database
-      unit_quantity_short: Unit quantity
+      submit: Synchronise all
+      title: Synchronise articles
+      unit_quantity_short: Sup. unit
       update:
-        body: "Every article is shown twice: old values are gray, while the text fields contain updated values. Differences with the old articles are marked yellow."
+        body: "Every article is shown twice: old values are grey, while the text fields contain updated values. Differences with the old articles are marked yellow."
         title: Update ...
         update_msg:
           one: One article needs to be updated.
@@ -621,12 +645,12 @@ en:
         title: Add new ...
     upload:
       fields:
-        reserved: "(Reserved)"
+        reserved: (reserved)
         status: Status (x=skip)
       file_label: Please choose a compatible file
       options:
         outlist_absent: Delete articles not in uploaded file.
-        activate_unit_migration: "Re-enable unit migration."
+        activate_unit_migration: Re-enable the migration of article units.
         delete_unavailable: "Delete unavailable articles."
       sample:
         juices: Juices
@@ -642,9 +666,9 @@ en:
       text_2: The rows shown here are examples. When there is an "x" in the first column, the article is outlisted and will be removed. This allows you to edit the spreadsheet and quickly remove many articles at once, for example when articles become unavailable with the supplier. The category will be matched to your Foodsoft category list (both by category name and import names).
       title: Upload articles of %{supplier}
   bank_account_connector:
-    confirm: Please confirum the code %{code}.
+    confirm: Please confirm the code %{code}.
     fields:
-      email: E-Mail
+      email: Email
       pin: PIN
       password: Password
       tan: TAN
@@ -656,11 +680,11 @@ en:
     no_location: The bank gateway did not return a redirect.
   config:
     hints:
-      applepear_url: Website where the apple and pear system for tasks is explained.
-      charge_members_manually: When you keep track of who received what elsewhere (e.g. on paper), and you don't want to enter this into Foodsoft, select this. You'll need to charge member accounts manually (using "Add new transactions"). You still need to settle orders in the balancing screen, but this will not charge any member accounts.
+      applepear_url: Website where the apple point system for tasks is explained.
+      charge_members_manually: When you keep track of who received what elsewhere (e.g. on paper), and you don't want to enter this into Foodsoft, select this. You'll need to charge member accounts manually (using "Add new transactions"). You still need to settle orders, but this will not charge any member accounts.
       contact:
         email: General contact email address, shown on website as well as some forms.
-        street: Address, typically this will be your delivery and pick-up location.
+        street: Address, typically this will be your delivery and pickup location.
       currency_space: Whether to add whitespace after the currency symbol.
       currency_unit: Currency symbol for displaying prices.
       custom_css: To modify the layout of this site, you can enter style modifications using the cascading stylesheets (CSS) language. Leave blank for the default style.
@@ -686,7 +710,7 @@ en:
         order_by_groups: Put each ordergroup on a separate page.
       pdf_font_size: Base font size for PDF documents (12 is standard).
       pdf_page_size: Page size for PDF documents, typically "A4" or "letter".
-      price_markup: Percentage that is added to the gross price for foodcoop members.
+      price_markup: Markup percentage that is added to the gross price for foodcoop members.
       stop_ordering_under: Members can only order when they have at least this many apple points.
       tasks_period_days: Number of days between two periodic tasks (default 7, which is a week).
       tasks_upfront_days: For how many days in advance you would like to schedule periodic tasks.
@@ -694,15 +718,15 @@ en:
       tolerance_is_costly: When enabled, the tolerance is included in the total price of an open member order.
       distribution_strategy: How articles should be distributed after an order has been received.
       use_apple_points: When the apple point system is enabled, members are required to do some tasks to be able to keep ordering.
-      use_boxfill: When enabled, near end of an order, members are only able to change their order when increases the total amount ordered. This helps to fill any remaining boxes. You still need to set a box-fill date for the orders.
-      use_iban: When enabled, supplier and user provide an additonal field for storing the international bank account number.
+      use_boxfill: When enabled, members are only able to change their order near its end if this increases the total amount ordered. This helps to fill any remaining boxes. You still need to set the start of the box-fill phase for each order.
+      use_iban: When enabled, suppliers and users have an additional field for storing the international bank account number (IBAN).
       use_financial_links: When enabled, options to create financial links will be shown, which can group associated financial transactions, invoices, and bank transactions. Also, options to create foodcoop transactions will be shown (transactions which aren't assigned to any ordergroup, but serve as balancing entries for double-entry accounting.)
-      use_nick: Show and use nicknames instead of real names. When enabling this, please check that each user has a nickname.
-      profile_data_public_by_default: When creating a new user, the pricacy options "Phone number / Email / Name is visible for other members" will be checked by default. If nicknames are disabled, name will be visible either way.
-      use_self_service: When enabled, members are able to use selected balancing functions on their own.
+      use_nick: Show and use usernames instead of real names. When enabling this, please check that each user has a username.
+      profile_data_public_by_default: When creating a new user, the privacy options "Phone number / Email / Name is visible for other members" will be checked by default. If usernames are disabled, the name will be visible either way.
+      use_self_service: When enabled, members are able to use selected settling functions on their own.
       webstats_tracking_code: Tracking code for web analytics (like Piwik or Google analytics). Leave empty for no tracking.
     keys:
-      applepear_url: Apple system help URL
+      applepear_url: Apple point system help URL
       charge_members_manually: Charge members manually
       contact:
         city: City
@@ -718,7 +742,7 @@ en:
       default_role_article_meta: Articles
       default_role_finance: Finance
       default_role_invoices: Invoices
-      default_role_orders: Orders
+      default_role_orders: Order management
       default_role_pickups: Pickup days
       default_role_suppliers: Suppliers
       disable_invite: Disable invites
@@ -733,7 +757,7 @@ en:
       name: Name
       order_schedule:
         boxfill:
-          recurr: Box fill after
+          recurr: Box-fill phase from
           time: time
         ends:
           recurr: Order ends
@@ -743,7 +767,7 @@ en:
       pdf_add_page_breaks: Page breaks
       pdf_font_size: Font size
       pdf_page_size: Page size
-      price_markup: Foodcoop margin
+      price_markup: Foodcoop markup
       stop_ordering_under: Minimum apple points
       tasks_period_days: Period
       tasks_upfront_days: Create upfront
@@ -758,9 +782,9 @@ en:
       use_boxfill: Box-fill phase
       use_iban: Use IBAN
       use_financial_links: Use financial links & foodcoop transactions
-      use_nick: Use nicknames
+      use_nick: Use usernames
       profile_data_public_by_default: Profile data visible to others by default
-      use_self_service: Use self service
+      use_self_service: Use self-service
       webstats_tracking_code: Tracking code
     tabs:
       applications: Apps
@@ -794,7 +818,7 @@ en:
       new_delivery: "Create new delivery for %{supplier} "
       title: "%{supplier}/deliveries"
     invoice_amount: Invoice amount
-    invoice_net_amount: Invoice net amount
+    invoice_net_amount: Adjusted invoice amount
     new:
       title: New delivery from %{supplier}
     show:
@@ -852,11 +876,11 @@ en:
       heading: Article overview (%{count})
       title: "Order sorting matrix: %{name}, closed at %{date}"
   errors:
-    general: A problem has occured.
-    general_again: A problem has occured. Please try again.
-    general_msg: "A problem has occured: %{msg}"
+    general: A problem has occurred.
+    general_again: A problem has occurred. Please try again.
+    general_msg: "A problem has occurred: %{msg}"
     internal_server_error:
-      text1: An unexpected error has occured. Sorry!
+      text1: An unexpected error has occurred. Sorry!
       text2: We've been notified. If this remains a problem, please tell us so.
       title: Internal server error
     not_found:
@@ -868,43 +892,44 @@ en:
       notice: Your feedback was sent successfully. Thanks a lot!
     new:
       first_paragraph: Found a bug? Suggestions? Ideas? Reviews? We are happy to hear any feedback.
-      second_paragraph: Please be aware that the Foodsoft Team is only responsible for the maintenance of the software. For questions regarding the organisation of your Foodcoop, please contact the appropriate contact person.
+      second_paragraph: Please be aware that the Foodsoft Team is only responsible for the maintenance of the software. For questions regarding the organisation of your foodcoop, please contact the appropriate contact person.
       send: Send
       title: Give feedback
   finance:
     balancing:
       close:
-        alert: "An error occured while accounting: %{message}"
-        notice: Order was settled succesfully, the balance of the account was updated.
+        alert: "An error occurred while settling: %{message}"
+        notice: Order was settled successfully, the account balances were updated.
       close_all_direct_with_invoice:
         notice: "%{count} orders have been settled."
       close_direct:
-        alert: "Order can not be settled: %{message}"
+        alert: "Order cannot be settled: %{message}"
         notice: Order was settled.
       confirm:
         clear: Settle
         first_paragraph: "When the order is settled, all group accounts will be updated.<br />The accounts will be charged as follows:"
         create_financial_link: Create a common financial link for the new transactions.
         create_foodcoop_transaction: Create a foodcoop transaction with the inverted sum (%{sum}).
-        or_cancel: or back to accounting
+        or_cancel: or back to settling
         title: Settle order
       edit_note:
         title: Edit order note
       edit_results_by_articles:
         add_article: Add article
         amount: Amount
-        edit_transport: Edit transport
+        edit_transport: Edit transport costs
         gross: Gross
         net: Net
+        not_ordered: The following articles were not ordered
       edit_transport:
         title: Distribute transport costs
       group_order_articles:
         add_group: Add group
         total: Total costs
-        total_fc: Sum (FC-price)
+        total_fc: Sum (FC price)
         units: Units
       index:
-        close_all_direct_with_invoice: Close all with invoice
+        close_all_direct_with_invoice: Settle all with invoice
         title: Closed orders
       invoice:
         edit: Edit invoice
@@ -915,13 +940,13 @@ en:
         new: create new invoice
         new_body: "Create an invoice for this order:"
         plus_refund_credited: "+ deposit returned:"
-        refund_adjusted_amount: "amount adjusted for refund:"
+        refund_adjusted_amount: "amount adjusted for deposit:"
       new:
-        alert: Attention, order was already accounted
+        alert: Attention, order was already settled
         articles_overview: Overview of articles
         close_direct: Skip settling
         close_direct_confirm: You are about to settle the order without charging member accounts. Do this only when you have already debited member accounts manually, or if you really know what you are doing.
-        comment_on_transaction: Here you can add a comment to your accounting.
+        comment_on_transaction: Here you can add a comment on settling this order.
         comments: Comments
         confirm_order: Settle order
         create_invoice: Add invoice
@@ -931,13 +956,13 @@ en:
         invoice: Invoice
         notes_and_journal: Order Notes
         summary: Summary
-        title: Accounting %{name}
+        title: Settle %{name}
         view_options: Viewing options
       order_article:
         confirm: Are you sure?
       orders:
-        clear: accounting
-        cleared: accounted (%{amount})
+        clear: settle
+        cleared: settled (%{amount})
         end: End
         ended: closed
         name: Supplier
@@ -946,14 +971,14 @@ en:
       summary:
         changed: Data was changed!
         duration: From %{starts} till %{ends}
-        fc_amount: "Sales value:"
+        fc_amount: "FC amount:"
         fc_profit: FC surplus
         gross_amount: "Gross value:"
         groups_amount: "Ordergroups sum:"
         net_amount: "Net value:"
         reload: Reload summary
-        with_extra_charge: "with extra charge:"
-        without_extra_charge: "without extra charge:"
+        with_extra_charge: "with markup:"
+        without_extra_charge: "without markup:"
     base:
       report_form:
         submit: Create
@@ -967,7 +992,7 @@ en:
         submit: Import
         title: Import bank transactions for %{name}
       index:
-        title: Bank Accounts
+        title: Bank accounts
     bank_gateways:
       callback:
         error:
@@ -1028,12 +1053,14 @@ en:
         type: Type
         remove_from_link: Remove from link
         remove_from_link_confirm: This won't delete the transaction, but only remove it from the link. Do you want to proceed?
+      incomplete:
+        title: Incomplete financial links
     financial_transactions:
       controller:
         create:
           notice: The transaction was saved.
         create_collection:
-          alert: "An error occured: %{error}"
+          alert: "An error occurred: %{error}"
           error_note_required: Note is required!
           notice: All transactions were saved.
         destroy:
@@ -1053,19 +1080,19 @@ en:
         title: New transaction
       new_collection:
         add_all_ordergroups: Add all ordergroups
-        add_all_ordergroups_custom_field: Add all ordergoups with %{label}
+        add_all_ordergroups_custom_field: Add all ordergroups with %{label}
         create_financial_link: Create a common financial link for the new transactions.
         create_foodcoop_transaction: Create a transaction with the inverted sum for the foodcoop (in the case of "double-entry accounting")
         new_ordergroup: Add new ordergroup
-        save: Save transaction
+        save: Save transactions
         set_balance: Set the balance of the ordergroup to the entered amount.
-        sidebar: Here you can update more accounts at the same time. For example all transfers of the ordergroup from one account statement.
-        title: Updating more accounts
+        sidebar: Here you can update several accounts at the same time. For example all transfers of the ordergroups from one account statement.
+        title: Update several accounts
       ordergroup:
         remove: Remove
         remove_group: Remove group
       transactions:
-        confirm_revert: Do you really want to revert %{name}? In this case a new transaction with an inverted amount will be created and in combination with the original transaction hidden. These hidden transaction are only visibe via the 'Show hidden' option and are not visible to normal users at all.
+        confirm_revert: Do you really want to revert %{name}? This adds a transaction with the inverted amount and hides it together with the original transaction. Hidden transactions are only visible via the 'Show hidden transactions' option and are not visible to normal users at all.
         revert_title: Revert the transaction, which will hide it from normal users.
       transactions_search:
         show_hidden: Show hidden transactions
@@ -1073,7 +1100,7 @@ en:
       create_report: Create report
       amount_fc: Amount(FC)
       end: End
-      everything_cleared: Great, everything is accounted...
+      everything_cleared: Great, everything is settled...
       last_transactions: Recent transactions
       open_transactions: Unsettled orders
       show_all: show all
@@ -1100,7 +1127,7 @@ en:
         title: Invoice %{number}
       unpaid:
         invoices_sum: Total sum
-        invoices_text: Reference
+        invoices_text: Payment reference
         pay: Pay selected invoices
         title: Unpaid invoices
     ordergroups:
@@ -1113,6 +1140,7 @@ en:
       ordergroups:
         account_statement: Account statement
         new_transaction: New transaction
+        total: Total
     update:
       notice: Invoice was updated
   foodcoop:
@@ -1126,11 +1154,11 @@ en:
         break: "%{start} - %{end}"
     users:
       index:
-        body: "<p>Here you can write a message to the members of your Foodcoop. If you'd like others to contact you, please enable it in your %{profile_link}.</p>"
+        body: <p>Here you can write a message to the members of your foodcoop. If you'd like others to contact you, please enable it in your %{profile_link}.</p>
         ph_name: Name ...
         ph_ordergroup: Ordergroup ...
-        profile_link: options
-        title: Users
+        profile_link: profile
+        title: Members
     workgroups:
       edit:
         invite_link: here
@@ -1138,7 +1166,7 @@ en:
         title: Edit group
       index:
         body: "<p>Editing a group is only available to members of the group.<br/> If you want to join a group, please send the members a message. </p>"
-        title: Working groups
+        title: Workgroups
       workgroup:
         edit: Edit group
         show_tasks: Show all tasks
@@ -1150,20 +1178,20 @@ en:
       result_hint: "Unit: %{unit}"
   self_service:
     index:
-      title: Self service
-      availability: Availability
+      title: Self-service
       transactions: Transactions
+      pickup: Pickup
     pickup:
       availability: Availability
       fetched: Picked up
     transactions:
       date: Date
-      amount: Value
+      amount: Amount
       transaction_text: Transaction text
   group_orders:
     archive:
       desc: View all %{link} here.
-      open_orders: current orders
+      open_orders: open orders
       title: Orders of %{group}
       title_closed: settled
       title_open: closed/not settled
@@ -1177,7 +1205,7 @@ en:
       notfound: Incorrect URL, this is not your order.
     form:
       action_save: Save order
-      account_statement: Account Statement
+      account_statement: Account statement
       new_funds: New account balance
       price: Price
       reset_article_search: Reset search
@@ -1186,10 +1214,11 @@ en:
       title: Orders
       total_sum_amount: Total amount
       total_tolerance: Total tolerance
-      units: Units
-      units_full: Filled units
+      units: Packs
+      units_full: Full packs
       units_total: Total units
       hide_article_info: Proceed
+      new_available_funds: New available credit
     index:
       closed_orders:
         more: more...
@@ -1199,11 +1228,11 @@ en:
         total_sum: Total sum
       funds:
         finished_orders: Unsettled orders
-        open_orders: Current orders
+        open_orders: Open orders
         title: Credit
-      title: Orders overview
+      title: Order overview
     messages:
-      not_enough_apples: You need at least %{stop_ordering_under} apples to order. Currently your order group has only %{apples} apples.
+      not_enough_apples: You need at least %{stop_ordering_under} apple points to order. Currently your ordergroup has only %{apples} apple points.
     order:
       title: Articles
     show:
@@ -1211,7 +1240,7 @@ en:
         edit_order: Edit order
         not_ordered_msg: You didn’t place an order yet
         order_closed_msg: Sorry, this order is closed.
-        order_nopen_title: Considering current orders of all groups
+        order_nopen_title: Considering the open orders of all groups
         order_not_open: Received
         order_now: This is your chance!
         order_open: Available
@@ -1229,14 +1258,14 @@ en:
       title: Your order result for %{order}
     switch_order:
       remaining: "%{remaining} remaining"
-      title: Current orders
+      title: Open orders
     update:
       error_general: The order couldn’t be updated due to a bug.
       error_stale: Someone else has ordered in the meantime, couldn't update the order.
       notice: The order was saved.
   helpers:
     application:
-      edit_user: Edit user
+      edit_user: Edit members
       nick_fallback: "(no username)"
       role_admin: Admin
       role_article_meta: Articles
@@ -1268,10 +1297,10 @@ en:
       apply: Apply
   home:
     apple_bar:
-      desc: "This shows the proportion of completed tasks to the volume of orders for your ordergroup in comparison to the average of the Foodcoop. In practice: for every %{amount} of total orders, you should execute a task!"
+      desc: "This shows the proportion of completed tasks to the volume of orders for your ordergroup in comparison to the average of the foodcoop. In practice: for every %{amount} of total orders, you should do a task!"
       more_info: More information
       points: "Your current apple points: %{points}"
-      warning: Warning, if you have less then %{threshold} of apple points, you are not allowed to place an order!
+      warning: Warning, if you have less than %{threshold} apple points, you are not allowed to place an order!
     changes_saved: Changes saved.
     index:
       due_date_format: "%A %d %B"
@@ -1279,7 +1308,7 @@ en:
         last_update: Last update was %{when} ago
         title: My ordergroup
         transactions:
-          title: Last Transactions
+          title: Recent transactions
           view: Show account statement
       ordergroup:
         title: Engagement of your ordergroup
@@ -1290,12 +1319,12 @@ en:
       tasks_open:
         title: Open tasks
         view_all: Show all tasks
-      title: Homepage
+      title: Dashboard
       your_tasks: Your tasks
-    no_ordergroups: You are unfortunately not a member of an ordergroup.
+    no_ordergroups: Unfortunately you are not a member of an ordergroup.
     ordergroup:
-      account_summary: Account Statement
-      invite: Invite a new Person
+      account_summary: Account statement
+      invite: Invite a new person
       search: Search ...
       title: My ordergroup
     ordergroup_cancelled: You cancelled membership of the group %{group}.
@@ -1304,23 +1333,23 @@ en:
         cancel: Leave group
         cancel_confirm: Are you sure you want to leave this group?
         invite: Invite new member
-        title: You are member of the groups
-      title: My Profile
+        title: You are a member of the following groups
+      title: My profile
       user:
         since: "(member for %{when})"
         title: "%{user}"
     reference_calculator:
       transaction_types_headline: Purpose
-      placeholder: Please enter the amounts you want to tranfser in every field first, to see the reference you should use for that transaction.
+      placeholder: Please enter the amounts you want to transfer in every field first, to see the payment reference you should use for that transaction.
       text0: Please transfer
-      text1: with the reference
+      text1: with the payment reference
       text2: to the bank account
-      title: Reference Calculator
+      title: Payment reference calculator
     start_nav:
       admin: Administration
       finances:
         accounts: Update accounts
-        settle: Account orders
+        settle: Settle orders
         title: Finances
       foodcoop: Foodcoop
       members: Members
@@ -1331,15 +1360,15 @@ en:
         overview: Overview of orders
         title: Orders
       products:
-        edit: Update products
+        edit: Update articles
         edit_stock: Edit stock
         edit_suppliers: Edit suppliers
-        title: Products
+        title: Articles
       tasks: My tasks
       title: Directly to ...
   invites:
     errors:
-      already_member: is already in use. Person is already a member of this Foodcoop.
+      already_member: is already in use. Person is already a member of this foodcoop.
     modal_form:
       body: "<p>Here you can invite someone who isn't part of the foodcoop to join your ordergroup <b>%{group}</b>. After the invitation is accepted, the person will be able to add (and remove) articles to your order.</p> <p>This is a great way to introduce someone to the foodcoop, or to order with multiple people in the same household.</p>"
       title: Invite person
@@ -1351,7 +1380,7 @@ en:
     ordering:
       confirm_change: Modifications to this order will be lost when you change the order. Do you want to lose the changes you made and continue?
     trix_editor:
-      file_size_alert: The file is to large! The supported file size is 512Mb!
+      file_size_alert: The file is too large! The maximum size is 512 MB
   layouts:
     email:
       footer_1_separator: "--"
@@ -1368,14 +1397,14 @@ en:
       logout: Logout
       ordergroup: My ordergroup
       profile: Edit profile
-      reference_calculator: Reference Calculator
+      reference_calculator: Payment reference calculator
     logo: "<span>food</span>soft"
   lib:
     render_pdf:
       page: Page %{number} of %{count}
   login:
     accept_invitation:
-      body: "<p>You are invited to be part of the foodcoop %{foodcoop} as a member of the group <b>%{group}</b>.</p> <p>If you want to participate, please fill in this form.</p> <p>Naturally, your information wll not be shared with third parties for any reason. You can decide how much of your personal information should be visible for everyone. 'All' means all Foodcoop-members. Please note that the administrators do have access to your information.</p>"
+      body: <p>You are invited to be part of the foodcoop %{foodcoop} as a member of the group <b>%{group}</b>.</p> <p>If you want to participate, please fill in this form.</p> <p>Naturally, your information will not be shared with third parties for any reason. You can decide how much of your personal information should be visible for everyone. 'Everyone' means all foodcoop members. Please note that the administrators do have access to your information.</p>
       submit: Create a Foodsoft account
       title: Invitation to %{name}
     controller:
@@ -1400,7 +1429,7 @@ en:
     dateformat: "%d %b"
     from_via_foodsoft: "%{name} via Foodsoft"
     invite:
-      subject: Invitation to the Foodcoop
+      subject: Invitation to the foodcoop
       text: |
         Hi!
 
@@ -1415,35 +1444,35 @@ en:
       text: |
         Dear %{group},
 
-        Your account balance has dropped below zero due to a booking on %{when}: %{balance}
+        Your account balance has dropped below zero due to a transaction on %{when}: %{balance}
 
         There was a charge of %{amount} for "%{note}" by %{user}.
 
-        Please deposit your account as soon as possible.
+        Please top up your account as soon as possible.
 
 
 
         Kind regards from %{foodcoop}.
     failure_in_unattended_bank_import:
-      subject: 'bankgateway "%{bankgateway}" import failed!'
+      subject: Import of the bank gateway "%{bankgateway}" failed!
       text: |
         Dear %{user},
 
-        you are the uattended user for the bankgateway "%{bankgateway}" import job which failed.
-
+        you are the user for the automatic import of the bank gateway "%{bankgateway}",
+        and this import failed.
     not_enough_users_assigned:
       subject: '"%{task}" still needs people!'
       text: |
         Dear %{user},
 
-        The Task '%{task}' of your working group is due on %{when},
+        The task '%{task}' of your workgroup is due on %{when},
         and could use some more contributors!
 
         If you haven’t assigned yourself to this task yet it’s your chance now:
 
         %{workgroup_tasks_url}
 
-        Your Tasks: %{user_tasks_url}
+        Your tasks: %{user_tasks_url}
     order_result:
       subject: "Order closed: %{name}"
       text0: |
@@ -1451,7 +1480,7 @@ en:
 
         The order for "%{order}" has been closed by %{user} on %{when}.
       text1: |
-        It can be presumable be picked up on %{pickup}.
+        It can presumably be picked up on %{pickup}.
       text2: |
         The following articles have been ordered for your ordergroup:
       text3: |-
@@ -1466,13 +1495,13 @@ en:
       text0: |
         Dear %{ordergroup},
 
-        the order for "%{order}" has been received.
-      abundant_articles: Received too much
-      scarce_articles: Received too little
+        the order for "%{order}" has been delivered.
+      abundant_articles: Delivered too much
+      scarce_articles: Delivered too little
       article_details: |
         o %{name}:
         -- Ordered: %{ordered} x %{unit}
-        -- Received: %{received} x %{unit}
+        -- Delivered: %{received} x %{unit}
     order_result_supplier:
       subject: New order for %{name}
       text: |
@@ -1503,14 +1532,14 @@ en:
       text0: |
         Dear %{user},
 
-        You are asigned to the task "%{task}". This task is due by tomorrow (%{when})!
+        You are assigned to the task "%{task}". This task is due by tomorrow (%{when})!
       text1: |
-        My tasks: %{user_tasks_url}
+        Your tasks: %{user_tasks_url}
 
 
         Kind regards from %{foodcoop}.
     welcome:
-      subject: Welcome to the Foodcoop
+      subject: Welcome to the foodcoop
       text0: |
         Dear %{user},
 
@@ -1542,9 +1571,9 @@ en:
     invoice:
       invalid_mime: has an invalid MIME type (%{mime})
     membership:
-      no_admin_delete: Membership can not be withdrawn as you are the last administrator.
+      no_admin_delete: Membership cannot be withdrawn as you are the last administrator.
     order_article:
-      error_price: must be specified and have a current price price
+      error_price: must be specified and have a current price
     user:
       invalid_mime: has an invalid MIME type (%{mime})
       no_ordergroup: no ordergroup
@@ -1569,8 +1598,8 @@ en:
     dashboard: Dashboard
     finances:
       accounts: Manage accounts
-      balancing: Account orders
-      bank_accounts: Bank Accounts
+      balancing: Settle orders
+      bank_accounts: Bank accounts
       home: Overview
       invoices: Invoices
       title: Finances
@@ -1578,10 +1607,10 @@ en:
     members: Members
     ordergroups: Ordergroups
     orders:
-      archive: My Orders
-      manage: Manage orders
+      archive: My orders
+      manage: Order management
       ordering: Place order!
-      self_service: Self service
+      self_service: Self-service
       pickups: Pickup days
       title: Orders
     tasks: Tasks
@@ -1598,7 +1627,7 @@ en:
       title: Add delivered article to order
   ordergroups:
     edit:
-      title: Edit ordergroups
+      title: Edit ordergroup
     index:
       title: Ordergroups
     model:
@@ -1609,8 +1638,9 @@ en:
       article_count: "Ordered articles:"
       prices: Net/gross price
       prices_sum: "Sum (net/gross price):"
-      units_full: Full units
+      units_full: Full packs
       units_ordered: Units ordered
+      ordered_by_members: Ordered by members
     create:
       notice: The order was created.
     edit:
@@ -1636,7 +1666,7 @@ en:
       ignore_warnings: Ignore warnings
       prices: Prices (net/FC)
       select_all: Select all
-      stockit: In stock
+      stockit: Available
       title: Article
     index:
       action_end: Close
@@ -1650,7 +1680,7 @@ en:
       orders_settled: Settled
       title: Manage orders
     model:
-      close_direct_message: Order settled without charging member accounts.
+      close_direct_message: The order was settled without charging member accounts.
       error_boxfill_before_ends: must be after the box-fill date (or remain empty)
       error_closed: Order was already settled
       error_nosel: At least one article must be selected. You may want to delete the order instead?
@@ -1687,7 +1717,7 @@ en:
       confirm_end: |-
         Do you really want to close the order %{order}?
         There is no going back.
-      confirm_send_to_supplier: The order has been sent to the supplier already on %{when}. Do you really want to send it again?
+      confirm_send_to_supplier: The order has already been sent to the supplier on %{when}. Do you really want to send it again?
       create_invoice: Add invoice
       description1_order: "%{state} order from %{supplier} opened by %{who},"
       description1_period:
@@ -1703,9 +1733,9 @@ en:
       search_reset: Reset search
       send_to_supplier: Send to supplier
       show_invoice: Show invoice
-      sort_article: Sorted in articles
-      sort_group: Sorted in groups
-      stock_order: Stock Order
+      sort_article: Sorted by articles
+      sort_group: Sorted by groups
+      stock_order: Stock order
       title: "Order: %{name}"
       warn_not_closed: Warning, order is not yet settled.
     state:
@@ -1719,6 +1749,9 @@ en:
       msg1: "%{count} articles (%{units} units) updated"
       msg2: "%{count} (%{units}) using tolerance"
       msg4: "%{count} (%{units}) left over"
+      msg3: "%{count} (%{units}) to stock"
+    add_article:
+      notice: Article "%{name}" was added.
   pickups:
     document:
       empty_selection: At least one order must be selected.
@@ -1730,6 +1763,7 @@ en:
       group_pdf: Group PDF
       matrix_pdf: Matrix PDF
       title: Pickup days
+      without_pickup: Without pickup day
   sessions:
     logged_in: Logged in!
     logged_out: Logged out!
@@ -1750,19 +1784,21 @@ en:
     article_fields_units:
       custom_unit: Custom
       unit: Unit
-      unit_ratios: Content
-      add_ratio: Add content
+      unit_ratios: Contents
+      add_ratio: Add contents
       warn_about_needless_custom_unit: Refrain from using custom plain text units when there are apt units in the dropdown. (Choosing units from the dropdown allows for interoperability with other systems and enables automatically converting them into other units.)
+      group_order_granularity_title: Steps in which ordergroups can order this article
+      minimum_order_quantity_title: Minimum quantity of this article that has to be ordered in total
     article_unit_ratio:
-      remove: Remove content
+      remove: Remove contents
       per: per
     articles_by:
       price: Total price
       price_sum: Sum
       ordered_in_total: Ordered in total
-      received_in_total: Received in total
-      received_negative_diff: Received too little
-      received_positive_diff: Received too much
+      received_in_total: Delivered in total
+      received_negative_diff: Delivered too little
+      received_positive_diff: Delivered too much
       fetched_negative_diff: Picked up less than ordered
       fetched_positive_diff: Picked up more than ordered
       corrections_details_header: Detailed corrections so far
@@ -1777,9 +1813,9 @@ en:
       search_user: Search user
       user_not_found: No user found
     open_orders:
-      no_open_orders: There are no current orders
+      no_open_orders: There are no open orders
       not_enough_apples: Attention your ordergroup has too few apple points to place an order!
-      title: Current orders
+      title: Open orders
       total_sum: Total sum
       who_ordered: Who ordered?
     order_download_button:
@@ -1798,7 +1834,7 @@ en:
       mark_done: Mark task as done
       reject_task: Reject task
       who: Who is doing it?
-      who_hint: "(How much are still needed?)"
+      who_hint: (How many are still needed?)
     user_form_fields:
       contact_address_hint: The address of your ordergroup. If you update this, it changes for other members of the ordergroup as well.
       messagegroups: Join or leave message groups
@@ -1813,7 +1849,7 @@ en:
       article_category:
         description: comma-separated list of category names recognised at import/synchronisation
       order_article:
-        units_to_order: If you change the total amount of delivered units, you also have to change individual group amounts by clicking on the article name. They will not be automatically recalculated and so ordergroups may be accounted for articles that were not delivered!
+        units_to_order: If you change the total amount of delivered units, you also have to change individual group amounts by clicking on the article name. They will not be automatically recalculated and so ordergroups may be charged for articles that were not delivered!
         update_global_price: Also update the price of future orders
       stock_article:
         copy:
@@ -1821,7 +1857,7 @@ en:
         edit_stock_article:
           price: "<ul><li>Price changes are forbidden.</li><li>If necessary, %{stock_article_copy_link}.</li></ul>"
       supplier:
-        min_order_quantity: The minimum amount which has to be ordered will be shown during the order process and should motivate ordering
+        min_order_quantity: The minimum order value is shown during the order and should motivate members to order
         remote_order_method: How the order can be automatically sent to the supplier.
         remote_order_url: A URL such as “ftp://user:password@example.org”.
       task:
@@ -1833,7 +1869,7 @@ en:
         notify:
           negative_balance: Inform me when my ordergroup has a negative balance.
           order_finished: Inform me about my order result (when the order is closed).
-          order_received: Inform me about delivery details (after order has been received).
+          order_received: Inform me about delivery details (after the order has been received).
           upcoming_tasks: Remind me of upcoming tasks.
         profile:
           email_is_public: Email is visible for other members.
@@ -1843,8 +1879,8 @@ en:
         settings_group:
           messages: Messages
           privacy: Privacy
-        article:
-          supplier_id: Supplier
+      article:
+        supplier_id: Supplier
     "no": "No"
     options:
       settings:
@@ -1862,39 +1898,39 @@ en:
     "yes": "Yes"
   stock_takings:
     create:
-      notice: Inventory was created successfully.
+      notice: Stocktaking was created successfully.
     edit:
-      title: Edit inventory
+      title: Edit stocktaking
     index:
-      new_inventory: Create new inventory
-      title: Inventory overview
+      new_inventory: Create new stocktaking
+      title: Stocktaking overview
     new:
       amount: Amount
       create: create
       stock_articles: Stock articles
-      temp_inventory: temporary inventory
-      text_deviations: Please fill in all surplus deviations from the %{inv_link}. For reduction, use a a negative number.
+      temp_inventory: temporary stock
+      text_deviations: Please fill in all deviations from the %{inv_link}. For reduction, use a negative number.
       text_need_articles: You have to %{create_link} a new stock article before you can use it here.
-      title: Create new inventory
+      title: Create new stocktaking
     show:
       amount: Amount
       article: Article
-      confirm_delete: Do you really want to delete the inventory?
+      confirm_delete: Do you really want to delete the stocktaking?
       date: Date
       note: Note
-      overview: Inventory overview
+      overview: Stocktaking overview
       supplier: Supplier
-      title: Show inventory
+      title: Show stocktaking
       unit: Unit
     stock_takings:
       confirm_delete: Are you sure you want to delete this?
       date: Date
       note: Note
     update:
-      notice: Inventory was updated.
+      notice: Stocktaking was updated.
   stockit:
     check:
-      not_empty: "%{name} could not be deleted, the inventory is not zero."
+      not_empty: "%{name} could not be deleted, the stock is not zero."
     copy:
       title: Copy stock article
     create:
@@ -1907,14 +1943,14 @@ en:
       title: Edit stock articles
     form:
       copy_stock_article: copy stock article
-      price_hint: To avoid choas, it is not possible to edit the prices of already added stock articles until further notice.
+      price_hint: To avoid chaos, it is not possible to edit the prices of already added stock articles until further notice.
     index:
       confirm_delete: Are you sure you want to delete?
       new_delivery: New delivery ...
       new_stock_article: Add new stock article
-      new_stock_taking: Add inventory
+      new_stock_taking: Add stocktaking
       order_online: Put stock order online
-      show_stock_takings: Inventory overview
+      show_stock_takings: Stocktaking overview
       stock_count: "Number of articles:"
       stock_worth: "Current stock value:"
       title: Stock (%{article_count})
@@ -1954,7 +1990,6 @@ en:
     edit:
       title: Edit supplier
     index:
-      action_import: Import supplier from external database
       action_new: Create new supplier
       articles: articles (%{count})
       confirm_del: Do you really want to delete the supplier %{name}?
@@ -1967,21 +2002,15 @@ en:
       all_available: All articles (new are available)
       all_unavailable: All articles (new are unavailable)
       import: Choose articles to import
-    shared_supplier_note: Supplier is connected to the external database.
-    shared_suppliers:
-      body: "<p>Suppliers of the external database are displayed here.</p> <p>You can import external suppliers by subscribing (see below).</p> <p>A new supplier will be created and connected to the external database.</p>"
-      subscribe: Subscribe
-      subscribe_again: Subscribe again
-      supplier: Supplier
-      title: External lists
+    shared_supplier_note: Supplier is connected to a synchronisation source.
     show:
       last_deliveries: Recent deliveries
-      last_orders: Last orders
+      last_orders: Recent orders
       new_delivery: New delivery
-      show_deliveries: Show all
+      show_deliveries: Show all deliveries
       share: Share
-      remove_share: Remove share
-      confirm_remove_share: Do you really want to stop sharing this supplier's articles? (If you later decide to start sharing them again, you'll have to resend the new link to all subscribers who you think should have access.)
+      remove_share: Stop sharing
+      confirm_remove_share: Do you really want to stop sharing this supplier's articles? (If you later decide to start sharing them again, you'll have to send the new link to everyone who you think should have access.)
     update:
       notice: Supplier was updated
     import_search_results:
@@ -1989,7 +2018,7 @@ en:
       already_imported: imported
       not_found: No articles found
     remote_order_methods:
-      email: E-mail
+      email: Email
   supplier_shares:
     share_link:
       not_shared: Supplier's articles are currently not shared with anyone.
@@ -2046,9 +2075,9 @@ en:
       title: Show task
     update:
       notice: Task has been updated
-      notice_converted: Task has been updated and was converted to a non-repeating task.
+      notice_converted: Task has been updated and was converted to a regular task.
     user:
-      more: Nothing to do? %{tasks_link} are tasks for sure.
+      more: Nothing to do? %{tasks_link} you'll surely find some tasks.
       tasks_link: Here
       title: My tasks
       title_accepted: Accepted tasks
@@ -2096,3 +2125,6 @@ en:
   time:
     formats:
       foodsoft_datetime: "%Y-%m-%d %H:%M"
+  bank_account:
+    model:
+      invalid_balance: is not a valid number

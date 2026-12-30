@@ -3,7 +3,7 @@ en:
     attributes:
       message:
         body: Body
-        messagegroup_id: Messagegroup
+        messagegroup_id: Message group
         order_id: Order
         ordergroup_id: Ordergroup
         private: Private
@@ -11,9 +11,9 @@ en:
         send_method:
           all: Send to all members
           recipients: Send to specific members
-          order: Send to members, who participated at an order
-          ordergroup: Send to members of a ordergroup
-          messagegroup: Send to members of a messagegroup
+          order: Send to members who ordered something in an order
+          ordergroup: Send to members of an ordergroup
+          messagegroup: Send to members of a message group
           workgroup: Send to members of a workgroup
         send_to_all: Send to all members
         subject: Subject
@@ -46,6 +46,9 @@ en:
       show:
         title: Message group %{name}
         send_message: Send message
+      destroy:
+        error: "Message group could not be deleted: %{error}"
+        notice: Message group was deleted
     confirm: Are you sure you want to delete %{name}?
   config:
     hints:
@@ -69,7 +72,7 @@ en:
         view_all:
           text: 'Show %{messages} or %{threads}'
           messages: all messages
-          threads: threads
+          threads: message threads
     start_nav:
       write_message: Write message
   messagegroups:
@@ -80,7 +83,7 @@ en:
       error: 'Could not join message group: %{error}'
       notice: Joined message group
     leave:
-      error: 'Messagegroup could not be left: %{error}'
+      error: "Could not leave message group: %{error}"
       notice: Left message group
     messagegroup:
       join: Join message group
@@ -88,7 +91,7 @@ en:
   messages:
     actionbar:
       message_threads: Show as threads
-      messagegroups: Subscribe to groups
+      messagegroups: Join message groups
       messages: Show as list
       new: New message
     create:
@@ -113,7 +116,7 @@ en:
       message: message
       no_user_found: No user found
       order_item: "%{supplier_name} (Pickup: %{pickup})"
-      reply_to: This message is an reply to an other %{link}.
+      reply_to: This message is a reply to another %{link}.
       search: Search ...
       search_user: Search user
       title: New message
@@ -136,7 +139,7 @@ en:
       reply: Reply
       recipients: Recipients
     toggle_private:
-      not_allowed: You can not change the visibility of the message.
+      not_allowed: You cannot change the visibility of the message.
   message_threads:
     groupmessage_threads:
       show_message_threads: show all

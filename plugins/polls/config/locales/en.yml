@@ -8,16 +8,16 @@ en:
         description: Description
         ends: Ends at
         name: Name
-        max_points: Maximal points
-        min_points: Minimal points
-        multi_select_count: Maximal number
-        one_vote_per_ordergroup: Only one vote for every ordergroup
+        max_points: Maximum points
+        min_points: Minimum points
+        multi_select_count: Maximum number
+        one_vote_per_ordergroup: Only one vote per ordergroup
         starts: Starts at
         voting_method: Voting method
         voting_methods:
           event: Event
-          single_select: Single select
-          multi_select: Muliple selections
+          single_select: Single selection
+          multi_select: Multiple selection
           points: Points
           resistance_points: Resistance points
       poll_vote:
@@ -36,19 +36,20 @@ en:
   polls:
     choice:
       remove: Delete
+      remove_choice: Delete choice
     create:
       error: 'Poll could not be created: %{error}'
       notice: Poll has been created
     edit:
       title: Edit poll
     form:
-      already_voted: The choices can not be changed, since there have been votes already.
+      already_voted: The choices cannot be changed any more, since there have been votes already.
       new_choice: Additional choice
       required_ordergroup_custom_field: '''%{label}'' of ordergroup must not be empty'
-      required_user_custom_field: '''%{label}'' of use must not be empty'
+      required_user_custom_field: "'%{label}' of user must not be empty"
     destroy:
       error: 'Poll could not be deleted: %{error}'
-      no_right: You do not have enough rights to delte this poll
+      no_right: You do not have enough rights to delete this poll
       notice: Poll has been deleted
     index:
       new_poll: New poll
@@ -59,9 +60,10 @@ en:
       vote: Vote
     show:
       vote: Vote
+      confirm: Do you really want to delete this poll?
     update:
       error: 'Poll could not be updated: %{error}'
       notice: Poll has been updated
     vote:
       submit: Vote
-      no_right: You can not participate in this poll
+      no_right: You cannot take part in this poll

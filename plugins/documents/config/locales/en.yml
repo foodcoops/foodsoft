@@ -19,7 +19,7 @@ en:
   documents:
     create:
       error: 'Document or folder could not be created: %{error}'
-      not_allowed_mime: The filetype "%{mime}" is not allowed. Please contact an administrator to whitelist it.
+      not_allowed_mime: The filetype "%{mime}" is not allowed. Please contact an administrator to allow it.
       notice: Document or folder was created
     destroy:
       error: 'Document or folder could not be deleted: %{error}'

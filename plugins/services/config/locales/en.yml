@@ -7,3 +7,9 @@ en:
       use_services: use the modern services adaptation
     keys:
       use_services: use services
+  navigation:
+    planned_tasks:
+      title: Services
+      all: All services
+    admin:
+      tasks: Services
