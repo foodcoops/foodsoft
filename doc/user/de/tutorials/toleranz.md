@@ -3,10 +3,9 @@ title: 'How to do: Toleranzen'
 description: Verwaltung der Toleranzen bei Mindestbestellmengen
 ---
 
-# Tutorial - How to do Toleranzen
-Manche LieferantInnen liefern keine einzelnen Packungen, sondern nur ganze Gebinde an, die wir aber unter uns aufteilen können. Ähnlich ist es bei Waren, die lose in einer Großpackung bestellt werden, aus der sich dann jede Bestellgruppe ihre bestellte Menge herausschöpft. Durch die Bestellungen der Bestellgruppe wird die Gebindegröße wahrscheinlich nicht genau erreicht. Beispiel: 28 Packungen wurden bestellt, es gibt 10 Packungen je Gebinde – daher werden nur 2 Gebinde, also 20 Packungen bestellt und viele Bestellgruppen gehen leer aus. Wenn sich aber jemand bereit erklärt hätte, in so einem Fall 2 Packungen zusätzlich zu nehmen, könnten 30 (also 3 Gebinde) bestellt werden. Das man mit der Toleranz angeben: Wie viele Einheiten würde man zusätzlich maximal nehmen, damit die Anzahl aufgeht?
+Manche Lieferantinnen liefern keine einzelnen Packungen, sondern nur ganze Gebinde, die wir aber unter uns aufteilen können. Ähnlich ist es bei Waren, die lose in einer Großpackung bestellt werden, aus der sich dann jede Bestellgruppe ihre bestellte Menge herausschöpft. Durch die Bestellungen der Bestellgruppen wird die Gebindegröße wahrscheinlich nicht genau erreicht. Beispiel: 28 Packungen wurden bestellt, es gibt 10 Packungen je Gebinde – daher werden nur 2 Gebinde, also 20 Packungen bestellt und viele Bestellgruppen gehen leer aus. Wenn sich aber jemand bereit erklärt hätte, in so einem Fall 2 Packungen zusätzlich zu nehmen, könnten 30 (also 3 Gebinde) bestellt werden. Das kann man mit der Toleranz angeben: Wie viele Einheiten würde man zusätzlich maximal nehmen, damit die Anzahl aufgeht?
 
-**Achtung:** Es wird nicht angezeigt, wie viel einem die Toleranzmenge kosten würde - ihr werdet nicht daran gehindert so euer Konto zu überziehen. Passt auf, dass ihr spätestens bei der Abrechnung genug Guthaben auf eurem Konto habt!
+**Achtung:** Es wird nicht angezeigt, wie viel einem die Toleranzmenge kosten würde - ihr werdet nicht daran gehindert, so euer Konto zu überziehen. Passt auf, dass ihr spätestens bei der Abrechnung genug Guthaben auf eurem Konto habt!
 
 Geht die Anzahl im Moment nicht auf, ist die Zeile rötlich eingefärbt und unter "Fehlend" wird angezeigt, wie viele Einheiten aktuell noch bis zum nächsten vollen Gebinde fehlen. Bei der Menge und Toleranz stehen jeweils zwei Zahlen (hier "0 + 0"): Die erste Zahl gibt die Anzahl Stück an, die man aktuell auch erhalten würde (für sich selbst). Die zweite könnte man zusätzlich bekommen, wenn sich die Bestellung verändert. Ich empfehle euch, einfach immer beide Zahlen zusammenzuzählen und nicht nach dem aktuellen Stand zu gehen, denn es kann sich ja immer noch was verändern. Damit es aber nicht vollkommen verwirrend ist, im Folgenden ein Beispiel für eine Bestellung mit drei Bestellgruppen:
 
@@ -20,11 +19,11 @@ Nun springt die Zahl bei "Fehlend" auf 9, da noch 9 Stück bestellt werden müss
 
 ![](/uploads-de/tutorials-toleranz-eeggroe.jpg)
 
-Die erste Bestellgruppe erhöht ihre Toleranz um 1 Stück, d.h. sie möchte mindestens 500g erhalten, würde aber auch 1 kg abnehmen. Dadurch verringert sich die fehlende Menge auf 8.
+Die erste Bestellgruppe erhöht ihre Toleranz um 1 Stück, d.h. sie möchte mindestens 500 g erhalten, würde aber auch 1 kg abnehmen. Dadurch verringert sich die fehlende Menge auf 8.
 
 ![](/uploads-de/tutorials-toleranz-ariqequ.jpg)
 
-Die Bestellübersicht zeigt bei "Bestellt" nun "Menge + Toleranz" an. Da es nicht für ein Gebinde ausreicht, würde sie nichts erhalten.
+Die Bestellübersicht zeigt bei "Bestellt" nun „Menge + Toleranz“ an. Da es nicht für ein Gebinde ausreicht, würde sie nichts erhalten.
 
 ![](/uploads-de/tutorials-toleranz-gfmew7q.jpg)
 
@@ -52,7 +51,7 @@ Erhöht die dritte Bestellgruppe hingegen wiederum ihre Menge um 1 Stück, ist d
 
 ![](/uploads-de/tutorials-toleranz-ehqd0qk.jpg)
 
-Bestellergebnis für die dritte Bestellgruppe: Bei "Bestellt" wird Menge+Toleranz angegeben. Da jedoch aktuell nur die Menge erhalten werden würde, steht bei "Zu erhalten" 3.
+Bestellergebnis für die dritte Bestellgruppe: Bei "Bestellt" wird Menge + Toleranz angegeben. Da jedoch aktuell nur die Menge erhalten werden würde, steht bei "Zu erhalten" 3.
 
 ![](/uploads-de/tutorials-toleranz-pdo5gpc.jpg)
 
@@ -84,7 +83,7 @@ Die Bestellübersicht teilt der ersten Bestellgruppe ihr 6. Stück nicht zu, da 
 
 ![](/uploads-de/tutorials-toleranz-gx0okgo.jpg)
 
-Nun schaut wieder die zweite Bestellgruppe hinein und erhöht ihre Menge auf 5. Damit fehlt nur noch 1 Stück, damit zwei Gebinde bestellt werden können, somit die Zeile wird gelb eingefärbt.
+Nun schaut wieder die zweite Bestellgruppe hinein und erhöht ihre Menge auf 5. Damit fehlt nur noch 1 Stück, damit zwei Gebinde bestellt werden können, somit wird die Zeile gelb eingefärbt.
 
 ![](/uploads-de/tutorials-toleranz-wxkj6uo.jpg)
 
