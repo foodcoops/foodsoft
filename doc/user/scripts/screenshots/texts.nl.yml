@@ -1,0 +1,130 @@
+# Texts of the sample data in one language. sample_data.rb has the structure and the numbers.
+# To add a language, copy this file and translate the values. Keep names of units as they are in the Foodsoft.
+foodcoop: Voorbeeld
+address: { street: Marktstraat 1, zip_code: "1234 AB", city: Voorbeeldstad, country: "" }
+other: Overig
+users:
+  anton: [Anton, Administrator]
+  susi: [Susi, Auer]
+  fritz: [Fritz, Auer]
+  franz: [Franz, Berger]
+  heli: [Heli, Huber]
+  anna: [Anna, Moser]
+  sevi: [Sevi, Yilmaz]
+groups:
+  anton: Anton & Co
+  family: Familie A.
+  franz: Franz B.
+  flat: Woongroep
+group_search: woon # part of the name of the last group
+workgroups:
+  admin: Administratie
+  orders: Bestellingen
+  finance: Financiën
+  stock: Voorraad
+transaction_types:
+  credit: [Besteltegoed, G]
+  fee: [Contributie, M]
+transaction_classes: { credit: Besteltegoed, fee: Contributies }
+notes:
+  topup: Tegoed opgewaardeerd
+  fee: Contributie
+  refund: Statiegeld voor 2 kratten teruggegeven
+  insurance: Verzekering opslagruimte
+bank_account: Foodcoop-rekening
+supplier_categories: { goods: Consumptie, costs: Bedrijfskosten }
+categories:
+  vegetables: Groente
+  fruit: Fruit
+  bread: Brood en gebak
+  drinks: Dranken
+  preserved: Ingemaakt
+  vinegar: Azijn
+  coffee: Koffie en cacao
+  dry: Graan en meel
+suppliers:
+  apple: Appelhof Adam
+  bakery: Bakkerij De Gouden Korst
+  vegetable: Groentehof De Pompoen
+  import: Fairtrade Import
+  brewery: Brouwerij De Gouden Hop
+  mill: Molen De Stofwolk
+  shared: Groothandel Groen
+contact_person: Adam Appel
+delivery_days: vrijdag
+manufacturer: { oil: Oliemolen Zonnebloem }
+origin: regionaal
+articles:
+  apples: Appels
+  pears: Peren
+  cider: Cider
+  juice: Appelsap
+  rye: Roggebrood
+  wheat: Tarwebrood
+  rolls: Broodjes
+  carrots: Wortels
+  squash: Hokkaidopompoen
+  cabbage: Witte kool
+  potatoes: Aardappels
+  eggs: Eieren
+  gherkins: Augurken
+  pumpkin: Zoetzure pompoen
+  vinegar: Appelazijn
+  coffee: Koffie
+  chocolate: Chocolade 70 %
+  tea: Kruidenthee
+  beer: Blond bier
+  lemonade: Kruidenlimonade
+  flour: Tarwemeel
+  oats: Havervlokken
+  spelt: Spelt
+  semolina: Griesmeel
+  bran: Zemelen
+  oil: Zonnebloemolie
+article_notes: { cabbage: ongeveer 2 kg per stuk, rye: in de houtoven gebakken, eggs: Maat M, gherkins: "incl. € 0,50 statiegeld" }
+old_units: { flour: 500 g, oats: 1 kg, spelt: kg, semolina: verpakking, bran: 2 stuk, oil: "fles 0,5l" }
+order_note: Breng de kratten en flessen weer mee terug!
+order_comment: De pompoenen komen pas volgende week.
+tasks:
+  sort: Levering sorteren
+  fetch: Groente ophalen
+  clean: Opslagruimte schoonmaken
+  sort_description: De levering controleren en over de kratten van de huishoudens verdelen.
+messages:
+  - [Pompoenen komen later, De pompoenen van Groentehof De Pompoen komen pas volgende week.]
+  - [Volgende ledenvergadering, Onze volgende ledenvergadering is op de eerste maandag van de maand.]
+  - [Sleutel gevonden, Er is een sleutel in de opslagruimte blijven liggen. Van wie is die?]
+reply: Ik denk dat die van mij is. Bedankt!
+message_groups: [Koken en recepten, Meerijden]
+polls:
+  event: [Datumprikker, Wanneer kunnen jullie?, [Maandag 18 uur, Maandag 20 uur, Dinsdag 18 uur]]
+  single_select: [Eén keuze, "Welke van deze opties past bij jou? Je moet er één kiezen:", [Optie 1, Optie 2, Optie 3, geen daarvan (zie notitie)]]
+  multi_select: [Meerkeuze, "Kies de opties die bij jou passen (maximaal 3):", [Optie 1, Optie 2, Optie 3, Optie 4]]
+  points: [Punten, "Geef punten voor de volgende stellingen (0: helemaal niet van toepassing, 10: volledig van toepassing).", [Ik ben tevreden met het aanbod van mijn foodcoop, Ik zou graag minder taken in mijn foodcoop hebben, Ik vind foodcoops in het algemeen iets geweldigs]]
+  attendance: [Deelname aan de ledenvergadering, Hoeveel mensen uit jouw huishouden komen naar de ledenvergadering?, ["Aantal mensen:"]]
+  resistance_points: [Weerstandspunten, "Hoeveel weerstand voel je tegen de volgende varianten? Geef een cijfer van 0 (geen weerstand) tot 10 (maximale weerstand).", [Variant 1, Variant 2, Variant 3, alles blijft hetzelfde (nulvariant)]]
+wiki:
+  home: ["Home", "= Welkom! =\n\nInformatie van onze foodcoop"]
+  page: ["Veelgestelde vragen", "== Veelgestelde vragen ==\n* Hoe werkt het met het [[geld]]?\n* Welke [[leveranciers]] hebben we?\n* Wie is er verantwoordelijk voor de [[voorraad]]?\n* Waar moet ik op letten bij het [[ophalen]]?"]
+# What the script in the page about JavaScript adds, and after which words (at the end if empty)
+pickup_link: { after: "", text: Ophaaldatum wijzigen }
+links:
+  - [Foodsoft-documentatie, "https://docs.example.org"]
+  - [Introductievideo, "https://video.example.org"]
+  - [Foodcoop-forum, "https://forum.example.org"]
+# Texts of the drawings, see drawings.rb
+drawings:
+  ordergroups: Huishoudens
+  users: Gebruikers
+  members: Foodcoop-leden
+  supplier: Leverancier
+  stock: Voorraad
+  delivery: Levering
+  order: Bestelling
+  stock_order: Voorraad&shy;bestelling
+  restocking_order: Aanvul&shy;bestelling
+  order_list: Bestellijst per e-mail
+  order_open: Bestelling open
+  order_closed: Bestelling gesloten
+  adjustment: Aanpassing aan levering
+  order_settled: Bestelling afgerekend

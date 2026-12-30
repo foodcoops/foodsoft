@@ -73,7 +73,7 @@ shot('usage-communication-nachrichten', user: 'susi') { |n| visit('messages'); o
 shot('usage-communication-nachrichten2', user: 'susi') { |n| visit('messages'); shoot n, clip: '#main .btn-toolbar .btn-group, #main .btn-group:has(a[href*="message_threads"])', pad: 5 }
 shot('usage-communication-nachricht-neu', user: 'susi') { |n| visit('messages/new', width: 1200); fit(width: 1200); shoot n, clip: '#main' }
 shot('usage-communication-mitglieder', user: 'susi') { |n| visit('foodcoop/users'); shoot n, clip: '#main' }
-shot('usage-communication-mitglieder-wg', user: 'susi') { |n| visit('foodcoop/users'); fill('#ordergroup_name, input[name=ordergroup_name]', 'wg'); js("$('#main form').submit()"); settle; shoot n, clip: '#main' }
+shot('usage-communication-mitglieder-wg', user: 'susi') { |n| visit('foodcoop/users'); fill('#ordergroup_name, input[name=ordergroup_name]', T[:group_search]); js("$('#main form').submit()"); settle; shoot n, clip: '#main' }
 shot('usage-communication-umfrage-erstellen', user: 'susi') { |n| visit('polls/new'); open_select('#poll_voting_method'); shoot n, clip: '#main' }
 { termin: :event, einzelauswahl: :single_select, mehrfachauswahl: :multi_select, punkte: :points, teilnahme: :attendance, widerstandspunkte: :resistance_points }.each do |file, key|
   shot("usage-communication-umfrage-#{file}", user: 'susi') { |n| visit("polls/#{poll(key).id}/vote"); shoot n, clip: '#main' }
@@ -129,7 +129,9 @@ end
 # Shows what the script in the page about JavaScript adds
 shot('admin-orders-pickup-links') do |n|
   visit("orders/#{order(:apple, 'received').id}", width: 800)
-  js("(() => { const p = document.querySelector('#main .well p'); p.innerHTML = p.innerHTML.replace('abgeholt werden', 'abgeholt werden (<a id=\"shot-link\" href=\"#\">Abholdatum ändern</a>)'); })()")
+  after, text = T[:pickup_link].values_at(:after, :text)
+  link = " (<a id=\"shot-link\" href=\"#\">#{text}</a>)"
+  js("(() => { const p = document.querySelector('#main .well p'); const after = #{after.to_json}, link = #{link.to_json}; p.innerHTML = after ? p.innerHTML.replace(after, after + link) : p.innerHTML + link; })()")
   shoot n, clip: '#main .well.alert', mark: '#shot-link'
 end
 
@@ -163,6 +165,7 @@ shot('admin-finances-order-transportkosten-rechnung') do |n|
 ensure
   invoice&.update!(amount: amount)
   apple&.update!(transport: nil, transport_distribution: 0)
+  apple&.group_orders&.update_all(transport: nil)
 end
 shot('admin-finances-bank-accounts-bankkonto') { |n| visit("finance/bank_accounts/#{BankAccount.first.id}/bank_transactions", width: 1200); shoot n, clip: '#main' }
 shot('admin-finances-bank-accounts-konto-anlegen') { |n| visit('admin/finances', width: 1200, height: 1100); click('a[href$="/bank_accounts/new"]'); shoot n, clip: MODAL }

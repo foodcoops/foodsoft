@@ -1,0 +1,130 @@
+# Texts of the sample data in one language. sample_data.rb has the structure and the numbers.
+# To add a language, copy this file and translate the values. Keep names of units as they are in the Foodsoft.
+foodcoop: Example
+address: { street: Market Lane 1, zip_code: "12345", city: Exampletown, country: "" }
+other: Other
+users:
+  anton: [Anton, Administrator]
+  susi: [Susi, Auer]
+  fritz: [Fritz, Auer]
+  franz: [Franz, Berger]
+  heli: [Heli, Huber]
+  anna: [Anna, Moser]
+  sevi: [Sevi, Yilmaz]
+groups:
+  anton: Anton & Co
+  family: Family A.
+  franz: Franz B.
+  flat: Shared flat
+group_search: flat # part of the name of the last group
+workgroups:
+  admin: Administration
+  orders: Orders
+  finance: Finances
+  stock: Stock
+transaction_types:
+  credit: [Order credit, G]
+  fee: [Membership fee, M]
+transaction_classes: { credit: Order credit, fee: Membership fees }
+notes:
+  topup: Credit topped up
+  fee: Membership fee
+  refund: Deposit for 2 crates returned
+  insurance: Insurance for the storage room
+bank_account: Foodcoop account
+supplier_categories: { goods: Consumption, costs: Operating costs }
+categories:
+  vegetables: Vegetables
+  fruit: Fruit
+  bread: Bread and pastries
+  drinks: Drinks
+  preserved: Preserves
+  vinegar: Vinegar
+  coffee: Coffee and cocoa
+  dry: Grain and flour
+suppliers:
+  apple: Adam's Apple Farm
+  bakery: Golden Crust Bakery
+  vegetable: Pumpkin Patch Farm
+  import: Fairtrade Import
+  brewery: Golden Hop Brewery
+  mill: Dusty Mill
+  shared: Greens Wholesale
+contact_person: Adam Apple
+delivery_days: Friday
+manufacturer: { oil: Sunflower Oil Mill }
+origin: regional
+articles:
+  apples: Apples
+  pears: Pears
+  cider: Cider
+  juice: Apple juice
+  rye: Rye bread
+  wheat: Wheat bread
+  rolls: Bread rolls
+  carrots: Carrots
+  squash: Hokkaido pumpkin
+  cabbage: Cabbage
+  potatoes: Potatoes
+  eggs: Eggs
+  gherkins: Gherkins
+  pumpkin: Pickled pumpkin
+  vinegar: Cider vinegar
+  coffee: Coffee
+  chocolate: Chocolate 70 %
+  tea: Herbal tea
+  beer: Pale beer
+  lemonade: Herbal lemonade
+  flour: Wheat flour
+  oats: Oat flakes
+  spelt: Spelt
+  semolina: Semolina
+  bran: Bran
+  oil: Sunflower oil
+article_notes: { cabbage: about 2 kg each, rye: baked in a wood-fired oven, eggs: Size M, gherkins: "incl. €0.50 deposit" }
+old_units: { flour: 500 g, oats: 1 kg, spelt: kg, semolina: Package, bran: 2 pc, oil: "Bottle 0.5l" }
+order_note: Please bring back crates and bottles!
+order_comment: The pumpkins won't arrive until next week.
+tasks:
+  sort: Sort the delivery
+  fetch: Pick up vegetables
+  clean: Clean the storage room
+  sort_description: Check the delivery and divide it among the crates of the ordergroups.
+messages:
+  - [Pumpkins will arrive later, The pumpkins from Pumpkin Patch Farm won't arrive until next week.]
+  - [Next plenary meeting, Our next plenary meeting is on the first Monday of the month.]
+  - [Key found, Someone left a key in the storage room. Whose is it?]
+reply: I think that's mine. Thank you!
+message_groups: [Cooking and recipes, Car sharing]
+polls:
+  event: [Finding a date, When do you have time?, [Monday 6 pm, Monday 8 pm, Tuesday 6 pm]]
+  single_select: [Single selection, "Which of these options applies to you? You have to choose one:", [Option 1, Option 2, Option 3, none of them (see note)]]
+  multi_select: [Multiple selection, "Choose the options that apply to you (at most 3):", [Option 1, Option 2, Option 3, Option 4]]
+  points: [Points, "Please give points for the following statements (0: does not apply at all, 10: fully applies).", [I am satisfied with what my foodcoop offers, I would like to have fewer tasks in my foodcoop, I think foodcoops are generally a great thing]]
+  attendance: [Attending the plenary meeting, How many people from your ordergroup will attend the plenary meeting?, ["Number of people:"]]
+  resistance_points: [Resistance points, "How much resistance do you feel to the following options? Rate them from 0 (no resistance) to 10 (maximum resistance).", [Option 1, Option 2, Option 3, everything stays the same (zero option)]]
+wiki:
+  home: ["Home", "= Welcome! =\n\nInformation about our foodcoop"]
+  page: ["Frequently asked questions", "== Frequently asked questions ==\n* How does the [[money]] work?\n* Which [[suppliers]] do we have?\n* Who is responsible for the [[stock]]?\n* What do I have to keep in mind when [[picking up]] my order?"]
+# What the script in the page about JavaScript adds, and after which words (at the end if empty)
+pickup_link: { after: "", text: Change pickup date }
+links:
+  - [Foodsoft documentation, "https://docs.example.org"]
+  - [Introductory video, "https://video.example.org"]
+  - [Foodcoop forum, "https://forum.example.org"]
+# Texts of the drawings, see drawings.rb
+drawings:
+  ordergroups: Ordergroups
+  users: Users
+  members: Foodcoop members
+  supplier: Supplier
+  stock: Stock
+  delivery: Delivery
+  order: Order
+  stock_order: Stock order
+  restocking_order: Restocking order
+  order_list: Order list by email
+  order_open: Order open
+  order_closed: Order closed
+  adjustment: Adjustment to delivery
+  order_settled: Order settled

@@ -16,6 +16,7 @@ groups:
   family: Familie A.
   franz: Franz B.
   flat: 3er WG
+group_search: wg # part of the name of the last group
 workgroups:
   admin: Administration
   orders: Bestellungen
@@ -105,6 +106,8 @@ polls:
 wiki:
   home: ["Home", "= Willkommen! =\n\nInformationen unserer Foodcoop"]
   page: ["Häufige Fragen", "== Häufige Fragen ==\n* Wie funktioniert das mit dem [[Geld]]?\n* Welche [[Lieferantinnen]] haben wir?\n* Wer ist für die [[Lagerware]] zuständig?\n* Was ist bei der [[Warenabholung]] zu beachten?"]
+# What the script in the page about JavaScript adds, and after which words (at the end if empty)
+pickup_link: { after: abgeholt werden, text: Abholdatum ändern }
 links:
   - [Foodsoft-Dokumentation, "https://docs.example.org"]
   - [Einführungsvideo, "https://video.example.org"]
