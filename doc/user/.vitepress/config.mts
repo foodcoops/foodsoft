@@ -1,4 +1,5 @@
 import { defineConfig, type DefaultTheme } from 'vitepress'
+import { checkAnchors } from '../scripts/check-anchors.mjs'
 import { loadSidebar } from './sidebar/index.mjs'
 
 // Set by the build that publishes several versions
@@ -25,6 +26,7 @@ export default defineConfig({
   cleanUrls: true,
   srcExclude: ['README.md'],
   ignoreDeadLinks: 'localhostLinks',
+  buildEnd: checkAnchors,
   transformPageData(pageData) {
     // VitePress does not escape the description in the meta tag, so a double quote would break the HTML of the page
     pageData.description = pageData.description.replaceAll('"', "'")

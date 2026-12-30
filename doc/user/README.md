@@ -12,7 +12,7 @@ npm ci
 npm run dev
 ```
 
-Before you open a pull request, run `npm run build`. It fails if a link points to a page that does not exist. Links to a missing heading are not detected.
+Before you open a pull request, run `npm run build`. It fails if a link points to a page or a heading that does not exist.
 
 > [!WARNING]
 > Do not start the preview with `--host`. The Vite version that VitePress 1 uses has a known security hole if its development server can be reached from the network.
