@@ -5,6 +5,11 @@ fr:
         body: Contenu
         parent_id: Page parente
         title: Titre
+  config:
+    hints:
+      use_wiki: Activer les pages de wiki modifiables.
+    keys:
+      use_wiki: Activer le wiki
   model:
     page:
       redirect: Redirection vers [[%{title}]]...
@@ -12,6 +17,7 @@ fr:
     wiki:
       all_pages: Toutes les pages
       home: Page d'accueil
+      title: Wiki
   pages:
     all:
       new_page: Créer une nouvelle page
@@ -32,6 +38,8 @@ fr:
       redirect_notice: Redirigé à partir de %{page}...
     destroy:
       notice: La page '%{page}' et toutes ses descendantes ont bien été supprimées.
+    diff:
+      title: "%{title} - modifications de la version %{old} à %{new}"
     edit:
       title: Modifier cette page
     error_stale_object: Cette page est en cours de modification par unE autre membre. Merci de réessayer plus tard.
@@ -42,8 +50,13 @@ fr:
         external_links: Externe
         heading: Plan %{level}
         headings: En-tête
+        image_link_title: Titre de l'image
+        image_links: Images
         italic: italique
+        link_lists: Plus d'infos sur les listes
         link_table: Format des tableaux
+        link_templates: Modèles
+        link_variables: Variables Foodsoft
         list_item_1: Premier item
         list_item_2: Deuxième item
         noformat: Pas de formatage
@@ -51,6 +64,10 @@ fr:
         section_block: Format de paragraphe
         section_character: Format de charactère
         section_link: Format des liens
+        section_more: Autres sujets
+        section_table: Mise en forme de tableaux
+        see_tables: voir %{tables_link}
+        tables_link: Tableaux
         text: texte
         title: Assistant de mise en forme rapide
         unordered_list: Liste non ordonnée
@@ -66,12 +83,20 @@ fr:
       date_format: ! '%d.%m.%y %H:%M'
       delete: Supprimer la page
       delete_confirm: ! 'Attention, tous les contenus seront aussi supprimés. T''es sûrE de ton coup?'
+      diff: Comparer les versions
       edit: Modifier la page
-      last_updated: Dernière modification le %{when} par <b>%{user}<b>
+      last_updated: Dernière modification le %{when} par <b>%{user}</b>
       subpages: Sous-pages
+      title_versions: Versions
+      versions: Versions (%{count})
     title: Titre
     update:
       notice: La page a été mise à jour
+    variables:
+      description: Les variables renvoient des informations définies ailleurs. Quand tu utilises une variable, elle est remplacée par sa valeur à l'affichage. Foodsoft propose des variables prédéfinies, comme le nom et l'adresse de ta boufcoop, la version du logiciel et le nombre de membres et de fournisseurs. Le tableau ci-dessous les liste toutes. Tu peux les utiliser dans les pages du wiki ainsi que dans le pied de page (dans la configuration).
+      title: Variables Foodsoft
+      value: Valeur actuelle
+      variable: Variable
     version:
       author: ! 'Auteur: %{user}'
       date_format: ! '%a, %d.%m.%Y, %H:%M heure'

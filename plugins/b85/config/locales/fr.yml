@@ -1,0 +1,14 @@
+fr:
+  suppliers:
+    remote_order_methods:
+      ftp_b85: FTP (BNN/B85)
+  orders:
+    model:
+      error_not_ftp_uploadable: La méthode de commande du-de la fournisseur-e est « FTP », mais les articles sélectionnés ne remplissent pas les critères du format de commande (numéro de commande existant de 13 caractères maximum, conversion existante pour l'unité du-de la fournisseur-e, taille du lot et quantité commandée inférieures à 10 000).
+  activerecord:
+    errors:
+      models:
+        supplier:
+          attributes:
+            remote_order_method:
+              no_open_orders: ne peut être modifiée que s'il n'y a aucune commande en cours
