@@ -63,6 +63,34 @@ export default defineConfig({
           linkText: 'Zur Startseite'
         }
       }
+    },
+    en: {
+      label: 'English',
+      lang: 'en',
+      link: '/en/',
+      title: 'Foodsoft documentation',
+      themeConfig: {
+        nav: versionNav('Version', 'All versions'),
+        sidebar: loadSidebar('en'),
+        outline: { level: [1, 3], label: 'On this page' },
+        footer: {
+          message: 'Texts and images: CC BY-SA, by the authors of the <a href="https://docs.foodcoops.net/de/home">Foodsoft documentation</a>'
+        },
+        docFooter: { prev: 'Previous page', next: 'Next page' },
+        darkModeSwitchLabel: 'Appearance',
+        lightModeSwitchTitle: 'Switch to light theme',
+        darkModeSwitchTitle: 'Switch to dark theme',
+        sidebarMenuLabel: 'Menu',
+        returnToTopLabel: 'Return to top',
+        langMenuLabel: 'Change language',
+        skipToContentLabel: 'Skip to content',
+        notFound: {
+          title: 'Page not found',
+          quote: 'This page does not exist (any more).',
+          linkLabel: 'Go to the start page',
+          linkText: 'Go to the start page'
+        }
+      }
     }
   },
   themeConfig: {
@@ -91,6 +119,26 @@ export default defineConfig({
                   navigateUpKeyAriaLabel: 'Pfeil nach oben',
                   navigateDownKeyAriaLabel: 'Pfeil nach unten',
                   closeText: 'schließen',
+                  closeKeyAriaLabel: 'Escape'
+                }
+              }
+            }
+          },
+          en: {
+            translations: {
+              button: { buttonText: 'Search', buttonAriaLabel: 'Search' },
+              modal: {
+                displayDetails: 'Display details',
+                resetButtonTitle: 'Reset search',
+                backButtonTitle: 'Close search',
+                noResultsText: 'No results for',
+                footer: {
+                  selectText: 'to select',
+                  selectKeyAriaLabel: 'Enter',
+                  navigateText: 'to navigate',
+                  navigateUpKeyAriaLabel: 'Arrow up',
+                  navigateDownKeyAriaLabel: 'Arrow down',
+                  closeText: 'to close',
                   closeKeyAriaLabel: 'Escape'
                 }
               }

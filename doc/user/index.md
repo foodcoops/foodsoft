@@ -2,9 +2,10 @@
 layout: false
 title: Foodsoft
 head:
-  - - meta
-    - http-equiv: refresh
-      content: 0; url=./de/
+  - - script
+    - {}
+    - "location.replace(/^de\\b/i.test(navigator.language) ? './de/' : './en/')"
 ---
 
-<a href="./de/">Foodsoft Dokumentation</a>
+<a href="./en/">Foodsoft documentation</a>
+<a href="./de/">Foodsoft-Dokumentation</a>

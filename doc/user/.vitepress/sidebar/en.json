@@ -1,0 +1,184 @@
+[
+  {
+    "text": "Welcome",
+    "icon": "hand-heart",
+    "link": "/en/"
+  },
+  {
+    "text": "Upgrading to Foodsoft 5",
+    "link": "/en/documentation/upgrade-5"
+  },
+  {
+    "text": "Using Foodsoft",
+    "items": [
+      {
+        "text": "Getting started and navigation",
+        "icon": "application-import",
+        "link": "/en/documentation/usage/navigation"
+      },
+      {
+        "text": "My profile & ordergroup",
+        "icon": "account-group",
+        "link": "/en/documentation/usage/profile-ordergroup"
+      },
+      {
+        "text": "Ordering & picking up",
+        "icon": "cart",
+        "link": "/en/documentation/usage/order"
+      },
+      {
+        "text": "Communication",
+        "icon": "email-multiple",
+        "link": "/en/documentation/usage/communication"
+      },
+      {
+        "text": "Tasks & getting involved",
+        "icon": "run",
+        "link": "/en/documentation/usage/tasks-cooperate"
+      },
+      {
+        "text": "Information & documents",
+        "icon": "animation-outline",
+        "link": "/en/documentation/usage/sharedocuments"
+      },
+      {
+        "text": "Videos",
+        "link": "/en/documentation/ressources/videos"
+      },
+      {
+        "text": "How to do: tolerance",
+        "link": "/en/tutorials/toleranz"
+      }
+    ],
+    "link": "/en/documentation/usage"
+  },
+  {
+    "text": "Administering Foodsoft",
+    "items": [
+      {
+        "text": "Overview",
+        "icon": "glasses",
+        "link": "/en/documentation/admin/general"
+      },
+      {
+        "text": "Suppliers and articles",
+        "icon": "food-apple",
+        "link": "/en/documentation/admin/suppliers",
+        "collapsed": true,
+        "items": [
+          {
+            "text": "Article units",
+            "link": "/en/documentation/admin/article-units"
+          },
+          {
+            "text": "Sharing suppliers with other foodcoops",
+            "link": "/en/documentation/admin/shared-suppliers"
+          }
+        ]
+      },
+      {
+        "text": "Orders",
+        "icon": "cart",
+        "link": "/en/documentation/admin/orders"
+      },
+      {
+        "text": "Stock",
+        "icon": "library-shelves",
+        "link": "/en/documentation/admin/storage"
+      },
+      {
+        "text": "Finances",
+        "icon": "cash-multiple",
+        "link": "/en/documentation/admin/finances",
+        "collapsed": true,
+        "items": [
+          {
+            "text": "Foodsoft accounts for members' credit",
+            "link": "/en/documentation/admin/finances/accounts"
+          },
+          {
+            "text": "Invoices",
+            "link": "/en/documentation/admin/finances/invoices"
+          },
+          {
+            "text": "Linking a bank account to Foodsoft",
+            "link": "/en/documentation/admin/finances/bank-accounts"
+          },
+          {
+            "text": "Gross, net, VAT",
+            "link": "/en/documentation/admin/finances/value-added-tax"
+          },
+          {
+            "text": "Deposit",
+            "link": "/en/documentation/admin/finances/deposits"
+          }
+        ]
+      },
+      {
+        "text": "Users",
+        "icon": "account-group",
+        "link": "/en/documentation/admin/users"
+      },
+      {
+        "text": "Configuration",
+        "icon": "cog",
+        "link": "/en/documentation/admin/settings"
+      },
+      {
+        "text": "Glossary",
+        "icon": "book-open-page-variant",
+        "link": "/en/documentation/admin/terms-definitions"
+      },
+      {
+        "text": "Frequently asked questions and problems",
+        "link": "/en/documentation/admin/faq"
+      },
+      {
+        "text": "Database - phpMyAdmin",
+        "link": "/en/documentation/admin/datenbank"
+      },
+      {
+        "text": "Lists and tables in Foodsoft",
+        "link": "/en/documentation/admin/lists"
+      },
+      {
+        "text": "JavaScripts for adapting Foodsoft pages",
+        "link": "/en/documentation/admin/setting-javascripts"
+      },
+      {
+        "text": "Foodsoft demo installations",
+        "link": "/en/documentation/admin/foodsoft-demo"
+      },
+      {
+        "text": "Foodsoft servers",
+        "link": "/en/documentation/admin/request-foodsoftinstance"
+      }
+    ],
+    "link": "/en/documentation/admin"
+  },
+  {
+    "text": "Developing Foodsoft",
+    "items": [
+      {
+        "text": "First steps",
+        "icon": "puzzle",
+        "link": "/en/documentation/development/first-steps"
+      },
+      {
+        "text": "Guide to the documentation",
+        "icon": "book-open-page-variant",
+        "link": "/en/documentation/development/howtowrite"
+      }
+    ],
+    "link": "/en/documentation/development"
+  },
+  {
+    "text": "Archive",
+    "items": [
+      {
+        "text": "Administering Foodsoft",
+        "link": "/en/archive/fs-admin"
+      }
+    ]
+  }
+]
