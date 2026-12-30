@@ -66,4 +66,4 @@ The version menu gets its content from the environment variables `DOCS_VERSION` 
 
 ## License
 
-The texts and images in `de/` and `public/` are licensed under CC BY-SA, not under the AGPL like Foodsoft itself. They were written by the authors of the [Foodsoft documentation wiki](https://docs-new.foodcoops.at/de/home). The icons in `.vitepress/sidebar/icons/` are from Material Design Icons and licensed under the Apache License 2.0.
+The texts and images in `de/` and `public/` are licensed under CC BY-SA, not under the AGPL like Foodsoft itself. They were written by the authors of the [Foodsoft documentation wiki](https://docs.foodcoops.net/de/home). The icons in `.vitepress/sidebar/icons/` are from Material Design Icons and licensed under the Apache License 2.0.
