@@ -1733,7 +1733,7 @@ de:
       show_invoice: Rechnung anzeigen
       sort_article: Sortiert nach Artikeln
       sort_group: Sortiert nach Gruppen
-      stock_order: Bestellung aus dem Lager
+      stock_order: Bestellung für das Lager
       title: "Bestellung: %{name}"
       warn_not_closed: Achtung, Bestellung wurde noch nicht abgerechnet.
     state:

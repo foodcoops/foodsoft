@@ -1735,7 +1735,7 @@ en:
       show_invoice: Show invoice
       sort_article: Sorted by articles
       sort_group: Sorted by groups
-      stock_order: Stock order
+      stock_order: Restocking order
       title: "Order: %{name}"
       warn_not_closed: Warning, order is not yet settled.
     state:

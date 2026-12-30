@@ -1727,7 +1727,7 @@ nl:
       show_invoice: Rekening tonen
       sort_article: Per artikel
       sort_group: Per huishouden
-      stock_order: Voorraadbestelling
+      stock_order: Aanvulbestelling
       title: "Bestelling: %{name}"
       warn_not_closed: Opgelet, bestelling is nog niet afgerekend.
     state:
