@@ -14,8 +14,13 @@ const ICONS = 'https://cdn.jsdelivr.net/npm/@mdi/svg@7.4.47/svg'
 const TARGET = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../user')
 const SIDEBAR = path.join(TARGET, '.vitepress/sidebar')
 
-// Leftovers of the pages of the same name in de/documentation/development/
-const SKIP = ['/de/documentation/dev/first-steps', '/de/documentation/howtowrite']
+const SKIP = [
+  // Leftovers of the pages of the same name in de/documentation/development/
+  '/de/documentation/dev/first-steps',
+  '/de/documentation/howtowrite',
+  // Leftover of reverted texts, see WIKI_ADDITIONS.md
+  '/de/documentation/admin/foodsoft-5'
+]
 
 // Links that are broken in the wiki as well: [page, old, new, number of occurrences]
 const FIXES = [
@@ -34,7 +39,7 @@ const GROUPS = [
   { link: '/de/documentation/usage', extra: ['/de/documentation/ressources/videos', '/de/tutorials/toleranz'] },
   {
     link: '/de/documentation/admin',
-    extra: ['faq', 'datenbank', 'foodsoft-5', 'lists', 'setting-javascripts', 'foodsoft-demo', 'request-foodsoftinstance']
+    extra: ['faq', 'datenbank', 'lists', 'setting-javascripts', 'foodsoft-demo', 'request-foodsoftinstance']
       .map((name) => `/de/documentation/admin/${name}`)
   },
   { link: '/de/documentation/development', extra: [] }
