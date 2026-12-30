@@ -129,7 +129,7 @@ Wenn ein Artikel nicht mehr benötigt wird, indem der Bestand 0 ist und der Arti
 
 Wenn eine Bestellung für die Mitglieder bei einer Lieferantin angelegt ist, können auch Artikel fürs Lager bei dieser Lieferantin mitbestellt werden:
 
-Bestellen \> Bestellverwaltung \> Bestellung anzeigen \> Bestellung aus dem Lager.
+Bestellen \> Bestellverwaltung \> Bestellung anzeigen \> Bestellung für das Lager.
 
 Es kann auch eine Bestellung nur für das Lager angelegt werden, um eine Bestellliste für die Lieferantin zu erstellen, und die Bestellung dann gleich wieder geschlossen werden, wenn nicht erwünscht ist, dass Mitglieder bei der Lieferantin direkt bestellen. Eine Funktion, die es ermöglicht, bestimmte Artikel nur für die Bestellung für das Lager freizuschalten, aber nicht für Mitglieder (z.B. Öl-Lieferantin: Kanister Großgebinde 5 L nur für das Lager, 1-L-Flaschen für Mitglieder) gibt es derzeit noch nicht.
 

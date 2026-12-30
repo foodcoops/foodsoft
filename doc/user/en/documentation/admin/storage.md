@@ -129,7 +129,7 @@ If an article is no longer needed, because there is none left and it won't be de
 
 If there is an order from a supplier for the members, you can also order articles for the stock from this supplier in it:
 
-Orders \> Order management \> Show order \> Stock order.
+Orders \> Order management \> Show order \> Restocking order.
 
 You can also create an order only for restocking, to generate an order list for the supplier, and close it again right away if you don't want members to order directly from the supplier. There is currently no function that makes certain articles available only for restocking but not for members (e.g. oil supplier: large 5 l canisters only for restocking, 1 l bottles for members).
 

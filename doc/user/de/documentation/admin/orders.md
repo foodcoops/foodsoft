@@ -358,7 +358,7 @@ Dann klickst du auf *Bestellung in Empfang nehmen*.
 
 Wenn bei einer Bestellung auch für das Lager etwas mitbestellt wurde (siehe oben: *Bestellung für das Lager bei Lieferantin*):
 1. Eine [Lager-Lieferung](/de/documentation/admin/storage) für die entsprechenden Artikel anlegen
-1. Die ins Lager gelieferten Artikel aus der Bestellung herausnehmen: sowohl Gesamtzahl über *Bestellung in Empfang nehmen*, als auch die *Bestellung aus dem Lager* (siehe *Mitglieder-Bestellungen anpassen*).
+1. Die ins Lager gelieferten Artikel aus der Bestellung herausnehmen: sowohl Gesamtzahl über *Bestellung in Empfang nehmen*, als auch die *Bestellung für das Lager* (siehe *Mitglieder-Bestellungen anpassen*).
 
 > Die Lagerlieferung würde in der Rechnungsbilanz sonst doppelt berücksichtigt, einmal im Bestellwert (obwohl die Bestellung für das Lager beim Abrechnen niemandem abgebucht wird), und einmal in der Lager-Lieferung. Das müsste nicht sein, wenn die Foodsoft den Wert der Bestellung für das Lager bei der Berechnung der Bestellsumme ausschließen würde. **Issue auf GitHub anlegen, oder besser: Foodsoft-Pull-Request erstellen!**
 {.is-danger}

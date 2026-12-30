@@ -68,7 +68,7 @@ Er zijn twee soorten bestellingen, die op verschillende plaatsen aangemaakt word
 
 ![Soorten bestellingen](/uploads-nl/admin-orders-lagerbestellung3.png){width=400}
 
-> In Foodsoft heet ook de knop voor een aanvulbestelling "Voorraadbestelling". In deze documentatie gebruiken we "aanvulbestelling", zodat duidelijk is wat er bedoeld wordt.
+> In oudere versies van Foodsoft heet ook de knop voor een aanvulbestelling "Voorraadbestelling".
 {.is-info}
 
 ## Bestelling bij een leverancier
@@ -182,7 +182,7 @@ Voor ieder artikel (als er minstens 1 eenheid besteld is) is er een kop, gevolgd
 
 ## Aanvulbestelling bij een leverancier
 
-Naast de bestellingen van de leden kun je aan een bestelling bij een leverancier een aanvulbestelling toevoegen (de foodcoop bestelt bij de leverancier om de voorraad aan te vullen). Dat doe je op de pagina met de details van de bestelling, zolang de bestelling nog open is, met de knop *Voorraadbestelling*. Deze artikelen staan dan ook op de bestellijst voor de leverancier, maar niet bij het afrekenen en bij het ontvangen van de bestelling(?). Als de artikelen geleverd zijn, moet je er ook een aparte levering aan de voorraad voor aanmaken, zodat ze aan de voorraad toegevoegd worden. Bij de factuur moet je dan zowel de bestelling als de (voorraad)levering opgeven.
+Naast de bestellingen van de leden kun je aan een bestelling bij een leverancier een aanvulbestelling toevoegen (de foodcoop bestelt bij de leverancier om de voorraad aan te vullen). Dat doe je op de pagina met de details van de bestelling, zolang de bestelling nog open is, met de knop *Aanvulbestelling*. Deze artikelen staan dan ook op de bestellijst voor de leverancier, maar niet bij het afrekenen en bij het ontvangen van de bestelling(?). Als de artikelen geleverd zijn, moet je er ook een aparte levering aan de voorraad voor aanmaken, zodat ze aan de voorraad toegevoegd worden. Bij de factuur moet je dan zowel de bestelling als de (voorraad)levering opgeven.
 
 ![Aanvulbestelling](/uploads-nl/admin-orders-lagerbestellung2.png)
 

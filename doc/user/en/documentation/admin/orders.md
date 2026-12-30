@@ -357,7 +357,7 @@ Then click *Receive order*.
 
 If something was also ordered for the stock in an order (see above: *Restocking order from a supplier*):
 1. Create a [stock delivery](/en/documentation/admin/storage) for the corresponding articles
-1. Remove the articles delivered to the stock from the order: both the total amount with *Receive order* and the *stock order* (see *Adjusting members' orders*).
+1. Remove the articles delivered to the stock from the order: both the total amount with *Receive order* and the *restocking order* (see *Adjusting members' orders*).
 
 > Otherwise, the stock delivery would be counted twice in the invoice balance: once in the order value (although nobody is charged for the restocking order when the order is settled), and once in the stock delivery. This wouldn't be necessary if Foodsoft excluded the value of the restocking order when calculating the order sum. **Create an issue on GitHub or, even better, a Foodsoft pull request!**
 {.is-danger}

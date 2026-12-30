@@ -129,7 +129,7 @@ Als een artikel niet meer nodig is, omdat er niets meer van over is en het niet 
 
 Als er een bestelling bij een leverancier voor de leden is, kun je daarin ook artikelen voor de voorraad bij deze leverancier bestellen:
 
-Bestellingen \> Beheer bestellingen \> bestelling Tonen \> Voorraadbestelling.
+Bestellingen \> Beheer bestellingen \> bestelling Tonen \> Aanvulbestelling.
 
 Je kunt ook een bestelling alleen voor een aanvulbestelling aanmaken om een bestellijst voor de leverancier te maken, en die meteen weer sluiten als je niet wilt dat leden rechtstreeks bij de leverancier bestellen. Er is op dit moment geen functie om bepaalde artikelen alleen voor de aanvulbestelling beschikbaar te maken, maar niet voor leden (bijvoorbeeld olieleverancier: grote jerrycans van 5 l alleen voor de aanvulbestelling, flessen van 1 l voor leden).
 
