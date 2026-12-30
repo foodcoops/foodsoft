@@ -208,7 +208,8 @@ Kopiere folgende SQL-Abfrage und füge sie ein:
 
 ```
 SELECT i.id, i.number, i.date, i.paid_on, i.amount
-FROM   `invoices` i LEFT OUTER JOIN `active_storage_attachments` a ON i.id = a.record_id
+FROM   `invoices` i LEFT OUTER JOIN `active_storage_attachments` a
+       ON i.id = a.record_id AND a.record_type = 'Invoice'
 WHERE  a.record_id IS NULL
 ORDER  BY i.id DESC;
 ```

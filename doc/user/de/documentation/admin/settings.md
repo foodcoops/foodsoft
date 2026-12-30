@@ -63,7 +63,8 @@ Links im Foodsoft-Menü "Links" verwalten.
 - Minimaler Kontostand: minimal erforderliches verfügbares Guthaben(?), um bestellen zu können; leer = Null
 - Mitglieder manuell abrechnen
 - IBAN verwenden
-- Selbstbedienung verwenden
+- Finanzlinks & Foodcoop-Transaktionen verwenden: siehe [Konten](/de/documentation/admin/finances/accounts)
+- Selbstbedienung verwenden: Mitglieder können beim Abholen selbst eintragen, was sie mitgenommen haben, und Buchungen für ihre eigene Bestellgruppe erstellen, siehe [Selbstbedienung](/de/documentation/usage/order#selbstbedienung)
 - Bestellschema
 - Kistenauffüllen
 - Bestellschluss
@@ -112,9 +113,13 @@ Links im Foodsoft-Menü "Links" verwalten.
 - Umfragen aktivieren
 - Wiki verwenden
 - Benutzernamen verwenden
+- Profildaten standardmäßig für andere sichtbar: Wenn eine neue Benutzerin angelegt wird, sind Telefonnummer und E-Mail-Adresse für andere Mitglieder sichtbar, solange sie das nicht in ihrem [Profil](/de/documentation/usage/profile-ordergroup#privatsphäre) ändert.
 - Bestelltoleranz maximal ausnutzen, um möglichst große Mengen zu bestellen
-- Verteilungsstrategie
+- Verteilungs-Strategie: Was soll passieren, wenn weniger geliefert als bestellt wurde?
+  - *Zuerst an die verteilen, die zuerst bestellt haben*: Die Foodsoft teilt die Artikel in der Reihenfolge zu, in der bestellt wurde. Wer zuletzt bestellt hat, bekommt weniger oder nichts.
+  - *Keine automatische Verteilung*: Bei allen bleibt die bestellte Menge eingetragen. Ihr macht euch selbst aus, wer weniger bekommt, und tragt das danach ein, z.B. über die [Selbstbedienung](/de/documentation/usage/order#selbstbedienung).
 - Einladungen deaktivieren
+- Mitgliederliste deaktivieren: *Foodcoop > Mitglieder* wird ausgeblendet
 - URL Dokumentation
 - Code für Websiteanalysetool
 - Dokumente verwenden
@@ -145,9 +150,9 @@ Wenn du noch kein Mitglied bist, kannst du über
 ...(Weblink)... Probemitglied werden und damit einen Zugang bekommen.
 ```
 
-## Adaptierung des Dashboards (Startseite)
+## Adaptierung der Übersichtsseite (Startseite)
 
-Erstelle eine Wiki-Seite mit dem Titel **Dashboard**, die als erster Block am Dashboard angezeigt wird.
+Erstelle eine Wiki-Seite mit dem Titel **Dashboard**, die als erster Block auf der Übersichtsseite angezeigt wird.
 
 Damit diese Wiki-Seite leichter aufgefunden und bearbeitet werden kann, kannst du am Ende der Seite z.B. folgenden Text einfügen (bitte Link entsprechend deiner Foodcoop anpassen):
 

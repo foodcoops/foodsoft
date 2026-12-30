@@ -91,7 +91,7 @@ Daher empfiehlt es sich, wie folgt beschrieben nur die wirklich benötigten Tabe
     - mail_delivery_status : 1 %
     - *articles* : 1 %
     - oauth_access_grants : 1 %
-    - *article_prices* : 1 %
+    - *article_versions* : 1 % (vor Foodsoft 5: *article_prices*)
     - *orders* : 1 %
     - pages : 1 %
   - nicht benötigte Tabellen können auch weggeklickt werden, wenn sie z.B. beim Importieren Probleme machen. Einzelne Tabellen können auch später nachgeladen werden. Im Beispiel hat es funktioniert, indem die Daten der Tabellen *documents, messages und message_recipients* weggelassen wurden: documents aufgrund der hohen Datenmenge, messages weil es Probleme mit den importierten Daten gab.
@@ -162,8 +162,11 @@ Hier finden Datenverarbeitungen statt. /app/controllers/orders_controller.rb ent
 
 Über das API können sich externe Anwendungen mit der Foodsoft verbinden und Daten austauschen bzw. Aktionen in der Foodsoft durchführen.
 
-## API V1
-- https://raw.githubusercontent.com/foodcoops/foodsoft/master/doc/swagger.v1.yml
+Es gibt zwei Versionen: Verwende für neue Anwendungen die **Version 2**, nur sie kennt die [Einheiten](/de/documentation/admin/article-units) der Foodsoft 5. Version 1 gibt es weiterhin für bestehende Anwendungen.
+
+Eine Beschreibung aller Funktionen beider Versionen findest du in jeder Foodsoft-Installation unter `/api-docs`:
+- `https://foodsoft.example.org/api-docs`
+- http://localhost:3000/api-docs (vorher einmal `RAILS_ENV=test bundle exec rails rswag` ausführen, um die Beschreibung zu erzeugen)
 
 Beschreibung der Query-Strings:
 https://github.com/activerecord-hackery/ransack

@@ -13,7 +13,7 @@ Vieles wird in der Foodsoft in Form von Listen (Tabellen) angezeigt, z.B.:
 - Kontozeilen (Guthaben, Bankkonto)
 - Nachrichten
 
-Mit der Zeit werden diese Listen schnell mal länger. Bei langen Listen werden standardmäßig oft nur die ersten 20 Einträge angezeigt. Rechts oberhalb der Liste gibt es dann ein paar Buttons, mit denen du die Anzahl der Einträge auf 50, 100, 200 oder 500 erhöhen kannst. Das ist oft einfacher, als die Blätter-Funktion unterhalb der Liste zu verwenden. Manche Listen haben ein Suchfeld, wodurch dann nur jene Listenzeilen angezeigt werden, die den Suchtext enthalten.
+Mit der Zeit werden diese Listen schnell mal länger. Bei langen Listen werden standardmäßig oft nur die ersten 20 Einträge angezeigt. Rechts oberhalb der Liste gibt es dann ein paar Buttons, mit denen du die Anzahl der Einträge auf 50, 100 oder 500 erhöhen kannst. Das ist oft einfacher, als die Blätter-Funktion unterhalb der Liste zu verwenden. Manche Listen haben ein Suchfeld, wodurch dann nur jene Listenzeilen angezeigt werden, die den Suchtext enthalten.
 
 > **GitHub-Link** zu Feature-Request/Filterfunktion einfügen.
 {.is-danger}

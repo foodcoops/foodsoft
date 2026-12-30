@@ -167,6 +167,10 @@ So fügst du ein Bild in eine Seite ein, bei Bedarf mit einer maximalen Breite:
 
 ## Foodsoft-Screenshots
 
+Die meisten Screenshots werden von einem Skript erstellt, das eine Foodsoft mit Beispieldaten füllt. So sehen alle Bilder gleich aus und können für andere Sprachen und neue Versionen wiederholt werden. Die Anleitung dazu findest du (auf Englisch) in der [README-Datei des Skripts](https://github.com/foodcoops/foodsoft/blob/master/doc/user/scripts/screenshots/README.md).
+
+Wenn du einen Screenshot selbst machst, beachte bitte:
+
 - Foodsoft-Instanz: https://demo.foodcoops.net/
 - Breite des Browserfensters: 1000 Pixel (innen)
 - Namen von realen Benutzerinnen, Lieferantinnen: unlesbar machen (ausgrauen); bevorzugt: Fantasienamen in der Demoinstanz verwenden

@@ -25,13 +25,13 @@ So könnte ein typischer Wochenablauf in einer Foodcoop mit einem wöchentlichen
 5. Donnerstag bis Freitag:
    Lieferantinnen liefern bestellte Artikel in den Lagerraum; FC-Mitglied nimmt über **Foodsoft** Bestellungen an und vermerkt **Abweichungen zwischen Bestellung und Lieferungen**.
 6. Freitag = **Abholtag**:
-   Mitglieder holen ihre bestellten Artikel im Lagerraum ab, die ausgedruckten Bestelllisten helfen ihnen dabei, ihre Artikel zusammenzusuchen. Im Lagerraum liegen Papierlisten auf, in die die Mitglieder das von ihnen zurückgebrachte Pfand für Leergebinde eintragen, Abweichungen von ihrer Bestellung und dem, was sie bekommen haben, sowie das tatsächliche Gewicht bzw. den tatsächlichen Preis bei Artikeln mit variierendem Gewicht. In Zukunft wird es anstelle der Papierlisten eine Foodsoft-App geben, über die diese Informationen direkt in die Foodsoft eingegeben werden können.
+   Mitglieder holen ihre bestellten Artikel im Lagerraum ab, die ausgedruckten Bestelllisten helfen ihnen dabei, ihre Artikel zusammenzusuchen. Im Lagerraum liegen Papierlisten auf, in die die Mitglieder das von ihnen zurückgebrachte Pfand für Leergebinde eintragen, Abweichungen von ihrer Bestellung und dem, was sie bekommen haben, sowie das tatsächliche Gewicht bzw. den tatsächlichen Preis bei Artikeln mit variierendem Gewicht. Anstelle der Papierlisten können die Mitglieder diese Informationen auch über die [Selbstbedienung](/de/documentation/usage/order#selbstbedienung) direkt in die Foodsoft eingeben, sofern sie in den [Einstellungen](/de/documentation/admin/settings) aktiviert ist.
 
 Parallel dazu laufen noch folgende Vorgänge ab:
 
 1. **Mitglieder laden ihr Foodsoft-Guthaben auf**, indem sie per Banküberweisung unter Verwendung eines in der Foodsoft generierten Zahlungsreferenzcodes Geld an das Bankkonto der Foodcoop überweisen.
 2. Ein FC-Mitglied mit E-Banking-Zugriff auf das Bankkonto importiert regelmäßig, z.B. einmal täglich an Wochentagen in der Früh und/oder wenn sie über die E-Banking-App Mitteilungen über neue Kontoeingänge bekommt, die **Buchungsdaten des Bankkontos in die Foodsoft**. Überweisungen der Mitglieder für Guthaben werden dabei über die Zahlungsreferenzcodes automatisch ihrem Foodsoft-Guthaben gutgeschrieben.
-3. Ein FC-Mitglied überträgt die Papierlisten des Lagerraums in die Foodsoft, indem das Pfand dem Mitglieder-Guthaben gutgeschrieben wird, Bestellungen an die tatsächlich erhaltenen Mengen angepasst und Differenzbeträge bei Artikeln mit variablen Kosten dem Mitglieder-Guthaben gutgeschrieben oder abgezogen werden.
+3. Ein FC-Mitglied überträgt die Papierlisten des Lagerraums in die Foodsoft (entfällt mit der Selbstbedienung), indem das Pfand dem Mitglieder-Guthaben gutgeschrieben wird, Bestellungen an die tatsächlich erhaltenen Mengen angepasst und Differenzbeträge bei Artikeln mit variablen Kosten dem Mitglieder-Guthaben gutgeschrieben oder abgezogen werden.
 4. Lieferantinnen schicken Rechnungen an die Foodcoop, mit ihren Lieferungen, per Post oder per E-Mail; FC-Mitglieder übertragen diese **Rechnungen in die Foodsoft** und kontrollieren, inwieweit die bei den Bestellungen von den Mitglieder-Guthaben abgezogenen Geldbeträge mit denen der Rechnungen übereinstimmen, und geben sie in der Foodsoft zur Bezahlung frei (sofern auch Punkt 2 schon erledigt ist).
 5. Ein FC-Mitglied mit Zugang zum E-Banking des FC-Bankkontos **zahlt freigegebene Rechnungen ein**, indem sie in der Foodsoft Rechnungen aus der Liste der unbezahlten Rechnungen auswählt, und in der E-Banking-App die Transaktionen freigibt.
 6. Ein FC-Mitglied **rechnet in der Foodsoft abgeschlossene Bestellungen ab**, für die bereits eine Rechnung eingegeben und bezahlt wurde. Damit wird das bis dahin für Bestellungen nur reservierte Guthaben den Mitgliedern endgültig abgezogen, es scheint auf ihrem **Kontoauszug in der Foodsoft** auf.
@@ -83,6 +83,7 @@ Folgende Funktionen können teilweise auch deaktiviert werden, wenn sie nicht be
 * Nachrichten
 * Aufgaben- und Apfelpunktesystem
 * Umfragen
+* Selbstbedienung beim Abholen
 * Wiki
 * Dokumentenverwaltung
 
@@ -90,14 +91,15 @@ Folgende Funktionen können teilweise auch deaktiviert werden, wenn sie nicht be
 
 Mit Administrationsrechten ist das Foodsoft-Menü gegenüber den Standard-Rechten (siehe [Benutzerinnenverwaltung](/de/documentation/admin/users)) erweitert:
 
-![menues-admin.gif](/uploads-de/admin-general-menues-admin.gif)
+![menues-admin.png](/uploads-de/admin-general-menues-admin.png)
 
 | Menü                | Untermenü | [Berechtigung(en)](/de/documentation/admin/users) |
 | ------------------- | --------- | --------------- |
 | Bestellungen | [Bestellverwaltung](/de/documentation/admin/orders) | Bestellungen |
-| Artikel | Lieferantinnen |  |
-| Artikel | Lager |  |
-| Artikel | Kategorien |  |
+| Artikel | [Lieferanten/Artikel](/de/documentation/admin/suppliers) | Lieferanten, Artikeldatenbank |
+| Artikel | [Lager](/de/documentation/admin/storage) | Lieferanten, Artikeldatenbank |
+| Artikel | [Kategorien](/de/documentation/admin/suppliers) | Artikeldatenbank |
+| Artikel | [Artikeleinheiten](/de/documentation/admin/article-units) | Artikeldatenbank |
 | Finanzen | Übersicht | Finanzen |
 | Finanzen | [Bankkonten](/de/documentation/admin/finances/bank-accounts) | Finanzen |
 | Finanzen | [Konten verwalten](/de/documentation/admin/finances/accounts)| Finanzen |
@@ -129,6 +131,8 @@ Wenn ihr dabei seid, eine Foodcoop neu zu gründen, könnt ihr in der [Demo-Inst
 
 - [Benutzerinnen und Bestellgruppen anlegen](/de/documentation/admin/users)
 - [Lieferantinnen und Artikel anlegen](/de/documentation/admin/suppliers)
+- [Artikeleinheiten](/de/documentation/admin/article-units)
+- [Lieferantinnen mit anderen Foodcoops teilen](/de/documentation/admin/shared-suppliers)
 - [Lager anlegen](/de/documentation/admin/storage)
 - [Bestellungen anlegen](/de/documentation/admin/orders)
 - [Mitglieder-Konten für Guthaben](/de/documentation/admin/finances/accounts)

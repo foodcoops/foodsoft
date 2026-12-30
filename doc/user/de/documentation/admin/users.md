@@ -71,6 +71,7 @@ Auf Name der Benutzerin klicken.
 - Name
 - E-Mail
 - Telefon
+- Anhänge: Dateien, die bei der Benutzerin gespeichert sind, z.B. eine unterschriebene Beitrittserklärung
 - Letzter Login
 - Letzte Aktivität
 - **Zugriff auf**: Berechtigungen, die das Mitglied aufgrund seiner Arbeitsgruppen-Mitgliedschaft hat (siehe Abschnitt Berechtigungen).
@@ -95,6 +96,8 @@ Auf Name der Benutzerin klicken.
 ## Benutzerin bearbeiten
 
 Spalte Aktionen *Bearbeiten* klicken, oder *Details anzeigen (auf Name klicken) > bearbeiten*.
+
+Hier kannst du auch **Anhänge** hochladen und wieder löschen. Möglich sind Bilder (JPEG, PNG) und PDF-Dateien.
 
 > Hier fehlt noch eine Beschreibung.
 {.is-danger}

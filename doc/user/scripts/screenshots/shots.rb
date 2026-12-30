@@ -90,7 +90,6 @@ shot('usage-sharedocuments-wiki-example1-result', user: 'susi') { |n| visit("pag
 ## Suppliers and articles
 
 shot('admin-suppliers-lieferantin-neu') { |n| visit('suppliers/new'); shoot n, clip: '#main' }
-shot('admin-suppliers-artikelliste') { |n| visit("suppliers/#{supplier(:vegetable).id}/articles", width: 1200); shoot n, clip: '#main' }
 shot('admin-suppliers-neuer-artikel') { |n| visit("suppliers/#{supplier(:vegetable).id}/articles", height: 1300); click('a[href$="/articles/new"]'); shoot n, clip: MODAL }
 shot('admin-suppliers-prod-artikel-bearbeiten') { |n| visit("suppliers/#{supplier(:apple).id}/articles", width: 1200); shoot n, clip: '#main', mark: '#main tbody a[href$="/edit"]' }
 shot('admin-suppliers-bestellung-kategorien', user: 'franz') { |n| visit("group_orders/new?order_id=#{order(:vegetable, 'open').id}"); fit; js("document.querySelector('#order-footer').style.display = 'none'"); shoot n, clip: 'form.group_order_form tr' }
