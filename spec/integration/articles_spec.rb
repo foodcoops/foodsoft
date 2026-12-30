@@ -12,6 +12,12 @@ feature ArticlesController do
     create(:article_unit, unit: 'XPP')
   end
 
+  # When Bootstrap has finished fading in the dialog, it moves the focus to the dialog itself.
+  # Anything still being typed into a field at that moment gets lost, so wait for it.
+  def wait_for_modal
+    expect(page).to have_css('#modalContainer:focus')
+  end
+
   describe ':index', :js do
     let!(:existing_article) do
       create(:article,
@@ -36,6 +42,7 @@ feature ArticlesController do
       it 'can create a new article' do
         click_on I18n.t('articles.index.new')
         expect(page).to have_css('form#new_article_version')
+        wait_for_modal
         article_version = build(:article_version, supplier_order_unit: article_unit.unit)
         within('#new_article_version') do
           fill_in 'article_version_name', with: article_version.name
@@ -64,9 +71,9 @@ feature ArticlesController do
       it 'can edit an existing article' do
         find("*[data-e2e-edit-article='#{existing_article.id}']").click
         expect(page).to have_css("form#edit_article_version_#{existing_article.id}")
+        wait_for_modal
         within("#edit_article_version_#{existing_article.id}") do
           fill_in 'article_version_name', with: 'New name'
-          sleep 0.25 # <- unsure why this is required as the following line should wait for the button to be enabled:
           find('input[type="submit"]:enabled').click
         end
 
@@ -213,7 +220,7 @@ feature ArticlesController do
       it do
         check('articles_outlist_absent')
         find('input[type="submit"]').click
-        expect(find_by_id('outlisted_articles_0', visible: :all).value).to eq article.id.to_s
+        expect(find_by_id('outlisted_articles_0', visible: :all).value).to eq article.latest_article_version.id.to_s
 
         find('input[type="submit"]').click
         expect(article.reload.deleted?).to be true
