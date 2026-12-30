@@ -93,7 +93,7 @@ es:
     update:
       notice: La página fue actualizada
     variables:
-      description: Las variables devuelven información de otro lugar. Cuando utilice la variable, se reemplazará por su valor cuando se muestre. Foodsoft tiene un número de variables predefinidas, como el nombre y la dirección de tu cooperativa, la versión del software, y el número de miembros y proveedores. Vea la siguiente tabla para todas las variables. Puede usarlas en páginas wiki así como en el pie de página (desde la pantalla de configuración).
+      description: Las variables devuelven información de otro lugar. Cuando utilices la variable, se reemplazará por su valor cuando se muestre. Foodsoft tiene un número de variables predefinidas, como el nombre y la dirección de tu grupo de consumo, la versión del software, y el número de miembros y proveedores. Mira la siguiente tabla para todas las variables. Puedes usarlas en páginas wiki así como en el pie de página (desde la pantalla de configuración).
       title: Variables Foodsoft
       value: Valor actual
       variable: Variable

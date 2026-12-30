@@ -1,0 +1,51 @@
+es:
+  config:
+    keys:
+      printer_print_order_articles: Imprimir PDF de artículos
+      printer_print_order_fax: Imprimir PDF para fax
+      printer_print_order_groups: Imprimir PDF de grupos
+      printer_print_order_matrix: Imprimir PDF de la matriz
+      printer_token: Token secreto
+      use_printer: Usar impresora
+  helpers:
+    submit:
+      printer_job:
+        create: crear trabajo de impresión
+  navigation:
+    orders:
+      printer_jobs: Trabajos de impresión
+  orders:
+    show:
+      confirm_create_printer_job: Ya se ha creado un trabajo de impresión para este pedido. ¿Quieres crear uno nuevo?
+  printer_jobs:
+    create:
+      notice: Se han creado %{count} trabajos de impresión.
+    destroy:
+      notice: Se ha borrado el trabajo de impresión.
+    index:
+      finished: Terminados
+      pending: Pendientes
+      queued: Esperando a que se cierre el pedido
+      requeued: Puesto en cola de nuevo
+      title: Trabajos de impresión
+    show:
+      title: Trabajo de impresión %{id}
+      requeue: Volver a poner en cola
+    jobs:
+      requeue: Volver a poner en cola
+  activerecord:
+    attributes:
+      printer_job:
+        created_by: Creado por
+        document: Documento
+        finished_at: Terminado el
+        finished_by: Terminado por
+        id: ID
+        last_update_at: Última actualización
+        last_update_state: Estado
+        order: Pedido
+        pickup: Recogida
+      printer_job_update:
+        created_at: Momento
+        message: Mensaje
+        state: Estado

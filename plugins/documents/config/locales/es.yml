@@ -10,7 +10,7 @@ es:
   config:
     hints:
       documents_allowed_extension: Una lista de extensiones de archivo permitidas, separadas por espacios.
-      use_documents: Agregar una página básica de compartir documentos al menú de la cooperativa.
+      use_documents: Agregar una página básica de compartir documentos al menú del grupo de consumo.
     keys:
       documents_allowed_extension: Extensiones permitidas
       use_documents: Activar documentos

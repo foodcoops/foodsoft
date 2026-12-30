@@ -18,7 +18,7 @@ es:
         from: de %{supplier}
       form:
         article_placeholder: Busca artículos...
-        current_orders: Todos los pedidos activos
+        current_orders: Todos los pedidos actuales
       index:
         title: Distribuye artículos
       ordergroups:
@@ -33,7 +33,7 @@ es:
       ordergroups: Pedidos de los miembros
     group_orders:
       index:
-        title: Tus pedidos activos
+        title: Tus pedidos actuales
     ordergroups:
       articles:
         add_new: Añade un artículo...
@@ -43,7 +43,7 @@ es:
       index:
         title: Artículos por grupo de pedido
       payment_bar:
-        account_balance: Balance de cuenta
+        account_balance: Saldo de la cuenta
         new_pin: PIN
         new_transaction: Nueva transacción
         payment: ! 'Pago:'
@@ -55,11 +55,11 @@ es:
         no_finished_orders: En este momento no hay pedidos que recibir.
   documents:
     multiple_orders_by_articles:
-      filename: Pedidos activos ordenados por artículo
-      title: Pedidos activos - por artículo
+      filename: Pedidos actuales ordenados por artículo
+      title: Pedidos actuales - por artículo
     multiple_orders_by_groups:
-      filename: Pedidos activos ordenados por grupo
-      title: Pedidos activos - por grupo
+      filename: Pedidos actuales ordenados por grupo
+      title: Pedidos actuales - por grupo
   helpers:
     current_orders:
       pay_done: Totalmente pagado
@@ -71,3 +71,7 @@ es:
         above: '%{count} más<br>de los disponibles'
         below: 'quedan todavía %{count}'
         equal: todo distribuido
+  group_orders:
+    show:
+      articles:
+        no_articles: Ningún artículo pedido
