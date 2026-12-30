@@ -76,10 +76,10 @@ Languages: English, Dutch, French, Spanish, Turkish.
       - #1426 is merged first. If it is squashed, move the docs branch with `git rebase --onto master feature/1101/Fix-missing-translations docs-preview/1170/Move-docs-to-vitepress`, and check that #1428 is then based on `master`.
 3. **Docs.**
    1. Search the web for other up-to-date documentation in these languages that covers more than ours. If there is any, ask Florian how to handle it.
-   2. Translate English first. **STOP:** Florian reviews it. Then translate the other languages.
+   2. Translate English first. **STOP:** Florian reviews it. Then translate the docs to Dutch (French, Spanish and Turkish don't make sense now as noone can review now - we'll do that later, shortly before the release).
    3. Translate the menu, the interface texts and the search. Adapt links to translated headings.
    4. Mark languages that nobody has reviewed as AI translations.
-4. **Screenshots.** Take them again in each language with the script from step 4.2, with sample data in that language.
+4. **Screenshots.** Take them again in the documentation languanges translated so far with the script from step 4.2, with sample data in that language.
 
 ## Before merging into `master`
 
