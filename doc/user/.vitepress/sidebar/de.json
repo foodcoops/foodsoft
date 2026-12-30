@@ -59,7 +59,18 @@
       {
         "text": "Lieferantinnen und Artikel",
         "icon": "food-apple",
-        "link": "/de/documentation/admin/suppliers"
+        "link": "/de/documentation/admin/suppliers",
+        "collapsed": true,
+        "items": [
+          {
+            "text": "Artikeleinheiten",
+            "link": "/de/documentation/admin/article-units"
+          },
+          {
+            "text": "Lieferantinnen mit anderen Foodcoops teilen",
+            "link": "/de/documentation/admin/shared-suppliers"
+          }
+        ]
       },
       {
         "text": "Bestellungen",

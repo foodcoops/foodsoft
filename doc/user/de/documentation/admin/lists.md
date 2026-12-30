@@ -29,7 +29,7 @@ Wenn in der Foodsoft Daten in Listenform wie z.B. unter *Finanzen > Rechnungen* 
 
 ## Export und Import über CSV-Tabellen
 
-Manche Listen wie z.B. die der [Foodcoop-Mitglieder](/de/documentation/admin/users) können als CSV-Tabellen exportiert oder manchmal auch importiert werden.
+Manche Listen wie z.B. die der [Foodcoop-Mitglieder](/de/documentation/admin/users) können als CSV-Tabellen exportiert oder manchmal auch importiert werden. Wie die Tabelle für Artikel aufgebaut sein muss, steht unter [Artikel importieren](/de/documentation/admin/suppliers#artikel-importieren).
 
 CSV ist ein Dateiformat mit der Dateiendung `.csv`, um Tabellendaten im Textformat abspeichern zu können. Die Foodsoft verwendet ein Semikolon `;`, um die Werte aus nebeneinanderliegenden Spalten voneinander zu trennen. Jede Tabellenzeile ist eine Textzeile. CSV-Dateien können mit reinen Texteditoren betrachtet und bearbeitet werden oder - empfehlenswerter - mit Tabellenprogrammen wie z.B. LibreOffice Calc oder MS Excel.
 

@@ -9,6 +9,8 @@ Was die Foodsoft alles kann, wobei und wie sie eure Foodcoop unterstützen kann,
 
 - [Überblick](/de/documentation/admin/general)Funktionsüberblick, Navigation, technische Voraussetzungen, Installation und allgemeine Tipps
 - [Lieferantinnen, Artikel und Kategorien](/de/documentation/admin/suppliers)Verwaltung von Lieferantinnen und Artikeln
+- [-- Artikeleinheiten](/de/documentation/admin/article-units)In welchen Mengen Artikel bestellt und abgerechnet werden
+- [-- Lieferantinnen teilen](/de/documentation/admin/shared-suppliers)Artikellisten gemeinsam mit anderen Foodcoops pflegen
 - [Bestellungen](/de/documentation/admin/orders)Verwaltung von Bestellungen und Rechnungen
 - [Lager](/de/documentation/admin/storage)Verwalten des Foodcoop-Lagers und Produktinventars
 - [Finanzen](/de/documentation/admin/finances)Überblicksseite zu Finanzfunktionen sowie Verwendung

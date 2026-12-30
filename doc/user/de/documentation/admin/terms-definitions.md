@@ -9,9 +9,22 @@ Manche Begriffe in der Foodsoft haben spezielle oder auch mehrfache Bedeutungen:
 [Bestellung](/de/documentation/admin/orders) (und dazugehörende Lieferung der Artikel) von einer [Lieferantin](/de/documentation/admin/suppliers) an Bestellgruppen
 
 ## Mindestbestellmenge
-Eine Mindestbestellmenge kann für eine [Lieferantin](/de/documentation/admin/suppliers) als Geldbetrag für eine gesamte Bestellung (nicht für einzelne Artikel) festgelegt werden.
+Eine Mindestbestellmenge kann für eine [Lieferantin](/de/documentation/admin/suppliers) als Geldbetrag für eine gesamte Bestellung festgelegt werden, und bei einem [Artikel](/de/documentation/admin/article-units#mindestbestellmenge) als Menge dieses Artikels.
 
-Beim Anlegen einer [Bestellung](/de/documentation/admin/orders) kann als Aktion ausgewählt werden, dass die Bestellliste nur dann per E-Mail an die Lieferantin geschickt wird, wenn die Mindestbestellmenge erreicht worden ist. Die Bestellerinnen sollten dann allerdings noch verständigt werden, dass die Bestellung nicht zustande gekommen ist, und mit *Lieferung in Empfang nehmen* alle erhaltenen Mengen auf Null gesetzt werden, damit den Bestellerinnen beim Abrechnen nichts abgebucht wird.
+Beim Anlegen einer [Bestellung](/de/documentation/admin/orders) kann als Aktion ausgewählt werden, dass die Bestellliste nur dann per E-Mail an die Lieferantin geschickt wird, wenn der Mindestbestellwert der Lieferantin erreicht worden ist. Die Bestellerinnen sollten dann allerdings noch verständigt werden, dass die Bestellung nicht zustande gekommen ist, und mit *Lieferung in Empfang nehmen* alle erhaltenen Mengen auf Null gesetzt werden, damit den Bestellerinnen beim Abrechnen nichts abgebucht wird.
+
+## Einheit
+Zu einem Artikel gehören mehrere [Einheiten](/de/documentation/admin/article-units):
+- Einheit der Lieferantin: darin bestellt die Foodcoop bei der Lieferantin, z.B. Kiste
+- Einheit für Mitglieder: darin bestellen die Bestellgruppen, z.B. Flasche
+- Einheit für die Abrechnung: darin wird die gelieferte Menge angegeben, z.B. kg
+- Preiseinheit: darauf bezieht sich der Nettopreis
+
+## Gebinde
+Eine Einheit der Lieferantin, die nur als Ganzes bestellt werden kann, z.B. eine Kiste mit 6 Flaschen. Die Bestellgruppen teilen sie untereinander auf.
+
+## Toleranz
+Menge, die eine Bestellgruppe zusätzlich nehmen würde, damit ein Gebinde voll wird. Siehe [Toleranzen](/de/tutorials/toleranz).
 
 ## Lieferung
 Bedeutungen:
