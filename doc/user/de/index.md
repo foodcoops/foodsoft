@@ -7,7 +7,7 @@ description: ''
 
 Diese schriftliche Dokumentation besteht aus mehreren Teilen. Zusätzlich gibt es ein paar [Erklärungs-Videos](/de/documentation/ressources/videos) zu ausgewählten Funktionen. Sie wird, genauso wie die Foodsoft-Software, von freiwilligen Foodcoop-Enthusiastinnen unentgeltlich in ihrer Freizeit erstellt.
 
-> Obwohl wir uns Mühe geben, wird diese Dokumentation wohl nie perfekt sein. Vieles wurde von den Autorinnen aus der Sicht der Anwendung der Foodsoft in der eigenen Foodcoop und in der Situation in Österreich mit der tollen Unterstützung durch die [IG FoodCoops](https://foodcoops.at) beschrieben.
+> Obwohl wir uns Mühe geben, wird diese Dokumentation wohl nie perfekt sein. Vieles wurde von den Autorinnen aus der Sicht der Anwendung der Foodsoft in der eigenen Foodcoop beschrieben. In deiner Foodcoop oder in deinem Land kann manches anders sein.
 {.is-warning}
 
 > Wenn dir etwas auffällt, das wir besser beschreiben könnten, melde es bitte [auf GitHub](https://github.com/foodcoops/foodsoft/issues) oder, noch besser: Hilf mit, die Dokumentation zu verbessern und zu vervollständigen! Die Texte liegen im [Repository der Foodsoft](https://github.com/foodcoops/foodsoft/tree/master/doc/user) und können dort auch direkt im Webbrowser bearbeitet werden. Wie das geht, steht im [Leitfaden](/de/documentation/development/howtowrite).
@@ -78,22 +78,10 @@ Diese Dokumentationen sind unvollständig und nicht aktuell.
 
 # Andere Handbücher für Foodcoops
 
-- [Foodcoop-Gründungsleitfaden](https://handbuch.foodcoops.at/)Handbuch und Tipps zur Gründung von Lebensmittelkooperativen [PDF-Download](http://www.bio-austria.at/app/uploads/FoodCoop-Handbuch-Juni-2017.pdf)
 - [Organisiert euch!](https://organisiert-euch.org/)Handbuch und Tipps zum gemeinsamen Arbeiten und kooperativem Miteinander
 {.links-list}
 
-# Andere Hilfswerkzeuge für Foodcoops
+# Austausch und Hilfe
 
-## Österreichische Foodcoops: Forum und anderes
-
-Über https://fcoop.at/ stehen folgende Services für österreichische FoodCoops zur Verfügung:
-- Forum
-- Etherpad (kollaborativer Texteditor)
-- EtherCalc (kollaborative Tabellenverarbeitung)
-- URL-Shortener
-- BitPoll-Terminfindung (Doodle)
-- Nextcloud-Online-Speicherplatz (Dropbox)
-- Jitsi-Online-Videokonferenz
-
-> Für die Nutzung dieser Services ist ein Zugang zu einer österreichischen Foodsoft-Instanz oder ein eigens beantragter **Zugang zum Forum** erforderlich. Nur nach der Anmeldung im Forum sind die Services zugänglich.
-{.is-warning}
+- [Foodsoft-Forum](https://forum.foodcoops.net/)Internationales Forum zur Verwendung, Entwicklung und Installation der Foodsoft
+{.links-list}

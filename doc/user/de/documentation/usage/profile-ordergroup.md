@@ -55,7 +55,6 @@ Bitte gib deinen vollständigen Namen ein.
 Wird benötigt für
 - Anmelden in der Foodsoft
 - Benachrichtigungen für Foodsoft-Nachrichten
-- Benachrichtigungen im IG Forum (nur Österreich)
 
 ## Passwort neu setzen
 
@@ -217,7 +216,7 @@ Folgende Beispiele sind für die Transaktionskürzel M für Mitgliedsbeitrag und
 
 Bei unpassenden Zahlungscodes wird kein Guthaben aufgeladen, und es verursacht für das Finanzteam deiner Foodcoop einen Extra-Aufwand, den du vermeiden kannst, indem du schaust, dass der Code korrekt und vollständig ist und zum Überweisungsbetrag passt.
 
-Zahlungsreferenzcodes können nur bei elektronischer Überweisung mit E-Banking zuverlässig eingesetzt werden. Wird eine Überweisung z.B. per Erlagschein durchgeführt, ist es erfahrungsgemäß sehr wahrscheinlich, dass der Code beim Bearbeiten des Erlagscheins nicht korrekt eingegeben oder gescannt wird, und der Code in Folge nicht erkannt wird.
+Zahlungsreferenzcodes können nur bei elektronischer Überweisung mit E-Banking zuverlässig eingesetzt werden. Wird eine Überweisung z.B. mit einem Formular auf Papier durchgeführt, ist es erfahrungsgemäß sehr wahrscheinlich, dass der Code beim Bearbeiten des Formulars nicht korrekt eingegeben oder gescannt wird, und der Code in Folge nicht erkannt wird.
 
 Am sichersten ist es, wenn du den Code zur Eingabe ins E-Banking aus der Foodsoft kopierst und ihn im E-Banking einfügst. Wenn du ihn abtippst, was grundsätzlich nicht empfohlen wird, weil es zu fehleranfällig ist, achte bitte ganz genau darauf, dass jedes einzelne Zeichen korrekt ist:
 

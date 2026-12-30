@@ -177,59 +177,16 @@ Diese Methode kommt vom Prinzip der Entscheidungsfindung durch "systemisches Kon
 
 # Externe Hilfsmittel
 
-Außerhalb der Foodsoft gibt es noch einige hilfreiche Kommunikationswerkzeuge, zu finden unter https://fcoop.net/
+Für manches, was die Foodsoft nicht bietet, gibt es andere hilfreiche Werkzeuge. Die folgenden Programme sind frei verfügbar. Frag am besten in deiner Foodcoop nach, welche davon ihr verwendet und unter welcher Adresse:
 
-## Terminumfrage
+- Termine finden: [Framadate](https://framadate.org/) (ähnlich wie Doodle)
+- Videokonferenzen: [Jitsi Meet](https://jitsi.org/) oder Nextcloud Talk
+- Gemeinsam Texte schreiben: [Etherpad](https://etherpad.org/)
+- Gemeinsam Textdokumente und Tabellen bearbeiten: [Nextcloud](https://nextcloud.com/), nur Tabellen: [EtherCalc](https://ethercalc.net/)
 
-"Doodle"-Alternative https://tools.foodcoops.net/polls/
-
-> Anmelden ist derzeit nicht möglich und auch nicht erforderlich.
+> Für einen Termin kannst du auch eine Umfrage in der Foodsoft erstellen, siehe oben.
 {.is-info}
 
-> Alle, die über den Link zur Umfrage verfügen, können sich eintragen und die Umfrage auch bearbeiten (z.B. zusätzliche Termine hinzufügen).
-{.is-info}
+## Mit anderen Foodcoops austauschen
 
-> Einträge können über das Bearbeiten-Symbol rechts (Bleistift) bearbeitet werden.
-{.is-info}
-
-> Mehrfacheinträge einer Person sind möglich, können aber nicht mehr gelöscht werden!
-{.is-warning}
-
-## Videokonferenz
-
-### Österreich
-
-- **Jitsi** https://meet.foodcoops.net
-- **Nextcloud Talk** https://cloud.foodcoops.net/apps/spreed/
-{.links-list}
-
-> Beide Plattformen haben bekannte Probleme, an einer besseren Lösung wird gearbeitet! (Stand März 2021)
-{.is-warning}
-
-## Gemeinsam Texte schreiben
-
-https://tools.foodcoops.net/pads/
-
-> Keine Anmeldung oder Registrierung erforderlich, ist auch spontan innerhalb von wenigen Sekunden einsatzbereit!
-{.is-info}
-
-## Gemeinsam Textdokumente und Tabellen erstellen
-
-### Österreich
-
-Eine Plattform, wo ihr Text- und Tabellendokumente ähnlich wie in Google Drive erstellen und gemeinsam bearbeiten könnt, findet ihr außerhalb der Foodsoft im [Forum der IG](https://forum.foodcoops.net/) über die Nextcloud oder direkt via https://cloud.foodcoops.net/.
-
-> Der Zugang bzw. die Registrierung ist nur für Mitglieder österreichischer Foodcoops über ihre Foodsoft-Zugangsdaten möglich.
-> Die Nutzung erfordert eine einmalige Registrierung im Forum (https://forum.foodcoops.net/).
-{.is-info}
-
-Alternative für Tabellendokumente: Ethercalc (ohne Registrierung): https://calc.foodcoops.net/
-
-## Mit anderen Foodcoops kommunizieren
-
-### Österreich
-
-https://forum.foodcoops.net/
-
-> Zugang mit eigenen Foodsoft-Kontodaten: Anmeldung bzw. einmalige Registrierung über deine Foodcoop notwendig. Freischaltung abwarten.
-{.is-info}
+Fragen zur Foodsoft kannst du im internationalen [Foodsoft-Forum](https://forum.foodcoops.net/) stellen.

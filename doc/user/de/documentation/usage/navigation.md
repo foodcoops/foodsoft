@@ -15,12 +15,9 @@ Die folgende Dokumentation beschreibt grundsätzlich alle Funktionen, die in der
 
 # Foodsoft: Aufruf und Anmeldung
 
-Die Foodsoft wird über einen Web-Browser wie Firefox, Chrome, Internet Explorer o.ä. über die folgende Webadresse aufgerufen:
+Die Foodsoft wird über einen Web-Browser wie Firefox, Chrome, Internet Explorer o.ä. über eine Webadresse aufgerufen, z.B. `https://app.foodcoops.net/<foodcoopname>`.
 
-- [https://app.foodcoops.net/](https://app.foodcoops.net/)\<foodcoopname\> oder
-- [https://app.foodcoops.at/](https://app.foodcoops.at/)\<foodcoopname\> für Foodcoops in Österreich.
-
-> \<foodcoopname\> ist dabei der Name deiner Foodcoop. Üblicherweise bekommst du die vollständige Webadresse von deiner Foodcoop mit den Zugangsdaten.
+> `<foodcoopname>` ist dabei der Name deiner Foodcoop. Je nachdem, auf welchem Server die Foodsoft deiner Foodcoop läuft, kann auch der Anfang der Adresse anders lauten. Üblicherweise bekommst du die vollständige Webadresse von deiner Foodcoop mit den Zugangsdaten.
 {.is-info}
 
 Am besten funktioniert die Foodsoft auf einem PC oder Laptop. Für Smartphones ist sie derzeit nicht perfekt geeignet, an einer Foodsoft-App wird gearbeitet (Stand Februar 2021). Fürs Bestellen gibt es einen Trick, der unter [Bestellen am Smartphone](/de/documentation/usage/order#bestellen-am-smartphone) beschrieben ist.

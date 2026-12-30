@@ -21,7 +21,7 @@ Branch: `docs-preview/1170/Move-docs-to-vitepress`
 
 ## 1. Remove the page "Umstieg auf Foodsoft 5" (done)
 
-## 2. Clean up the German pages
+## 2. Clean up the German pages (done)
 
 1. Delete `convert.mjs` and `compare.mjs`. Running `convert.mjs` again would overwrite all edits from here on. Both stay in the Git history.
 2. Fix spelling, grammar and layout (line breaks, lists, boxes) on all pages. Do not change the meaning, the style (e.g. feminine forms, "du") or the headings' link targets without adapting the links.
