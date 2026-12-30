@@ -30,7 +30,9 @@ Die Bankkontozeilen werden je nach Bank und Unterstützung der Bankanbindung hä
 > Da sich noch kein einheitlicher Standard für die Kommunikation mit E-Banking-Systemen durchgesetzt hat und die Kommunikation bis auf wenige Ausnahmen nicht dokumentiert bzw. öffentlich ist, muss die Bankanbindung für jede Bank angepasst werden. Dies erfolgt daher meist durch "Abhorchen" der Kommunikation zwischen Webbrowser und E-Banking-Server und erfordert einiges an Spezialwissen.
 {.is-info}
 
-Welche Banken unterstützt werden, steht in der [Dokumentation von Bankproxy](https://bankproxy.github.io/connectors/). Je nach Bank funktioniert der Import auf eine von zwei Arten:
+Welche Banken unterstützt werden, steht in der [Dokumentation von Bankproxy](https://bankproxy.github.io/connectors/). Bisher sind das überwiegend österreichische Banken. Ist deine Bank nicht dabei, muss [erst eine Anbindung für sie erstellt werden](#wie-kann-eine-bankanbindung-für-eine-neue-bank-erstellt-werden).
+
+Je nach Bank funktioniert der Import auf eine von zwei Arten:
 
 - **Vollautomatisch**: Die Foodsoft importiert die Buchungen regelmäßig im Hintergrund. Die Verbindung zur Bank muss von Zeit zu Zeit neu bestätigt werden (*Finanzen > Bankkonten > Importieren*).
 - **Halbautomatisch**: Ein Mitglied mit Finanzzugriff löst den Import über *Finanzen > Bankkonten > Importieren* aus. Dabei ist meist eine Zweifaktorauthentifizierung erforderlich.

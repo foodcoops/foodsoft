@@ -11,6 +11,7 @@ These are the passages that step 3 of the [plan](../UPGRADE_DOCS_PLAN.md) moved 
 
 - Separate Austrian pages are better than edits within the shared pages, because those would cause conflicts with every update from upstream.
 - The links to `forum.foodcoops.net` in `usage-communication.md` are out of date. They meant the Austrian forum, which is now at `forum.foodcoops.at`. The old address belongs to the international Foodsoft forum.
+- The other services linked in `usage-communication.md` (`tools`, `meet`, `cloud` and `calc.foodcoops.net`) no longer exist under these addresses (checked in December 2026). Find out the current ones before using that text.
 - The image `images/admin-finances-bankproxy-admin.png` belongs to "Bankproxy anlegen" in `admin-finances-bank-accounts.md`.
 
 ## Moved and replaced
