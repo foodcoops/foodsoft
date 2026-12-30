@@ -6,3 +6,6 @@ nl:
       logged_in: Ingelogd!
     redirect:
       invalid_url: Doorverwijzing niet toegestaan
+    sso:
+      invalid_signature: Ongeldige handtekening
+      nonce_missing: Nonce ontbreekt

@@ -1,0 +1,69 @@
+nl:
+  activerecord:
+    attributes:
+      poll:
+        choices: Keuzes
+        created_at: Aangemaakt op
+        created_by: Aangemaakt door
+        description: Beschrijving
+        ends: Eindigt op
+        name: Naam
+        max_points: Maximum aantal punten
+        min_points: Minimum aantal punten
+        multi_select_count: Maximum aantal
+        one_vote_per_ordergroup: Slechts één stem per huishouden
+        starts: Begint op
+        voting_method: Soort peiling
+        voting_methods:
+          event: Afspraak
+          single_select: Eén keuze
+          multi_select: Meerdere keuzes
+          points: Punten
+          resistance_points: Weerstandspunten
+      poll_vote:
+        name: Naam
+        note: Notitie
+        updated_at: Laatst bijgewerkt
+    models:
+      poll: Peiling
+  config:
+    hints:
+      use_polls: Eenvoudige peilingen inschakelen.
+    keys:
+      use_polls: Peilingen gebruiken
+  navigation:
+    polls: Peilingen
+  polls:
+    choice:
+      remove: Verwijderen
+      remove_choice: Keuze verwijderen
+    create:
+      error: "Peiling kon niet aangemaakt worden: %{error}"
+      notice: Peiling is aangemaakt
+    edit:
+      title: Peiling bewerken
+    form:
+      already_voted: De keuzes kunnen niet meer gewijzigd worden, omdat er al gestemd is.
+      new_choice: Extra keuze
+      required_ordergroup_custom_field: "'%{label}' van het huishouden mag niet leeg zijn"
+      required_user_custom_field: "'%{label}' van de gebruiker mag niet leeg zijn"
+    destroy:
+      error: "Peiling kon niet verwijderd worden: %{error}"
+      no_right: Je hebt niet genoeg rechten om deze peiling te verwijderen
+      notice: Peiling is verwijderd
+    index:
+      new_poll: Nieuwe peiling
+      title: Peilingen
+    new:
+      title: Nieuwe peiling
+    polls:
+      vote: Stemmen
+    show:
+      vote: Stemmen
+      confirm: Wil je deze peiling echt verwijderen?
+    update:
+      error: "Peiling kon niet bijgewerkt worden: %{error}"
+      notice: Peiling is bijgewerkt
+    vote:
+      submit: Stemmen
+      no_right: Je kunt niet deelnemen aan deze peiling

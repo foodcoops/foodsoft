@@ -1,0 +1,25 @@
+nl:
+  activerecord:
+    attributes:
+      link:
+        name: Naam
+        url: URL
+        workgroup: Werkgroep
+        indirect: Indirect
+        authorization: Authorization-header
+  admin:
+    links:
+      index:
+        title: Links
+        new_link: Nieuwe link toevoegen
+      form:
+        description: Als een werkgroep geselecteerd is, is de link alleen zichtbaar voor de leden daarvan. Met de optie Indirect stuurt Foodsoft gebruikers door naar het adres dat de URL teruggeeft. Zet deze optie alleen aan als je precies begrijpt wat ze doet.
+        title_new: Link toevoegen
+        title_edit: Link bewerken
+  links:
+    show:
+      indirect_no_location: De ingestelde URL gaf geen Location-header voor de doorverwijzing terug.
+  navigation:
+    admin:
+      links: Links
+    links: Links

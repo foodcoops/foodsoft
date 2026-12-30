@@ -1,0 +1,51 @@
+nl:
+  config:
+    keys:
+      printer_print_order_articles: Artikel-PDF printen
+      printer_print_order_fax: Fax-PDF printen
+      printer_print_order_groups: Huishouden-PDF printen
+      printer_print_order_matrix: Matrix-PDF printen
+      printer_token: Geheime token
+      use_printer: Printer gebruiken
+  helpers:
+    submit:
+      printer_job:
+        create: Printopdracht aanmaken
+  navigation:
+    orders:
+      printer_jobs: Printopdrachten
+  orders:
+    show:
+      confirm_create_printer_job: Voor deze bestelling is al een printopdracht aangemaakt. Wil je een nieuwe aanmaken?
+  printer_jobs:
+    create:
+      notice: "%{count} printopdrachten aangemaakt."
+    destroy:
+      notice: Printopdracht is verwijderd.
+    index:
+      finished: Voltooid
+      pending: In behandeling
+      queued: Wacht tot de bestelling gesloten is
+      requeued: Opnieuw in de wachtrij
+      title: Printopdrachten
+    show:
+      title: Printopdracht %{id}
+      requeue: Opnieuw in de wachtrij
+    jobs:
+      requeue: Opnieuw in de wachtrij
+  activerecord:
+    attributes:
+      printer_job:
+        created_by: Aangemaakt door
+        document: Document
+        finished_at: Voltooid op
+        finished_by: Voltooid door
+        id: ID
+        last_update_at: Laatst bijgewerkt
+        last_update_state: Status
+        order: Bestelling
+        pickup: Ophalen
+      printer_job_update:
+        created_at: Tijdstip
+        message: Bericht
+        state: Status
