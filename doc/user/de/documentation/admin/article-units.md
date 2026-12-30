@@ -12,7 +12,7 @@ Lieferantinnen verkaufen ihre Artikel oft in anderen Mengen, als die Mitglieder 
 
 Die Foodsoft rechnet zwischen diesen Einheiten um.
 
-> Diese Einheiten gibt es ab der Foodsoft 5. In der Foodsoft 4 gab es stattdessen eine frei wählbare Einheit und eine Gebindegröße. Wie ihr eure alten Artikel umstellt, steht unter [Alte Artikel umstellen](#alte-artikel-umstellen).
+> Diese Einheiten gibt es ab der Foodsoft 5. In der Foodsoft 4 gab es stattdessen eine frei wählbare Einheit und eine Gebindegröße. Wie ihr eure alten Artikel umstellt, steht unter [Alte Artikel umstellen](#alte-artikel-umstellen). Was sich sonst noch geändert hat, findest du unter [Umstieg auf die Foodsoft 5](/de/documentation/upgrade-5).
 {.is-info}
 
 # Arten von Einheiten

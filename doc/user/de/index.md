@@ -13,6 +13,9 @@ Diese schriftliche Dokumentation besteht aus mehreren Teilen. Zusätzlich gibt e
 > Wenn dir etwas auffällt, das wir besser beschreiben könnten, melde es bitte [auf GitHub](https://github.com/foodcoops/foodsoft/issues) oder, noch besser: Hilf mit, die Dokumentation zu verbessern und zu vervollständigen! Die Texte liegen im [Repository der Foodsoft](https://github.com/foodcoops/foodsoft/tree/master/doc/user) und können dort auch direkt im Webbrowser bearbeitet werden. Wie das geht, steht im [Leitfaden](/de/documentation/development/howtowrite).
 {.is-info}
 
+> Hat deine Foodcoop bisher die Foodsoft 4 verwendet? Was sich geändert hat und was zu tun ist, steht unter [Umstieg auf die Foodsoft 5](/de/documentation/upgrade-5).
+{.is-info}
+
 > Verwendet deine Foodcoop noch die Foodsoft 4? Die Dokumentation dafür findest du unter [docs.foodcoops.net](https://docs.foodcoops.net/de/home).
 {.is-info}
 
