@@ -124,7 +124,7 @@ Wenn auf eurem Server das Plugin für den Zahlungsdienst [Mollie](https://www.mo
 
 Wenn mehreren Bestellgruppen unterschiedliche Beträge (egal, ob positiv oder negativ), aber mit gleichem Text und gleichem Transaktionstyp zu buchen sind, insbesondere für die Abbuchung von Mitgliedsbeiträgen, siehe unten eigener Abschnitt.
 
-*Finanzen \> Konten verwalten \> Neue Überweisungen eingeben*
+*Finanzen \> Konten verwalten \> Neue Transaktionen eingeben*
 - **Cent-Beträge: Punkt statt Komma** als Dezimaltrenner verwenden! Also z.B. **1.25** für 1,25 € = 1 € 25 Cent. Sonst wird der Cent-Betrag abgeschnitten, also 1,25 ergibt 1,00 €.
 - Foodcoop-Transaktion erstellen: Die Summe aller eingegebenen Beträge wird mit umgekehrtem Vorzeichen dem Foodsoft-Konto „Foodcoop“ gegengebucht (siehe [Foodsoft-Kontoauszüge anzeigen](#kontoauszüge-anzeigen)).
 - Finanzlink erstellen: ...
@@ -165,7 +165,7 @@ ordergroup:
 
 ### Abbuchung von Mitgliedsbeiträgen
 
-- Finanzen \> Konten verwalten \> Neue Überweisungen eingeben
+- Finanzen \> Konten verwalten \> Neue Transaktionen eingeben
 - Kontotransaktionstyp: empfohlen, eine Kategorie „Mitgliedsbeitrag“ wie oben beschrieben anzulegen und auszuwählen
 - Text: Empfehlung: für welchen Zeitraum wird der Mitgliedsbeitrag abgebucht, z.B. „Juli 2020“
 - *Alle Bestellgruppen mit Mitgliedsbeitrag hinzufügen*

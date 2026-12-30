@@ -32,8 +32,8 @@ Eine neue Rechnung kann angelegt werden unter
 - *Finanzen \> Rechnungen \> Neue Rechnung anlegen*
 - *Finanzen \> Bestellungen abrechnen \> Bestellung auswählen \> Rechnung anlegen*
 - *Bestellverwaltung \> beendete Bestellung auswählen \> Rechnung anlegen*
-- *Artikel \> Lieferant \> Bestellung \> Rechnung anlegen*
-- *Artikel \> Lieferant \> Letzte Lieferungen \> Rechnung anlegen*
+- *Artikel \> Lieferantinnen/Artikel \> Lieferantin \> Bestellung \> Rechnung anlegen*
+- *Artikel \> Lieferantinnen/Artikel \> Lieferantin \> Letzte Lieferungen \> Rechnung anlegen*
 - *Artikel \> Lager \> neue Lieferung ... > Rechnung anlegen*
 
 > Empfehlung: Rechnungen, die in Papierform vorliegen, sind mit einem Smartphone oder Tablet mit Kamerafunktion einfacher einzugeben. Sobald ein Rechnungsdatum eingegeben ist, kann die Eingabe jederzeit unterbrochen und die Rechnung unfertig gespeichert werden, um auf einem anderen Gerät fortgesetzt zu werden. Wichtig ist es, vor dem Speichern bei **Rechnungsdatum** das Datum der Rechnung (oder zumindest das aktuelle Datum) einzugeben, weil sie sonst schwer auffindbar ist.
@@ -45,7 +45,7 @@ Hier ein Beispiel für eine Rechnung in der Foodsoft. Die Felder sind im Folgend
 
 In der neuen Rechnung ist anzugeben:
 
-## Lieferant
+## Lieferantin
 
 Lieferantin auswählen.
 
@@ -79,7 +79,7 @@ In den Feldern **Lager-Lieferung** und **Bestellung** solltest du jene Lager-Lie
 > Auch eine bereits **abgerechnete Bestellung** kann einer Rechnung zugeordnet werden. Empfohlen wird jedoch, zuerst die Rechnung anzulegen, mit der Bestellung zu vergleichen, und dann erst die Bestellung abzurechnen.
 {.is-success}
 
-> Wenn eine Bestellung neben den Bestellungen für die Foodcoop-Mitglieder auch eine **Lagerbestellung** enthält, und diese Lagerartikel dann mit einer Lieferung in den Lagerstand eingebracht werden, und sowohl die Bestellung als auch die Lieferung der Rechnung korrekterweise zugeordnet werden, würden sie bei der Rechnungsbilanz doppelt berücksichtigt - siehe [Lager](/de/documentation/admin/storage). Mit diesem Änderungsvorschlag für die Foodsoft sollte das behoben sein: https://github.com/foodcoops/foodsoft/pull/1075
+> Wenn eine Bestellung neben den Bestellungen für die Foodcoop-Mitglieder auch eine **Bestellung für das Lager** enthält, und diese Lagerartikel dann mit einer Lieferung in den Lagerstand eingebracht werden, und sowohl die Bestellung als auch die Lieferung der Rechnung korrekterweise zugeordnet werden, würden sie bei der Rechnungsbilanz doppelt berücksichtigt - siehe [Lager](/de/documentation/admin/storage). Mit diesem Änderungsvorschlag für die Foodsoft sollte das behoben sein: https://github.com/foodcoops/foodsoft/pull/1075
 {.is-danger}
 
 ## Nummer
@@ -242,19 +242,19 @@ Um eine bereits angelegte Rechnung zu bearbeiten: zunächst wie oben beschrieben
 
 In der Rechnungs-Detailansicht unmittelbar nach dem Erstellen der Rechnung oder über *Finanzen > Rechnungen > Nummer oder Rechnungsdatum anklicken* sind folgende Details einzusehen:
 - **Pfandbereinigter Betrag** = Rechnungsbetrag - Pfand berechnet + Pfand gutgeschrieben
-- **Total** = Summe aus Bestellungen und Lager-Lieferungen brutto (inkl. Pfand und MwSt, d.h. nicht Pfand-bereinigt\!), neu seit 2021-01: inklusive Transportkosten (werden bei Bestellung als zusätzlicher Plus-Betrag angezeigt; Transportkosten anlegen: siehe [Bestellungen](/de/documentation/admin/orders), Beispiel für Darstellung siehe unten).
+- **Gesamtsumme** = Summe aus Bestellungen und Lager-Lieferungen brutto (inkl. Pfand und MwSt, d.h. nicht Pfand-bereinigt\!), neu seit 2021-01: inklusive Transportkosten (werden bei Bestellung als zusätzlicher Plus-Betrag angezeigt; Transportkosten anlegen: siehe [Bestellungen](/de/documentation/admin/orders), Beispiel für Darstellung siehe unten).
 
-> **Pfandbereinigter Betrag** und **Total** sollten übereinstimmen.
+> **Pfandbereinigter Betrag** und **Gesamtsumme** sollten übereinstimmen.
 {.is-warning}
 
 Falls nicht, bedeutet das:
-- **Pfandbereinigter Betrag** größer als **Total**: Lieferantin verrechnet mehr, als den Foodcoop-Mitgliedern vom Guthaben abgezogen wird. Die Foodcoop macht Verlust.
-- **Pfandbereinigter Betrag** kleiner als **Total**: Lieferantin verrechnet weniger, als den Foodcoop-Mitgliedern vom Guthaben abgezogen wird. Die Foodcoop macht „Gewinn“.
+- **Pfandbereinigter Betrag** größer als **Gesamtsumme**: Lieferantin verrechnet mehr, als den Foodcoop-Mitgliedern vom Guthaben abgezogen wird. Die Foodcoop macht Verlust.
+- **Pfandbereinigter Betrag** kleiner als **Gesamtsumme**: Lieferantin verrechnet weniger, als den Foodcoop-Mitgliedern vom Guthaben abgezogen wird. Die Foodcoop macht „Gewinn“.
 
-> Lager-Lieferungen werden bei **Total** korrekt berücksichtigt, was in älteren Foodsoft-Versionen nicht der Fall war.
+> Lager-Lieferungen werden bei **Gesamtsumme** korrekt berücksichtigt, was in älteren Foodsoft-Versionen nicht der Fall war.
 {.is-info}
 
-> Wenn die Bestellung(en) [Lager](/de/documentation/admin/storage)-Bestellungen enthalten, werden diese auch zu **Total** dazugerechnet. Wenn für diese Artikel dann eine entsprechende Lager-Lieferung angelegt und in der Rechnung eingetragen wird, werden die Lager-Artikel bei **Total** doppelt dazugezählt. Mit diesem Änderungsvorschlag für die Foodsoft sollte das behoben sein: https://github.com/foodcoops/foodsoft/pull/1075
+> Wenn die Bestellung(en) [Lager](/de/documentation/admin/storage)-Bestellungen enthalten, werden diese auch zu **Gesamtsumme** dazugerechnet. Wenn für diese Artikel dann eine entsprechende Lager-Lieferung angelegt und in der Rechnung eingetragen wird, werden die Lager-Artikel bei **Gesamtsumme** doppelt dazugezählt. Mit diesem Änderungsvorschlag für die Foodsoft sollte das behoben sein: https://github.com/foodcoops/foodsoft/pull/1075
 {.is-danger}
 
 ## Unbezahlte Rechnungen
@@ -313,7 +313,7 @@ Beispiel:
 > ![admin_finances_order_transportkosten_unbezahlte_rechnungen.png](/uploads-de/admin-finances-order-transportkosten-unbezahlte-rechnungen.png)
 {.is-success}
 
-> Wenn Transportkosten angelegt, aber nicht auf die Bestellgruppen aufgeteilt werden, muss die Foodcoop dafür aufkommen. Das scheint derzeit in den Bilanzen nicht auf, es wirkt so, als ob die Bestellgruppen dafür aufkommen würden. Ebenso muss, wenn die Transportkosten zwar auf die Bestellgruppen aufgeteilt werden, aber eine Lager-Bestellung dabei ist, die Foodcoop für die Transportkosten der Lagerbestellung aufkommen. Mit diesem Änderungsvorschlag für die Foodsoft sollte das korrekt berücksichtigt werden: https://github.com/foodcoops/foodsoft/pull/1075
+> Wenn Transportkosten angelegt, aber nicht auf die Bestellgruppen aufgeteilt werden, muss die Foodcoop dafür aufkommen. Das scheint derzeit in den Bilanzen nicht auf, es wirkt so, als ob die Bestellgruppen dafür aufkommen würden. Ebenso muss, wenn die Transportkosten zwar auf die Bestellgruppen aufgeteilt werden, aber eine Lager-Bestellung dabei ist, die Foodcoop für die Transportkosten der Bestellung für das Lager aufkommen. Mit diesem Änderungsvorschlag für die Foodsoft sollte das korrekt berücksichtigt werden: https://github.com/foodcoops/foodsoft/pull/1075
 {.is-danger}
 
 ## Freigabe der Rechnung zur Bezahlung
@@ -339,7 +339,7 @@ Sobald eine Rechnung bezahlt ist, sollte sie auch in der Foodsoft als bezahlt ge
 
 Es werden für alle bisher angelegten Rechnungen (neueste zuerst) folgende Daten in einer Zeile je Rechnung exportiert:
 
-| Erstellt am|Erstellt von|Rechnungsdatum|Lieferant|Nummer|Betrag|Total|Pfand berechnet|Pfand gutgeschrieben|Bezahlt am|Notiz |
+| Erstellt am|Erstellt von|Rechnungsdatum|Lieferantin|Nummer|Betrag|Gesamtsumme|Pfand berechnet|Pfand gutgeschrieben|Bezahlt am|Notiz |
 | -----|-----|-----|-----|-----|-----|-----|-----|-----|-----|----- |
 | 2021-11-19 15:48:00 +0100|Anna |44517|Gemüsehof|21551|74,01|103,2|0|0||Lieferschein beachten |
 | 2021-11-16 16:38:22 +0100|Franz |44516|Käserei|K-20212460|520|520|0|0|44516|bitte bezahlen |

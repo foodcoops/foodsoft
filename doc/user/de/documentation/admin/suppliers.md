@@ -3,15 +3,15 @@ title: Lieferantinnen und Artikel
 description: Verwaltung von Lieferantinnen und Artikeln (Foodsoft-Menü "Artikel")
 ---
 
-In der Foodsoft werden Produzentinnen und Lieferantinnen generell als „Lieferantin“ oder „Lieferanten“ bezeichnet, und Produkte als "Artikel". Übergreifend über Lieferantinnen können Artikel Kategorien (z.B. Gemüse, Saft, Obst, ...) zugeordnet werden.
+In der Foodsoft werden Produzentinnen und Lieferantinnen generell als „Lieferantin“ bezeichnet, und Produkte als "Artikel". Übergreifend über Lieferantinnen können Artikel Kategorien (z.B. Gemüse, Saft, Obst, ...) zugeordnet werden.
 
-# Lieferanten
+# Lieferantinnen
 
-"Lieferanten" können Produzierende, aber auch z.B. Handelnde oder Großhandelnde sein.
+"Lieferantinnen" können Produzierende, aber auch z.B. Handelnde oder Großhandelnde sein.
 
 ## Anlegen
 
-Artikel \> Lieferanten/Artikel \> Neue Lieferantin anlegen
+Artikel \> Lieferantinnen/Artikel \> Neue Lieferantin anlegen
 
 Weitere Infos siehe "Bearbeiten".
 
@@ -22,7 +22,7 @@ Weitere Infos siehe "Bearbeiten".
 
 ## Bearbeiten
 
-Artikel \> Lieferanten/Artikel \> Name anklicken
+Artikel \> Lieferantinnen/Artikel \> Name anklicken
 
 ### Name
 
@@ -57,7 +57,7 @@ Die Eingabe der IBAN des Bankkontos der Produzentin ist dann erforderlich, wenn 
 - Lieferantin: Eingabe der IBAN ohne Leerzeichen erforderlich
 - Eine Prüfung der IBAN erfolgt nicht, das heißt, es ist möglich, eine ungültige IBAN einzugeben. Empfehlung daher: IBAN prüfen z.B. über [*https://www.iban-bic-rechner.at/iban-validator.php*](https://www.iban-bic-rechner.at/iban-validator.php) (copy-paste)
 
-### Mindestbestellmenge
+### Mindestbestellwert
 
 Dieses Feld kann auf zwei Arten benutzt werden:
 - als Text, der beim Bestellen angezeigt wird
@@ -71,7 +71,7 @@ Dieses Feld kann auf zwei Arten benutzt werden:
 
 ### Synchronisierung
 
-Mit *Synchronisierungsquelle*, *Synchronisierungsmethode* und *Synchronisation automatisch ausführen* übernimmst du die Artikel aus einer anderen Foodsoft. Siehe [Lieferantinnen mit anderen Foodcoops teilen](/de/documentation/admin/shared-suppliers).
+Mit *Synchronisierungsquelle*, *Synchronisierungsmethode* und *Synchronisierung automatisch ausführen* übernimmst du die Artikel aus einer anderen Foodsoft. Siehe [Lieferantinnen mit anderen Foodcoops teilen](/de/documentation/admin/shared-suppliers).
 
 ### Bestellmethode
 
@@ -82,7 +82,7 @@ Auf welchem Weg die Foodsoft die Bestellung an die Lieferantin schickt. Normaler
 > Die Funktion „Löschen“ sollte mit besonderer Vorsicht verwendet werden! Besser Lieferantinnen umbenennen, statt neue zu erstellen und alte zu löschen.
 {.is-warning}
 
-Da mit einer Lieferantin Bestellungen und Rechnungen verknüpft sein können, wird eine Lieferantin nicht wirklich gelöscht. Sie bleibt in der Datenbank erhalten und verschwindet lediglich aus den Lieferanten-Listen, mit Ausnahme der Liste unter Finanzen \> Rechnung erstellen, wo die Lieferantin mit einem † markiert sichtbar bleibt. Die Lieferantin kann nicht mehr bearbeitet werden, es ist auch nicht möglich, eine neue Lieferantin mit demselben Namen oder derselben IBAN zu erstellen.
+Da mit einer Lieferantin Bestellungen und Rechnungen verknüpft sein können, wird eine Lieferantin nicht wirklich gelöscht. Sie bleibt in der Datenbank erhalten und verschwindet lediglich aus den Listen der Lieferantinnen, mit Ausnahme der Liste unter Finanzen \> Rechnungen \> Neue Rechnung anlegen, wo die Lieferantin mit einem † markiert sichtbar bleibt. Die Lieferantin kann nicht mehr bearbeitet werden, es ist auch nicht möglich, eine neue Lieferantin mit demselben Namen oder derselben IBAN zu erstellen.
 
 > Ihr könnt Lieferantinnen, bei denen ihr momentan nicht (mehr) bestellt, z.B. mit "ZZ" am Anfang umbenennen, sodass sie in den Auswahllisten ganz am Ende stehen und es klar ist, dass sie ruhend gestellt sind. So stören sie in der Liste nicht so, und bleiben trotzdem bearbeitbar/reaktivierbar.
 {.is-info}
@@ -105,7 +105,7 @@ Jeder Artikel in der Foodsoft hat folgende Variablen/Felder, notwendige sind mit
 * **Pfand** (Kommazahl)
 * **Endpreis** (wird berechnet)
 * **Herkunft** (Text)
-* **Produzent** (Text)
+* **Produzentin** (Text)
 * **Bestellnummer** (Text)
 
 Details zu den Feldern, Hinweise zur Verwendung und derzeitige technische Einschränkungen werden in den folgenden Kapiteln erläutert.
@@ -190,7 +190,7 @@ Der Endpreis wird beim Bestellen in der Foodsoft angezeigt und beim Abrechnen de
 
 Herkunft des Artikels, je regionaler die Angabe, desto mehr Information über die Regionalität des Artikels.
 
-### Produzent
+### Produzentin
 
 Falls die Lieferantin Produkte unterschiedlicher Produzentinnen anbietet, sonst leer lassen.
 
@@ -206,7 +206,7 @@ Kann von der Lieferantin übernommen, selbst gewählt oder auch leer gelassen we
 
 ## Artikel anlegen
 
-1. Lieferantin auswählen unter "Artikel > Lieferanten/Artikel"
+1. Lieferantin auswählen unter "Artikel > Lieferantinnen/Artikel"
 1. auf den Namen der Lieferantin und dann auf "Artikel" klicken oder in der entsprechenden Zeile direkt auf "Artikel"
 1. "Neuer Artikel" anklicken
 1. weitere Infos siehe "Artikel bearbeiten"
@@ -223,13 +223,13 @@ Wenn das Fenster zu niedrig ist, scrolle nach unten zu den übrigen Feldern.
 
 ## Artikel bearbeiten
 
-1. Lieferantin auswählen unter "Artikel > Lieferanten/Artikel"
+1. Lieferantin auswählen unter "Artikel > Lieferantinnen/Artikel"
 1. auf den Namen der Lieferantin und dann auf "Artikel" klicken oder in der entsprechenden Zeile direkt auf "Artikel"
 1. in der Zeile des Artikels "Bearbeiten" anklicken
 
 ![prod-artikel-bearbeiten.png](/uploads-de/admin-suppliers-prod-artikel-bearbeiten.png)
 
-In der Liste steht unter *Einheit*, was die Mitglieder bestellen, und unter *GebGr*, was ihr bei der Lieferantin bestellt. Der Nettopreis gilt für die Einheit der Lieferantin, hier also für die Kiste.
+In der Liste steht unter *Einheit*, was die Mitglieder bestellen, und unter *Einh. Lief.*, was ihr bei der Lieferantin bestellt. Der Nettopreis gilt für die Einheit der Lieferantin, hier also für die Kiste.
 
 Mit *Alle bearbeiten* kannst du alle Artikel der Lieferantin auf einmal ändern.
 
@@ -252,10 +252,10 @@ So gehst du vor:
 - **Artikel bearbeiten**: einzeln mit *Bearbeiten* oder alle mit *Alle bearbeiten*.
 
 - **Bestehenden Artikel aus laufender Bestellung herausnehmen (nicht mehr verfügbar)**: *entweder*
-     1. zuerst unter *Bestellungen > Bestellverwaltung > Bestellung ... bearbeiten* die laufende Bestellung bearbeiten, beim Artikel dort das Häkchen wegklicken und dann *Bestellung aktualisieren*. Falls der Artikel bereits bestellt wurde, erscheint ein Warnhinweis, *Warnung ignorieren* anwählen und erneut auf *Bestellung aktualisieren*; die Bestellungen der Bestellgruppen für diesen Artikel werden damit gelöscht! Dann erst unter *Artikel > Lieferanten/Artikel > Lieferantin > Artikel* den Artikel bearbeiten und als nicht verfügbar markieren. Bei umgekehrter Reihenfolge der Schritte scheint der Artikel beim Bearbeiten der laufenden Bestellung nicht mehr auf und kann dadurch nicht entfernt werden, obwohl er in der Bestellansicht noch vorhanden ist. *Oder:*
-     2. zuerst unter *Bestellungen > Bestellverwaltung > Bestellung ... Ansehen* die laufende Bestellung anschauen, ob und von wem der Artikel bereits bestellt wurde, falls die betroffenen Bestellgruppen informiert werden sollen. Dann unter *Artikel > Lieferanten/Artikel > Lieferantin > Artikel* den Artikel bearbeiten und als nicht verfügbar markieren. Unter *Bestellungen > Bestellverwaltung > Bestellung ... bearbeiten* die laufende Bestellung bearbeiten und dann *Bestellung aktualisieren*. Falls der Artikel bereits bestellt wurde, erscheint ein Warnhinweis, *Warnung ignorieren* anwählen und erneut auf *Bestellung aktualisieren*; die Bestellungen der Bestellgruppen für diesen Artikel werden damit gelöscht!
+     1. zuerst unter *Bestellungen > Bestellverwaltung > Bestellung ... bearbeiten* die laufende Bestellung bearbeiten, beim Artikel dort das Häkchen wegklicken und dann *Bestellung aktualisieren*. Falls der Artikel bereits bestellt wurde, erscheint ein Warnhinweis, *Warnungen ignorieren* anwählen und erneut auf *Bestellung aktualisieren*; die Bestellungen der Bestellgruppen für diesen Artikel werden damit gelöscht! Dann erst unter *Artikel > Lieferantinnen/Artikel > Lieferantin > Artikel* den Artikel bearbeiten und als nicht verfügbar markieren. Bei umgekehrter Reihenfolge der Schritte scheint der Artikel beim Bearbeiten der laufenden Bestellung nicht mehr auf und kann dadurch nicht entfernt werden, obwohl er in der Bestellansicht noch vorhanden ist. *Oder:*
+     2. zuerst unter *Bestellungen > Bestellverwaltung > Bestellung ... Anzeigen* die laufende Bestellung anschauen, ob und von wem der Artikel bereits bestellt wurde, falls die betroffenen Bestellgruppen informiert werden sollen. Dann unter *Artikel > Lieferantinnen/Artikel > Lieferantin > Artikel* den Artikel bearbeiten und als nicht verfügbar markieren. Unter *Bestellungen > Bestellverwaltung > Bestellung ... bearbeiten* die laufende Bestellung bearbeiten und dann *Bestellung aktualisieren*. Falls der Artikel bereits bestellt wurde, erscheint ein Warnhinweis, *Warnungen ignorieren* anwählen und erneut auf *Bestellung aktualisieren*; die Bestellungen der Bestellgruppen für diesen Artikel werden damit gelöscht!
 
-- **Neuen Artikel in laufende Bestellung aufnehmen:** Unter *Artikel > Lieferanten/Artikel > Lieferantin > Artikel* den Artikel neu anlegen, dann unter *Bestellungen > Bestellverwaltung > Bestellung ... bearbeiten* die laufende Bestellung bearbeiten, beim neu hinzugefügten Artikel das Häkchen anklicken und schließlich *Bestellung aktualisieren*.
+- **Neuen Artikel in laufende Bestellung aufnehmen:** Unter *Artikel > Lieferantinnen/Artikel > Lieferantin > Artikel* den Artikel neu anlegen, dann unter *Bestellungen > Bestellverwaltung > Bestellung ... bearbeiten* die laufende Bestellung bearbeiten, beim neu hinzugefügten Artikel das Häkchen anklicken und schließlich *Bestellung aktualisieren*.
 
 - **Aktualisierte Liste hochladen**: siehe [Artikel importieren](#artikel-importieren).
 
@@ -263,7 +263,7 @@ So gehst du vor:
 
 ## Artikel importieren
 
-*Artikel \> Lieferanten \> Artikel \> Artikel hochladen*
+*Artikel \> Lieferantinnen/Artikel \> Artikel \> Artikel hochladen*
 
 Du kannst Tabellen im Format .xlsx, .xls, .ods oder .csv hochladen. Nur das erste Tabellenblatt wird importiert, und die Spalten müssen die richtige Reihenfolge haben.
 
@@ -294,13 +294,13 @@ Die erste Zeile wird beim Hochladen immer übersprungen.
 | **A: verf.** | `Ja`, wenn der Artikel verfügbar ist. Gilt nur für neue Artikel, bei bestehenden bleibt die Verfügbarkeit gleich. |
 | **B: Bestellnummer** | Daran erkennt die Foodsoft bestehende Artikel. |
 | **C: Name** | Zeilen ohne Namen werden übersprungen. |
-| **D: von Lieferantin bestellbar in** | Name der [Einheit](/de/documentation/admin/article-units), z.B. `Kiste` |
+| **D: Bestellbar von Lieferantin in (Einheit)** | Name der [Einheit](/de/documentation/admin/article-units), z.B. `Kiste` |
 | **E: Benutzerdefinierte Einheit** | eigener Text statt Spalte D. Fülle nur eine der beiden Spalten aus. |
 | **F: Inhalt** | z.B. `6 Flasche, 1 Liter` für 6 Flaschen mit je 1 Liter |
 | **G: Mindestbestellmenge** | kann leer bleiben |
-| **H: abgerechnet nach** | Name der Einheit, kann leer bleiben |
-| **I: für Mitglieder bestellbar in (Menge)** | der Schritt, in dem die Mitglieder bestellen, z.B. `1` oder `0.5`. Darf nicht leer sein. |
-| **J: für Mitglieder bestellbar in (Einheit)** | Name der Einheit, kann leer bleiben |
+| **H: Wird abgerechnet nach (Einheit)** | Name der Einheit, kann leer bleiben |
+| **I: Für Mitglieder bestellbar in (Menge)** | der Schritt, in dem die Mitglieder bestellen, z.B. `1` oder `0.5`. Darf nicht leer sein. |
+| **J: Für Mitglieder bestellbar in (Einheit)** | Name der Einheit, kann leer bleiben |
 | **K: Nettopreis** | |
 | **L: pro (Preiseinheit)** | Name der Einheit, auf die sich der Preis bezieht. Darf nur bei benutzerdefinierten Einheiten leer sein. |
 | **M: MwSt** | Prozentsatz ohne `%`. Wenn leer, gilt der Wert aus den Einstellungen. |
@@ -308,7 +308,7 @@ Die erste Zeile wird beim Hochladen immer übersprungen.
 | **O: Notiz** | |
 | **P: Kategorie** | wird mit den Namen und Schlagwörtern eurer [Kategorien](#beschreibung) verglichen |
 | **Q: Herkunft** | |
-| **R: Produzent** | |
+| **R: Produzentin** | |
 | **S** | Interne Nummer des Artikels. Sie steht nur in exportierten Dateien. Lass sie unverändert. |
 
 > **Einheiten** musst du so schreiben, wie sie in der Foodsoft heißen, und in der Sprache, die du in deinem Profil eingestellt hast: `Kilogramm`, nicht `kg`. Kennt die Foodsoft eine Einheit nicht, zeigt sie eine Meldung mit der Einheit und dem Artikel, und nichts wird importiert.
@@ -327,14 +327,14 @@ Diese Möglichkeiten kannst du beim Hochladen ankreuzen:
 
 - **Nicht verfügbare Artikel löschen**: löscht bestehende Artikel, bei denen in Spalte A nicht `Ja` steht.
 - **Artikel löschen, die nicht in der hochgeladenen Datei sind**: für vollständige neue Preislisten. Artikel ohne Bestellnummer bleiben erhalten.
-- **Einheitenmigration erneut freischalten**: siehe [Alte Artikel umstellen](/de/documentation/admin/article-units#alte-artikel-umstellen).
+- **Umstellung der Artikeleinheiten erneut freischalten**: siehe [Alte Artikel umstellen](/de/documentation/admin/article-units#alte-artikel-umstellen).
 
 > Hat sich nur die Kategorie eines Artikels geändert, bemerkt die Foodsoft das nicht. Ändere sie beim Artikel selbst.
 {.is-info}
 
 ## Artikel exportieren
 
-*Artikel \> Lieferanten/Artikel \> Artikel \> Artikel herunterladen*
+*Artikel \> Lieferantinnen/Artikel \> Artikel \> Artikel herunterladen*
 
 Alle Artikel der Lieferantin werden in eine [Textdatei im CSV-Format](/de/documentation/admin/lists) gespeichert. Du kannst sie mit einem Tabellenprogramm wie Excel oder Calc (LibreOffice) bearbeiten und wieder importieren. Das geht auch bei einer anderen Lieferantin oder in der Foodsoft einer anderen Foodcoop. Dort werden die Artikel aber nur an der Bestellnummer erkannt.
 

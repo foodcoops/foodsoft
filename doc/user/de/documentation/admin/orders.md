@@ -53,7 +53,7 @@ Daher sollte folgende Reihenfolge strikt eingehalten werden:
 ## Erforderliche Berechtigungen für Bestellverwaltung
 
 - Bestellungen anlegen, bearbeiten, beenden, anpassen, Lieferungen entgegennehmen, Rechnungen anlegen: **Bestellungen**. Benutzerinnen, die nur diese Berechtigung haben, können nur die von ihnen angelegten Bestellungen und Rechnungen bearbeiten.
-- Lagerbestellungen anlegen: **Lieferanten** oder **Artikeldatenbank**
+- Bestellungen aus dem Lager anlegen: **Lieferantinnen** oder **Artikeldatenbank**
 - Bestellungen abrechnen: **Finanzen**
 
 Berechtigungen vergeben siehe [Benutzerverwaltung](/de/documentation/admin/users).
@@ -63,10 +63,13 @@ Berechtigungen vergeben siehe [Benutzerverwaltung](/de/documentation/admin/users
 Es gibt folgende zwei Arten von Bestellungen, die an unterschiedlichen Stellen erstellt werden:
 
 - Bestellung der Foodcoop-Mitglieder (Bestellgruppen) bei Lieferantin: "Bestellung"
-   - optional: Foodcoop bestellt (zusätzlich zu den Bestellgruppen) bei Lieferantin Artikel fürs Lager: "Lagerbestellung"
-- Bestellung der Foodcoop-Mitglieder (Bestellgruppen) im Lager: "Lagerbestellung"
+   - optional: Foodcoop bestellt (zusätzlich zu den Bestellgruppen) bei Lieferantin Artikel fürs Lager: "Bestellung für das Lager"
+- Bestellung der Foodcoop-Mitglieder (Bestellgruppen) im Lager: "Bestellung aus dem Lager"
 
 ![lagerbestellung3.png](/uploads-de/admin-orders-lagerbestellung3.png){width=400}
+
+> Früher hießen beide "Lagerbestellung". In älteren Texten kann dir das noch begegnen.
+{.is-info}
 
 ## Bestellung bei Lieferantin
 
@@ -80,10 +83,10 @@ Bestellung bei Lieferantin anlegen: **Bestellungen > Bestellverwaltung > neue Be
 > Die Foodsoft erlaubt derzeit noch keine automatisierte Erstellung von Bestellungen. Auch wenn sich z.B. eine Bestellung wöchentlich exakt wiederholt, muss sie dennoch jede Woche neu angelegt werden.
 {.is-info}
 
-## Bestellung aus Lager
+## Bestellung aus dem Lager
 
 Bestellung für Foodcoop-Mitglieder aus dem Foodcoop [Lager](/de/documentation/admin/storage) anlegen:
-**Artikel > Lager > Lagerbestellung online stellen** (Berechtigung Lieferanten oder Artikeldatenbank erforderlich)
+**Artikel > Lager > Bestellung aus dem Lager online stellen** (Berechtigung Lieferantinnen oder Artikeldatenbank erforderlich)
 
 ![lagerbestellung.png](/uploads-de/admin-orders-lagerbestellung.png)
 
@@ -110,10 +113,10 @@ Das Abholdatum ist wichtig, wenn Abhollisten über die Funktion *Bestellen \> Ab
 
 ![bestellung-anlegen.png](/uploads-de/admin-orders-bestellung-anlegen-endaktion.png)
 
-- **keine automatische Aktion:** die Bestellung bleibt offen. Sinnvoll, wenn eine Mindestbestellmenge erreicht werden soll, und die Bestellung so lange hinausgezögert werden soll, bis sie erreicht wird. Oder wenn unklar ist, wann die Lieferung genau erfolgen wird (Abholdatum unbekannt).
+- **keine automatische Aktion:** die Bestellung bleibt offen. Sinnvoll, wenn ein Mindestbestellwert erreicht werden soll, und die Bestellung so lange hinausgezögert werden soll, bis er erreicht wird. Oder wenn unklar ist, wann die Lieferung genau erfolgen wird (Abholdatum unbekannt).
 - **Bestellung beenden**: die Bestellung wird automatisch beendet, und kann dann auch nicht mehr geöffnet werden.
 - **Bestellung beenden und an Lieferantin schicken:** die Bestellliste wird von der Foodsoft automatisch als PDF-Anhang per E-Mail an die Lieferantin und an das Foodsoft-Mitglied geschickt.
-- **Bestellung beenden und an Lieferantin schicken, sofern die Mindestbestellmenge erreicht wurde**: bei jeder Lieferantin kann eine Mindestbestellmenge als Geldbetrag angegeben werden. Er wird mit dem Brutto-Wert der Bestellung verglichen, der Mehrwertsteuer und Pfand(!) enthält. Dieser Mindestbetrag und wie viel davon schon erreicht wurde, wird den Bestellgruppen beim Bestellen angezeigt. Wenn die Bestellung nicht zustande kommt, sollte
+- **Bestellung beenden und an Lieferantin schicken, sofern der Mindestbestellwert erreicht wurde**: bei jeder Lieferantin kann ein Mindestbestellwert als Geldbetrag angegeben werden. Er wird mit dem Brutto-Wert der Bestellung verglichen, der Mehrwertsteuer und Pfand(!) enthält. Dieser Mindestbetrag und wie viel davon schon erreicht wurde, wird den Bestellgruppen beim Bestellen angezeigt. Wenn die Bestellung nicht zustande kommt, sollte
   - eine Nachricht an die Bestellgruppen geschickt werden (Funktion „An die Mitglieder schicken, die bei einer Bestellung etwas bestellt haben“, siehe [Kommunikation](/de/documentation/usage/communication)). Diese Funktion kann auch direkt über das Brief-Symbol beim Bearbeiten der Bestellung ausgelöst werden.
   - unter *Bestellen \> Bestellverwaltung \> Beendet \> Bestellung (Zeile mit der betroffenen Bestellung suchen) … \> in Empfang nehmen* die Bestellung mit *Alle auf Null setzen* und *Bestellung in Empfang nehmen* auf Null gesetzt werden. Damit wird dann auch nichts abgerechnet, und auf den Bestelllisten (*Bestellen \> Abholtage*) scheint "bestellt: x, erhalten: 0" auf, in Grau statt Schwarz. Das sollte idealerweise möglichst rasch passieren, nachdem die Bestellung gescheitert ist, damit es bei den ausgedruckten Bestelllisten (siehe unten) berücksichtigt ist.
   - Vorschlag für Automatisierung: [*https://github.com/foodcoops/foodsoft/issues/858*](https://github.com/foodcoops/foodsoft/issues/858)
@@ -177,9 +180,9 @@ Die komplette Artikelliste der Lieferantin wird angezeigt, nicht bestellte Artik
 ### Sortiert nach Artikeln
 Überschrift für jeden Artikel (sofern mindestens 1 Einheit bestellt wurde), darunter die Bestellgruppen und die von ihnen jeweils bestellten Einheiten.
 
-## Lagerbestellung bei Lieferantin
+## Bestellung für das Lager bei Lieferantin
 
-Zusätzlich zu den direkten Bestellungen der Mitglieder kann bei einer Bestellung bei der Lieferantin in der Detailansicht der Bestellung eine Lagerbestellung (Foodcoop bestellt bei Lieferantin, um Lagerbestand aufzufüllen) hinzugefügt werden, solange die Bestellung noch offen ist. Diese Artikel scheinen dann in der Bestellliste, die an die Lieferantin geht, auch auf, nicht aber in der Abrechnung und bei „Bestellung annehmen“(?). Wenn die Artikel geliefert sind, ist fürs Lager nochmal extra eine Lieferung für diese Artikel anzulegen, damit sie in den Lagerbestand aufgenommen werden. Für die Rechnung sind dann sowohl Bestellung und (Lager-)Lieferung anzugeben.
+Zusätzlich zu den direkten Bestellungen der Mitglieder kann bei einer Bestellung bei der Lieferantin in der Detailansicht der Bestellung eine Bestellung für das Lager (Foodcoop bestellt bei Lieferantin, um Lagerbestand aufzufüllen) hinzugefügt werden, solange die Bestellung noch offen ist. Diese Artikel scheinen dann in der Bestellliste, die an die Lieferantin geht, auch auf, nicht aber in der Abrechnung und bei „Bestellung annehmen“(?). Wenn die Artikel geliefert sind, ist fürs Lager nochmal extra eine Lieferung für diese Artikel anzulegen, damit sie in den Lagerbestand aufgenommen werden. Für die Rechnung sind dann sowohl Bestellung und (Lager-)Lieferung anzugeben.
 
 ![lagerbestellung2.png](/uploads-de/admin-orders-lagerbestellung2.png)
 
@@ -351,13 +354,13 @@ Dann klickst du auf *Bestellung in Empfang nehmen*.
 > Man sieht die bestellten, aber nicht gelieferten Artikel dann nur mehr in der Gruppen-PDF-Ansicht.
 {.is-info}
 
-## Lagerbestellung
+## Bestellung für das Lager
 
-Wenn bei einer Bestellung auch für das Lager etwas mitbestellt wurde (siehe oben: *Lagerbestellung bei Lieferantin*):
+Wenn bei einer Bestellung auch für das Lager etwas mitbestellt wurde (siehe oben: *Bestellung für das Lager bei Lieferantin*):
 1. Eine [Lager-Lieferung](/de/documentation/admin/storage) für die entsprechenden Artikel anlegen
-1. Die ins Lager gelieferten Artikel aus der Bestellung herausnehmen: sowohl Gesamtzahl über *Bestellung in Empfang nehmen*, als auch die *Lagerbestellung* (siehe *Mitglieder-Bestellungen anpassen*).
+1. Die ins Lager gelieferten Artikel aus der Bestellung herausnehmen: sowohl Gesamtzahl über *Bestellung in Empfang nehmen*, als auch die *Bestellung aus dem Lager* (siehe *Mitglieder-Bestellungen anpassen*).
 
-> Die Lagerlieferung würde in der Rechnungsbilanz sonst doppelt berücksichtigt, einmal im Bestellwert (obwohl die Lagerbestellung beim Abrechnen niemandem abgebucht wird), und einmal in der Lager-Lieferung. Das müsste nicht sein, wenn die Foodsoft den Wert der Lagerbestellung bei der Berechnung der Bestellsumme ausschließen würde. **Issue auf GitHub anlegen, oder besser: Foodsoft-Pull-Request erstellen!**
+> Die Lagerlieferung würde in der Rechnungsbilanz sonst doppelt berücksichtigt, einmal im Bestellwert (obwohl die Bestellung für das Lager beim Abrechnen niemandem abgebucht wird), und einmal in der Lager-Lieferung. Das müsste nicht sein, wenn die Foodsoft den Wert der Bestellung für das Lager bei der Berechnung der Bestellsumme ausschließen würde. **Issue auf GitHub anlegen, oder besser: Foodsoft-Pull-Request erstellen!**
 {.is-danger}
 
 ## Mitglieder-Bestellungen anpassen
@@ -508,5 +511,5 @@ Eine Bestellung sollte nur dann gelöscht werden, wenn sie versehentlich angeleg
 > Erfolgreich abgewickelte Bestellungen sollten keinesfalls gelöscht werden, sondern für Buchhaltung und Nachvollziehbarkeit erhalten bleiben.
 {.is-warning}
 
-> Wenn eine Bestellung schon beendet ist, die Lieferung aber nicht zustande kommt (z.B. weil die Mindestbestellmenge nicht erreicht wurde), ist es besser, mit Hilfe der Funktion "Lieferung in Empfang nehmen" alle empfangenen Mengen auf Null zu setzen (ein Klick), statt die Bestellung zu löschen. Damit wird den Mitgliedern nichts von ihrem Guthaben abgebucht, es scheint in den Bestelllisten aber "bestellt: X, bekommen: 0" auf, sodass die Bestellung nicht einfach "verschwindet", sondern ersichtlich ist, dass sie nicht zustande gekommen ist.
+> Wenn eine Bestellung schon beendet ist, die Lieferung aber nicht zustande kommt (z.B. weil der Mindestbestellwert nicht erreicht wurde), ist es besser, mit Hilfe der Funktion "Bestellung in Empfang nehmen" alle empfangenen Mengen auf Null zu setzen (ein Klick), statt die Bestellung zu löschen. Damit wird den Mitgliedern nichts von ihrem Guthaben abgebucht, es scheint in den Bestelllisten aber "bestellt: X, bekommen: 0" auf, sodass die Bestellung nicht einfach "verschwindet", sondern ersichtlich ist, dass sie nicht zustande gekommen ist.
 {.is-info}

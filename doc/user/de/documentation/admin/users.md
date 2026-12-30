@@ -10,7 +10,7 @@ description: >-
 
 Menü *Administration > Übersicht*
 
-## Neueste Benutzer/innen
+## Neueste Benutzerinnen
 
 > Hier fehlt noch ein Text.
 {.is-danger}
@@ -20,11 +20,11 @@ Menü *Administration > Übersicht*
 > Hier fehlt noch ein Text.
 {.is-danger}
 
-# Benutzer/innen
+# Benutzerinnen
 
-Menü *Administration > Benutzer/innen*
+Menü *Administration > Benutzerinnen*
 
-## Liste anzeigen: Benutzer/innen verwalten
+## Liste anzeigen: Benutzerinnen verwalten
 
 > Hier fehlen noch Beschreibungen.
 {.is-danger}
@@ -50,14 +50,14 @@ Zeige nur Benutzerinnen, deren Name den eingegebenen Text enthält.
 > Ermöglicht keine Suche nach E-Mail-Adressen oder Bestellgruppen.
 {.is-warning}
 
-### Gelöschte Benutzer anzeigen
+### Gelöschte Benutzerinnen anzeigen
 
 > Hier fehlt noch eine Beschreibung.
 {.is-danger}
 
-## Neue/n Benutzer/in anlegen
+## Neue Benutzerin anlegen
 
-Link *Hier kannst du Benutzer/innen **neu anlegen***, oder blaue Schaltfläche *Neue/n Benutzer/in anlegen*.
+Link *Hier kannst du Benutzerinnen **neu anlegen***, oder blaue Schaltfläche *Neue Benutzerin anlegen*.
 
 > Hier fehlt noch eine Beschreibung.
 {.is-danger}
@@ -91,7 +91,7 @@ Auf Name der Benutzerin klicken.
   - **Bearbeiten** (siehe unten)
   - **Löschen** (siehe unten)
   - **[Nachricht senden](/de/documentation/usage/communication)**
-  - **Als anderer Benutzer anmelden**: Als diese Benutzerin anmelden. So kannst du dich als Administratorin in die Rolle der Benutzerin versetzen, als ob du dich mit ihrem Benutzernamen und Passwort in der Foodsoft angemeldet hättest. Zum Beenden aus der Foodsoft abmelden und als Admin neu anmelden.
+  - **Als andere Benutzerin anmelden**: Als diese Benutzerin anmelden. So kannst du dich als Administratorin in die Rolle der Benutzerin versetzen, als ob du dich mit ihrem Benutzernamen und Passwort in der Foodsoft angemeldet hättest. Zum Beenden aus der Foodsoft abmelden und als Admin neu anmelden.
 
 ## Benutzerin bearbeiten
 
@@ -127,20 +127,20 @@ Liste aller Benutzerinnen im [CSV-Tabellenformat](/de/documentation/admin/lists)
 
 ### Mitglieder aus Bestellgruppe entfernen
 1. Benutzername(n) notieren
-2. Benutzer aus Bestellgruppe entfernen
-3. Notierte Benutzer löschen
+2. Benutzerinnen aus Bestellgruppe entfernen
+3. Notierte Benutzerinnen löschen
 
 ## Bestellgruppe: Details anzeigen
 
 Über
 - Administration > Bestellgruppen > Name der Bestellgruppe
-- Administration > Benutzer/innen > Benutzerin > Gruppenabos
+- Administration > Benutzerinnen > Benutzerin > Gruppenabos
 
 Es werden nur die folgenden Infos angezeigt:
 - Beschreibung:
 - Kontakt:
 - Adresse:
-- Mitglieder: ohne Verlinkung zu den einzelnen Mitgliedern. Diese müssen über *Administration > Benutzer/innen* aufgerufen werden.
+- Mitglieder: ohne Verlinkung zu den einzelnen Mitgliedern. Diese müssen über *Administration > Benutzerinnen* aufgerufen werden.
 
 Die Felder *Mitgliedsbeitrag* und *(Letzte) Pause* werden nur unter *Bearbeiten* angezeigt.
 
@@ -168,17 +168,17 @@ Berechtigungen können entweder über *Administration \> Arbeitsgruppen* oder pa
 ## Berechtigungen anzeigen
 
 - *Administration \> Arbeitsgruppen \> Arbeitsgruppe* auswählen, um Mitglieder anzuzeigen
-- *Administration \> Benutzer/innen*: für jede Benutzerin werden die Berechtigungen durch entsprechende Symbole angezeigt. Für die Bedeutung der Symbole mit der Maus über das Symbol fahren, es wird der entsprechende Text eingeblendet.
+- *Administration \> Benutzerinnen*: für jede Benutzerin werden die Berechtigungen durch entsprechende Symbole angezeigt. Für die Bedeutung der Symbole mit der Maus über das Symbol fahren, es wird der entsprechende Text eingeblendet.
 
 ## Arten von Berechtigungen
 
-### Lieferanten
+### Lieferantinnen
 
-Menü *Artikel* wird angezeigt, kann Lieferanten, Lager und Lagerartikel einsehen und bearbeiten, jedoch nicht die Artikel der Lieferanten einsehen: Link auf Artikel bei Lieferanten scheint zwar auf, aber beim Anklicken kommt der Hinweis, dass die Berechtigung fehlt.
+Menü *Artikel* wird angezeigt, kann Lieferantinnen, Lager und Lagerartikel einsehen und bearbeiten, jedoch nicht die Artikel der Lieferantinnen einsehen: Link auf Artikel bei Lieferantinnen scheint zwar auf, aber beim Anklicken kommt der Hinweis, dass die Berechtigung fehlt.
 
 ### Artikeldatenbank (Artikel)
 
-Wird als Berechtigung „Artikel“ angezeigt, beim Einstellen heißt die Berechtigung „Artikeldatenbank“. Menü *Artikel* wird angezeigt, alle Unterpunkte können eingesehen und bearbeitet werden, auch *Lieferanten* (schließt Berechtigung Lieferanten mit ein).
+Wird als Berechtigung „Artikel“ angezeigt, beim Einstellen heißt die Berechtigung „Artikeldatenbank“. Menü *Artikel* wird angezeigt, alle Unterpunkte können eingesehen und bearbeitet werden, auch *Lieferantinnen* (schließt Berechtigung Lieferantinnen mit ein).
 
 ...
 
@@ -188,7 +188,7 @@ Wird als Berechtigung „Bestellung“ angezeigt, beim Einstellen heißt die Ber
 
 Kann Bestellungen anlegen, bearbeiten und in Empfang nehmen.
 
-Achtung, für das Anlegen einer Lagerbestellung ist zumindest die Berechtigung „Lieferanten“ erforderlich, oder „Artikel(datenbank)“.
+Achtung, für das Anlegen einer Bestellung aus dem Lager ist zumindest die Berechtigung „Lieferantinnen“ erforderlich, oder „Artikel(datenbank)“.
 
 ### Abholtage
 
@@ -236,11 +236,11 @@ Berechtigt zu:
 ## Beispiele für typische Aufgaben und Berechtigungen
 - Regelmäßig wiederkehrende **Bestellungen anlegen**:
   - Bestellungen
-  - Für Lagerbestellungen: Lieferanten oder Artikeldatenbank
+  - Für Bestellungen aus dem Lager: Lieferantinnen oder Artikeldatenbank
 - **Betreuung von Lieferantinnen** durch FC-Mitglieder: Lieferantin und Artikel anlegen/aktualisieren, Bestellungen anlegen und annehmen (anpassen an tatsächlich gelieferte Mengen), Rechnungen der Lieferantin in die Foodsoft eingeben
-  - Lieferanten, Artikel, Bestellung, Abholtage, Rechnungen
+  - Lieferantinnen, Artikel, Bestellung, Abholtage, Rechnungen
 - **Produzentinnen**, die selber Zugriff auf die Foodsoft haben sollen, um dort ihre Artikel zu aktualisieren und Bestellungen anzulegen:
-  - Lieferanten, Artikel, Bestellung
+  - Lieferantinnen, Artikel, Bestellung
 - **Bestellungen abrechnen**: Bestellungen anpassen an tatsächlich gelieferte Mengen, Ausgleichstransaktionen bei abweichenden Gewichten/Preisen
   - Finanzen
 - **Mitgliederbetreuung**

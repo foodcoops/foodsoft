@@ -5,11 +5,11 @@ description: 'Verwalten des Foodcoop-Lagers und Produktinventars (Menü: "Artike
 
 # Funktionsweise des Lagers
 
-Das Lager dient für die Verwaltung von Artikeln, die von der Foodcoop auf Vorrat beschafft und im Lagerraum der Foodcoop gelagert werden. Für das Lager können so wie die Bestellungen bei den Lieferantinnen eigene Lagerbestellungen angelegt werden, bei denen Bestellgruppen der Foodcoop Artikel bestellen können. Die Foodsoft verwaltet den Lagerstand dieser Artikel und reduziert ihn bei Bestellungen entsprechend. Wenn der Lagerstand eines Artikels erschöpft ist, ist auch keine Bestellung dieses Artikels mehr möglich. Lagerartikel können entweder einfach direkt beim Hersteller ohne die Foodsoft bestellt werden, oder im Zuge einer normalen Foodsoft-Bestellung zusätzlich zu den Bestellungen der Mitglieder (auch diese Bestellung heißt in der Foodsoft „Lagerbestellung“).
+Das Lager dient für die Verwaltung von Artikeln, die von der Foodcoop auf Vorrat beschafft und im Lagerraum der Foodcoop gelagert werden. Für das Lager können so wie die Bestellungen bei den Lieferantinnen eigene Lagerbestellungen angelegt werden, bei denen Bestellgruppen der Foodcoop Artikel bestellen können. Die Foodsoft verwaltet den Lagerstand dieser Artikel und reduziert ihn bei Bestellungen entsprechend. Wenn der Lagerstand eines Artikels erschöpft ist, ist auch keine Bestellung dieses Artikels mehr möglich. Lagerartikel können entweder einfach direkt beim Hersteller ohne die Foodsoft bestellt werden, oder im Zuge einer normalen Foodsoft-Bestellung zusätzlich zu den Bestellungen der Mitglieder (Bestellung für das Lager).
 
-> **Lagerbestellung** steht in der Foodsoft für 2 verschiedene Arten von Bestellungen:
-> (1) um das Lager mit Artikeln der Lieferantin aufzufüllen, und
-> (2) damit Mitglieder Artikel aus dem Lager bestellen und entnehmen können.
+> Verwechsle diese beiden Arten von Bestellungen nicht:
+> (1) **Bestellung für das Lager**: füllt das Lager mit Artikeln der Lieferantin auf
+> (2) **Bestellung aus dem Lager** (hier auch kurz „Lagerbestellung“): Mitglieder bestellen und entnehmen Artikel aus dem Lager
 {.is-info}
 
 Das Lager hat eine eigene Artikelliste, in die die Artikel von Lieferantinnen eingebracht werden können oder in der auch unabhängig von Artikeln der Lieferantinnen Lagerartikel angelegt werden können.
@@ -129,15 +129,15 @@ Wenn ein Artikel nicht mehr benötigt wird, indem der Bestand 0 ist und der Arti
 
 Wenn eine Bestellung für die Mitglieder bei einer Lieferantin angelegt ist, können auch Artikel fürs Lager bei dieser Lieferantin mitbestellt werden:
 
-Bestellen \> Bestellverwaltung \> Bestellung anzeigen \> Lagerbestellung.
+Bestellen \> Bestellverwaltung \> Bestellung anzeigen \> Bestellung aus dem Lager.
 
-Es kann auch eine Bestellung nur für eine Lagerbestellung angelegt werden, um eine Bestellliste für die Lieferantin zu erstellen, und die Bestellung dann gleich wieder geschlossen werden, wenn nicht erwünscht ist, dass Mitglieder bei der Lieferantin direkt bestellen. Eine Funktion, die es ermöglicht, bestimmte Artikel nur für die Lagerbestellung freizuschalten, aber nicht für Mitglieder (z.B. Öl-Lieferantin: Kanister Großgebinde 5 L nur für Lagerbestellung, 1-L-Flaschen für Mitglieder) gibt es derzeit noch nicht.
+Es kann auch eine Bestellung nur für das Lager angelegt werden, um eine Bestellliste für die Lieferantin zu erstellen, und die Bestellung dann gleich wieder geschlossen werden, wenn nicht erwünscht ist, dass Mitglieder bei der Lieferantin direkt bestellen. Eine Funktion, die es ermöglicht, bestimmte Artikel nur für die Bestellung für das Lager freizuschalten, aber nicht für Mitglieder (z.B. Öl-Lieferantin: Kanister Großgebinde 5 L nur für das Lager, 1-L-Flaschen für Mitglieder) gibt es derzeit noch nicht.
 
 > Wie bei den Bestellungen beschrieben, kann nach Abschluss der Bestellung eine Bestellliste z.B. im PDF-Format erstellt und an die Lieferantin geschickt werden.
 Der Vorteil ist, dass bei dieser Bestellliste auch die in der Foodsoft hinterlegten Preise angeführt werden, und die Lieferantin rückmelden kann, wenn diese nicht stimmen. Besonders bei vielen verschiedenen Artikeln ist diese Methode oft einfacher, wenn Foodcoop-Mitglieder direkt mitbestellen sollen, ist diese Variante ein Muss.
 {.is-success}
 
-> Leider gibt es in der Foodsoft noch keine Verknüpfung der Funktionen Lagerbestellung und Lieferung, sodass in jedem Fall die Anzahl der gelieferten Artikel in der Funktion „Lieferung“ (siehe nächster Abschnitt) neu eingegeben werden muss, unabhängig davon, ob dies bereits bei einer Lagerbestellung vorher erfolgt ist.
+> Leider gibt es in der Foodsoft noch keine Verknüpfung der Funktionen Bestellung für das Lager und Lieferung, sodass in jedem Fall die Anzahl der gelieferten Artikel in der Funktion „Lieferung“ (siehe nächster Abschnitt) neu eingegeben werden muss, unabhängig davon, ob dies bereits bei einer Bestellung für das Lager vorher erfolgt ist.
 {.is-danger}
 
 > Da beim Anlegen der Rechnung und Zuordnung einer gemeinsamen Bestellung für Bestellgruppen und Lager sowie der Lieferung ins Lager der Lageranteil doppelt berücksichtigt würde, wird in diesem Fall empfohlen, nach beendeter Bestellung mit *Bestellung in Empfang nehmen* die Artikel der Lager-Lieferung herauszunehmen (d.h. die Stückzahl für jeden Artikel um die jeweilige Anzahl der Lagerartikel zu reduzieren), und bei *Bestellung abrechnen* die Bestellungen fürs Lager ebenfalls auf 0 zu setzen.
@@ -182,7 +182,7 @@ Anlegen möglich:
 
 Die Lagerbestellung ermöglicht es den Foodcoop-Mitgliedern, Artikel aus dem Lager zu bestellen. Diese Bestellung scheint dann für Mitglieder bei den anderen Bestellungen mit dem Lieferantinnenname **Lager** auf.
 
-**Artikel \> Lager \> Lagerbestellung online stellen** - dazu ist die Berechtigung **Artikel** oder **Lieferantinnen** erforderlich. Die Bestellung scheint dann unter Bestellungen > Bestellverwaltung auf und kann dort noch bearbeitet werden.
+**Artikel \> Lager \> Bestellung aus dem Lager online stellen** - dazu ist die Berechtigung **Artikel** oder **Lieferantinnen** erforderlich. Die Bestellung scheint dann unter Bestellungen > Bestellverwaltung auf und kann dort noch bearbeitet werden.
 
 Wenn eine Lagerbestellung angelegt wird, werden automatisch nur jene Artikel übernommen, bei denen der zu diesem Zeitpunkt in der Foodsoft aktuelle Lagerstand größer als Null ist. Wenn der Lagerstand ursprünglich Null ist, und sich der Lagerstand später wieder erhöht, z.B. durch eine Inventur oder eine Lieferung, wird dieser Artikel von der Foodsoft nicht automatisch in laufende Bestellungen aufgenommen, sondern erst in jene Bestellungen, die nach der Lagerstandsänderung angelegt werden. In so einem Fall könnt ihr die offenen Lager-Bestellungen bearbeiten und die entsprechenden Artikel hinzufügen, damit sie gleich verfügbar sind.
 

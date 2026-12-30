@@ -96,8 +96,8 @@ Mit Administrationsrechten ist das Foodsoft-Menü gegenüber den Standard-Rechte
 | Menü                | Untermenü | [Berechtigung(en)](/de/documentation/admin/users) |
 | ------------------- | --------- | --------------- |
 | Bestellungen | [Bestellverwaltung](/de/documentation/admin/orders) | Bestellungen |
-| Artikel | [Lieferanten/Artikel](/de/documentation/admin/suppliers) | Lieferanten, Artikeldatenbank |
-| Artikel | [Lager](/de/documentation/admin/storage) | Lieferanten, Artikeldatenbank |
+| Artikel | [Lieferantinnen/Artikel](/de/documentation/admin/suppliers) | Lieferantinnen, Artikeldatenbank |
+| Artikel | [Lager](/de/documentation/admin/storage) | Lieferantinnen, Artikeldatenbank |
 | Artikel | [Kategorien](/de/documentation/admin/suppliers) | Artikeldatenbank |
 | Artikel | [Artikeleinheiten](/de/documentation/admin/article-units) | Artikeldatenbank |
 | Finanzen | Übersicht | Finanzen |

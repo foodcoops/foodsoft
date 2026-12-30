@@ -53,8 +53,8 @@ Kursive Darstellung von *Foodsoft-Menüpunkt > Untermenüpunkt*
 Auch für Buttons und die Kombination Menü + Buttons/Links verwenden: *Foodsoft-Menüpunkt > Untermenüpunkt > Button-Bezeichnung*
 
 Beispiele:
-- *Administration > Benutzer/innen*
-- *Administration > Benutzer/innen > Neue/n Benutzer/in anlegen*
+- *Administration > Benutzerinnen*
+- *Administration > Benutzerinnen > Neue Benutzerin anlegen*
 
 ## Verwendung der Kästen
 
@@ -146,13 +146,13 @@ Nicht erwünscht/zu vermeiden:
 
 Aus Gründen der Lesbarkeit wird bei geschlechtsspezifischen Begriffen **nur die weibliche Form** verwendet. Beispiele: Benutzerin (Mehrzahl: Benutzerinnen), Lieferantin, Administratorin, ...
 
-Ausgenommen dort, wo Begriffe in der Foodsoft anders hinterlegt sind (z.B. "Benutzer/innen", "Lieferanten") - hier werden im Sinne der Klarheit die Begriffe der Foodsoft übernommen. Längerfristig wäre es gut, auch für die Foodsoft eine einheitliche Vorgehensweise zu vereinbaren und umzusetzen, idealerweise in Abstimmung mit der Dokumentation.
+Die Foodsoft selbst macht das seit Version 5 genauso.
 
 # Bilder
 
 ## Ablageordner und Namensgebung
 
-- Bitte Bilder ausschließlich im Ordner `doc/user/public/uploads-de/` anlegen
+- Bitte Bilder im Ordner der Sprache anlegen, für deutsche Seiten also `doc/user/public/uploads-de/`. Ein Bild hat in jeder Sprache denselben Dateinamen.
 - Dateiname: `ordner-unterordner-seite-bild.png` oder `.jpg`, in Kleinbuchstaben und mit Bindestrichen
 
 Beispiele:

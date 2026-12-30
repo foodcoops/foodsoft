@@ -13,7 +13,7 @@ Wenn mehrere Foodcoops bei derselben Lieferantin bestellen, muss nur eine von ih
 > Gib allen Artikeln, die du teilen willst, eine [Bestellnummer](/de/documentation/admin/suppliers#bestellnummer). Artikel ohne Bestellnummer können die anderen Foodsofts nicht übernehmen.
 {.is-warning}
 
-1. Klicke unter *Artikel > Lieferanten/Artikel* auf den Namen der Lieferantin.
+1. Klicke unter *Artikel > Lieferantinnen/Artikel* auf den Namen der Lieferantin.
 2. Klicke auf *Teilen*. Damit wird ein Link erzeugt.
 3. Schicke den Link an die anderen Foodcoops.
 
@@ -59,7 +59,7 @@ Bei der Methode *Artikel zum Import auswählen* gibt es in der Artikelliste die 
 
 ## Täglich synchronisieren
 
-Mit dem Häkchen bei *Synchronisation automatisch ausführen (täglich)* werden Änderungen jeden Tag übernommen, ohne dass sie jemand prüft.
+Mit dem Häkchen bei *Synchronisierung automatisch ausführen (täglich)* werden Änderungen jeden Tag übernommen, ohne dass sie jemand prüft.
 
 > Synchronisiere beim ersten Mal selbst und kontrolliere die Artikel. Schalte die tägliche Synchronisierung erst danach ein.
 {.is-success}

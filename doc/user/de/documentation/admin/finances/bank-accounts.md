@@ -165,7 +165,7 @@ Nach einem Klick auf Create erscheinen darunter die Bankproxy-Credentials. Kopie
 
 #### 3. Bankgateway in eurer Foodsoft anlegen
 
-Ruft eure Foodsoft auf und klickt auf Administration → Finanzen. Dort rechts oben auf *Neuen Bank Gateway anlegen* klicken und folgende Daten eingeben:
+Ruft eure Foodsoft auf und klickt auf Administration → Finanzen. Dort rechts oben auf *Neues Bank-Gateway anlegen* klicken und folgende Daten eingeben:
 - Name: z.B. Dachverband
 - URL: z.B. `https://bankproxy.example.org`
 - Authorization-Header: der oben kopierte Text, beginnend mit (inklusive) *Basic*
@@ -247,7 +247,7 @@ Automatisch mit *Finanzen > Bankkonten > Import > Transaktionen zuordnen*:
 
 Was wird genau überprüft und muss ident sein, damit die Überweisung einer Foodsoft-Rechnung zugeordnet wird:
 
-1. Anhand der **IBAN** der Lieferantin werden offene Rechnungen gesucht. Die IBAN muss in der Foodsoft unter [*Artikel > Lieferanten*](/de/documentation/admin/suppliers) bei der jeweiligen Lieferantin unter *Bearbeiten* im Feld *IBAN* eingegeben sein.
+1. Anhand der **IBAN** der Lieferantin werden offene Rechnungen gesucht. Die IBAN muss in der Foodsoft unter [*Artikel > Lieferantinnen/Artikel*](/de/documentation/admin/suppliers) bei der jeweiligen Lieferantin unter *Bearbeiten* im Feld *IBAN* eingegeben sein.
 2. Für jede **Rechnungsnummer** der [Rechnung](/de/documentation/admin/finances/invoices) wird geprüft, ob diese im Verwendungszweck vorkommt.
 3. Die Summe der anhand der Rechnungsnummern "passenden" Rechnungen aus Schritt 2 muss mit dem **Überweisungsbetrag** übereinstimmen.
 

@@ -19,7 +19,7 @@ Diese schriftliche Dokumentation besteht aus mehreren Teilen. Zusätzlich gibt e
 > Verwendet deine Foodcoop noch die Foodsoft 4? Die Dokumentation dafür findest du unter [docs.foodcoops.net](https://docs.foodcoops.net/de/home).
 {.is-info}
 
-> Dieses Handbuch richtet sich an alle Menschen, die Interesse an der Foodsoft haben. Aus Gründen der Lesbarkeit wird bei **geschlechtsspezifischen Begriffen** jedoch nur die weibliche Form verwendet - außer dort, wo Begriffe in der Foodsoft anders hinterlegt sind (z.B. "Benutzer/innen", "Lieferanten" - hier werden im Sinne der Klarheit die Begriffe der Foodsoft verwendet).
+> Dieses Handbuch richtet sich an alle Menschen, die Interesse an der Foodsoft haben. Aus Gründen der Lesbarkeit wird bei **geschlechtsspezifischen Begriffen** nur die weibliche Form verwendet, so wie auch in der Foodsoft selbst.
 {.is-success}
 
 ## Foodsoft-Anwendung

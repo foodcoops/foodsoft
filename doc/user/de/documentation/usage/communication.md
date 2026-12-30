@@ -53,14 +53,14 @@ Hier gibt es zwei Ansichten, die über die Schaltflächen ausgewählt werden kö
 Versuche, Nachrichten nur an jene zu schicken, die es auch wirklich betrifft. Die Foodsoft unterstützt dich dabei, indem sie dir folgende Möglichkeiten bietet:
 
 - **An alle Mitglieder schicken**: Nur in gut begründeten Fällen, Gefahr der Informationsüberforderung!
-- **An ausgewählte Mitglieder schicken** (Standardoption): Unter *Empfänger_innen* Teil des Namens (nicht Bestellgruppe) eingeben, Vorschläge abwarten (Bestellgruppe wird in Klammern angezeigt), auswählen. Mehrere Empfängerinnen können eingegeben werden.
+- **An ausgewählte Mitglieder schicken** (Standardoption): Unter *Empfängerinnen* Teil des Namens (nicht Bestellgruppe) eingeben, Vorschläge abwarten (Bestellgruppe wird in Klammern angezeigt), auswählen. Mehrere Empfängerinnen können eingegeben werden.
 - **An die Mitglieder einer Arbeitsgruppe schicken**: Arbeitsgruppen und deren Mitglieder können nur von Foodsoft-Administratorinnen deiner Foodcoop eingerichtet und bearbeitet werden (siehe [Benutzerinnenverwaltung](/de/documentation/admin/users)).
 - **An die Mitglieder einer Bestellgruppe schicken**
 - **An die Mitglieder einer Nachrichtengruppe schicken**: Jede kann sich in den Nachrichtengruppen selbst ein- und austragen. Neue Nachrichtengruppen können nur von Foodsoft-Administratorinnen deiner Foodcoop eingerichtet werden (siehe [Benutzerinnenverwaltung](/de/documentation/admin/users)).
 - **An die Mitglieder schicken, die bei einer Bestellung etwas bestellt haben**: wähle die Bestellung anhand von Lieferantin und Datum aus. Es sind nur die neuesten Bestellungen auswählbar. Foodsoft-Administratorinnen können über die Bestellverwaltung auch Bestellerinnen von älteren Bestellungen kontaktieren.
-- **Nachricht erscheint nicht im Foodsoft Posteingang**: wähle diese Option an, wenn deine Nachricht privat ist und du möchtest, dass sie außer dir und den Empfängerinnen niemand in der Foodsoft sehen kann. Wenn du diese Option nicht anwählst, können alle Foodcoop-Mitglieder deine Nachricht sehen, egal an wen du sie geschickt hast.
+- **Nachricht erscheint nicht im Foodsoft-Posteingang**: wähle diese Option an, wenn deine Nachricht privat ist und du möchtest, dass sie außer dir und den Empfängerinnen niemand in der Foodsoft sehen kann. Wenn du diese Option nicht anwählst, können alle Foodcoop-Mitglieder deine Nachricht sehen, egal an wen du sie geschickt hast.
 
-> Foodsoft-Nachrichten sind in der Foodsoft unter *Foodcoop \> Nachrichten* grundsätzlich für alle Mitglieder einsehbar (außer beim Versenden wird *Nachricht erscheint nicht im Foodsoft Posteingang* angeklickt). Du kannst die Sichtbarkeit deiner Nachrichten auch später noch ändern, indem du die Nachricht öffnest und auf *Ändern* klickst. Daher kann es vorkommen, dass du von einem anderen (nicht adressierten) Mitglied eine Antwort erhältst, das deine Nachricht in der Foodsoft gesehen hat.
+> Foodsoft-Nachrichten sind in der Foodsoft unter *Foodcoop \> Nachrichten* grundsätzlich für alle Mitglieder einsehbar (außer beim Versenden wird *Nachricht erscheint nicht im Foodsoft-Posteingang* angeklickt). Du kannst die Sichtbarkeit deiner Nachrichten auch später noch ändern, indem du die Nachricht öffnest und auf *Ändern* klickst. Daher kann es vorkommen, dass du von einem anderen (nicht adressierten) Mitglied eine Antwort erhältst, das deine Nachricht in der Foodsoft gesehen hat.
 {.is-info}
 
 ### Betreff

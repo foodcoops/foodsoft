@@ -22,7 +22,7 @@ sowie dort unter *Alle Aufgaben anzeigen* oder im Menü [Foodcoop \> Aufgaben](/
 
 ## Aufgabe übernehmen
 
-Bitte unterstütze deine Foodcoop, indem du Aufgaben übernimmst. Du erkennst, dass für eine Aufgabe noch jemand benötigt wird, wenn in der Spalte *Wer machts? (Wie viele werden noch benötigt?)* ein graues Feld mit der Zahl der noch benötigten Personen aufscheint. Grün dargestellte Personen haben sich selbst für die Aufgabe gemeldet, rot dargestellte sind von jemand anderem eingetragen worden und haben dies noch nicht bestätigt.
+Bitte unterstütze deine Foodcoop, indem du Aufgaben übernimmst. Du erkennst, dass für eine Aufgabe noch jemand benötigt wird, wenn in der Spalte *Wer macht's? (Wie viele werden noch benötigt?)* ein graues Feld mit der Zahl der noch benötigten Personen aufscheint. Grün dargestellte Personen haben sich selbst für die Aufgabe gemeldet, rot dargestellte sind von jemand anderem eingetragen worden und haben dies noch nicht bestätigt.
 
 Der Titel der Aufgabe sollte von deinen Kolleginnen der Foodcoop, die die Aufgaben angelegt haben, selbsterklärend gewählt worden sein. In Klammern ist der geschätzte Zeitaufwand in Stunden (h) angegeben.
 

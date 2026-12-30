@@ -35,11 +35,11 @@ Bei der Einheit für die Lieferantin macht die Art einen wichtigen Unterschied:
 
 # Felder
 
-Du findest diese Felder, wenn du unter *Artikel > Lieferanten/Artikel* einen [Artikel anlegst oder bearbeitest](/de/documentation/admin/suppliers#artikel-anlegen).
+Du findest diese Felder, wenn du unter *Artikel > Lieferantinnen/Artikel* einen [Artikel anlegst oder bearbeitest](/de/documentation/admin/suppliers#artikel-anlegen).
 
 ## Bestellbar von Lieferantin in
 
-Die Einheit, in der ihr bei der Lieferantin bestellt, z.B. *Kiste* oder *Kilogramm*. In der Artikelliste steht sie in der Spalte *GebGr*.
+Die Einheit, in der ihr bei der Lieferantin bestellt, z.B. *Kiste* oder *Kilogramm*. In der Artikelliste steht sie in der Spalte *Einh. Lief.*.
 
 Für eine eigene Bezeichnung wählst du *Benutzerdefiniert* und tippst sie daneben ein.
 
@@ -55,7 +55,7 @@ Bei standardisierten Einheiten brauchst du meist keinen Inhalt.
 
 Wie viel ihr von diesem Artikel mindestens bestellen müsst, gerechnet in der Einheit der Lieferantin. Beispiel: Die Brauerei verkauft Bier nur ab 2 Kisten. Lass das Feld leer, wenn es keine Mindestmenge gibt.
 
-> Eine Mindestbestellmenge für die gesamte Bestellung legst du bei der [Lieferantin](/de/documentation/admin/suppliers#mindestbestellmenge) fest.
+> Einen Mindestbestellwert für die gesamte Bestellung legst du bei der [Lieferantin](/de/documentation/admin/suppliers#mindestbestellwert) fest.
 {.is-info}
 
 ## Wird abgerechnet nach
@@ -117,7 +117,7 @@ Weil nach *Kilogramm* abgerechnet wird, gibst du nach der Lieferung das gewogene
 
 # Mehrere Artikel auf einmal bearbeiten
 
-Unter *Artikel > Lieferanten/Artikel > Artikel > Alle bearbeiten* steht in jeder Zeile die Einheit der Lieferantin. Die übrigen Einheiten öffnest du mit dem Zahnrad daneben.
+Unter *Artikel > Lieferantinnen/Artikel > Artikel > Alle bearbeiten* steht in jeder Zeile die Einheit der Lieferantin. Die übrigen Einheiten öffnest du mit dem Zahnrad daneben.
 
 ![Alle Artikel einer Lieferantin bearbeiten](/uploads-de/admin-article-units-alle-bearbeiten.png)
 
@@ -149,12 +149,12 @@ Beim Umstieg auf die Foodsoft 5 werden alle Artikel automatisch übernommen. Ein
 
 Damit könnt ihr weiterarbeiten wie bisher. Umrechnen kann die Foodsoft aber erst, wenn ihr auf die neuen Einheiten umstellt. Dabei hilft ein Assistent, den ihr für jede Lieferantin einzeln startet:
 
-1. Öffne *Artikel > Lieferanten/Artikel* und klicke bei der Lieferantin auf *Artikel*.
-2. Klicke auf *Alte Artikeleinheiten migrieren...*
+1. Öffne *Artikel > Lieferantinnen/Artikel* und klicke bei der Lieferantin auf *Artikel*.
+2. Klicke auf *Alte Artikel umstellen*
 3. Klicke auf *Artikel-Backup herunterladen* und hebe die Datei auf.
 4. Klicke auf *Nächster Schritt*.
 5. Prüfe die Vorschläge und passe sie an, wenn nötig. Entferne das Häkchen bei Einheiten, die bleiben sollen, wie sie sind.
-6. Klicke auf *Migration jetzt durchführen*.
+6. Klicke auf *Umstellung jetzt durchführen*.
 7. Kontrolliere in der Artikelliste die Einheiten und Preise.
 
 ![Vorschläge für neue Einheiten](/uploads-de/admin-article-units-migration.png)
@@ -164,4 +164,4 @@ Jede Zeile gilt für alle Artikel, die dieselbe alte Einheit haben. Einheiten, d
 > Der Preis bleibt beim Umstellen gleich. Wähle deshalb eine Einheit für die Lieferantin, die dieselbe Menge meint wie vorher. Für einen Artikel mit der Einheit `500 g` ist das *Stück* mit 500 Gramm als Inhalt. Mit *Kilogramm* würde aus 1,50 € für 500 g ein Preis von 1,50 € für 1 kg.
 {.is-danger}
 
-Die Schaltfläche verschwindet, wenn die Umstellung abgeschlossen ist. Falls du sie noch einmal brauchst, setze beim [Hochladen einer Artikelliste](/de/documentation/admin/suppliers#artikel-importieren) das Häkchen bei *Einheitenmigration erneut freischalten*.
+Die Schaltfläche verschwindet, wenn die Umstellung abgeschlossen ist. Falls du sie noch einmal brauchst, setze beim [Hochladen einer Artikelliste](/de/documentation/admin/suppliers#artikel-importieren) das Häkchen bei *Umstellung der Artikeleinheiten erneut freischalten*.

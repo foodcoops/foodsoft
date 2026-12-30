@@ -51,7 +51,7 @@ Dein Guthaben wird wie folgt aufgeschlüsselt:
 Laufende Bestellungen sind jene, bei denen du im Moment bestellen kannst, indem du sie bearbeitest. Über die hinterlegten Links kommst du zu den Detailansichten der jeweiligen Bestellungen.
 
 Für jede Bestellung wird angezeigt:
-- **Lieferant**: Name der Lieferantin, bei der bestellt werden kann. Der **hinterlegte Link** führt zur Bearbeitung der Bestellung.
+- **Lieferantin**: Name der Lieferantin, bei der bestellt werden kann. Der **hinterlegte Link** führt zur Bearbeitung der Bestellung.
 - **Abholung**: ab wann kann ich die Artikel dieser Bestellung in der Foodcoop abholen?
 - **Endet am**: bis wann kann ich diese Bestellung bearbeiten?
 - **Wer hat bestellt?**: wer aus deiner [Bestellgruppe](/de/documentation/usage/profile-ordergroup) hat zuletzt die Bestellung bearbeitet?
@@ -87,7 +87,7 @@ Nicht abgerechnete Bestellungen sind jene Bestellungen, die bereits abgeschlosse
 
 Abgerechnete Bestellungen sind üblicherweise jene, bei denen die Lieferantin der Foodcoop eine Rechnung gestellt hat, die Foodcoop deine Bestellungen an das tatsächlich Gelieferte angepasst und die entsprechenden Beträge von deinem Guthaben abgebucht hat.
 
-Über den **Link, der beim Lieferant hinterlegt** ist, kommst du zur Detailansicht der Bestellung, sofern du bei dieser Bestellung etwas bestellt hast.
+Über den **Link, der bei der Lieferantin hinterlegt** ist, kommst du zur Detailansicht der Bestellung, sofern du bei dieser Bestellung etwas bestellt hast.
 
 # Bestellen
 
@@ -153,14 +153,14 @@ Es gibt keine Funktion, mit der du Bestellungen als Ganzes mit einem Klick storn
 
 Oft wird die Foodsoft in Foodcoops so verwendet, dass sie automatisch bei Bestellende die Bestellungen an die Lieferantinnen verschickt. Daher ist es meist nicht möglich (oder mit sehr hohem Aufwand für deine Kolleginnen aus der Foodcoop verbunden, die die Verwaltung der Bestellungen abwickeln), nach Bestellende noch etwas an deiner Bestellung zu verändern. Eigeninitiative ist hier gefragt, vielleicht kann dir jemand anderer etwas abtreten oder du suchst jemand anderen, der etwas übernimmt, was du doch nicht brauchst.
 
-## Mindestbestellmengen
+## Mindestbestellwert und Mindestbestellmenge
 
-Manche Lieferantinnen liefern nur, wenn eine gewisse Mindestbestellmenge erreicht wird. In diesem Fall siehst du beim Bestellen links oben im Kasten die folgenden Infos:
+Manche Lieferantinnen liefern nur, wenn ein gewisser Mindestbestellwert erreicht wird. In diesem Fall siehst du beim Bestellen links oben im Kasten die folgenden Infos:
 
-  - **Menge (mind.)**: Geldbetrag, der von allen Bestellgruppen gemeinsam erreicht werden muss
+  - **Mindestwert**: Geldbetrag, der von allen Bestellgruppen gemeinsam erreicht werden muss
   - **Gesamtbestellmenge bisher:** Geldbetrag, der bisher von allen Bestellgruppen gemeinsam erreicht wurde
 
-Nur wenn am Ende der Bestellung die Mindestmenge erreicht wurde, wird die Bestellung auch an die Lieferantin abgeschickt. Ansonsten kommt die Bestellung nicht zustande. Die Foodsoft informiert dich leider nicht automatisch über das Ergebnis, aber du kannst deine Kollegin in eurer Foodcoop, die die Bestellungen anlegt bzw. für die Lieferantin zuständig ist, bitten, die betroffenen Bestellgruppen im Fall einer nicht zustande gekommenen Bestellung zu informieren.
+Nur wenn am Ende der Bestellung der Mindestwert erreicht wurde, wird die Bestellung auch an die Lieferantin abgeschickt. Ansonsten kommt die Bestellung nicht zustande. Die Foodsoft informiert dich leider nicht automatisch über das Ergebnis, aber du kannst deine Kollegin in eurer Foodcoop, die die Bestellungen anlegt bzw. für die Lieferantin zuständig ist, bitten, die betroffenen Bestellgruppen im Fall einer nicht zustande gekommenen Bestellung zu informieren.
 
 Auch für einzelne Artikel kann eine Mindestbestellmenge festgelegt sein. Wie viel noch fehlt, bis sie erreicht ist, siehst du beim Artikel in der Spalte *Fehlend*. Wird die Menge bis zum Ende der Bestellung nicht erreicht, wird nur dieser Artikel nicht bestellt, die anderen Artikel der Bestellung sind davon nicht betroffen.
 
