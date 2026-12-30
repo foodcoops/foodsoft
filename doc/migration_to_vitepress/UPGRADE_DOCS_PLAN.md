@@ -71,7 +71,9 @@ Languages: English, Dutch, French, Spanish, Turkish.
    3. Adapt the German and English texts to the agreed terms and add missing ones.
    4. Translate what is missing in the other languages, **including the plugins**, which `2355fdf45` left out. Correct existing translations only where they contradict the terms.
    5. Remove `crowdin.yml`, as Crowdin is no longer used.
-   6. **STOP:** Florian reviews, and this goes into `master` as its own pull request. Then rebase the docs branch onto it. Since that branch is already pushed, this needs a force push.
+   6. **STOP:** Florian reviews. The translations and the docs are stacked pull requests, so that they can be reviewed separately: the docs (#1428) are based on the translations (#1426), which are based on `master`.
+      - Changes to the app's texts go into the translations branch as new commits, also those that come up during step 5.3 or 5.4. Then run `git rebase --update-refs feature/1101/Fix-missing-translations` on the docs branch. Florian force-pushes it.
+      - #1426 is merged first. If it is squashed, move the docs branch with `git rebase --onto master feature/1101/Fix-missing-translations docs-preview/1170/Move-docs-to-vitepress`, and check that #1428 is then based on `master`.
 3. **Docs.**
    1. Search the web for other up-to-date documentation in these languages that covers more than ours. If there is any, ask Florian how to handle it.
    2. Translate English first. **STOP:** Florian reviews it. Then translate the other languages.
