@@ -1,0 +1,111 @@
+# Texts of the sample data in one language. sample_data.rb has the structure and the numbers.
+# To add a language, copy this file and translate the values. Keep names of units as they are in the Foodsoft.
+foodcoop: Beispiel
+address: { street: Marktgasse 1, zip_code: "12345", city: Beispielstadt, country: "" }
+other: Sonstiges
+users:
+  anton: [Anton, Administrator]
+  susi: [Susi, Auer]
+  fritz: [Fritz, Auer]
+  franz: [Franz, Berger]
+  heli: [Heli, Huber]
+  anna: [Anna, Moser]
+  sevi: [Sevi, Yilmaz]
+groups:
+  anton: Anton und Co
+  family: Familie A.
+  franz: Franz B.
+  flat: 3er WG
+workgroups:
+  admin: Administration
+  orders: Bestellungen
+  finance: Finanzen
+  stock: Lager
+transaction_types:
+  credit: [Guthaben, G]
+  fee: [Mitgliedsbeitrag, M]
+transaction_classes: { credit: Guthaben, fee: Mitgliedsbeiträge }
+notes:
+  topup: Guthaben aufgeladen
+  fee: Mitgliedsbeitrag
+  refund: Pfand für 2 Kisten zurückgegeben
+  insurance: Versicherung Lagerraum
+bank_account: Foodcoop-Konto
+supplier_categories: { goods: Konsum, costs: Betriebskosten }
+categories:
+  vegetables: Gemüse
+  fruit: Obst
+  bread: Brot und Gebäck
+  drinks: Getränke
+  preserved: Eingemachtes
+  vinegar: Essig
+  coffee: Kaffee und Kakao
+  dry: Getreide und Mehl
+suppliers:
+  apple: Apfelhof Adam
+  bakery: Bäckerei Backgut
+  vegetable: Gemüsehof Goldkürbis
+  import: Fairtrade Import
+  brewery: Brauerei Hopfengold
+  mill: Mühle Mehlstaub
+  shared: Großhandel Grünzeug
+contact_person: Adam Apfel
+delivery_days: Freitag
+manufacturer: { oil: Ölmühle Sonnenblume }
+origin: regional
+articles:
+  apples: Äpfel
+  pears: Birnen
+  cider: Apfelmost
+  juice: Apfelsaft
+  rye: Roggenbrot
+  wheat: Weizenbrot
+  rolls: Semmeln
+  carrots: Karotten
+  squash: Hokkaido-Kürbis
+  cabbage: Krautkopf
+  potatoes: Kartoffeln
+  eggs: Eier
+  gherkins: Essiggurken
+  pumpkin: Süßsaurer Kürbis
+  vinegar: Apfelessig
+  coffee: Kaffee
+  chocolate: Schokolade 70 %
+  tea: Kräutertee
+  beer: Helles Bier
+  lemonade: Kräuterlimonade
+  flour: Weizenmehl
+  oats: Haferflocken
+  spelt: Dinkel
+  semolina: Grieß
+  bran: Kleie
+  oil: Sonnenblumenöl
+article_notes: { cabbage: etwa 2 kg pro Stück, rye: im Holzofen gebacken, eggs: Größe M, gherkins: inkl. 0,50 € Pfand }
+old_units: { flour: 500 g, oats: 1 kg, spelt: kg, semolina: Packung, bran: 2 Stk, oil: "Flasche 0,5l" }
+order_note: Bitte Kisten und Flaschen wieder mitbringen!
+order_comment: Kürbisse kommen erst nächste Woche.
+tasks:
+  sort: Lieferung einsortieren
+  fetch: Gemüse abholen
+  clean: Lagerraum putzen
+  sort_description: Die Lieferung kontrollieren und auf die Kisten der Bestellgruppen aufteilen.
+messages:
+  - [Kürbisse kommen später, Die Kürbisse vom Gemüsehof Goldkürbis kommen erst nächste Woche.]
+  - [Nächstes Plenum, Unser nächstes Plenum findet am ersten Montag im Monat statt.]
+  - [Schlüssel gefunden, Im Lagerraum ist ein Schlüssel liegen geblieben. Wem gehört er?]
+reply: Ich glaube, das ist meiner. Danke!
+message_groups: [Kochen und Rezepte, Mitfahren]
+polls:
+  event: [Terminumfrage, Wann habt ihr Zeit?, [Montag 18 Uhr, Montag 20 Uhr, Dienstag 18 Uhr]]
+  single_select: [Einzelauswahl, "Welche dieser Optionen trifft für dich zu? Du musst dich für eine entscheiden:", [Option 1, Option 2, Option 3, keine davon (siehe Notiz)]]
+  multi_select: [Mehrfachauswahl, "Wähle die Optionen aus, die für dich zutreffen (maximal 3):", [Option 1, Option 2, Option 3, Option 4]]
+  points: [Punkte, "Bitte vergib für die folgenden Aussagen Punkte (0: gar nicht zutreffend, 10: voll zutreffend).", [Ich bin mit dem Angebot meiner Foodcoop zufrieden, Ich hätte gern weniger Aufgaben in meiner Foodcoop, Ich finde Foodcoops grundsätzlich eine tolle Sache]]
+  attendance: [Teilnahme am Plenum, Wie viele Personen werden aus deiner Bestellgruppe am Plenum teilnehmen?, ["Anzahl Personen:"]]
+  resistance_points: [Widerstandspunkte, "Wie viel Widerstand empfindest du gegen die folgenden Varianten? Bewerte mit 0 (kein Widerstand) bis 10 (maximaler Widerstand).", [Variante 1, Variante 2, Variante 3, alles bleibt gleich (Nullvariante)]]
+wiki:
+  home: ["Home", "= Willkommen! =\n\nInformationen unserer Foodcoop"]
+  page: ["Häufige Fragen", "== Häufige Fragen ==\n* Wie funktioniert das mit dem [[Geld]]?\n* Welche [[Lieferantinnen]] haben wir?\n* Wer ist für die [[Lagerware]] zuständig?\n* Was ist bei der [[Warenabholung]] zu beachten?"]
+links:
+  - [Foodsoft-Dokumentation, "https://docs.example.org"]
+  - [Einführungsvideo, "https://video.example.org"]
+  - [Foodcoop-Forum, "https://forum.example.org"]

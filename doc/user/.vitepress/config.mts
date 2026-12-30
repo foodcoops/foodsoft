@@ -24,7 +24,7 @@ function slugify(text: string): string {
 export default defineConfig({
   title: 'Foodsoft',
   cleanUrls: true,
-  srcExclude: ['README.md'],
+  srcExclude: ['README.md', 'scripts/**'],
   ignoreDeadLinks: 'localhostLinks',
   buildEnd: checkAnchors,
   transformPageData(pageData) {
