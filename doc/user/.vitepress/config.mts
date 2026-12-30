@@ -21,7 +21,11 @@ function slugify(text: string): string {
     .slice(0, 100)
 }
 
-export default defineConfig({
+type ThemeConfig = DefaultTheme.Config & {
+  translationNotice?: { text: string; original: string; contribute: string }
+}
+
+export default defineConfig<ThemeConfig>({
   title: 'Foodsoft',
   cleanUrls: true,
   srcExclude: ['README.md', 'scripts/**'],
@@ -91,6 +95,40 @@ export default defineConfig({
           linkText: 'Go to the start page'
         }
       }
+    },
+    nl: {
+      label: 'Nederlands',
+      lang: 'nl',
+      link: '/nl/',
+      title: 'Foodsoft-documentatie',
+      themeConfig: {
+        nav: versionNav('Versie', 'Alle versies'),
+        sidebar: loadSidebar('nl'),
+        outline: { level: [1, 3], label: 'Op deze pagina' },
+        // Shown on every page. Remove it when somebody who speaks the language has reviewed the translation.
+        translationNotice: {
+          text: 'Deze pagina is door AI vertaald en nog niet door een mens nagekeken.',
+          original: 'Engelse versie',
+          contribute: 'Help mee om de vertaling te verbeteren'
+        },
+        footer: {
+          message: 'Teksten en afbeeldingen: CC BY-SA, door de auteurs van de <a href="https://docs.foodcoops.net/de/home">Foodsoft-documentatie</a>'
+        },
+        docFooter: { prev: 'Vorige pagina', next: 'Volgende pagina' },
+        darkModeSwitchLabel: 'Weergave',
+        lightModeSwitchTitle: 'Naar licht thema overschakelen',
+        darkModeSwitchTitle: 'Naar donker thema overschakelen',
+        sidebarMenuLabel: 'Menu',
+        returnToTopLabel: 'Naar boven',
+        langMenuLabel: 'Taal wijzigen',
+        skipToContentLabel: 'Naar de inhoud',
+        notFound: {
+          title: 'Pagina niet gevonden',
+          quote: 'Deze pagina bestaat niet (meer).',
+          linkLabel: 'Naar de startpagina',
+          linkText: 'Naar de startpagina'
+        }
+      }
     }
   },
   themeConfig: {
@@ -139,6 +177,26 @@ export default defineConfig({
                   navigateUpKeyAriaLabel: 'Arrow up',
                   navigateDownKeyAriaLabel: 'Arrow down',
                   closeText: 'to close',
+                  closeKeyAriaLabel: 'Escape'
+                }
+              }
+            }
+          },
+          nl: {
+            translations: {
+              button: { buttonText: 'Zoeken', buttonAriaLabel: 'Zoeken' },
+              modal: {
+                displayDetails: 'Details weergeven',
+                resetButtonTitle: 'Zoekopdracht wissen',
+                backButtonTitle: 'Zoeken sluiten',
+                noResultsText: 'Geen resultaten voor',
+                footer: {
+                  selectText: 'selecteren',
+                  selectKeyAriaLabel: 'Enter',
+                  navigateText: 'navigeren',
+                  navigateUpKeyAriaLabel: 'Pijl omhoog',
+                  navigateDownKeyAriaLabel: 'Pijl omlaag',
+                  closeText: 'sluiten',
                   closeKeyAriaLabel: 'Escape'
                 }
               }

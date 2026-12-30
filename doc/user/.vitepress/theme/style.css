@@ -16,6 +16,20 @@
   color: var(--vp-c-text-2);
 }
 
+.translation-notice {
+  margin-bottom: 32px;
+  padding: 8px 16px;
+  border-radius: 4px;
+  background-color: var(--vp-c-default-soft);
+  font-size: 14px;
+  line-height: 24px;
+}
+
+.translation-notice a {
+  color: var(--vp-c-brand-1);
+  text-decoration: underline;
+}
+
 .page-footer {
   margin-top: 32px;
   font-size: 13px;

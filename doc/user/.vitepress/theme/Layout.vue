@@ -1,8 +1,13 @@
 <script setup lang="ts">
-import { useData } from 'vitepress'
+import { computed } from 'vue'
+import { useData, withBase } from 'vitepress'
 import DefaultTheme from 'vitepress/theme'
 
-const { frontmatter, theme } = useData()
+const { frontmatter, lang, page, theme } = useData()
+
+// The address of the same page in English
+const originalUrl = computed(() => withBase('/' + page.value.relativePath.replace(/^[^/]+/, 'en').replace(/(index)?\.md$/, '')))
+const guideUrl = computed(() => withBase(`/${lang.value}/documentation/development/howtowrite`))
 </script>
 
 <template>
@@ -13,6 +18,11 @@ const { frontmatter, theme } = useData()
         <h1>{{ frontmatter.title }}</h1>
         <p v-if="frontmatter.description">{{ frontmatter.description }}</p>
       </header>
+      <p v-if="theme.translationNotice" class="translation-notice">
+        {{ theme.translationNotice.text }}
+        <a :href="originalUrl">{{ theme.translationNotice.original }}</a> ·
+        <a :href="guideUrl">{{ theme.translationNotice.contribute }}</a>
+      </p>
     </template>
     <template #doc-after>
       <!-- VitePress only shows its own footer on pages without a sidebar -->

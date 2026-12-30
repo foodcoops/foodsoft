@@ -1,0 +1,184 @@
+[
+  {
+    "text": "Welkom",
+    "icon": "hand-heart",
+    "link": "/nl/"
+  },
+  {
+    "text": "Overstappen op Foodsoft 5",
+    "link": "/nl/documentation/upgrade-5"
+  },
+  {
+    "text": "Foodsoft gebruiken",
+    "items": [
+      {
+        "text": "Aan de slag en navigatie",
+        "icon": "application-import",
+        "link": "/nl/documentation/usage/navigation"
+      },
+      {
+        "text": "Mijn profiel & huishouden",
+        "icon": "account-group",
+        "link": "/nl/documentation/usage/profile-ordergroup"
+      },
+      {
+        "text": "Bestellen & ophalen",
+        "icon": "cart",
+        "link": "/nl/documentation/usage/order"
+      },
+      {
+        "text": "Communicatie",
+        "icon": "email-multiple",
+        "link": "/nl/documentation/usage/communication"
+      },
+      {
+        "text": "Taken & meehelpen",
+        "icon": "run",
+        "link": "/nl/documentation/usage/tasks-cooperate"
+      },
+      {
+        "text": "Informatie & documenten",
+        "icon": "animation-outline",
+        "link": "/nl/documentation/usage/sharedocuments"
+      },
+      {
+        "text": "Video's",
+        "link": "/nl/documentation/ressources/videos"
+      },
+      {
+        "text": "How to do: tolerantie",
+        "link": "/nl/tutorials/toleranz"
+      }
+    ],
+    "link": "/nl/documentation/usage"
+  },
+  {
+    "text": "Foodsoft beheren",
+    "items": [
+      {
+        "text": "Overzicht",
+        "icon": "glasses",
+        "link": "/nl/documentation/admin/general"
+      },
+      {
+        "text": "Leveranciers en artikelen",
+        "icon": "food-apple",
+        "link": "/nl/documentation/admin/suppliers",
+        "collapsed": true,
+        "items": [
+          {
+            "text": "Artikeleenheden",
+            "link": "/nl/documentation/admin/article-units"
+          },
+          {
+            "text": "Leveranciers delen met andere foodcoops",
+            "link": "/nl/documentation/admin/shared-suppliers"
+          }
+        ]
+      },
+      {
+        "text": "Bestellingen",
+        "icon": "cart",
+        "link": "/nl/documentation/admin/orders"
+      },
+      {
+        "text": "Voorraad",
+        "icon": "library-shelves",
+        "link": "/nl/documentation/admin/storage"
+      },
+      {
+        "text": "Financiën",
+        "icon": "cash-multiple",
+        "link": "/nl/documentation/admin/finances",
+        "collapsed": true,
+        "items": [
+          {
+            "text": "Foodsoft-rekeningen voor het tegoed van leden",
+            "link": "/nl/documentation/admin/finances/accounts"
+          },
+          {
+            "text": "Facturen",
+            "link": "/nl/documentation/admin/finances/invoices"
+          },
+          {
+            "text": "Een bankrekening aan Foodsoft koppelen",
+            "link": "/nl/documentation/admin/finances/bank-accounts"
+          },
+          {
+            "text": "Bruto, netto, btw",
+            "link": "/nl/documentation/admin/finances/value-added-tax"
+          },
+          {
+            "text": "Statiegeld",
+            "link": "/nl/documentation/admin/finances/deposits"
+          }
+        ]
+      },
+      {
+        "text": "Gebruikers",
+        "icon": "account-group",
+        "link": "/nl/documentation/admin/users"
+      },
+      {
+        "text": "Configuratie",
+        "icon": "cog",
+        "link": "/nl/documentation/admin/settings"
+      },
+      {
+        "text": "Begrippenlijst",
+        "icon": "book-open-page-variant",
+        "link": "/nl/documentation/admin/terms-definitions"
+      },
+      {
+        "text": "Veelgestelde vragen en problemen",
+        "link": "/nl/documentation/admin/faq"
+      },
+      {
+        "text": "Database - phpMyAdmin",
+        "link": "/nl/documentation/admin/datenbank"
+      },
+      {
+        "text": "Lijsten en tabellen in Foodsoft",
+        "link": "/nl/documentation/admin/lists"
+      },
+      {
+        "text": "JavaScripts om Foodsoft-pagina's aan te passen",
+        "link": "/nl/documentation/admin/setting-javascripts"
+      },
+      {
+        "text": "Demo-installaties van Foodsoft",
+        "link": "/nl/documentation/admin/foodsoft-demo"
+      },
+      {
+        "text": "Foodsoft-servers",
+        "link": "/nl/documentation/admin/request-foodsoftinstance"
+      }
+    ],
+    "link": "/nl/documentation/admin"
+  },
+  {
+    "text": "Foodsoft ontwikkelen",
+    "items": [
+      {
+        "text": "Eerste stappen",
+        "icon": "puzzle",
+        "link": "/nl/documentation/development/first-steps"
+      },
+      {
+        "text": "Handleiding voor de documentatie",
+        "icon": "book-open-page-variant",
+        "link": "/nl/documentation/development/howtowrite"
+      }
+    ],
+    "link": "/nl/documentation/development"
+  },
+  {
+    "text": "Archief",
+    "items": [
+      {
+        "text": "Foodsoft beheren",
+        "link": "/nl/archive/fs-admin"
+      }
+    ]
+  }
+]
