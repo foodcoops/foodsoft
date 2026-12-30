@@ -47,7 +47,7 @@ Die Foodcoop übernimmt die Pfandkosten, und vertraut darauf, dass die Mitgliede
 Mögliche Fehlerquellen:
 - Leergut wird nicht oder woanders (z.B. im Handel) zurückgegeben. Das von der Foodcoop an die Lieferantin bezahlte Pfand kommt dadurch nicht mehr zur Foodcoop zurück, sondern verbleibt dem Mitglied als Leergut (obwohl Eigentum der Foodcoop), zum Beispiel mit der Motivation: *"die Gläser eignen sich so gut zur Aufbewahrung von Lebensmitteln"*, oder, falls woanders gegen Pfandauszahlung zurückgegeben, als "Gewinn", solange das dort ausbezahlte Pfand nicht an die Foodcoop weitergereicht wird.
 
-> Für den Fall, dass es mal nicht möglich/gewünscht ist, ein Pfandgebinde zurückzubringen, weil z.B. ein Glas kaputt gegangen ist oder jemand das Glas behalten möchte oder es verschenkt hat, kann eine "Pfand-nicht-zurück-Liste" in der Foodcoop aufliegen, damit in solchen Fällen das Pfand vom Mitglied bezahlt werden kann. Allerdings [wird berichtet](https://forum.foodcoops.at/t/pfandauszahlung-direkt-ueber-die-foodsoft-statt-ueber-papierliste/5707/2), dass das nur teilweise funktioniert, und in Summe doch ein deutlicher Verlust für die Foodcoop entsteht.
+> Für den Fall, dass es mal nicht möglich/gewünscht ist, ein Pfandgebinde zurückzubringen, weil z.B. ein Glas kaputt gegangen ist oder jemand das Glas behalten möchte oder es verschenkt hat, kann eine "Pfand-nicht-zurück-Liste" in der Foodcoop aufliegen, damit in solchen Fällen das Pfand vom Mitglied bezahlt werden kann. Es wird allerdings berichtet, dass das nur teilweise funktioniert, und in Summe doch ein deutlicher Verlust für die Foodcoop entsteht.
 {.is-info}
 
 # Pfand in der Foodsoft
@@ -64,12 +64,6 @@ Siehe [Rechnungen](/de/documentation/admin/finances/invoices): Pfand-Gutschrifte
 ### Über Papierliste
 [Pfand-Gutschriften](/de/documentation/admin/finances/accounts): Über Foodsoft-Kontotransaktionen kann Pfand von zurückgegebenem Leergut, das die Foodcoop-Mitglieder z.B. in einer Papierliste im Lagerraum eintragen, den Mitgliedern gutgeschrieben werden. Wenn für diese Transaktionen eine eigene Transaktionsklasse (*Pfandgutschrift* oder ähnlich) verwendet wird, lassen sich im Foodsoft-Kontoauszug diese Transaktionen leicht herausfiltern und summieren. Über die Funktion "Neue Überweisungen eingeben" können mehrere Gutschriften auf einmal einfacher eingegeben werden.
 
-### Über Foodsoft-Bestellung
-Siehe https://forum.foodcoops.at/t/pfandauszahlung-direkt-ueber-die-foodsoft-statt-ueber-papierliste/5707
-
-> Wenn sich dieser Vorschlag bewährt, sollte er hierher übernommen werden und der Link zum IG-Forum entfernt werden.
-{.is-danger}
-
 ## Pfand-Bilanz
 Für die Foodcoop ist es wichtig, dass sie keinen Verlust (oder Gewinn) mit Pfand macht. Das ist dann der Fall,
 - wenn genau das von den Mitgliedern bei den Bestellungen abgebuchte Pfand wieder den Mitgliedern gutgeschrieben wurde, und
@@ -85,16 +79,10 @@ Für die Foodcoop ist es wichtig, dass sie keinen Verlust (oder Gewinn) mit Pfan
 
 Pfand ist ein wertvolles Hilfsmittel, um Leergebinden einen Wert zu geben, und die Wiederverwendung von Leergebinden zu fördern. Glasbehälter sind nur dann ökologisch sinnvoll, wenn sie auch wirklich oft verwendet werden. Einweg-Glasbehälter haben eine ähnlich schlechte Ökobilanz wie Aludosen, auch wenn sie als Altglas wiederverwendet werden: das Einschmelzen des Altglases verschlingt enorme Energie. Daher sollten Foodcoops als Vorzeigeprojekte besonders auf Mehrwegverpackungen achten.
 
-Ein Pfand sollte mindestens so hoch wie die Kosten der Produktion des Gebindes sein. Leider ist das in Österreich z.B. bei Bierflaschen meist nicht der Fall, und das Pfand ist in der Regel niedriger als die Produktionskosten einer Bierflasche. Bei Produkten in Einweggebinden sind die Kosten für das Gebinde natürlich im Kaufpreis enthalten.
+Ein Pfand sollte mindestens so hoch wie die Kosten der Produktion des Gebindes sein. Oft ist es aber niedriger, z.B. bei Bierflaschen. Bei Produkten in Einweggebinden sind die Kosten für das Gebinde natürlich im Kaufpreis enthalten.
 
 > Foodcoops können durch den direkten Kontakt zu den Produzentinnen gemeinsam Konzepte für Mehrwegverpackungen ausarbeiten, eine Möglichkeit, die Kundinnen z.B. im Supermarkt meist nicht haben.
 {.is-success}
 
 ## Links
 - https://www.umweltberatung.at/welche-getraenkeverpackung-ist-umweltfreundlich
-
-# Tipps für Lieferantinnen mit Mehrweg-Gebinden
-
-## Österreich
-- [Bio-Weingut H&M Hofer](https://www.weinguthofer.com/) - alle Weinflaschen können zur Wiederverwendung zurückgegeben werden.
-- [Neufeldner Bio-Bier](https://biobrauerei.at/) - alle Bierflaschen, auch 0,33 L, werden zurückgenommen und wiederverwendet. Nur die Limos leider nicht.

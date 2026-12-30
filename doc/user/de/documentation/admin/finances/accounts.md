@@ -79,10 +79,6 @@ Bei der Transaktionsklasse, in der ein neuer Typ erstellt werden soll, auf den g
 
 Das verfügbare Guthaben eines Mitglieds bestimmt, ob das Mitglied noch weitere Bestellungen tätigen kann: wird das minimale verfügbare Guthaben kleiner als Null, kann nicht mehr bestellt werden. Grundsätzlich wird das verfügbare Guthaben für jede Bestellgruppe nach der Formel `(Summe der Guthaben in allen Transaktionsklassen) MINUS (noch nicht abgerechnete Bestellungen)` berechnet. Die Option *Für Kontostand ignorieren* bewirkt, dass die jeweilige Transaktionsklasse nicht zur Berechnung des verfügbaren Guthabens herangezogen wird. Das ist z.B. für die Transaktionsklasse der Mitgliedsbeiträge sinnvoll.
 
-> Zu erledigen: Inhalt noch einpflegen oder eventuell eigenes Tutorial?
-> https://forum.foodcoops.at/t/bank-anbindung-verstehen-und-richtig-konfigueren/4712/2
-{.is-warning}
-
 # Kontoauszüge anzeigen
 
 *Finanzen \> Konten verwalten*

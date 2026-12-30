@@ -20,49 +20,20 @@ Dies bietet folgende Vorteile:
 - Es werden auch **mehrere Vereinskonten** unterstützt.
 
 > Die Bank-Anbindung erfolgt durch eine extra Software außerhalb der Foodsoft. Sie nennt sich **Bankproxy** und kann hier eingesehen und weiterentwickelt werden:
-> https://github.com/foodcoopsat/bankproxy
+> https://github.com/bankproxy/bankproxy
 {.is-info}
 
-## Unterstützte Banken (Österreich)
+## Unterstützte Banken
 
 Die Bankkontozeilen werden je nach Bank und Unterstützung der Bankanbindung händisch/halbautomatisch oder automatisiert importiert.
 
 > Da sich noch kein einheitlicher Standard für die Kommunikation mit E-Banking-Systemen durchgesetzt hat und die Kommunikation bis auf wenige Ausnahmen nicht dokumentiert bzw. öffentlich ist, muss die Bankanbindung für jede Bank angepasst werden. Dies erfolgt daher meist durch "Abhorchen" der Kommunikation zwischen Webbrowser und E-Banking-Server und erfordert einiges an Spezialwissen.
 {.is-info}
 
-Für folgende Banken unterstützt die Foodsoft eine Bankanbindung:
+Welche Banken unterstützt werden, steht in der [Dokumentation von Bankproxy](https://bankproxy.github.io/connectors/). Je nach Bank funktioniert der Import auf eine von zwei Arten:
 
-### Vollautomatisch
-
-- Erste Bank: Buchungsimport und Rechnungen bezahlen
-
-> Synchronisation zweimal täglich um ca. 08:00 und 20:00 Uhr (Sommerzeit) bzw. 07:00 und 19:00 Uhr (Winterzeit)
-{.is-info}
-
-> Bankverbindung muss alle 90 Tage neu hergestellt werden (*Finanzen > Bankkonten > Importieren*, per pushTAN bestätigen)
-{.is-warning}
-
-> [Anleitung zur erstmaligen Einrichtung der ErsteConnect-Bankanbindung](https://forum.foodcoops.at/t/foodsoft-ersteconnect-bankanbindung-einrichten/5965)
-{.is-info}
-
-### Halbautomatisch
-
-- Raiffeisen, Umweltcenter Gunskirchen: Buchungsimport und Rechnungen bezahlen
-- Holvi
-- Oberbank
-- Sparda
-- Bawag, Easybank
-
-> Auslösen durch Mitglied mit Finanzzugriff via *Finanzen > Bankkonten > Importieren*. Zweifaktorauthentifizierung erforderlich.
-{.is-info}
-
-> Falls die Bank deiner Foodcoop hier nicht vorkommt, schreibe bitte im IG-Forum einen Beitrag. Bitte diese Liste ergänzen, falls eine neue Bank hinzugefügt wurde.
-{.is-warning}
-
-### Nicht unterstützte Banken
-
-Banken, die von FCs verwendet werden, für die es noch keine Anbindung gibt:
-- *Bank Austria (prESSBAUM)*
+- **Vollautomatisch**: Die Foodsoft importiert die Buchungen regelmäßig im Hintergrund. Die Verbindung zur Bank muss von Zeit zu Zeit neu bestätigt werden (*Finanzen > Bankkonten > Importieren*).
+- **Halbautomatisch**: Ein Mitglied mit Finanzzugriff löst den Import über *Finanzen > Bankkonten > Importieren* aus. Dabei ist meist eine Zweifaktorauthentifizierung erforderlich.
 
 ### Implementierung über Bankproxy
 
@@ -70,10 +41,10 @@ Die Anbindung der Foodsoft an Banken ist über eine eigenständige Software, gen
 
 Die Bank-spezifischen Anpassungen finden sich im Bankproxy-Unterverzeichnis `tasks`:
 
-https://github.com/foodcoopsat/bankproxy/tree/main/src/tasks
+https://github.com/bankproxy/bankproxy/tree/main/src/tasks
 
 ### Wie kann eine Bankanbindung für eine neue Bank erstellt werden?
-Der Bankproxy imitiert die Kommunikation zwischen E-Banking und Bankserver. Diese Kommunikation (HTTPS GET/POST Requests) kann man, wenn jemand Zugriff auf das E-Banking hat, über die Netzwerkanalyse in der Browser-Entwicklungskonsole mitverfolgen und analysieren ([Beispiel für ELBA](https://forum.foodcoops.at/t/foodsoft-bankanbindung-fuer-raiffeisen-konto/7999/9)), um daraus ein Typescript zu erstellen, das die für die Bankanbindung erforderlichen Schritte durchführt (Authentifizierung, neue Buchungszeilen abrufen, Überweisungen durchführen). Dafür ist es hilfreich, [Foodsoft und Bankproxy lokal zu installieren](https://forum.foodcoops.at/t/foodsoft-mit-bankproxy-lokal-installieren/10542).
+Der Bankproxy imitiert die Kommunikation zwischen E-Banking und Bankserver. Diese Kommunikation (HTTPS GET/POST Requests) kann man, wenn jemand Zugriff auf das E-Banking hat, über die Netzwerkanalyse in der Browser-Entwicklungskonsole mitverfolgen und analysieren, um daraus ein Typescript zu erstellen, das die für die Bankanbindung erforderlichen Schritte durchführt (Authentifizierung, neue Buchungszeilen abrufen, Überweisungen durchführen). Dafür ist es hilfreich, die Foodsoft und Bankproxy lokal zu installieren.
 
 ## Finanzlinks
 
@@ -119,20 +90,18 @@ Diese Schritte müssen für jedes Bankkonto durchgeführt werden, wie im Folgend
 
 ## Bankproxy anlegen
 
-1. https://bankproxy.foodcoops.at/admin öffnen
+1. Die Admin-Seite eures Bankproxy öffnen, z.B. `https://bankproxy.example.org/admin`. Falls ihr ihn nicht selbst betreibt, bekommt ihr die Adresse von der Betreiberin eures Foodsoft-Servers.
 1. *Authorize* klicken
-1. Unter *Create* einen Namen vergeben (z.B. Foodcoop XY ELBA) und den Typ auswählen. Für *Raiffeisen MeinELBA* muss *at.raiffeisen.elba* ausgewählt werden.
+1. Unter *Create* einen Namen vergeben (z.B. Foodcoop XY Girokonto) und den zu eurer Bank passenden Typ auswählen.
 1. Abhängig vom gewählten Typ müssen dann die zusätzlichen Eingabefelder befüllt werden. Die einzelnen Felder sind unter https://bankproxy.github.io/connectors/ dokumentiert.
-1. Nach dem Klicken von *Create* werden die Credentials angezeigt. Der Teil neben *Authorization:* beginnend mit *Basic*, gefolgt von einem Leerzeichen und einer Zeichenkette aus Buchstaben, Zahlen und mit einem = am Ende (blau markierter Bereich im Bild) wird in der Foodsoft benötigt und kann gleich in die Zwischenablage kopiert werden.
-
-![admin_finances_bankproxy-admin.png](/uploads-de/admin-finances-bankproxy-admin.png)
+1. Nach dem Klicken von *Create* werden die Credentials angezeigt. Der Teil neben *Authorization:* beginnend mit *Basic*, gefolgt von einem Leerzeichen und einer Zeichenkette aus Buchstaben, Zahlen und mit einem = am Ende wird in der Foodsoft benötigt und kann gleich in die Zwischenablage kopiert werden.
 
 ## Bankgateway anlegen
 In der Foodsoft unter *Admin > Finanzen* muss jetzt ein neues Bankgateway angelegt werden.
-- Es muss ein beliebiger *Name* (z.B. ELBA) gewählt werden.
-- Als *URL* wird `https://bankproxy.foodcoops.at` eingetragen und
+- Es muss ein beliebiger *Name* (z.B. Girokonto) gewählt werden.
+- Als *URL* wird die Adresse eures Bankproxy eingetragen, z.B. `https://bankproxy.example.org`, und
 - unter *Authorization-Header* der kopierte Text in der Zwischenablage aus dem vorherigen Schritt eingefügt.
-- Falls ein automatischer Import möglich ist (geht derzeit nur mit *ErsteConnect*), kann unter *Bedienerlos-Benutzerin* noch jene Benutzerin eingetragen werden, die den Zugang konfiguriert. Ansonsten kann das Feld auch leer gelassen werden.
+- Falls ein automatischer Import möglich ist (hängt von der Bank ab), kann unter *Bedienerlos-Benutzerin* noch jene Benutzerin eingetragen werden, die den Zugang konfiguriert. Ansonsten kann das Feld auch leer gelassen werden.
 
 ## Bankkonto anlegen
 
@@ -153,22 +122,9 @@ Mit *Bank account erstellen* wird das Bankkonto in der Foodsoft angelegt.
 
 ## Spezialfälle
 
-### Erste Bank
-Falls eure FoodCoop ein Konto bei der Erste Bank hat, gibt es die Möglichkeit, dass die Banktransaktionen von der Foodsoft automatisch im Hintergrund importiert werden. Das manuelle Importieren mit der Freigabe über die s-Identity-App entfällt dadurch.
+### Andere Foodsoft-Instanz verknüpfen
 
-Für die Verwendung von ErsteConnect ist ein gültiges Zertifikat notwendig, das regelmäßig erneuert werden muss. Die Erste hat dazu eine Kooperation mit I.CA, welche die Zertifikate ausstellt.
-
-Detaillierte Anleitung dazu siehe https://forum.foodcoops.at/t/foodsoft-ersteconnect-bankanbindung-einrichten/5965
-
-### Andere Foodsoft-Instanz verknüpfen (z.B. IG FoodCoops)
-
-Es ist auch möglich, eine Dummy-Bankanbindung anzulegen, um eine andere Foodsoft-Instanz zu verknüpfen.
-
-> Für die Verknüpfung mit der IG-FoodCoops-Foodsoft (https://app.foodcoops.at/austria) gibt es im Vernetzungsforum eine genaue Anleitung:
-> https://forum.foodcoops.at/t/finanz-anbindung-eure-foodsoft-ig-foodcoops-foodsoft-austria/8009
-{.is-success}
-
-Anleitung für andere Fälle:
+Es ist auch möglich, eine Dummy-Bankanbindung anzulegen, um eine andere Foodsoft-Instanz zu verknüpfen, z.B. die eines Dachverbands, bei dem eure Foodcoop ein Guthaben hat:
 
 #### 1. OAuth-Daten der zu verknüpfenden Foodsoft aufrufen
 
@@ -180,16 +136,16 @@ In der Foodsoft, die ihr verknüpfen wollt, auf Administration -> Einstellungen 
 \* Beispieldaten für neue Applikation:
 - Name: `Foodsoft`
 - Redirect URI:
-  `https://app.foodcoops.at/`
-  `https://bankproxy.foodcoops.at/callback`
+  `https://foodsoft.example.org/`
+  `https://bankproxy.example.org/callback`
 - Confidential: false (kein Häkchen)
 - Scopes: frei lassen
 
 #### 2. Bankproxy konfigurieren
 
-Öffnet die Bankproxy-Admin-Oberfläche unter https://bankproxy.foodcoops.at/admin und klickt auf `Authorize`. Gebt unter *Create* einen beliebigen Namen ein und wählt bei *Type* `net.foodcoops.foodsoft` aus. Daraufhin erscheinen zusätzliche Felder, die wie folgt auszufüllen sind:
+Öffnet die Bankproxy-Admin-Oberfläche (z.B. `https://bankproxy.example.org/admin`) und klickt auf `Authorize`. Gebt unter *Create* einen beliebigen Namen ein und wählt bei *Type* `net.foodcoops.foodsoft` aus. Daraufhin erscheinen zusätzliche Felder, die wie folgt auszufüllen sind:
 - IBAN: eine Dummy-IBAN, z.B. `ZZ75FOODSOFT`
-- InstanceURL: z.B. `https://app.foodcoops.at/austria`
+- InstanceURL: z.B. `https://foodsoft.example.org/dachverband`
 - OAuthClientId: Applikations-ID aus obigem Schritt
 - OAuthClientSecret: Secret aus obigem Schritt
 
@@ -198,15 +154,15 @@ Nach einem Klick auf Create erscheinen darunter die Bankproxy-Credentials. Kopie
 #### 3. Bankgateway in eurer Foodsoft anlegen
 
 Ruft eure Foodsoft auf und klickt auf Administration → Finanzen. Dort rechts oben auf *Neuen Bank Gateway anlegen* klicken und folgende Daten eingeben:
-- Name: z.B. IG FoodCoops
-- URL: z.B. `https://bankproxy.foodcoops.at`
+- Name: z.B. Dachverband
+- URL: z.B. `https://bankproxy.example.org`
 - Authorization-Header: der oben kopierte Text, beginnend mit (inklusive) *Basic*
 - Bedienerlos-Benutzer_in: die Person, die später auf „Importieren“ klickt (üblicherweise du selbst).
 
 #### 4. Dummy-Bankkonto in eurer Foodsoft anlegen
 
 Ebenso unter Administration → Finanzen: Klick rechts oben auf *Neues Bankkonto anlegen*.
-- Name: z.B. IG FoodCoops Guthaben/Mitgliedsbeitrag
+- Name: z.B. Dachverband Guthaben/Mitgliedsbeitrag
 - IBAN: `ZZ75FOODSOFT` (oder ähnlich, Dummy)
 - Bankgateway: Wähle das eben angelegte Gateway aus.
 
@@ -217,14 +173,14 @@ Unter Finanzen → Bankkonten solltest du nun mehrere Bankkonten sehen, falls ih
 > Sollte es in der verknüpften Foodsoft mehrere Kontotransaktionsklassen (z.B. Bestellguthaben und Mitgliedsbeitrag-Guthaben) geben, wird der "Kontostand" dieser Kontotransaktionsklassen beim Import summiert - auch wenn der Mitgliedsbeitrag eigentlich nicht zum Guthaben zählen sollte.
 {.is-warning}
 
-> Vermutlich läuft der Import nicht täglich vollautomatisch ab (wie bei ErsteConnect), sondern ihr müsst manuell auf Importieren klicken.
+> Vermutlich läuft der Import nicht täglich vollautomatisch ab, sondern ihr müsst manuell auf Importieren klicken.
 {.is-info}
 
 #### 6. Nutzen
 
-Nun könnt ihr z.B. die ausgehenden Mitgliedsbeitrag-Überweisungen von eurem Bankkonto mit dem jeweiligen Eingang auf eurem IG-Kontostand verknüpfen, ebenso bei Guthaben-Überweisungen.
+Nun könnt ihr z.B. die ausgehenden Mitgliedsbeitrag-Überweisungen von eurem Bankkonto mit dem jeweiligen Eingang auf eurem Kontostand beim Dachverband verknüpfen, ebenso bei Guthaben-Überweisungen.
 
-Außerdem scheint euer IG-Guthaben nun im Finanzbericht auf, den ihr unter Finanzen → Übersicht → Bericht erstellen (rechts oben) generieren könnt.
+Außerdem scheint euer Guthaben beim Dachverband nun im Finanzbericht auf, den ihr unter Finanzen → Übersicht → Bericht erstellen (rechts oben) generieren könnt.
 
 # Bankkontozeilen importieren und weiterverarbeiten
 
@@ -232,8 +188,8 @@ Außerdem scheint euer IG-Guthaben nun im Finanzbericht auf, den ihr unter Finan
 
 Das Importieren der Kontozeilen erfolgt bei den meisten Bankanbindungen nicht automatisch und muss jedes Mal nach Eingang neuer Banktransaktionen in der Foodsoft durchgeführt werden. Es werden dabei nur die jeweils neu hinzugekommenen Buchungszeilen importiert.
 
-1. *Finanzen \> Bankkonten \> Importieren*: E-Banking-Zugangsdaten bei Disposer-Nr. und PIN eingeben; mit der Option „Remember“ merkt sich der Browser deine Zugangsdaten, und du brauchst sie beim nächsten Mal nicht mehr einzugeben.
-2. Es sollte in deiner Bank-App am Smartphone eine Anfrage für eine Freigabe mit einem 4-stelligen Buchstaben-/Zahlencode erscheinen, der auch in der Foodsoft angezeigt wird. Diese Freigabe bitte in der Bank-App erteilen durch Eingabe deines Codes, Fingerabdrucks oder Ähnlichem.
+1. *Finanzen \> Bankkonten \> Importieren*: E-Banking-Zugangsdaten eingeben (welche, hängt von der Bank ab); mit der Option „Remember“ merkt sich der Browser deine Zugangsdaten, und du brauchst sie beim nächsten Mal nicht mehr einzugeben.
+2. Es sollte in deiner Bank-App am Smartphone eine Anfrage für eine Freigabe erscheinen, je nach Bank mit einem Code, der auch in der Foodsoft angezeigt wird. Diese Freigabe bitte in der Bank-App erteilen durch Eingabe deines Codes, Fingerabdrucks oder Ähnlichem.
 3. Neue Kontozeilen werden in die Foodsoft importiert, die Anzahl der Transaktionen wird angezeigt. Die Buchungszeilen werden zunächst noch nicht bearbeitet, es finden während des Imports keine Foodsoft-Transaktionen für Mitglieder statt, es werden keine Rechnungen als bezahlt markiert, und noch keine Finanzlinks erstellt, erkennbar an den grünen Schaltflächen in der Spalte Finanzlink *Hinzufügen*.
 4. *Finanzen > Bankkonten > Transaktionen zuordnen*: durch diese Funktion werden Foodsoft-Transaktionen auf Basis der Zahlungsreferenzcodes in den Überweisungen durchgeführt, Rechnungen als bezahlt markiert und die neu importierten Kontozeilen mit Finanzlinks den entsprechenden Transaktionen und Rechnungen zugeordnet, wie im Folgenden beschrieben.
 
