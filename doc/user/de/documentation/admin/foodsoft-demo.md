@@ -1,20 +1,19 @@
 ---
-title: Foodsoft Demoinstallationen
+title: Foodsoft-Demoinstallationen
 description: Zum Ausprobieren der Foodsoft
 ---
 
 In den folgenden Demo-Versionen kannst du die Foodsoft ausprobieren. Das ist auch nützlich, wenn ihr schon eine Foodsoft habt, aber du etwas probieren möchtest, ohne in eurer Foodsoft etwas zu verändern oder kaputt zu machen, oder um Testdaten zu erzeugen, die in eurer Foodsoft nicht sichtbar sein sollen.
 
-# foodcoops .net
+# foodcoops.net
 - Link: https://foodcoops.net/demo/
 - Admin-Benutzer: "admin", Passwort: "secret"
 - normaler Benutzer: "member", Passwort: "secret"
 
-> Viele der angelegten Testdaten sind auf Englisch. Du kannst die Sprache für die Menüs und Überschriften  auf Deutsch umstellen.
+> Viele der angelegten Testdaten sind auf Englisch. Du kannst die Sprache für die Menüs und Überschriften auf Deutsch umstellen.
 {.is-info}
 
-
-# foodcoops .at
+# foodcoops.at
 
 - Link: https://app.foodcoops.at/demo/
 - Admin-Benutzer: "admin", Passwort: "secret"

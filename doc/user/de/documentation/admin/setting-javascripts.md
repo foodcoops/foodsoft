@@ -1,19 +1,17 @@
 ---
-title: Javascripts zur Anpassung von Foodsoft-Seiten
+title: JavaScripts zur Anpassung von Foodsoft-Seiten
 description: ''
 ---
 
-# Javascripts zur Anpassung von Foodsoft Seiten
-
-Unter *Einstellungen > Layout > Fußzeile* kann ein Javascrip eingegeben werden. Dieses Skript wird bei jeder Seite ausgeführt und kann dann die Seite anpassen. 
+Unter *Einstellungen > Layout > Fußzeile* kann ein JavaScript eingegeben werden. Dieses Skript wird bei jeder Seite ausgeführt und kann dann die Seite anpassen.
 
 ## Beispiele
-Hier ein paar Beispiele: 
+Hier ein paar Beispiele:
 - QR-Code und Bezeichnung der Bank der Foodcoop im Zahlungsreferenzrechner anzeigen
-- Bestellansicht: längere Notizen von Artikeln in Zeile darunter anzeigen
-- Rechnungnen Bilanz ausgeben
-- Unbezahlte Rechnungen: "Bezahlen" Checkbox deaktivieren für 0 € Rechnungen
-- Abholdatum Edit-Url für geschlossene Bestellungen 
+- Bestellansicht: längere Notizen von Artikeln in einer Zeile darunter anzeigen
+- Rechnungsbilanz ausgeben
+- Unbezahlte Rechnungen: Checkbox "Bezahlen" für Rechnungen über 0 € deaktivieren
+- Link zum Bearbeiten des Abholdatums für geschlossene Bestellungen
 
 ```javascript
 <script> 
@@ -252,7 +250,5 @@ if(href.includes("/orders/") || href.includes("file:///")) {
 > Die Skripts funktionieren zum Teil nur, wenn die Foodsoft auf Deutsch eingestellt ist. Eine Anpassung auf andere Sprachen sollte bei Bedarf leicht möglich sein.
 {.is-warning}
 
-
-
 ## Links
-- IG Foodcoops Forum: [Foodsoft anpassen mit custom HTML, CSS und Javascript](https://forum.foodcoops.at/t/tipp-foodsoft-anpassen-mit-custom-html-css-und-javascript-z-b-icon-setzen/8732)
+- IG Foodcoops Forum: [Foodsoft anpassen mit custom HTML, CSS und JavaScript](https://forum.foodcoops.at/t/tipp-foodsoft-anpassen-mit-custom-html-css-und-javascript-z-b-icon-setzen/8732)

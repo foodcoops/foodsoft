@@ -5,32 +5,29 @@ description: >-
   "Administration")
 ---
 
-# BenutzerInnen, Bestell-, Arbeits- und Nachrichtengruppen
+# Benutzerinnen, Bestell-, Arbeits- und Nachrichtengruppen
 
 Siehe [Benutzerinnenverwaltung](/de/documentation/admin/users).
 
-# E-Mail Probleme
+# E-Mail-Probleme
 
-Wenn Emails an Mitglieder oder Lierantinnen nicht zugestellt werden können, legt die Foodsoft hier einen Eintrag an. 
+Wenn E-Mails an Mitglieder oder Lieferantinnen nicht zugestellt werden können, legt die Foodsoft hier einen Eintrag an.
 
 # Finanzen
-
 
 ## Kontotransaktionsklassen und -typen
 
 > Hier fehlt noch ein Text.
-> {.is-danger}
+{.is-danger}
 
-Siehe auch  [Konten](/de/documentation/admin/finances/accounts).
-
+Siehe auch [Konten](/de/documentation/admin/finances/accounts).
 
 ## Bankkonten und Gateways
 
 > Hier fehlt noch ein Text.
-> {.is-danger}
+{.is-danger}
 
 Siehe auch [Bankkonto](/de/documentation/admin/finances/bank-accounts).
-
 
 # Links
 
@@ -39,6 +36,7 @@ Links im Foodsoft-Menü "Links" verwalten.
 ![links-menue.png](/uploads-de/admin-settings-links-menue.png)
 
 ## Beispiel
+
 ![admin_settings_links-example.png](/uploads-de/admin-settings-links-example.png)
 
 # Einstellungen
@@ -57,7 +55,6 @@ Links im Foodsoft-Menü "Links" verwalten.
 - Telefon
 - Webseite
 
-
 ## Finanzen
 
 - Foodcoop Marge
@@ -68,10 +65,9 @@ Links im Foodsoft-Menü "Links" verwalten.
 - IBAN verwenden
 - Selbstbedienung verwenden
 - Bestellschema
-- Kistenauffüllen 
+- Kistenauffüllen
 - Bestellschluss
 - Kistenauffüllphase
-
 
 ## Aufgaben
 
@@ -87,18 +83,16 @@ Links im Foodsoft-Menü "Links" verwalten.
 - Mailingliste
 - Mailingliste anmelden
 
-
 ## Layout
 
-- Fußzeile Webseite - hier können auch [Javascripts eingefügt werden, die Seiteninhalte anpassen](/de/documentation/admin/setting-javascripts). 
+- Fußzeile Webseite - hier können auch [JavaScripts eingefügt werden, die Seiteninhalte anpassen](/de/documentation/admin/setting-javascripts).
 - Angepasstes CSS
 - PDF-Dokumente
-  - Schriftgrösse
+  - Schriftgröße
   - Seitenformat
   - Seitenwechsel
   - Jede Bestellgruppe auf eine eigene Seite bringen
   - Jeden Artikel auf eine eigene Seite bringen
- 
 
 ## Sprache
 
@@ -106,12 +100,12 @@ Links im Foodsoft-Menü "Links" verwalten.
 - Browsersprache ignorieren
 - Zeitzone
 - Währung
-  - Leerzeichen hinzufügen 
+  - Leerzeichen hinzufügen
 
 ## Sicherheit
 
-- Zugriff auf: jedes Mitglied der Foodcoop hat automatisch Zugriff auf folgende Bereiche. Siehe Berechtigungen
-- Api Titl:e de.config.keys.api\_key
+- Zugriff auf: Jedes Mitglied der Foodcoop hat automatisch Zugriff auf folgende Bereiche, siehe [Berechtigungen](/de/documentation/admin/users#berechtigungen)
+- API-Schlüssel
 
 ## Sonstiges
 
@@ -119,7 +113,7 @@ Links im Foodsoft-Menü "Links" verwalten.
 - Wiki verwenden
 - Benutzernamen verwenden
 - Bestelltoleranz maximal ausnutzen, um möglichst große Mengen zu bestellen
-- Verteilungs-Strategie
+- Verteilungsstrategie
 - Einladungen deaktivieren
 - URL Dokumentation
 - Code für Websiteanalysetool
@@ -129,18 +123,15 @@ Links im Foodsoft-Menü "Links" verwalten.
 
 ## Liste
 
-Alle Einstellungen gemeinsam in einer Liste dargestellt
-
+Alle Einstellungen gemeinsam in einer Liste dargestellt.
 
 ## Apps
-
 
 # Login- und Startseite
 
 ## Adaptierung der Foodsoft-Loginseite
 
-Die Login-Seite der Foodsoft kann individuell an deine Foodsoft angepast werden, indem du eine Wiki-Seite mit dem Titel **Public\_frontpage** erstellst. Der Inhalt dieser Wiki-Seite könnte z.B. sein:
-
+Die Login-Seite der Foodsoft kann individuell an deine Foodcoop angepasst werden, indem du eine Wiki-Seite mit dem Titel **Public\_frontpage** erstellst. Der Inhalt dieser Wiki-Seite könnte z.B. sein:
 
 ```
 === Foodcoop XY ===
@@ -151,16 +142,18 @@ zu unserer Foodsoft zu erhalten.
 Der Zugang ist nur für Mitglieder der Foodcoop XY möglich. 
 
 Wenn du noch kein Mitglied bist, kannst du über 
-...(Weblink)... Probemitglied werden  und damit einen Zugang bekommen.
+...(Weblink)... Probemitglied werden und damit einen Zugang bekommen.
 ```
+
 ## Adaptierung des Dashboards (Startseite)
 
-Erstelle eine Wiki-Seite mit dem Titel **Dashboard**, die als erster Block am Dashboard angezeigt wird. 
+Erstelle eine Wiki-Seite mit dem Titel **Dashboard**, die als erster Block am Dashboard angezeigt wird.
 
-Damit diese Wiki-Seite leichter aufgefunden und bearbeitet werden kann, kannst du am Ende der Seite z.B. folgenden Text einfügen (bitte Link entsprechend deiner Foodcoop anpasssen): 
+Damit diese Wiki-Seite leichter aufgefunden und bearbeitet werden kann, kannst du am Ende der Seite z.B. folgenden Text einfügen (bitte Link entsprechend deiner Foodcoop anpassen):
 
 ```
 <p style="font-size:8px">
 ''Text veränderbar über die Wiki-Seite 
 [https://app.foodcoops.at/...(foodcoop name).../wiki/Dashboard Dashboard]''
 </p>
+```

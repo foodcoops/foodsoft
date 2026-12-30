@@ -8,13 +8,12 @@ description: >-
 
 # Übersicht
 
-Menü *Adminstration > Übersicht*
+Menü *Administration > Übersicht*
 
 ## Neueste Benutzer/innen
 
 > Hier fehlt noch ein Text.
 {.is-danger}
-
 
 ## Neueste Gruppen
 
@@ -25,22 +24,19 @@ Menü *Adminstration > Übersicht*
 
 Menü *Administration > Benutzer/innen*
 
-## Liste anzeigen: Benutzer/innen verwalten 
-
+## Liste anzeigen: Benutzer/innen verwalten
 
 > Hier fehlen noch Beschreibungen.
 {.is-danger}
 
+### Name
 
+### E-Mail
+Die Benutzerin meldet sich mit ihrer E-Mail-Adresse und ihrem Passwort in der Foodsoft an, solange die [Einstellung](/de/documentation/admin/settings) *Benutzernamen verwenden* inaktiv ist. Weiters wird die E-Mail-Adresse für das Versenden von Foodsoft-Nachrichten per E-Mail verwendet (siehe [Profileinstellungen: Benachrichtigungen](/de/documentation/usage/profile-ordergroup), [Nachrichten](/de/documentation/usage/communication)).
 
-### Name 	
+### Zugriff auf
 
-### E-Mail 	
-Die Benutzerin meldet sich mit ihrer Emailadresse und Passwort in der Foodosft an, solange die [Einstellung](/de/documentation/admin/settings) *Benutzernamen verwenden* inaktiv ist. Weiters wird die Emailadresse für das Versenden von Foodsoft Nachrichten per Email verwendet (siehe [Profileinstellungen: Benachrichtigungen](/de/documentation/usage/profile-ordergroup), [Nachrichten](/de/documentation/usage/communication)). 
-
-### Zugriff auf 	
-
-### Letzte Aktivität 	
+### Letzte Aktivität
 
 ### Aktionen
 
@@ -49,15 +45,14 @@ Die Benutzerin meldet sich mit ihrer Emailadresse und Passwort in der Foodosft a
 
 ### Suchfeld
 
-Zeige nur Benutzerinnen, deren Name den eingegenen Text enthält. 
+Zeige nur Benutzerinnen, deren Name den eingegebenen Text enthält.
 
-> Ermöglich keine Suche nach Emailadressen oder Bestellgruppen.
+> Ermöglicht keine Suche nach E-Mail-Adressen oder Bestellgruppen.
 {.is-warning}
-
 
 ### Gelöschte Benutzer anzeigen
 
-> Hier fehlen noch eine Beschreibung.
+> Hier fehlt noch eine Beschreibung.
 {.is-danger}
 
 ## Neue/n Benutzer/in anlegen
@@ -76,16 +71,15 @@ Auf Name der Benutzerin klicken.
 - Name
 - E-Mail
 - Telefon
-- Letzter login
+- Letzter Login
 - Letzte Aktivität
 - **Zugriff auf**: Berechtigungen, die das Mitglied aufgrund seiner Arbeitsgruppen-Mitgliedschaft hat (siehe Abschnitt Berechtigungen).
 
 ### Einstellungen (grauer Kasten)
 
-- Sprache 	
-- Telefon ist für Mitglieder sichtbar. 	
-- E-Mail ist für Mitglieder sichtbar. 	
-
+- Sprache
+- Telefon ist für Mitglieder sichtbar.
+- E-Mail ist für Mitglieder sichtbar.
 
 ### Gruppenabos
 
@@ -96,7 +90,7 @@ Auf Name der Benutzerin klicken.
   - **Bearbeiten** (siehe unten)
   - **Löschen** (siehe unten)
   - **[Nachricht senden](/de/documentation/usage/communication)**
-  - **Als anderer Benutzer anmelden**: Als diese Benutzerin anmelden. So kannst du dich als Administratorin in die Rolle der Benutzerin versetzen, als ob du dich mit ihrem Benutzernamen und Passwort in der Foodosft angemeldet hättest. Zum Beenden aus der Foodsoft abmelden und als Admin neu anmelden.
+  - **Als anderer Benutzer anmelden**: Als diese Benutzerin anmelden. So kannst du dich als Administratorin in die Rolle der Benutzerin versetzen, als ob du dich mit ihrem Benutzernamen und Passwort in der Foodsoft angemeldet hättest. Zum Beenden aus der Foodsoft abmelden und als Admin neu anmelden.
 
 ## Benutzerin bearbeiten
 
@@ -107,36 +101,33 @@ Spalte Aktionen *Bearbeiten* klicken, oder *Details anzeigen (auf Name klicken) 
 
 ## Passwort vergessen
 
-Es ist auch für Foodsoft Administratorinnen nicht möglich, die Passwörter von Benutzerinnen nachzusehen, wenn diese es vergessen haben (außer die Administratorin hat es selbst vergeben und kann sich noch erinnern), da die Passwörter in der Foodsoft nur verschlüsselt abgelegt sind. Administratorinnen können in so einem Fall nur das **Passwort neu setzen**.
-
+Es ist auch für Foodsoft-Administratorinnen nicht möglich, die Passwörter von Benutzerinnen nachzusehen, wenn diese sie vergessen haben (außer die Administratorin hat das Passwort selbst vergeben und kann sich noch erinnern), da die Passwörter in der Foodsoft nur verschlüsselt abgelegt sind. Administratorinnen können in so einem Fall nur das **Passwort neu setzen**.
 
 ## Benutzerin löschen
 
 > Hier fehlt noch eine Beschreibung.
 {.is-danger}
 
-## CSV Export
-Liste aller Benutzerinnen in  [CSV-Tabellenformat](/de/documentation/admin/lists) exportieren.
-
+## CSV-Export
+Liste aller Benutzerinnen im [CSV-Tabellenformat](/de/documentation/admin/lists) exportieren.
 
 # Bestellgruppen
-
 
 ## Bestellgruppe erstellen und bearbeiten
 
 > Hier fehlt noch ein Text.
 {.is-danger}
 
-**Mitgliedsbeitrag**: negative Zahl eingeben. Siehe eigener Abschnitt “Mitgliedsbeiträge”.
+**Mitgliedsbeitrag**: negative Zahl eingeben. Siehe eigener Abschnitt „Mitgliedsbeiträge“.
 
 **Pausieren von/bis**: hat nur Notiz-Charakter, d.h. es kann jeweils ein Datum eingegeben werden, es verändert sich dadurch aber nichts für das Mitglied (z.B. kann das Mitglied auch in der Pause Guthaben aufladen und bestellen, und es wird ihm ein Mitgliedsbeitrag verrechnet, wenn dieser nicht während der Pause händisch auf 0 gesetzt wird).
 
-### Mitglieder entfernen aus Bestellgruppe: 
+### Mitglieder aus Bestellgruppe entfernen
 1. Benutzername(n) notieren
-2. Benutzer aus Bestellgruppe entfernen 
+2. Benutzer aus Bestellgruppe entfernen
 3. Notierte Benutzer löschen
 
-## Bestellgruppe Details anzeigen
+## Bestellgruppe: Details anzeigen
 
 Über
 - Administration > Bestellgruppen > Name der Bestellgruppe
@@ -146,7 +137,7 @@ Es werden nur die folgenden Infos angezeigt:
 - Beschreibung:
 - Kontakt:
 - Adresse:
-- Mitglieder: ohne Verlinkung zu den einzelnen Mitgliedern. Diese müssen über *Adminstration > Benutzer/innen* aufgerufen werden.
+- Mitglieder: ohne Verlinkung zu den einzelnen Mitgliedern. Diese müssen über *Administration > Benutzer/innen* aufgerufen werden.
 
 Die Felder *Mitgliedsbeitrag* und *(Letzte) Pause* werden nur unter *Bearbeiten* angezeigt.
 
@@ -155,41 +146,38 @@ Mögliche Aktionen:
 - Löschen (siehe unten)
 - [Nachricht senden](/de/documentation/usage/communication)
 
-
 ## Bestellgruppe löschen
 
-> Besser nicht löschen, wenn du dir nicht sicher bist - es gibt keine Undo-Funktion! 
+> Besser nicht löschen, wenn du dir nicht sicher bist - es gibt keine Undo-Funktion!
 {.is-danger}
 
-> Hier fehlt noch ein Text. 
+> Hier fehlt noch ein Text.
 {.is-danger}
 
-Kontoauszug und Kontostand einer gelöschten Bestellgruppe anzeigen:
-siehe [*Finanzen > Kontostand abfragen*](/de/documentation/admin/finances/accounts).
+Kontoauszug und Kontostand einer gelöschten Bestellgruppe anzeigen: siehe [*Finanzen > Kontostand abfragen*](/de/documentation/admin/finances/accounts).
 
 # Berechtigungen
 
 ## Berechtigungen setzen
 
-Berechtigungen können entweder über *Adminstration \> Arbeitsgruppen* oder pauschal für alle Mitglieder über *Administration \> Einstellungen \> Sicherheit \> Zugriff auf* gesetzt werden. Es ist nicht möglich, Berechtigungen nur für einzelne Mitglieder zu setzen, sondern es ist immer erforderlich, eine Arbeitsgruppe anzulegen, dieser Berechtigungen zu vergeben, und anschließend dieser Arbeitsgruppe Mitglieder zuzuweisen. Eine Arbeitsgruppe kann kein, eines oder beliebig viele Mitglieder enthalten. Mitglieder können in beliebig vielen Arbeitsgruppen Mitglied sein. Beispiele siehe ...
+Berechtigungen können entweder über *Administration \> Arbeitsgruppen* oder pauschal für alle Mitglieder über *Administration \> Einstellungen \> Sicherheit \> Zugriff auf* gesetzt werden. Es ist nicht möglich, Berechtigungen nur für einzelne Mitglieder zu setzen, sondern es ist immer erforderlich, eine Arbeitsgruppe anzulegen, dieser Berechtigungen zu geben und ihr anschließend Mitglieder zuzuweisen. Eine Arbeitsgruppe kann kein, ein oder beliebig viele Mitglieder enthalten. Mitglieder können in beliebig vielen Arbeitsgruppen Mitglied sein. Beispiele siehe ...
 
 ## Berechtigungen anzeigen
 
-- *Adminstration \> Arbeitsgruppen \> Arbeitsgruppe* auswählen, um Mitglieder anzuzeigen
-- *Adminstration \> Benutzer/innen*: für jede Benutzerin werden die Berechtigungen durch entsprechende Symbole angezeigt. Für die Bedeutung der Symbole mit der Maus über das Symbol fahren, es wird der entsprechene Text eingeblendet.
+- *Administration \> Arbeitsgruppen \> Arbeitsgruppe* auswählen, um Mitglieder anzuzeigen
+- *Administration \> Benutzer/innen*: für jede Benutzerin werden die Berechtigungen durch entsprechende Symbole angezeigt. Für die Bedeutung der Symbole mit der Maus über das Symbol fahren, es wird der entsprechende Text eingeblendet.
 
 ## Arten von Berechtigungen
 
 ### Lieferanten
 
-Menü *Artikel* wird angezeigt, kann Lieferanten, Lager und Lagerartikel einsehen und bearbeiten, jedoch nicht die Artikel der Lieferanten einsehen: Link auf Artikel bei Lieferanten scheint zwar auf, aber beim Anklicken kommt Hinweis: keine Berechtigung
+Menü *Artikel* wird angezeigt, kann Lieferanten, Lager und Lagerartikel einsehen und bearbeiten, jedoch nicht die Artikel der Lieferanten einsehen: Link auf Artikel bei Lieferanten scheint zwar auf, aber beim Anklicken kommt der Hinweis, dass die Berechtigung fehlt.
 
 ### Artikeldatenbank (Artikel)
 
 Wird als Berechtigung „Artikel“ angezeigt, beim Einstellen heißt die Berechtigung „Artikeldatenbank“. Menü *Artikel* wird angezeigt, alle Unterpunkte können eingesehen und bearbeitet werden, auch *Lieferanten* (schließt Berechtigung Lieferanten mit ein).
 
 ...
-
 
 ### Bestellverwaltung (Bestellung)
 
@@ -201,22 +189,20 @@ Achtung, für das Anlegen einer Lagerbestellung ist zumindest die Berechtigung �
 
 ### Abholtage
 
-Mitglieder mit Abholtage Berechtigung können im Menü *Bestellungen > Abholtage* sehen. Dort können sie bei der jeweiligen Bestellung auf  *Download* drücken und z.B. Gruppen PDF wählen. 
+Mitglieder mit der Berechtigung „Abholtage“ sehen den Menüpunkt *Bestellungen > Abholtage*. Dort können sie bei der jeweiligen Bestellung auf *Download* drücken und z.B. *Gruppen PDF* wählen.
 
 Freischalten der Funktion Abholtage:
-- Es gibt unter *Administration > Arbeitsgruppen* die Möglichkeit, einer oder mehreren Arbeitsgruppen die Berechtigung Abholtage zu erteilen.  
-- Alternativ kann die Berechtigung über *Administration > Einstellungen > Sicherheit > Jedes Mitglied der Foodcoop hat automatisch Zugriff auf folgende Bereiche* die Berechtigung "Abholtage" auch pauschal für alle Mitglieder gesetzt werden.
-
+- Es gibt unter *Administration > Arbeitsgruppen* die Möglichkeit, einer oder mehreren Arbeitsgruppen die Berechtigung „Abholtage“ zu erteilen.
+- Alternativ kann die Berechtigung über *Administration > Einstellungen > Sicherheit > Jedes Mitglied der Foodcoop hat automatisch Zugriff auf folgende Bereiche* auch pauschal für alle Mitglieder gesetzt werden.
 
 ### Finanzen
 
 Zeigt das gesamte Menü *Finanzen* an, schließt das Untermenü *Rechnungen* mit ein.
 
 Berechtigt zu:
-- Foodsoft Transaktionen erstellen
+- Foodsoft-Transaktionen erstellen
 - Importiertes Bankkonto anzeigen
 - Bestellungen abrechnen
-
 
 ### Rechnungen
 
@@ -231,7 +217,7 @@ Zeigt das Menü „Administration“ an.
 Berechtigt zu:
 - Mitgliederverwaltung
   - Mitglieder anlegen und löschen
-  - Mitglieder Telefon und Emaildaten unter Foodcoop \> Mitglieder anzeigen, auch wenn diese in ihrem Profil unter Privatsphäre „sichtbar“ nicht angewählt haben
+  - Telefonnummern und E-Mail-Adressen der Mitglieder unter *Foodcoop \> Mitglieder* anzeigen, auch wenn diese in ihrem Profil unter Privatsphäre „sichtbar“ nicht angewählt haben
   - Bestellgruppen anlegen und löschen
   - Arbeitsgruppen anlegen und bearbeiten
   - Nachrichtengruppen anlegen und bearbeiten
@@ -239,44 +225,41 @@ Berechtigt zu:
 - Einstellungen in der Foodsoft vornehmen
   - Finanzen: Transaktionsklassen und -typen erstellen und bearbeiten
   - Links
-  - Einstellungen: 
+  - Einstellungen
 
-> Dieses Berechtigung sollte aufgeteilt werden in „Mitgliederverwaltung“ und „Einstellungen“, siehe auch: [https://github.com/foodcoops/foodsoft/issues/825](https://github.com/foodcoops/foodsoft/issues/825)
+> Diese Berechtigung sollte aufgeteilt werden in „Mitgliederverwaltung“ und „Einstellungen“, siehe auch: [https://github.com/foodcoops/foodsoft/issues/825](https://github.com/foodcoops/foodsoft/issues/825)
 {.is-danger}
 
-
 ## Beispiele für typische Aufgaben und Berechtigungen
-- Regelmäßig wiederkehrende **Bestellungen anlegen**: 
-  - Bestellungen 
+- Regelmäßig wiederkehrende **Bestellungen anlegen**:
+  - Bestellungen
   - Für Lagerbestellungen: Lieferanten oder Artikeldatenbank
-- **Lieferantinnen Betreuung** durch FC Mitglieder: Lieferantin und Artikel anlegen/aktualisieren, Bestellungen anlegen und annehmen (anpassen an tatsächlich gelieferte Mengen), Rechnungen der Lieferantin in die Foodsoft eingeben
-  - Lieferanten, Artikel, Bestellung, Abholtage, Rechnungen 
-- **Produzentinnen**, die selber Zugriff auf die Foodsoft haben sollen, um dort ihre Artikel zu aktualisieren und Bestellungen anzulegen: 
+- **Betreuung von Lieferantinnen** durch FC-Mitglieder: Lieferantin und Artikel anlegen/aktualisieren, Bestellungen anlegen und annehmen (anpassen an tatsächlich gelieferte Mengen), Rechnungen der Lieferantin in die Foodsoft eingeben
+  - Lieferanten, Artikel, Bestellung, Abholtage, Rechnungen
+- **Produzentinnen**, die selber Zugriff auf die Foodsoft haben sollen, um dort ihre Artikel zu aktualisieren und Bestellungen anzulegen:
   - Lieferanten, Artikel, Bestellung
 - **Bestellungen abrechnen**: Bestellungen anpassen an tatsächlich gelieferte Mengen, Ausgleichstransaktionen bei abweichenden Gewichten/Preisen
   - Finanzen
-- **Mitglieder Betreuung**
+- **Mitgliederbetreuung**
   - Administration: Mitglieder und Bestellgruppen anlegen und verwalten
   - Finanzen: Guthaben manuell aufladen bei Neumitgliedern, Guthaben entleeren bei Austritten, Mitgliedsbeiträge abbuchen
-- **Finanzteam** mit Zugriff aus Foodcoop-Bankkonto
-  - Finanzen: Bankkontodaten importieren, Rechnungen bezahlen,
-        manuelle Transkationen Guthaben Bestellgruppen 
+- **Finanzteam** mit Zugriff auf das Foodcoop-Bankkonto
+  - Finanzen: Bankkontodaten importieren, Rechnungen bezahlen, manuelle Transaktionen für das Guthaben von Bestellgruppen
 
 # Arbeitsgruppen
 
-- Mitglieder zu Arbeitsgruppen können nur durch Administratorinnen hinzugefügt werden. 
-- Mitglieder können selbständig Arbeitsgruppen verlassen ([Profil](/de/documentation/usage/profile-ordergroup))
+- Mitglieder können nur durch Administratorinnen zu Arbeitsgruppen hinzugefügt werden
+- Mitglieder können selbstständig Arbeitsgruppen verlassen ([Profil](/de/documentation/usage/profile-ordergroup))
 - Benutzerrechte (Berechtigungen) können nur für Arbeitsgruppen vergeben werden
-- [Nachrichten](/de/documentation/usage/communication) Verfassen an Mitglieder möglich
+- Verfassen von [Nachrichten](/de/documentation/usage/communication) an die Mitglieder möglich
 
 > Hier fehlt noch ein Text.
 {.is-danger}
 
-
 # Nachrichtengruppen
 
-- Mitglieder können selbständig Arbeitsgruppen beitreten und sie verlassen unter [*Foodcoop > Nachrichten > Nachrichtengruppen beitreten*](/de/documentation/usage/communication)
-- [Nachrichten](/de/documentation/usage/communication) Verfassen an Mitglieder möglich
+- Mitglieder können selbstständig Nachrichtengruppen beitreten und sie verlassen unter [*Foodcoop > Nachrichten > Nachrichtengruppen beitreten*](/de/documentation/usage/communication)
+- Verfassen von [Nachrichten](/de/documentation/usage/communication) an die Mitglieder möglich
 
 > Hier fehlt noch ein Text.
 {.is-danger}
