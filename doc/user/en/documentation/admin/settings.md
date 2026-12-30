@@ -33,11 +33,11 @@ See also [Bank account](/en/documentation/admin/finances/bank-accounts).
 
 Manage the links in the Foodsoft menu "Links".
 
-![The menu "Links"](/uploads-de/admin-settings-links-menue.png)
+![The menu "Links"](/uploads-en/admin-settings-links-menue.png)
 
 ## Example
 
-![Example of links](/uploads-de/admin-settings-links-example.png)
+![Example of links](/uploads-en/admin-settings-links-example.png)
 
 # Configuration
 

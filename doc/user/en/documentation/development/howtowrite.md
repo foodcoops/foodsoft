@@ -150,7 +150,7 @@ Use gender-neutral terms, and "they" for individual people. Example: *The user c
 
 ## Folder and file names
 
-- Please put images only in the folder `doc/user/public/uploads-de/`
+- Please put images in the folder of the language, so `doc/user/public/uploads-en/` for English pages. A picture has the same file name in every language.
 - File name: `folder-subfolder-page-image.png` or `.jpg`, in lower case and with hyphens
 
 Examples:
@@ -160,7 +160,7 @@ Examples:
 This is how you insert an image in a page, with a maximum width if necessary:
 
 ```md
-![Creating an order](/uploads-de/admin-orders-bestellung-anlegen-endaktion.png){width=400}
+![Creating an order](/uploads-en/admin-orders-bestellung-anlegen-endaktion.png){width=400}
 ```
 
 ## Foodsoft screenshots

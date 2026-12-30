@@ -18,7 +18,7 @@ See "Editing a supplier" for more information.
 > Since a supplier is difficult to delete again (see below), please only create suppliers if you really need them. To try things out, it is best to use a [Foodsoft demo version](/en/documentation/admin/foodsoft-demo).
 {.is-warning}
 
-![New supplier](/uploads-de/admin-suppliers-lieferantin-neu.png)
+![New supplier](/uploads-en/admin-suppliers-lieferantin-neu.png)
 
 ## Editing a supplier
 
@@ -211,7 +211,7 @@ You can use the supplier's number, choose your own or leave it empty. It is a te
 1. Click "New article"
 1. See "Editing articles" for more information
 
-![New article](/uploads-de/admin-suppliers-neuer-artikel.png)
+![New article](/uploads-en/admin-suppliers-neuer-artikel.png)
 
 If the window isn't high enough, scroll down to the other fields.
 
@@ -227,7 +227,7 @@ If the window isn't high enough, scroll down to the other fields.
 1. Click the supplier's name and then "Articles", or directly "articles" in the corresponding row
 1. Click "Edit" in the row of the article
 
-![Editing an article](/uploads-de/admin-suppliers-prod-artikel-bearbeiten.png)
+![Editing an article](/uploads-en/admin-suppliers-prod-artikel-bearbeiten.png)
 
 In the list, *Unit* is what the members order, and *Sup. unit* is what you order from the supplier. The net price applies to the supplier unit, so in this case to the crate.
 
@@ -270,7 +270,7 @@ You can upload spreadsheets in .xlsx, .xls, .ods or .csv format. Only the first 
 > Spreadsheets from Foodsoft 4 have different columns and can no longer be uploaded. [Export](#exporting-articles) the articles again.
 {.is-warning}
 
-![Page for uploading articles](/uploads-de/admin-suppliers-artikel-hochladen.png)
+![Page for uploading articles](/uploads-en/admin-suppliers-artikel-hochladen.png)
 
 ### Preparing the spreadsheet
 
@@ -379,7 +379,7 @@ Categories
 
 The order list then looks like this, for example (displayed categories: preserves, vinegar and vegetables):
 
-![Order with categories](/uploads-de/admin-suppliers-bestellung-kategorien.png)
+![Order with categories](/uploads-en/admin-suppliers-bestellung-kategorien.png)
 
 ### Example: wine supplier
 - Red wine

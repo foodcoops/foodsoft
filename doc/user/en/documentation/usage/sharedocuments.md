@@ -66,11 +66,11 @@ Wiki pages consist only of text, but certain combinations of characters format t
 > Tip: Use headings and lists with links to create a kind of table of contents of the wiki on the home page.
 {.is-info}
 
-![Source text of a wiki page](/uploads-de/usage-sharedocuments-wiki-example1-source.png)
+![Source text of a wiki page](/uploads-en/usage-sharedocuments-wiki-example1-source.png)
 
 This is displayed as:
 
-![Displayed wiki page](/uploads-de/usage-sharedocuments-wiki-example1-result.png)
+![Displayed wiki page](/uploads-en/usage-sharedocuments-wiki-example1-result.png)
 
 ## Creating a new wiki page
 

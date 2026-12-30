@@ -13,11 +13,11 @@ Most foodcoops only work because their members help voluntarily and without pay.
 
 If your foodcoop uses this function, you can find a list of the current tasks in Foodsoft [on the dashboard under *Open tasks*](/en/documentation/usage/navigation):
 
-![Open tasks](/uploads-de/usage-tasks-cooperate-aufgaben-offen.png)
+![Open tasks](/uploads-en/usage-tasks-cooperate-aufgaben-offen.png)
 
 and there under *Show all tasks*, or in the menu [Foodcoop \> Tasks](/en/documentation/usage/navigation):
 
-![List of tasks](/uploads-de/usage-tasks-cooperate-aufgaben1.png)
+![List of tasks](/uploads-en/usage-tasks-cooperate-aufgaben1.png)
 
 ## Accepting a task
 
@@ -51,7 +51,7 @@ Did you sign up for a task by mistake, for example, and would like to remove you
 1. Under **Responsible users**, remove your name from the list by clicking the x to the right of your name or ordergroup
 1. Save with "Update Task"
 
-![Editing a task](/uploads-de/usage-tasks-cooperate-aufgabe2.png)
+![Editing a task](/uploads-en/usage-tasks-cooperate-aufgabe2.png)
 
 ## Creating a task yourself
 

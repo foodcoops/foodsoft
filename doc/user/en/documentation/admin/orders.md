@@ -21,7 +21,7 @@ Orders usually go through the following stages, and can mostly only move forward
 
 The following sketch shows this life cycle. The blue arrow in the middle is the time axis:
 
-![Life cycle of an order](/uploads-de/admin-orders-bestellung.png){width=400}
+![Life cycle of an order](/uploads-en/admin-orders-bestellung.png){width=400}
 
 The following table shows what happens or is possible at which stage of the order.
 
@@ -66,7 +66,7 @@ There are two types of orders, which are created in different places:
    - optional: (in addition to the ordergroups) the foodcoop orders articles for the stock from the supplier: "restocking order"
 - The foodcoop members (ordergroups) order from the stock: "stock order"
 
-![Types of orders](/uploads-de/admin-orders-lagerbestellung3.png){width=400}
+![Types of orders](/uploads-en/admin-orders-lagerbestellung3.png){width=400}
 
 > In German, both a stock order and a restocking order used to be called "Lagerbestellung". You may still come across this in older texts.
 {.is-info}
@@ -75,7 +75,7 @@ There are two types of orders, which are created in different places:
 
 To create an order from a supplier: **Orders > Order management > Create new order** > choose the supplier (requires the permission Orders)
 
-![Creating an order](/uploads-de/admin-orders-bestellung-anlegen1.png)
+![Creating an order](/uploads-en/admin-orders-bestellung-anlegen1.png)
 
 > *Copy* saves you work with regular orders. However, only the articles of the copied order are included at first.
 {.is-info}
@@ -88,11 +88,11 @@ To create an order from a supplier: **Orders > Order management > Create new ord
 To create an order for foodcoop members from the foodcoop's [stock](/en/documentation/admin/storage):
 **Articles > Stock > Put stock order online** (requires the permission Suppliers or Article database)
 
-![Creating a stock order](/uploads-de/admin-orders-lagerbestellung.png)
+![Creating a stock order](/uploads-en/admin-orders-lagerbestellung.png)
 
 ## Details of the order
 
-![Details of a new order](/uploads-de/admin-orders-neu-details.png)
+![Details of a new order](/uploads-en/admin-orders-neu-details.png)
 
 ### Order period: "Starts at", "Ends at"
 
@@ -111,7 +111,7 @@ The pickup date is important if you create pickup lists with the function *Order
 
 ### End action: options for what happens when the order ends
 
-![End action](/uploads-de/admin-orders-bestellung-anlegen-endaktion.png)
+![End action](/uploads-en/admin-orders-bestellung-anlegen-endaktion.png)
 
 - **No automatic action:** the order stays open. This makes sense if a minimum order value should be reached and you want to wait with the order until it is. Or if it isn't clear when exactly the delivery will arrive (pickup date unknown).
 - **Close the order**: the order is closed automatically and can't be reopened after that.
@@ -125,7 +125,7 @@ The pickup date is important if you create pickup lists with the function *Order
 
 Comment on the order, which is displayed to the members when they order.
 
-![Note of a new order](/uploads-de/admin-orders-neu-details-notiz.png)
+![Note of a new order](/uploads-en/admin-orders-neu-details-notiz.png)
 
 ### Choosing articles for the order
 
@@ -169,7 +169,7 @@ You can view the last 10 orders from a supplier under *Articles > supplier > Rec
 
 ## Details of an order
 
-![A closed order](/uploads-de/admin-orders-anzeigen.png)
+![A closed order](/uploads-en/admin-orders-anzeigen.png)
 
 ### Default view: overview of articles
 The supplier's complete article list is displayed. Articles that weren't ordered are grey. Ordered articles are green, with the amount that the members ordered in total and the full packs that are ordered from the supplier as a result.
@@ -184,7 +184,7 @@ There is a heading for each article (if at least 1 unit was ordered), followed b
 
 In addition to the members' orders, you can add a restocking order (the foodcoop orders from the supplier to fill up its stock) to an order from a supplier, on the page with the details of the order, as long as the order is still open. These articles are then also on the order list for the supplier, but not in the settlement and when receiving the order(?). When the articles have been delivered, you also have to create a separate delivery to the stock for them, so that they are added to the stock. For the invoice, you then have to specify both the order and the (stock) delivery.
 
-![Restocking order](/uploads-de/admin-orders-lagerbestellung2.png)
+![Restocking order](/uploads-en/admin-orders-lagerbestellung2.png)
 
 # Closing an order
 
@@ -216,7 +216,7 @@ But this only really makes sense for changing or adding the **pickup date**.
 > There is a workaround that adds the corresponding links: [JavaScripts for adapting Foodsoft pages](/en/documentation/admin/setting-javascripts)
 {.is-success}
 
-![Links for editing the pickup date](/uploads-de/admin-orders-pickup-links.png)
+![Links for editing the pickup date](/uploads-en/admin-orders-pickup-links.png)
 
 # Order lists for suppliers
 
@@ -264,13 +264,13 @@ The email contains:
 
 ## Example of the fax PDF
 
-![Downloading an order list](/uploads-de/admin-orders-bestellung-download.png)
+![Downloading an order list](/uploads-en/admin-orders-bestellung-download.png)
 
 The list contains the order number, amount, unit, name, price per unit and sum. In this example, the articles have no order numbers, so the first column is missing.
 
 > The supplier prints this list and notes on it by hand how much was actually delivered if there are any differences. This way, the order list becomes the delivery note and comes back to the foodcoop with the delivery.
 
-![Fax PDF](/uploads-de/admin-orders-faxpdf.png)
+![Fax PDF](/uploads-en/admin-orders-faxpdf.png)
 
 > The articles are sorted alphabetically by name. Unlike in the lists for ordering, they aren't sorted by category. Watch out for similar products in different categories, e.g. lettuce (category vegetables) and lettuce (category plants).
 {.is-warning}
@@ -293,23 +293,23 @@ In a group PDF, the ordered articles are grouped by ordergroup. This list is ide
 
 The amounts are in the unit [used for billing](/en/documentation/admin/article-units#billed-by). The same applies to the article PDF.
 
-![Group PDF](/uploads-de/admin-orders-gruppenpdf.png)
+![Group PDF](/uploads-en/admin-orders-gruppenpdf.png)
 
 ## Article PDF
 In an article PDF, the orders are grouped by article. This list is ideal for dividing the articles among the members.
 
-![Article PDF](/uploads-de/admin-orders-artikelpdf.png)
+![Article PDF](/uploads-en/admin-orders-artikelpdf.png)
 
 ## Matrix PDF
 
 The matrix combines the group and article views in a single table, with one row for each article and one column for each ordergroup. The cells contain the ordered amounts. In addition to the matrix, there is also an *Article overview*.
 
-![Matrix PDF](/uploads-de/admin-orders-matrixpdf-2.png){.align-center}
+![Matrix PDF](/uploads-en/admin-orders-matrixpdf-2.png){.align-center}
 
 ## Fax PDF
 The fax PDF is a list of the total amounts ordered, without showing which ordergroups ordered what. You can use it to send the order to the supplier again (if the original got lost), or to check the delivery.
 
-![Fax PDF](/uploads-de/admin-orders-faxpdf.png)
+![Fax PDF](/uploads-en/admin-orders-faxpdf.png)
 
 # Adjusting orders to the delivery
 
@@ -335,7 +335,7 @@ When settling, a red question mark shows that the total differs from the sum of 
 
 Under *Orders > Order management*, click *Receive* next to the closed order. For articles for which a different amount was delivered than ordered, enter the delivered amount under *Delivered*.
 
-![Receiving an order](/uploads-de/admin-orders-empfang.png)
+![Receiving an order](/uploads-en/admin-orders-empfang.png)
 
 > Pay attention to the unit to the right of the field. It is the unit [used for billing](/en/documentation/admin/article-units#billed-by), and not always the one in which the article was ordered. In the picture, 2 packages with 10 eggs each were ordered. If both are delivered, you enter **20** pieces, not 2.
 {.is-warning}
@@ -371,9 +371,9 @@ Under *Order management > Closed > Show > Sorted by groups/articles* or under *F
 
 In the order management:
 
-![Adjusting members' orders](/uploads-de/admin-orders-bestellung-anpassen.png)
+![Adjusting members' orders](/uploads-en/admin-orders-bestellung-anpassen.png)
 
-In the example above, 3 ordergroups ordered 5 kg of apples together. 5.4 kg were delivered. The ordergroup "3er WG" takes the extra amount, so you enter **1.4** instead of 1 for it under *Received*.
+In the example above, 3 ordergroups ordered 5 kg of apples together. 5.4 kg were delivered. The ordergroup "Shared flat" takes the extra amount, so you enter **1.4** instead of 1 for it under *Received*.
 
 > If your browser doesn't accept a comma as the decimal separator, use a full stop.
 {.is-info}
@@ -383,13 +383,13 @@ In the example above, 3 ordergroups ordered 5 kg of apples together. 5.4 kg were
 
 When settling, it looks like this:
 
-![Settling an order](/uploads-de/abrechnung.png)
+![Settling an order](/uploads-en/abrechnung.png)
 
 The red question mark shows that the delivered amount doesn't match the sum of the ordergroups yet. It disappears as soon as everything has been divided up.
 
 The changed amounts are taken into account in the order lists (Ordered => *Received*, *Price* corresponds to the amount *Received*) if you create or print them after the adjustment:
 
-![Group PDF after the adjustment](/uploads-de/admin-orders-bestellung-anpassen-pdf.png)
+![Article PDF after the adjustment](/uploads-en/admin-orders-bestellung-anpassen-pdf.png)
 
 When the order is settled, the ordergroups are then charged for the amount they actually got.
 
@@ -407,7 +407,7 @@ You can only redistribute amounts here, so you have to follow this sequence:
 
 Sometimes article prices, for example, change between order and delivery and have to be corrected in an order that is closed but not settled yet, so that they match the invoice. Under *Finances > Settle orders*, you can change each article with *Edit*:
 
-![Editing an article when settling](/uploads-de/admin-orders-artikel-abrechnen.png)
+![Editing an article when settling](/uploads-en/admin-orders-artikel-abrechnen.png)
 
 - At first, the price, VAT, deposit and units **only apply to this order**.
 - If you tick *Globally update current price*, they are also changed in the supplier's article list and in open orders.
@@ -426,11 +426,11 @@ Some producers charge transport costs per delivery, sometimes also depending on 
 2. Choose the order
 3. At the top right *Add article > Edit transport costs*
 
-![Menu item for the transport costs](/uploads-de/admin-finances-order-transportkosten-bearbeiten1.png)
+![Menu item for the transport costs](/uploads-en/admin-finances-order-transportkosten-bearbeiten1.png)
 
 4. Enter the total transport costs for the order, including VAT (producers often state the net amount on their invoices and only add VAT to the final amount). A negative amount is also possible, e.g. to deduct transport costs if too much was already included in the article prices.
 
-![Entering the transport costs](/uploads-de/admin-finances-order-transportkosten-bearbeiten2.png)
+![Entering the transport costs](/uploads-en/admin-finances-order-transportkosten-bearbeiten2.png)
 
 5. Choose how to distribute the transport costs:
    1. **Do not distribute the costs**: the foodcoop pays the transport costs

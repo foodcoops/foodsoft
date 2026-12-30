@@ -51,17 +51,17 @@ The menu looks different depending on the width of your display or browser windo
 
 On a wide display, e.g. on a PC or laptop, it looks like this:
 
-![Menu on a wide display](/uploads-de/usage-navigation-menues-standard.png)
+![Menu on a wide display](/uploads-en/usage-navigation-menues-standard.png)
 
 ## Narrow display
 
 On a narrow display, e.g. on a smartphone, or if you make the browser window on your computer narrow, it looks like this:
 
-![Menu on a narrow display](/uploads-de/usage-navigation-menu2schmal.png)
+![Menu on a narrow display](/uploads-en/usage-navigation-menu2schmal.png)
 
 Here, the menu only opens when you click the circled button:
 
-![Opened menu on a narrow display](/uploads-de/usage-navigation-menu3schmal-ausgeklappt.png)
+![Opened menu on a narrow display](/uploads-en/usage-navigation-menu3schmal-ausgeklappt.png)
 
 ## Menu
 
@@ -100,7 +100,7 @@ The menu has the following structure. Follow the links for explanations of the m
 
 At the top right above the menu (on a wide display) or below the Foodsoft logo (on a narrow display), there are also these links with a blue background:
 
-![Link bar](/uploads-de/usage-navigation-menu1breit.png)
+![Link bar](/uploads-en/usage-navigation-menu1breit.png)
 
   - [(Your name) – here you can manage your profile and your ordergroup](/en/documentation/usage/profile-ordergroup)
      (in the picture: "Susi Auer"):
@@ -110,13 +110,13 @@ At the top right above the menu (on a wide display) or below the Foodsoft logo (
       - *Payment reference calculator (if activated in your foodcoop)*
       - Logout
 
-  - (A link to your foodcoop's website, in the picture: "Beispiel")
+  - (A link to your foodcoop's website, in the picture: "Example")
 
   - Help
 
 ## Directly to ...
 
-![Box with direct links](/uploads-de/usage-navigation-direkt-zu.png)
+![Box with direct links](/uploads-en/usage-navigation-direkt-zu.png)
 
 The grey box contains a selection of the menu items. If you can't find a function here, you should find it in the menu.
 
@@ -127,7 +127,7 @@ The grey box contains a selection of the menu items. If you can't find a functio
 
 Foodsoft displays information as lists in many places. If the lists are longer, there are several ways to find your way around:
 
-![Navigating in lists](/uploads-de/usage-navigation-listen-navigation.png)
+![Navigating in lists](/uploads-en/usage-navigation-listen-navigation.png)
 
 - Paging:
   - Page 1, 2, 3, ..., the current page number has a blue background
@@ -146,4 +146,4 @@ Foodsoft displays information as lists in many places. If the lists are longer, 
 
 To log out and end your session, click your name at the top right of the menu and then "Logout".
 
-![Logging out](/uploads-de/usage-navigation-abmelden.png)
+![Logging out](/uploads-en/usage-navigation-abmelden.png)

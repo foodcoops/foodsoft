@@ -115,7 +115,7 @@ To create a bank account, you need administrator permissions. Choose *Administra
 - Bank gateway: choose the bank gateway you created before.
 - Import start date: from when on the bank should send transactions. If you leave the field empty, it is the last 12 months. It only has an effect as long as nothing has been imported yet.
 
-![Creating a bank account](/uploads-de/admin-finances-bank-accounts-konto-anlegen.png)
+![Creating a bank account](/uploads-en/admin-finances-bank-accounts-konto-anlegen.png)
 
 *Create Bank account* creates the bank account in Foodsoft.
 
@@ -198,7 +198,7 @@ Your credit with the umbrella organisation now also shows up in the financial re
 
 ## Import
 
-![Bank transactions of a bank account](/uploads-de/admin-finances-bank-accounts-bankkonto.png)
+![Bank transactions of a bank account](/uploads-en/admin-finances-bank-accounts-bankkonto.png)
 
 With most bank connections, the transactions aren't imported automatically. You have to do this in Foodsoft every time there are new bank transactions. Only the transactions that have been added since the last import are imported.
 
@@ -300,7 +300,7 @@ You can also extend an existing financial link to assign several bank transactio
 
 The following functions are available under *Finances > Bank accounts* in the column *Financial link* with the button *Add link* (or, if a link has already been created, with the link *Show*):
 
-![Functions of a financial link](/uploads-de/admin-finances-bank-accounts-neue-kontotransaktion0.png)
+![Functions of a financial link](/uploads-en/admin-finances-bank-accounts-neue-kontotransaktion0.png)
 
 ### Add bank transaction
 
@@ -314,9 +314,9 @@ Choose one from the list of financial transactions. It may take a little longer 
 
 *New financial transaction* (part of *Add financial transaction*): creates a Foodsoft account transaction and its financial link. This is much more convenient than creating a financial transaction first and then adding it to the financial link. You can use it, for example, if there is a bank transfer for credit without a payment reference or with a wrong one.
 
-![Creating a new financial transaction, step 1](/uploads-de/admin-finances-bank-accounts-neue-kontotransaktion1.png)
+![Creating a new financial transaction, step 1](/uploads-en/admin-finances-bank-accounts-neue-kontotransaktion1.png)
 
-![Creating a new financial transaction, step 2](/uploads-de/admin-finances-bank-accounts-neue-kontotransaktion2.png)
+![Creating a new financial transaction, step 2](/uploads-en/admin-finances-bank-accounts-neue-kontotransaktion2.png)
 
 If possible, the ordergroup is preselected based on the IBAN, if there has been an assignment before. You can also create several transactions one after the other, e.g. for different transaction classes for order credit/membership fee. For each further transaction, the rest of the transferred amount that hasn't been booked yet appears automatically.
 

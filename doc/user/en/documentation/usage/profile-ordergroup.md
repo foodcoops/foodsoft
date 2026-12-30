@@ -7,7 +7,7 @@ description: >-
 
 This page explains the entries in the menu with your name. You can use them to edit your profile and your personal settings, view your Foodsoft account and (if activated in your foodcoop) use the payment reference calculator to top up your credit:
 
-![Menu with your name](/uploads-de/usage-profile-ordergroup-meine-bestellgruppe2.png)
+![Menu with your name](/uploads-en/usage-profile-ordergroup-meine-bestellgruppe2.png)
 
 But first, we would like to explain what Foodsoft users and ordergroups actually are.
 
@@ -22,7 +22,7 @@ Every Foodsoft user (login) has their own profile with the following information
 
 You order together within an ordergroup, which can include several Foodsoft users (family, shared flat, etc.). Often, however, your ordergroup has only one member, and usually has the same name as your user or a similar one (in the example: Franz).
 
-![Users and ordergroups](/uploads-de/usage-profile-ordergroup-bestellgruppen.png){width=400}
+![Users and ordergroups](/uploads-en/usage-profile-ordergroup-bestellgruppen.png){width=400}
 
 An ordergroup consists of one or more users who share one Foodsoft account with common credit and common orders. If you want to divide the ordered articles and their costs among yourselves, you have to keep records of your orders and work out your shares of the costs yourselves. Foodsoft only ever takes into account how much your ordergroup has ordered in total.
 
@@ -40,11 +40,11 @@ An ordergroup consists of one or more users who share one Foodsoft account with 
 
 To edit your profile, click your name at the top right of the menu and then "Edit profile":
 
-![Menu with your name](/uploads-de/usage-profile-ordergroup-meine-bestellgruppe2.png)
+![Menu with your name](/uploads-en/usage-profile-ordergroup-meine-bestellgruppe2.png)
 
 Here you can enter the following data and change the following settings. When you're done, click "Save" at the very bottom.
 
-![Profile data](/uploads-de/usage-profile-ordergroup-profildaten1.png)
+![Profile data](/uploads-en/usage-profile-ordergroup-profildaten1.png)
 
 ## First and last name
 
@@ -102,7 +102,7 @@ Under *Edit profile*, there is a list of all members of your ordergroup on the r
 > New members may have to be approved by your Foodsoft administrators (option "Disable invites", see [Configuration](/en/documentation/admin/settings)). If so, please contact the Foodsoft administrators of your foodcoop.
 {.is-warning}
 
-![Members of the ordergroup](/uploads-de/usage-profile-ordergroup-profildaten2.png)
+![Members of the ordergroup](/uploads-en/usage-profile-ordergroup-profildaten2.png)
 
 ## Removing members from the ordergroup
 
@@ -119,7 +119,7 @@ If you are a member of workgroups (only administrators can add you to a workgrou
 
 To view information about your ordergroup, click your name at the top right of the menu and then "My ordergroup":
 
-![Menu with your name](/uploads-de/usage-profile-ordergroup-meine-bestellgruppe2.png)
+![Menu with your name](/uploads-en/usage-profile-ordergroup-meine-bestellgruppe2.png)
 
 ## Account balance and members
 
@@ -133,7 +133,7 @@ You have a virtual account with credit in Foodsoft. The **box on the left** show
 ## Account statement
 On the right, there is an **account statement** with the transactions of your Foodsoft account. Only settled orders show up here.
 
-![My ordergroup with account statement](/uploads-de/usage-profile-ordergroup-kontoauszug.png)
+![My ordergroup with account statement](/uploads-en/usage-profile-ordergroup-kontoauszug.png)
 
 If your foodcoop uses [self-service](/en/documentation/usage/order#self-service), you can also enter transactions there yourself, e.g. for returned deposit items.
 
@@ -157,13 +157,13 @@ If this has been set up in your foodcoop, you can use a payment reference code w
 
 You can find the **Payment reference calculator** in the **dropdown menu with your name**:
 
-![Menu with your name](/uploads-de/usage-profile-ordergroup-meine-bestellgruppe2.png)
+![Menu with your name](/uploads-en/usage-profile-ordergroup-meine-bestellgruppe2.png)
 
 ## Usage
 
 There is one row with an amount field for each purpose that your foodcoop has set up for bank transfers. In the following example, you can transfer amounts for order credit and the membership fee:
 
-![Payment reference calculator](/uploads-de/usage-profile-ordergroup-zr-rechner1.png)
+![Payment reference calculator](/uploads-en/usage-profile-ordergroup-zr-rechner1.png)
 
 Click the amount field and enter the desired amount. Each click on the *up/down arrow* buttons to the right of the input field increases or decreases the amount by one cent. It is best to leave the amount fields empty for purposes that you don't need. But you can also enter several purposes for one bank transfer and transfer the sum of the individual amounts.
 

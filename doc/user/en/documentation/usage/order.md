@@ -9,14 +9,14 @@ At its core, Foodsoft is a kind of web shop that collects the orders of the food
 
 While web shops are usually organised by product category, Foodsoft is organised by supplier. This may be confusing at first, because it may not be obvious which supplier has which products. Sometimes several suppliers offer the same or similar products. Here is a (fictitious) example:
 
-> - Supplier **Apfelhof Adam** has the articles
+> - Supplier **Adam's Apple Farm** has the articles
 > - Apples
 > - Cider
 > - Rye bread
-> - Supplier **Bäckerei Backgut** has the articles
+> - Supplier **Golden Crust Bakery** has the articles
 > - Wheat bread
 > - Rye bread
-> - Supplier **Gemüsehof Goldkürbis** has the articles
+> - Supplier **Pumpkin Patch Farm** has the articles
 > - Hokkaido pumpkin
 > - Carrots
 > - Jonagold apples
@@ -30,7 +30,7 @@ The next section shows what the orders of this example look like in Foodsoft.
 
 You can open the overview page of the orders with the [menu Orders > Place order!](/en/documentation/usage/navigation).
 
-![Overview page of the orders](/uploads-de/usage-order-bestellen.png)
+![Overview page of the orders](/uploads-en/usage-order-bestellen.png)
 
 ## Credit
 
@@ -97,7 +97,7 @@ The **link on the supplier** takes you to the details of the order, provided tha
 1. Adjust the amounts: with the + and - buttons, or by typing the amount directly into the field
 1. Save the order
 
-![Editing an order](/uploads-de/usage-order-bestellen2.png)
+![Editing an order](/uploads-en/usage-order-bestellen2.png)
 
 After that, an overview shows the articles that you have ordered.
 
@@ -126,7 +126,7 @@ After that, an overview shows the articles that you have ordered.
 
 You would like 2 kg of pumpkin, but pumpkins are ordered by the piece? Click the button with the two arrows to the right of the amount. There you can choose a different unit and enter your amount. Below that, you can see how much this is in the unit of the article. *Apply* adds the converted amount to your order.
 
-![Converting units](/uploads-de/usage-order-einheiten-umrechnen.png)
+![Converting units](/uploads-en/usage-order-einheiten-umrechnen.png)
 
 > You can only choose units that your foodcoop has specified for this article. Make sure that the result is an amount that you can order, so no half pumpkins, for example.
 {.is-info}
@@ -135,7 +135,7 @@ You would like 2 kg of pumpkin, but pumpkins are ordered by the piece? Click the
 
 On a smartphone, the *Save order* button is in the bar at the bottom of the screen:
 
-![Ordering on a smartphone](/uploads-de/usage-order-bestellen-smartphone.png){width=400}
+![Ordering on a smartphone](/uploads-en/usage-order-bestellen-smartphone.png){width=400}
 
 As soon as you edit the amount of an article, information about the article is displayed there, which covers the button. Tap *Proceed >>* to close it. Then you can save your order.
 
@@ -250,7 +250,7 @@ If your foodcoop has activated self-service, you can enter in Foodsoft yourself 
 
 This lists your orders that the supplier has delivered and that have been received, but not settled yet:
 
-![Self-service: pickup](/uploads-de/usage-order-selbstbedienung.png)
+![Self-service: pickup](/uploads-en/usage-order-selbstbedienung.png)
 
 - **Ordered**: the amount and tolerance you ordered
 - **Availability**: how much of this article is left if everyone takes what is entered for them. Green row: there is still some left. Red row with a negative number: there isn't enough for everyone.
@@ -264,7 +264,7 @@ This lists your orders that the supplier has delivered and that have been receiv
 
 Here you can post an amount to the Foodsoft account of your ordergroup, e.g. for a deposit that is refunded to you. Enter the amount and a transaction text that makes clear what it is about, and click *Create Financial transaction*. If the amount should be deducted from your credit, enter it with a minus sign in front.
 
-![Self-service: transactions](/uploads-de/usage-order-selbstbedienung-transaktionen.png)
+![Self-service: transactions](/uploads-en/usage-order-selbstbedienung-transaktionen.png)
 
 > Clarify in your foodcoop what you use such transactions for. You can't delete them yourself afterwards. If you made a typing mistake, contact the people who are responsible for finances in your foodcoop.
 {.is-warning}

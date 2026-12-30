@@ -91,7 +91,7 @@ Some of the following functions can also be deactivated if you don't need them, 
 
 With administration permissions, the Foodsoft menu has more items than with the default permissions (see [Managing users](/en/documentation/admin/users)):
 
-![Menus for administration](/uploads-de/admin-general-menues-admin.png)
+![Menus for administration](/uploads-en/admin-general-menues-admin.png)
 
 | Menu                | Submenu   | [Permission(s)](/en/documentation/admin/users) |
 | ------------------- | --------- | --------------- |

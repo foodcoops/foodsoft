@@ -60,7 +60,7 @@ You can view, add, change or delete the financial transaction classes and types 
 
 The blue button "Add new financial transaction class" (top right) opens a dialog:
 
-![Creating a financial transaction class](/uploads-de/admin-finances-accounts-transaktionsklasse-erstellen.png){.align-center}
+![Creating a financial transaction class](/uploads-en/admin-finances-accounts-transaktionsklasse-erstellen.png){.align-center}
 
 * **Name:** name of the transaction class
 * **Ignore for account balance:** see below
@@ -69,7 +69,7 @@ The blue button "Add new financial transaction class" (top right) opens a dialog
 
 Click the green button "Add new financial transaction type" next to the transaction class in which you want to create a new type. The following dialog opens:
 
-![Creating a financial transaction type](/uploads-de/admin-finances-accounts-kontotransaktionstyp-erstellen.png){.align-center}
+![Creating a financial transaction type](/uploads-en/admin-finances-accounts-kontotransaktionstyp-erstellen.png){.align-center}
 
 * **Name (required):** name of the financial transaction type
 * **Financial transaction class (required):** the class in which the type is created

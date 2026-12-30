@@ -17,7 +17,7 @@ If several foodcoops order from the same supplier, only one of them has to maint
 2. Click *Share*. This creates a link.
 3. Send the link to the other foodcoops.
 
-![Page of a supplier with the share link](/uploads-de/admin-shared-suppliers-teilen.png)
+![Page of a supplier with the share link](/uploads-en/admin-shared-suppliers-teilen.png)
 
 > Anyone who knows the link can read this supplier's articles and prices without logging in. Nobody can use it to change anything.
 {.is-info}
@@ -32,7 +32,7 @@ If several foodcoops order from the same supplier, only one of them has to maint
 2. Edit the supplier and paste the link you received into *Synchronisation source*.
 3. Choose a synchronisation method (see below) and save.
 
-![Fields for synchronising](/uploads-de/admin-shared-suppliers-quelle.png)
+![Fields for synchronising](/uploads-en/admin-shared-suppliers-quelle.png)
 
 | Method | What happens | Suitable for |
 | --- | --- | --- |
@@ -47,7 +47,7 @@ If several foodcoops order from the same supplier, only one of them has to maint
 
 Open the supplier's article list and click *Synchronise*. Foodsoft compares the articles by their order number and shows you what is new and what has changed. Nothing is imported until you click *Synchronise all*.
 
-![New articles before importing](/uploads-de/admin-shared-suppliers-synchronisieren.png)
+![New articles before importing](/uploads-en/admin-shared-suppliers-synchronisieren.png)
 
 - Categories aren't included. Choose them yourself for new articles.
 - Articles that no longer exist in the source are kept in your Foodsoft. Delete them yourself or set them to unavailable.

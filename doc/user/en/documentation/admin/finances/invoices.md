@@ -41,7 +41,7 @@ You can create a new invoice under
 
 Here is an example of an invoice in Foodsoft. The fields are described in detail below.
 
-![Example of an invoice in Foodsoft](/uploads-de/admin-finances-invoices-rechnung-beispiel-fs.png)
+![Example of an invoice in Foodsoft](/uploads-en/admin-finances-invoices-rechnung-beispiel-fs.png)
 
 Enter the following in the new invoice:
 
@@ -56,7 +56,7 @@ Choose the supplier.
 
 In the fields **Stock delivery** and **Order**, you should choose the stock deliveries and/or orders for which the invoice was issued. This makes it clear whether the supplier has issued an invoice for a delivery/order, and the invoice amount can be compared with the credit deducted from the members (or with the value of the goods added to the stock). This is the only real way to check that the foodcoop doesn't make a loss, but also no unwanted profit - so this step is very important.
 
-![Choosing orders and deliveries](/uploads-de/admin-finances-invoices-rechnung-bestellung-lieferung.png){width=400}
+![Choosing orders and deliveries](/uploads-en/admin-finances-invoices-rechnung-bestellung-lieferung.png){width=400}
 
 - **[Stock delivery](/en/documentation/admin/storage)**: **leave this empty for an invoice for an order**. If [stock articles](/en/documentation/admin/storage) from this producer were added with the function *Articles > Stock > New delivery* and haven't been assigned to an invoice yet, you can choose them here. You can choose several deliveries for one joint invoice.
 - **[Order](/en/documentation/admin/orders)**: if there are closed orders from this producer that haven't been settled yet and haven't been assigned to an invoice yet, you can choose them here. You can choose several orders for one joint invoice.
@@ -107,7 +107,7 @@ Copy it from the invoice. If you don't know it, enter the date of the delivery (
 
 There are two ways to enter the date:
 
-![Entering the invoice date](/uploads-de/admin-finances-invoices-date.png)
+![Entering the invoice date](/uploads-en/admin-finances-invoices-date.png)
 
 1. With the **calendar**: click the field. A calendar appears, with the current date highlighted in yellow. Click the date you want, which then turns blue and appears in the field. This is often difficult on mobile devices because of the small display.
 1. **By typing it in the text field in exactly this format**: `2021-09-30` (i.e. first the year with 4 digits, hyphen, then the month with two digits and a leading zero if necessary, hyphen, and finally the day with two digits and a leading zero if necessary).
@@ -238,7 +238,7 @@ To edit an invoice that has already been created, view it as described above and
 
 ## Detailed view of an invoice
 
-![Detailed view of an invoice](/uploads-de/admin-finances-invoices-anzeigen.png)
+![Detailed view of an invoice](/uploads-en/admin-finances-invoices-anzeigen.png)
 
 In the detailed view, right after creating the invoice or with *Finances > Invoices > click the number or invoice date*, you can see the following details:
 - **Amount adjusted for deposit** = invoice amount - deposit charged + deposit returned
@@ -260,7 +260,7 @@ If they don't, this means:
 ## Unpaid invoices
 You can open the page *Unpaid invoices* from *Finances > Overview* or *Finances > Invoices*. It lists all unpaid invoices (no date entered under *Paid on*), grouped by producer:
 
-![Unpaid invoices](/uploads-de/admin-finances-order-transportkosten-unbezahlte-rechnungen.png)
+![Unpaid invoices](/uploads-en/admin-finances-order-transportkosten-unbezahlte-rechnungen.png)
 
 * Invoice date, invoice number, invoice amount, foodcoop profit
 * IBAN, if stored for the [supplier](/en/documentation/admin/suppliers)
@@ -304,13 +304,13 @@ Example:
 
 > Under *Finances > Settle orders*, the transport costs are in the list, but they aren't taken into account in the profit in the summary:
 >
-> ![Transport costs when settling an order](/uploads-de/admin-finances-order-transportkosten-bestellung-abrechnen.png)
+> ![Transport costs when settling an order](/uploads-en/admin-finances-order-transportkosten-bestellung-abrechnen.png)
 {.is-warning}
 
 > Transport costs are taken into account in the order amount of the invoice balance under *Detailed view of an invoice* and *Unpaid invoices*:
 >
-> ![Transport costs in an invoice](/uploads-de/admin-finances-order-transportkosten-rechnung.png)
-> ![Transport costs in the unpaid invoices](/uploads-de/admin-finances-order-transportkosten-unbezahlte-rechnungen.png)
+> ![Transport costs in an invoice](/uploads-en/admin-finances-order-transportkosten-rechnung.png)
+> ![Transport costs in the unpaid invoices](/uploads-en/admin-finances-order-transportkosten-unbezahlte-rechnungen.png)
 {.is-success}
 
 > If transport costs are created but not distributed among the ordergroups, the foodcoop has to pay for them. This currently doesn't show up in the balances: it looks as if the ordergroups were paying for them. Likewise, if the transport costs are distributed among the ordergroups but the order includes a restocking order, the foodcoop has to pay the transport costs of the restocking order. This proposed change to Foodsoft should take this into account correctly: https://github.com/foodcoops/foodsoft/pull/1075

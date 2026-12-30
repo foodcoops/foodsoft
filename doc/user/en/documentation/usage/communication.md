@@ -32,11 +32,11 @@ With the link **Messaging options**, you can choose which kinds of messages you 
 
 You can view all messages in Foodsoft with the [menu](/en/documentation/usage/navigation) *Foodcoop \> Messages*. Alternatively, you can use the link *See message online* in an email (see *By email* above).
 
-![Messages](/uploads-de/usage-communication-nachrichten.png)
+![Messages](/uploads-en/usage-communication-nachrichten.png)
 
 There are two views, which you can choose with the buttons:
 
-![Buttons for the two views](/uploads-de/usage-communication-nachrichten2.png)
+![Buttons for the two views](/uploads-en/usage-communication-nachrichten2.png)
 
   - **Show as threads** (left button): default view
 
@@ -46,7 +46,7 @@ There are two views, which you can choose with the buttons:
 
 With *Foodcoop > Messages > New message*:
 
-![New message](/uploads-de/usage-communication-nachricht-neu.png)
+![New message](/uploads-en/usage-communication-nachricht-neu.png)
 
 ### Choosing recipients
 
@@ -91,13 +91,13 @@ If your foodcoop has set up message groups (see [Managing users](/en/documentati
 
 You can find the phone numbers and email addresses of other members in the [Foodsoft menu](/en/documentation/usage/navigation) under *Foodcoop \> Members*:
 
-![Members](/uploads-de/usage-communication-mitglieder.png)
+![Members](/uploads-en/usage-communication-mitglieder.png)
 
 You can search for names by entering part of the name or the full name, and also for an ordergroup.
 
-> Example: search for members whose ordergroups contain the letters "WG" (German abbreviation for a shared flat):
+> Example: search for members whose ordergroups contain the word "flat":
 >
-> ![Searching for members](/uploads-de/usage-communication-mitglieder-wg.png)
+> ![Searching for members](/uploads-en/usage-communication-mitglieder-wg.png)
 
 With the letter icon, you can send the member a Foodsoft message.
 
@@ -125,7 +125,7 @@ Polls let you collect clear feedback without having to go through a flood of rep
 
 A poll can only ever contain one question with several possible answers.
 
-![Creating a poll](/uploads-de/usage-communication-umfrage-erstellen.png)
+![Creating a poll](/uploads-en/usage-communication-umfrage-erstellen.png)
 
 > Always try to provide an answer for every possibility, e.g. "will attend with 0, 1, 2, ... people" (0 = won't attend) or "am interested, am not interested", and ask your foodcoop members to fill in the poll in any case (e.g. even if they aren't interested). Otherwise you won't know whether those who didn't fill it in aren't interested, or perhaps simply didn't notice the poll.
 {.is-info}
@@ -149,30 +149,30 @@ Write the question here that you would like to have answered, e.g. "When do you 
 
 #### Event
 
-![Event poll](/uploads-de/usage-communication-umfrage-termin.png)
+![Event poll](/uploads-en/usage-communication-umfrage-termin.png)
 
 #### Single selection
 
-![Poll with single selection](/uploads-de/usage-communication-umfrage-einzelauswahl.png)
+![Poll with single selection](/uploads-en/usage-communication-umfrage-einzelauswahl.png)
 
 #### Multiple selection
 
-![Poll with multiple selection](/uploads-de/usage-communication-umfrage-mehrfachauswahl.png)
+![Poll with multiple selection](/uploads-en/usage-communication-umfrage-mehrfachauswahl.png)
 
 #### Points
 
-![Poll with points](/uploads-de/usage-communication-umfrage-punkte.png)
+![Poll with points](/uploads-en/usage-communication-umfrage-punkte.png)
 
 > You can also use a poll with points for registering for events. You can then see at any time how many people have already registered.
 {.is-info}
 
-![Poll for registering for an event](/uploads-de/usage-communication-umfrage-teilnahme.png)
+![Poll for registering for an event](/uploads-en/usage-communication-umfrage-teilnahme.png)
 
 #### Resistance points
 
 This method comes from the principle of making decisions by "systemic consensing". The theory behind it is that decisions are better and closer to a consensus if you ask about resistance instead of preference, and choose the option with the fewest resistance points.
 
-![Poll with resistance points](/uploads-de/usage-communication-umfrage-widerstandspunkte.png)
+![Poll with resistance points](/uploads-en/usage-communication-umfrage-widerstandspunkte.png)
 
 # External tools
 

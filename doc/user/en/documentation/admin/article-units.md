@@ -87,7 +87,7 @@ Next to the net price, you choose which unit it refers to, e.g. €15 per crate 
 
 The apple farm delivers cider in crates of 6 bottles with 1 litre each. A crate costs €15 plus a deposit of €1.80. The members order bottles.
 
-![Editing the article cider](/uploads-de/admin-article-units-kiste.png)
+![Editing the article cider](/uploads-en/admin-article-units-kiste.png)
 
 The members see the price for one bottle: €2.80. Only whole crates are ordered from the supplier.
 
@@ -95,7 +95,7 @@ The members see the price for one bottle: €2.80. Only whole crates are ordered
 
 The apple farm weighs out apples as requested. One kilogram costs €2.40. The members order in steps of half a kilogram.
 
-![Editing the article apples](/uploads-de/admin-article-units-gewicht.png)
+![Editing the article apples](/uploads-en/admin-article-units-gewicht.png)
 
 Here, all units are *kilogram*. Exactly as much is ordered as the members want in total.
 
@@ -103,7 +103,7 @@ Here, all units are *kilogram*. Exactly as much is ordered as the members want i
 
 Potatoes come in a 25 kg sack for €35. The members fill their own bags with the amount they ordered.
 
-![Editing the article potatoes](/uploads-de/admin-article-units-sack.png)
+![Editing the article potatoes](/uploads-en/admin-article-units-sack.png)
 
 The members order by the kilogram, at €1.40 per kilogram. To help fill the sack, they can enter a [tolerance](/en/tutorials/toleranz).
 
@@ -111,7 +111,7 @@ The members order by the kilogram, at €1.40 per kilogram. To help fill the sac
 
 Cabbages are ordered by the piece, but their weight varies. An average cabbage weighs 2 kg and costs €3.
 
-![Editing the article cabbage](/uploads-de/admin-article-units-stueck.png)
+![Editing the article cabbage](/uploads-en/admin-article-units-stueck.png)
 
 Because it is billed by *kilogram*, you enter the actual weight after the delivery, e.g. 4.3 kg for 2 cabbages. You can also enter the weight for each ordergroup.
 
@@ -119,7 +119,7 @@ Because it is billed by *kilogram*, you enter the actual weight after the delive
 
 Under *Articles > Suppliers/articles > articles > Edit all*, each row contains the supplier unit. You can open the other units with the cogwheel next to it.
 
-![Editing all articles of a supplier](/uploads-de/admin-article-units-alle-bearbeiten.png)
+![Editing all articles of a supplier](/uploads-en/admin-article-units-alle-bearbeiten.png)
 
 # Choosing which units are available
 
@@ -130,7 +130,7 @@ Under *Articles > Suppliers/articles > articles > Edit all*, each row contains t
 
 Foodsoft knows a great many units. To keep the selection manageable when editing articles, it only contains the most common ones. On this page, you can add units to the selection or remove them from it.
 
-![List of article units](/uploads-de/admin-article-units-liste.png)
+![List of article units](/uploads-en/admin-article-units-liste.png)
 
 Search for the name or symbol of the unit. If you can't find it, untick *Only recommended*. All units are then searched.
 
@@ -157,9 +157,9 @@ You can continue to work with this as before. But Foodsoft can only convert amou
 6. Click *Migrate now*.
 7. Check the units and prices in the article list.
 
-![Suggestions for new units](/uploads-de/admin-article-units-migration.png)
+![Suggestions for new units](/uploads-en/admin-article-units-migration.png)
 
-Each row applies to all articles that have the same old unit. Units that the wizard doesn't recognise, e.g. `Bottle 0,5l`, are missing from the list. Edit these articles yourself afterwards.
+Each row applies to all articles that have the same old unit. Units that the wizard doesn't recognise, e.g. `Bottle 0.5l`, are missing from the list. Edit these articles yourself afterwards.
 
 > The price stays the same during the migration. So choose a supplier unit that means the same amount as before. For an article with the unit `500 g`, this is *Piece* with 500 grams as its contents. With *kilogram*, a price of €1.50 for 500 g would become €1.50 for 1 kg.
 {.is-danger}
