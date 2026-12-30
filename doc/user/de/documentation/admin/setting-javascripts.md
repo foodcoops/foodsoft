@@ -23,7 +23,7 @@ const href = window.location.href;
         return;
     }
 
-    const BANK_NAME = "Franck Kistl Nachbarschaftsverein für Ernährungssouveränität";
+    const BANK_NAME = "Foodcoop Beispiel";
 
     function addBankName() {
         document.querySelectorAll("p").forEach(p => {
@@ -249,6 +249,3 @@ if(href.includes("/orders/") || href.includes("file:///")) {
 
 > Die Skripts funktionieren zum Teil nur, wenn die Foodsoft auf Deutsch eingestellt ist. Eine Anpassung auf andere Sprachen sollte bei Bedarf leicht möglich sein.
 {.is-warning}
-
-## Links
-- IG Foodcoops Forum: [Foodsoft anpassen mit custom HTML, CSS und JavaScript](https://forum.foodcoops.at/t/tipp-foodsoft-anpassen-mit-custom-html-css-und-javascript-z-b-icon-setzen/8732)

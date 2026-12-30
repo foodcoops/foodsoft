@@ -154,6 +154,6 @@ Damit diese Wiki-Seite leichter aufgefunden und bearbeitet werden kann, kannst d
 ```
 <p style="font-size:8px">
 ''Text veränderbar über die Wiki-Seite 
-[https://app.foodcoops.at/...(foodcoop name).../wiki/Dashboard Dashboard]''
+[https://foodsoft.example.org/...(foodcoop name).../wiki/Dashboard Dashboard]''
 </p>
 ```

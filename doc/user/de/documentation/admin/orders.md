@@ -200,8 +200,8 @@ Eine beendete Bestellung kann mit folgendem Trick bearbeitet werden:
 2. in der Browseradresszeile `/edit` hinzufügen
 
 Also z.B.:
-- Browser-URL zum Anzeigen: `https://app.foodcoops.at/franckkistl/orders/4014`
-- Browser-URL zum Bearbeiten: `https://app.foodcoops.at/franckkistl/orders/4014/edit`
+- Browser-URL zum Anzeigen: `https://foodsoft.example.org/beispiel/orders/4014`
+- Browser-URL zum Bearbeiten: `https://foodsoft.example.org/beispiel/orders/4014/edit`
 
 Das macht aber eigentlich nur Sinn, um das **Abholdatum anzupassen** oder nachzutragen.
 
@@ -238,7 +238,7 @@ Das macht aber eigentlich nur Sinn, um das **Abholdatum anzupassen** oder nachzu
 Die E-Mail enthält:
 
 - Betreff: [*...Foodcoop...*] Neue Bestellung für *...Lieferantin...* (Abholung: 25.04.2025)
-- Von: `Foodsoft <noreply@app.foodcoops.at>`
+- Von: `Foodsoft <noreply@foodsoft.example.org>`
 - An: *...E-Mail Lieferantin...*
 - cc: *...E-Mail Benutzerin...*
 - reply-to: *...E-Mail Benutzerin...*
@@ -255,7 +255,7 @@ Die E-Mail enthält:
 > *...FoodCoop...*
 >
 > \--
-> Foodsoft: `https://app.foodcoops.at/...`
+> Foodsoft: `https://foodsoft.example.org/...`
 > Foodcoop: `http://www...`
 
 ### Beispiel E-Mail
@@ -430,9 +430,6 @@ Das kann genützt werden, um Artikel mit schwankendem Gewicht bzw. Preis abzurec
 
 > Zusätzlich muss über *Lieferung in Empfang nehmen* die Gesamtmenge angepasst werden, damit die Abrechnung stimmt.
 {.is-info}
-
-> Beispiel aus https://forum.foodcoops.at/t/neue-funktionen-in-der-foodsoft/4847/5 hier übernehmen!
-{.is-danger}
 -->
 
 ## Artikeleigenschaften anpassen
@@ -490,7 +487,7 @@ Die Bestellung sollte erst abgerechnet werden, wenn auch die [Rechnung](/de/docu
 > Sobald eine Bestellung abgerechnet wurde, kann keine Rechnung mehr für diese Bestellung angelegt werden. Es kann zwar eine Rechnung erstellt werden, aber die bereits abgerechnete Bestellung kann nicht mehr ausgewählt werden, um mit der Rechnung verknüpft zu werden.
 {.is-warning}
 
-> In der .at-Testinstanz [foodsoft-demo](/de/documentation/admin/foodsoft-demo) ist es möglich, auch nach abgerechneter Bestellung noch eine Rechnung dazu anzulegen (2.10.2021 Mirko)
+> In einer Testinstanz war es möglich, auch nach abgerechneter Bestellung noch eine Rechnung dazu anzulegen (2.10.2021 Mirko)
 {.is-success}
 
 Die Foodsoft-Funktion „Bestellung abrechnen“ erfolgt in zwei Stufen, die – leider etwas verwirrend – gleich heißen:

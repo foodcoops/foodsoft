@@ -6,8 +6,10 @@ description: Wie eure Foodcoop eine eigene Foodsoft-Instanz auf vorhandenen Serv
 > Wenn ihr euch noch nicht sicher seid, ob ihr die Foodsoft verwenden wollt, schaut euch bitte die [Demo-Versionen](/de/documentation/admin/foodsoft-demo) an.
 {.is-warning}
 
-# Österreich
-Eine eigene Foodsoft-Instanz am [IG Foodcoops](https://foodcoops.at/)-Server, die unter https://app.foodcoops.at/NAME-EURER-FOODCOOP erreichbar ist, könnt ihr per E-Mail an support@foodcoops.at anfordern.
+# Vorhandenen Server nutzen
 
-# Anderswo
-Eine Übersicht über bestehende Hosting-Plattformen für die Foodsoft findest du unter http://foodcoops.net/foodsoft-hosting/.
+Es gibt Organisationen, die Server für die Foodsoft betreiben. Dort könnt ihr eine eigene Foodsoft-Instanz bekommen und müsst euch nicht selbst um einen Server und die Installation kümmern. Eine Übersicht findest du unter https://foodcoops.net/foodsoft-hosting/.
+
+# Eigener Server
+
+Ihr könnt die Foodsoft auch auf einem eigenen Server betreiben, siehe [Installation der Foodsoft](/de/documentation/development/first-steps#installation-der-foodsoft).

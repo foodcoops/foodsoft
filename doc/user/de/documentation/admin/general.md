@@ -108,9 +108,6 @@ Mit Administrationsrechten ist das Foodsoft-Menü gegenüber den Standard-Rechte
 
 # Foodsoft einrichten
 
-> **Österreich**: Die IG Foodcoops betreibt einen Server, auf dem die Foodsoft installiert ist und auf dem Foodcoops ihre eigene Foodsoft-Instanz aktiviert bekommen können. Ihr müsst euch also nicht selbst um einen Server und die Installation der Foodsoft kümmern, obwohl das natürlich auch möglich ist.
-{.is-success}
-
 Wenn ihr dabei seid, eine Foodcoop neu zu gründen, könnt ihr in der [Demo-Instanz](/de/documentation/admin/foodsoft-demo) die Foodsoft zunächst mal ausprobieren. Wenn ihr sicher seid, dass ihr sie verwenden wollt, sind folgende Schritte nötig bzw. empfohlen:
 
 ## Notwendige Schritte

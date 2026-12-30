@@ -19,7 +19,7 @@ In anderen Fällen kann es einfach viel praktischer sein, als z.B. eine Reihe vo
 Sei daher behutsam mit dem Einsatz von phpMyAdmin.
 {.is-warning}
 
-> Den Zugang zu eurer Foodsoft-Datenbank musst du zunächst beim Host deiner Foodsoft-Instanz (z.B. IG FoodCoops in Österreich) anfordern.
+> Den Zugang zu eurer Foodsoft-Datenbank musst du zunächst beim Host deiner Foodsoft-Instanz anfordern.
 Anschließend kannst du im Browser phpMyAdmin öffnen (die Adresse variiert je nach Installation).
 {.is-info}
 

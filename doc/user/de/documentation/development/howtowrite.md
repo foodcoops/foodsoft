@@ -137,10 +137,8 @@ Möglich/erwünscht:
 - GitHub, ...
 
 Nicht erwünscht/zu vermeiden:
-- Seiten, die nicht für alle deutschsprachigen Benutzerinnen zugänglich sind, z.B. IG-spezifische Seiten (nur für Foodcoops in Österreich) wie
-  - Forum
-  - Nextcloud
-  - ...
+- Seiten, die nicht für alle zugänglich sind, z.B. ein Forum, für das eine Anmeldung nötig ist
+- Seiten, die nur für Foodcoops in einem bestimmten Land gedacht sind
 - Foodcoops
 - Lieferantinnen
 
@@ -169,7 +167,7 @@ So fügst du ein Bild in eine Seite ein, bei Bedarf mit einer maximalen Breite:
 
 ## Foodsoft-Screenshots
 
-- Foodsoft-Instanz: https://app.foodcoops.at/demo/
+- Foodsoft-Instanz: https://demo.foodcoops.net/
 - Breite des Browserfensters: 1000 Pixel (innen)
 - Namen von realen Benutzerinnen, Lieferantinnen: unlesbar machen (ausgrauen); bevorzugt: Fantasienamen in der Demoinstanz verwenden
 - bevorzugtes Bildformat: PNG (.png)

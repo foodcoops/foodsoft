@@ -17,8 +17,7 @@ Die Foodsoft ist eine frei zugängliche Software, geschrieben in der Sprache Rub
 Folgende Links führen zu den GitHub-Repositories:
 - https://github.com/foodcoops/foodsoft – der Hauptzweig der Foodsoft. Sobald du dich registrierst und selbst Änderungen durchführst, solltest du einen Fork für deine Änderungen anlegen, der dann unter https://github.com/DEIN_GITHUB_BENUTZERNAME/foodsoft erreichbar ist.
    - Dokumentation zur Foodsoft-Entwicklung: https://github.com/foodcoops/foodsoft/tree/master/doc
-- https://github.com/foodcoopsat/foodsoft – eine Abspaltung („Fork“) des Hauptzweigs, der den Stand der Foodsoft am Server der IG FoodCoops (https://app.foodcoops.at/...) widerspiegeln sollte. Manche Erweiterungen sind hier für die österreichischen Foodcoops integriert, die für Foodcoops in anderen Ländern nicht „relevant“ sind.
-- https://github.com/bankproxy - Erweiterung für Bankanbindung österreichischer Banken
+- https://github.com/bankproxy/bankproxy – eigenständiges Programm für die [Bankanbindung](/de/documentation/admin/finances/bank-accounts)
 
 # Installation der Foodsoft
 
@@ -45,29 +44,6 @@ Folgende Links führen zu den GitHub-Repositories:
   - manuelle Installation:  `bundle exec rails s`
   - Docker: `docker-compose -f docker-compose-dev.yml up`
   - Webbrowser: in beiden Fällen URL `http://localhost:3000/` öffnen, User: admin, Password: secret
-
-### Aktuelle Version von app.foodcoops.at lokal installieren
-
-> Diese Beschreibung ist in Arbeit und noch unvollständig.
-{.is-warning}
-
-<!--
-- Download github/foodcoopsat/...
-- Download or copy docker-copmpose-dev.yml
-- edit Dockerfile-dev: `RUN ... gosu ..`:
-```
-RUN apt-get update && \
-    apt-get install -y --no-install-recommends \
-      libmagic-dev \
-      chromium \
-      nodejs \
-      gosu && \
-    rm -rf /var/lib/apt/lists/*
-```
-- ? add user:... to docker-compose-dev.yml
-- run `docker-compose -f docker-compose-dev.yml run --rm --entrypoint=bash foodsoft -lc \
-  "bundle exec rake foodsoft:setup_development_docker"`
--->
 
 ## Datenbank importieren
 
@@ -131,12 +107,12 @@ Daher empfiehlt es sich, wie folgt beschrieben nur die wirklich benötigten Tabe
   `docker exec -i 018f6f520723_foodsoft_mariadb_1 mysql -uroot -psecret development < foodsoft_fcname.sql`
 
 ### Settings anpassen
-Die Einstellungen der Foodsoft in der Tabelle *settings* werden beim Import nicht übernommen, weil in den Namen der Einstellungen (settings > var) der FoodCoop-Name vorkommt, aber in der lokalen Installation wird "f" als FoodCoop-Bezeichnung verwendet. In der lokalen Datenbank kann das in phpMyAdmin mit dem folgenden SQL-Befehl angepasst werden, hier im Beispiel für die FoodCoop *franckkistl*:
+Die Einstellungen der Foodsoft in der Tabelle *settings* werden beim Import nicht übernommen, weil in den Namen der Einstellungen (settings > var) der FoodCoop-Name vorkommt, aber in der lokalen Installation wird "f" als FoodCoop-Bezeichnung verwendet. In der lokalen Datenbank kann das in phpMyAdmin mit dem folgenden SQL-Befehl angepasst werden, hier im Beispiel für die FoodCoop *beispiel*:
 
 ```
 UPDATE settings
-SET var = REPLACE(var, 'foodcoop.franckkistl.', 'foodcoop.f.')
-WHERE var LIKE 'foodcoop.franckkistl.%';
+SET var = REPLACE(var, 'foodcoop.beispiel.', 'foodcoop.f.')
+WHERE var LIKE 'foodcoop.beispiel.%';
 ```
 
 > Der Name der FoodCoop kommt 2 Mal vor (Zeile 2 und 3) und muss an beiden Stellen durch den zutreffenden ersetzt werden!
@@ -171,7 +147,7 @@ Datenbank-Spezifikationen: app/models/...
 - Überprüfungen von Eingaben: z.B. unique (Name darf nur einmal vergeben werden, z.B. bei Artikelnamen)
 
 ## app/views/
-Hier werden die einzelnen Websites der Foodsoft über .haml Dateien definiert. Die Foodsoft-Seite https://app.foodcoops.at/fc-name/finance/balancing findet sich z.B. in app/views/finance/balancing. Zum Aufbau der Seiteninhalte greifen diese Files auf Datenbank-Einträge und Foodsoft-Methoden (Funktionen) zu. Das ist oft ein guter Einstieg, um Code aufzufinden.
+Hier werden die einzelnen Websites der Foodsoft über .haml Dateien definiert. Die Foodsoft-Seite `https://foodsoft.example.org/fc-name/finance/balancing` findet sich z.B. in app/views/finance/balancing. Zum Aufbau der Seiteninhalte greifen diese Files auf Datenbank-Einträge und Foodsoft-Methoden (Funktionen) zu. Das ist oft ein guter Einstieg, um Code aufzufinden.
 
 ## app/controllers/
 Hier finden Datenverarbeitungen statt. /app/controllers/orders_controller.rb enthält z.B. Methoden, um Bestellungen zu beenden (finish), und sie an die Lieferantin zu senden (send_result_to_supplier).
@@ -193,8 +169,7 @@ Beschreibung der Query-Strings:
 https://github.com/activerecord-hackery/ransack
 
 OAuth2-Zugang zur Foodsoft einrichten:
-- https://app.foodcoops.at/...foodcoop.../oauth/applications
-- https://app.foodcoops.at/demo/oauth/applications
+- `https://foodsoft.example.org/...foodcoop.../oauth/applications`
 - http://localhost:3000/f/oauth/applications
 
 ## Beispiel-Codes
