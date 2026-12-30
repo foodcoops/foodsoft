@@ -1,7 +1,8 @@
 import fs from 'node:fs'
 import type { DefaultTheme } from 'vitepress'
+import { addForkEntries } from '../fork.mjs'
 
-type Entry = { text: string; icon?: string; link?: string; collapsed?: boolean; items?: Entry[] }
+export type Entry = { text: string; icon?: string; link?: string; collapsed?: boolean; items?: Entry[] }
 
 // VitePress has no option for sidebar icons, but renders the text as HTML.
 // The icons are from https://pictogrammers.com/library/mdi/ (Apache License 2.0).
@@ -15,5 +16,6 @@ function toItem({ text, icon, items, ...rest }: Entry): DefaultTheme.SidebarItem
 }
 
 export function loadSidebar(language: string): DefaultTheme.SidebarItem[] {
-  return JSON.parse(fs.readFileSync(new URL(`./${language}.json`, import.meta.url), 'utf8')).map(toItem)
+  const entries: Entry[] = JSON.parse(fs.readFileSync(new URL(`./${language}.json`, import.meta.url), 'utf8'))
+  return addForkEntries(language, entries).map(toItem)
 }

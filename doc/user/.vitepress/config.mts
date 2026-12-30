@@ -1,5 +1,6 @@
 import { defineConfig, type DefaultTheme } from 'vitepress'
 import { checkAnchors } from '../scripts/check-anchors.mjs'
+import { checkForkLinks, forkHint, inactiveLanguages, languages, onlyActive } from './fork.mjs'
 import { loadSidebar } from './sidebar/index.mjs'
 
 // Set by the build that publishes several versions
@@ -25,21 +26,30 @@ type ThemeConfig = DefaultTheme.Config & {
   translationNotice?: { text: string; original: string; contribute: string }
 }
 
+// The start page only forwards to the language of the browser, or to English
+const defaultLanguage = languages.includes('en') ? 'en' : languages[0]
+const redirect = `location.replace(\`./\${/^(${languages.join('|')})\\b/i.exec(navigator.language)?.[1].toLowerCase() ?? '${defaultLanguage}'}/\`)`
+
 export default defineConfig<ThemeConfig>({
   title: 'Foodsoft',
   cleanUrls: true,
-  srcExclude: ['README.md', 'scripts/**'],
+  srcExclude: ['README.md', 'scripts/**', ...inactiveLanguages.map((language) => `${language}/**`)],
   ignoreDeadLinks: 'localhostLinks',
-  buildEnd: checkAnchors,
+  buildEnd(siteConfig) {
+    checkForkLinks(siteConfig)
+    checkAnchors(siteConfig)
+  },
   transformPageData(pageData) {
     // VitePress does not escape the description in the meta tag, so a double quote would break the HTML of the page
     pageData.description = pageData.description.replaceAll('"', "'")
+    pageData.frontmatter.forkHint = forkHint(pageData.relativePath)
+    if (pageData.relativePath === 'index.md') pageData.frontmatter.head = [['script', {}, redirect]]
   },
   markdown: {
     breaks: true,
     anchor: { slugify }
   },
-  locales: {
+  locales: onlyActive({
     de: {
       label: 'Deutsch',
       lang: 'de',
@@ -130,7 +140,7 @@ export default defineConfig<ThemeConfig>({
         }
       }
     }
-  },
+  }),
   themeConfig: {
     search: {
       provider: 'local',

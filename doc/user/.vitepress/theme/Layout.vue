@@ -18,7 +18,10 @@ const guideUrl = computed(() => withBase(`/${lang.value}/documentation/developme
         <h1>{{ frontmatter.title }}</h1>
         <p v-if="frontmatter.description">{{ frontmatter.description }}</p>
       </header>
-      <p v-if="theme.translationNotice" class="translation-notice">
+      <p v-if="frontmatter.forkHint" class="page-notice">
+        <a :href="withBase(frontmatter.forkHint.link)">{{ frontmatter.forkHint.text }}</a>
+      </p>
+      <p v-if="theme.translationNotice" class="page-notice">
         {{ theme.translationNotice.text }}
         <a :href="originalUrl">{{ theme.translationNotice.original }}</a> ·
         <a :href="guideUrl">{{ theme.translationNotice.contribute }}</a>

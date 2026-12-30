@@ -42,7 +42,31 @@ For French, for example:
 3. In `.vitepress/config.mts`, copy the `en` entry in `locales` and the one in the search options, and translate the texts.
 4. If nobody who speaks the language has reviewed an AI translation yet, add a `translationNotice` to `themeConfig`, as in the `nl` entry. It is shown on every page. Remove it after the review.
 5. Take the pictures in the new language as described in the [README of the screenshots](scripts/screenshots/README.md).
-6. In `index.md`, add a link and extend the script, so that the start page opens in the new language for people who use it in their browser.
+
+## Docs of a fork
+
+A fork of the Foodsoft can publish these docs with its own additions, e.g. for one country. So that updates from upstream don't cause merge conflicts, it should only add files and not change the existing ones:
+
+- Put your own pages into a new folder in each language, and your own pictures into a new folder in `public/`.
+- Create `.vitepress/fork.json`. It does not exist upstream. All settings are optional:
+
+  ```json
+  {
+    "languages": ["de", "en"],
+    "sidebar": {
+      "en": [{ "text": "Our country", "link": "/en/our-country/" }]
+    },
+    "hints": {
+      "/en/documentation/admin/finances/value-added-tax": { "text": "In our country: VAT rates", "link": "/en/our-country/value-added-tax" }
+    }
+  }
+  ```
+
+  - `languages`: the languages to publish. Do not delete the files of the others, because that would cause a conflict whenever they change upstream.
+  - `sidebar`: additional menu entries for each language. They are shown below the welcome page.
+  - `hints`: links to your own pages, shown at the top of existing ones.
+
+If a page in `fork.json` does not exist (any more), the build fails.
 
 ## How versions get published
 

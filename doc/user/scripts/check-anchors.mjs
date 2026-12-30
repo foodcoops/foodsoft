@@ -9,14 +9,15 @@ export function checkAnchors({ outDir, pages, rewrites, site }) {
   const contents = new Map(pages.map((page) => {
     const name = (rewrites.map[page] ?? page).replace(/\.md$/, '')
     const html = fs.readFileSync(path.join(outDir, `${name}.html`), 'utf8')
-    return [`${site.base}${name}`.replace(/\/index$/, '/'), html.match(/<main[^>]*>([\s\S]*)<\/main>/)?.[1] ?? '']
+    // Only headings in the text count, but links can also be outside of it, e.g. in the hints of a fork
+    return [`${site.base}${name}`.replace(/\/index$/, '/'), { content: html.split('id="VPContent"')[1] ?? '', text: html.match(/<main[^>]*>([\s\S]*)<\/main>/)?.[1] ?? '' }]
   }))
 
   const problems = []
-  for (const [page, html] of contents) {
-    for (const [, href] of html.matchAll(/<a\b[^>]*?\shref="([^"]*#[^"]+)"/g)) {
+  for (const [page, { content }] of contents) {
+    for (const [, href] of content.matchAll(/<a\b[^>]*?\shref="([^"]*#[^"]+)"/g)) {
       const url = new URL(decode(href), `http://docs.invalid${page}`)
-      const target = contents.get(decodeURI(url.pathname).replace(/\.html$/, ''))
+      const target = contents.get(decodeURI(url.pathname).replace(/\.html$/, ''))?.text
       if (url.host !== 'docs.invalid' || target === undefined) continue
       const id = decodeURIComponent(url.hash.slice(1))
       const ids = [...target.matchAll(/\sid="([^"]*)"/g)].map((match) => decode(match[1]))
