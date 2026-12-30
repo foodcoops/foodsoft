@@ -9,11 +9,11 @@ description: >-
 
 ## Was ermöglicht die Bankanbindung?
 
-Die Foodsoft bietet die Option einer Bankanbindung. Wenn eingerichtet, ermöglicht dies der Foodsoft, die Bankkontozeilen der Vereinskonten zu importieren, und Überweisungen von Rechnungen zu tätigen (in Arbeit) und in Folge als bezahlt zu markieren.
+Die Foodsoft bietet die Option einer Bankanbindung. Wenn eingerichtet, ermöglicht dies der Foodsoft, die Bankkontozeilen der Vereinskonten zu importieren, und Rechnungen zu bezahlen und als bezahlt zu markieren.
 
 Dies bietet folgende Vorteile:
 - **Überweisungen der Mitglieder** auf das Vereinskonto können von der Foodsoft durch die Verwendung von Zahlungsreferenzcodes automatisch erkannt und den Bestellgruppen zugeordnet werden. So entfällt der manuelle Prozess, z.B. Bestellguthaben oder Mitgliedsbeitrag den Bestellgruppen in der Foodsoft gutzuschreiben.
-- **Überweisungen von Rechnungen** an die Lieferantinnen können von der Foodsoft erkannt, zugeordnet und als bezahlt markiert werden.
+- **Rechnungen** könnt ihr direkt aus der Foodsoft bezahlen. Überweisungen, die ihr im E-Banking macht, erkennt die Foodsoft, ordnet sie der Rechnung zu und markiert diese als bezahlt.
 - Es werden interne Querverweise, genannt **Finanzlinks**, (teilweise) automatisch erstellt. Dies ermöglicht es, Buchungen zu verknüpfen, um diese jederzeit nachvollziehbar zu gestalten. Werden alle Banktransaktionen, Kontotransaktionen und Rechnungen mit einem Finanzlink verknüpft, lässt sich eine nachvollziehbare (einfache) doppelte Buchhaltung umsetzen.
     - Dies spart eine externe Buchungssoftware bzw. redundantes Mitschreiben.
     - In Verknüpfung mit Trennung in Kontotransaktionstypen wie etwa Treuhand und Verein ermöglicht dies eine saubere Buchhaltung mit nur einem Vereinskonto.
@@ -34,7 +34,7 @@ Welche Banken unterstützt werden, steht in der [Dokumentation von Bankproxy](ht
 
 Je nach Bank funktioniert der Import auf eine von zwei Arten:
 
-- **Vollautomatisch**: Die Foodsoft importiert die Buchungen regelmäßig im Hintergrund. Die Verbindung zur Bank muss von Zeit zu Zeit neu bestätigt werden (*Finanzen > Bankkonten > Importieren*).
+- **Vollautomatisch**: Die Foodsoft importiert die Buchungen regelmäßig im Hintergrund. Die Verbindung zur Bank muss von Zeit zu Zeit [neu bestätigt werden](#automatischer-import).
 - **Halbautomatisch**: Ein Mitglied mit Finanzzugriff löst den Import über *Finanzen > Bankkonten > Importieren* aus. Dabei ist meist eine Zweifaktorauthentifizierung erforderlich.
 
 ### Implementierung über Bankproxy
@@ -103,7 +103,7 @@ In der Foodsoft unter *Admin > Finanzen* muss jetzt ein neues Bankgateway angele
 - Es muss ein beliebiger *Name* (z.B. Girokonto) gewählt werden.
 - Als *URL* wird die Adresse eures Bankproxy eingetragen, z.B. `https://bankproxy.example.org`, und
 - unter *Authorization-Header* der kopierte Text in der Zwischenablage aus dem vorherigen Schritt eingefügt.
-- Falls ein automatischer Import möglich ist (hängt von der Bank ab), kann unter *Bedienerlos-Benutzerin* noch jene Benutzerin eingetragen werden, die den Zugang konfiguriert. Ansonsten kann das Feld auch leer gelassen werden.
+- Falls ein automatischer Import möglich ist (hängt von der Bank ab), kann unter *Bedienerlos-Benutzerin* noch jene Benutzerin eingetragen werden, die den Zugang konfiguriert. Sie bekommt auch eine E-Mail, wenn ein automatischer Import fehlschlägt. Ansonsten kann das Feld auch leer gelassen werden.
 
 ## Bankkonto anlegen
 
@@ -113,14 +113,24 @@ Um ein Bankkonto anzulegen, ist eine Berechtigung als Administratorin erforderli
 - Beschreibung
 - Kontostand: hier einmalig den aktuellen Kontostand des Bankkontos eingeben. Dieser wird benötigt, um aus den zukünftigen Transaktionen den aktuellen Kontostand in der Foodsoft anzeigen zu können.
 - Bankgateway: das zuvor angelegte Bankgateway auswählen.
+- Startdatum für Importe: ab wann die Bank Buchungen liefern soll. Wenn du das Feld leer lässt, sind es die letzten 12 Monate. Es wirkt nur, solange noch nichts importiert wurde.
 
-Mit *Bank account erstellen* wird das Bankkonto in der Foodsoft angelegt.
+![Bankkonto anlegen](/uploads-de/admin-finances-bank-accounts-konto-anlegen.png)
+
+Mit *Bankkonto erstellen* wird das Bankkonto in der Foodsoft angelegt.
 
 > Die E-Banking-Zugangsdaten fürs Bankkonto musst du erst beim Importieren der Bankdaten angeben, siehe unten.
 {.is-info}
 
 > Falls noch nicht geschehen, sollten noch [Transaktionsklassen und -typen](/de/documentation/admin/finances/accounts) eingerichtet werden, um Zahlungsreferenzcodes verwenden zu können.
 {.is-info}
+
+## Bezahlen von Rechnungen einrichten
+
+Damit ihr [Rechnungen aus der Foodsoft bezahlen](#rechnungen-bezahlen) könnt, muss die Foodsoft wissen, von welchem Bankkonto sie bezahlt werden:
+
+1. Unter *Administration > Finanzen* bei den Lieferantenkategorien die Kategorie bearbeiten, z.B. *Konsum*, und das Bankkonto auswählen.
+2. Bei jeder [Lieferantin](/de/documentation/admin/suppliers#iban) die Kategorie und die IBAN eintragen.
 
 ## Spezialfälle
 
@@ -188,12 +198,27 @@ Außerdem scheint euer Guthaben beim Dachverband nun im Finanzbericht auf, den i
 
 ## Import
 
+![Banktransaktionen eines Bankkontos](/uploads-de/admin-finances-bank-accounts-bankkonto.png)
+
 Das Importieren der Kontozeilen erfolgt bei den meisten Bankanbindungen nicht automatisch und muss jedes Mal nach Eingang neuer Banktransaktionen in der Foodsoft durchgeführt werden. Es werden dabei nur die jeweils neu hinzugekommenen Buchungszeilen importiert.
 
-1. *Finanzen \> Bankkonten \> Importieren*: E-Banking-Zugangsdaten eingeben (welche, hängt von der Bank ab); mit der Option „Remember“ merkt sich der Browser deine Zugangsdaten, und du brauchst sie beim nächsten Mal nicht mehr einzugeben.
+1. *Finanzen \> Bankkonten \> Bankkonto auswählen \> Importieren*: E-Banking-Zugangsdaten eingeben (welche, hängt von der Bank ab); mit der Option „Remember“ merkt sich der Browser deine Zugangsdaten, und du brauchst sie beim nächsten Mal nicht mehr einzugeben.
 2. Es sollte in deiner Bank-App am Smartphone eine Anfrage für eine Freigabe erscheinen, je nach Bank mit einem Code, der auch in der Foodsoft angezeigt wird. Diese Freigabe bitte in der Bank-App erteilen durch Eingabe deines Codes, Fingerabdrucks oder Ähnlichem.
 3. Neue Kontozeilen werden in die Foodsoft importiert, die Anzahl der Transaktionen wird angezeigt. Die Buchungszeilen werden zunächst noch nicht bearbeitet, es finden während des Imports keine Foodsoft-Transaktionen für Mitglieder statt, es werden keine Rechnungen als bezahlt markiert, und noch keine Finanzlinks erstellt, erkennbar an den grünen Schaltflächen in der Spalte Finanzlink *Hinzufügen*.
 4. *Finanzen > Bankkonten > Transaktionen zuordnen*: durch diese Funktion werden Foodsoft-Transaktionen auf Basis der Zahlungsreferenzcodes in den Überweisungen durchgeführt, Rechnungen als bezahlt markiert und die neu importierten Kontozeilen mit Finanzlinks den entsprechenden Transaktionen und Rechnungen zugeordnet, wie im Folgenden beschrieben.
+
+### Automatischer Import
+
+Wenn eure Bank das unterstützt und beim Bankgateway eine *Bedienerlos-Benutzerin* eingetragen ist, importiert die Foodsoft die Buchungen selbst. Schlägt das fehl, z.B. weil die Freigabe der Bank abgelaufen ist, bekommt die Bedienerlos-Benutzerin eine E-Mail. Sie klickt dann beim Bankkonto auf den Pfeil neben *Importieren* und auf *Neu konfigurieren und importieren* und gibt die Verbindung neu frei. Auch Administratorinnen können das.
+
+## Rechnungen bezahlen
+
+1. *Finanzen > Rechnungen > unbezahlte Rechnungen* öffnen
+2. Die Rechnungen ankreuzen, die bezahlt werden sollen. Das Kästchen gibt es nur, wenn das [Bezahlen eingerichtet ist](#bezahlen-von-rechnungen-einrichten).
+3. *Ausgewählte Rechnungen bezahlen* anklicken
+4. Die Überweisungen bei der Bank freigeben
+
+Bezahle Rechnungen getrennt, wenn sie von verschiedenen Bankgateways bezahlt werden. Als bezahlt markiert werden sie, sobald die Überweisung importiert und mit *Transaktionen zuordnen* der Rechnung zugeordnet wurde.
 
 ## Transaktionen zuordnen
 

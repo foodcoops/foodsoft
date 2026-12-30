@@ -46,7 +46,7 @@ Ist eine neue Foodcoop entstanden, gibt es standardmäßig (default) eine Klasse
 ### Transaktionsklasse „Guthaben Mitgliedsbeitrag“
   - Transaktionstyp **Überweisung Mitgliedsbeitrag**, Kürzel M für Aufbuchung von Guthaben für Mitgliedsbeitrag durch Mitglieder
   - Transaktionstyp **Mitgliedsbeitrag** für Abbuchung des Mitgliedsbeitrags durch Foodcoop
-    - Option *Für Kontostand ignorieren* sollte angewählt werden, damit das Guthaben für Mitgliedsbeitrag nicht zum verfügbaren Guthaben für Bestellungen hinzugerechnet wird.
+    - Option *Für Kontostand ignorieren* sollte bei dieser Klasse angewählt werden, damit das Guthaben für Mitgliedsbeitrag nicht zum verfügbaren Guthaben für Bestellungen hinzugerechnet wird.
 
 In der Ansicht *Finanzen \> Konten verwalten* sind die Transaktionsklassen als Spalten abgebildet und ermöglichen einen Überblick der evtl. noch nicht erfolgten Einzahlungen (z.B. Mitgliedsbeitrag).
 
@@ -63,6 +63,7 @@ Der blaue Knopf (rechts oben) "Kontotransaktionsklasse anlegen" öffnet einen Di
 ![admin_finances_accounts_transaktionsklasse-erstellen.png](/uploads-de/admin-finances-accounts-transaktionsklasse-erstellen.png){.align-center}
 
 * **Name:** Name der Transaktionsklasse
+* **Für Kontostand ignorieren:** siehe unten
 
 ### Kontotransaktionstyp
 
@@ -116,6 +117,8 @@ Beispiele:
 ## Transaktionen automatisch durchführen
 
 Bei Zahlungseingang am Foodcoop-Bankkonto Guthaben für die Bestellgruppe aufladen: siehe [Bankkonto mit Foodsoft verknüpfen](/de/documentation/admin/finances/bank-accounts).
+
+Wenn auf eurem Server das Plugin für den Zahlungsdienst [Mollie](https://www.mollie.com/) eingerichtet ist, können Mitglieder ihr Guthaben auch per Online-Zahlung aufladen. Es wird dann automatisch gutgeschrieben.
 
 ## Sammeltransaktionen manuell durchführen
 

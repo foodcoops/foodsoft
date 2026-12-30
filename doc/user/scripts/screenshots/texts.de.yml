@@ -80,7 +80,7 @@ articles:
   semolina: Grieß
   bran: Kleie
   oil: Sonnenblumenöl
-article_notes: { cabbage: etwa 2 kg pro Stück, rye: im Holzofen gebacken, eggs: Größe M, gherkins: inkl. 0,50 € Pfand }
+article_notes: { cabbage: etwa 2 kg pro Stück, rye: im Holzofen gebacken, eggs: Größe M, gherkins: "inkl. 0,50 € Pfand" }
 old_units: { flour: 500 g, oats: 1 kg, spelt: kg, semolina: Packung, bran: 2 Stk, oil: "Flasche 0,5l" }
 order_note: Bitte Kisten und Flaschen wieder mitbringen!
 order_comment: Kürbisse kommen erst nächste Woche.

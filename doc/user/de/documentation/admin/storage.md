@@ -93,6 +93,8 @@ Unter **Artikel > Lager** auf die Bezeichnung eines Artikels klicken, um zur Det
 
 ### Artikel bearbeiten
 
+Lagerartikel haben nur eine einzige Einheit, die für Lieferung, Bestellung und Preis gilt, z.B. *Packung* mit 500 Gramm Inhalt. Sie kann eine andere sein als beim Artikel der Lieferantin, denn die Mitglieder nehmen aus dem Lager einzelne Packungen und keine Kisten.
+
 Nur Name, Einheit, Kategorie und Notiz können bearbeitet werden. Preis, MwSt und Pfand können nicht bearbeitet werden, dazu muss eine Kopie des Artikels angelegt werden. Der Artikel muss einen anderen Namen haben. Dazu kann z.B. im neuen Artikel Jahr und Monat in der Form 2025-08 hinzugefügt werden, damit klar ist, welcher der aktuelle ist.
 
 > Der Lagerstand eines Artikels kann ebenfalls nicht bearbeitet werden, aber durch eine **Inventur** angepasst werden.

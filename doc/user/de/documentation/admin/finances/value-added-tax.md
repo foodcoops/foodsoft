@@ -30,6 +30,8 @@ Netto- und Bruttobeträge werden an verschiedenen Stellen der Foodsoft angezeigt
 
 Artikelkosten ohne Mehrwertsteuer und ohne Pfand
 
+Der Nettopreis eines Artikels bezieht sich auf die Einheit, die du beim Artikel auswählst, siehe [Artikeleinheiten](/de/documentation/admin/article-units#nettopreis-pro).
+
 ### Bruttobetrag
 Artikelkosten mit Mehrwertsteuer und mit Pfand. Die Foodsoft berechnet auch auf das Pfand die Mehrwertsteuer.
 

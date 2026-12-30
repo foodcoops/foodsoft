@@ -12,7 +12,7 @@ Die Funktion „Rechnung“ dient dazu, Rechnungen von Produzentinnen in die Foo
 
 Die Rechnungen der Produzentinnen können dabei in Papierform oder digital als PDF oder JPG vorliegen. Rechnungen scheinen in der Foodsoft zunächst in der Liste der *unbezahlten Rechnungen* auf, und werden als bezahlt markiert, sobald ein entsprechender Zahlungsausgang am Foodsoft-Bankkonto auftritt, wenn das [Bankkonto mit der Foodsoft verknüpft](/de/documentation/admin/finances/bank-accounts) ist. Dadurch wird es möglich, dass mehrere Personen in der Foodcoop Rechnungen vorbereiten, und z.B. eine Person mit Bankzugang dadurch weniger Aufwand beim Einzahlen der Rechnungen hat. Gleichzeitig ist in der Foodsoft jederzeit für alle Beteiligten (Berechtigung *Finanzen*) ersichtlich, welche Rechnungen noch zu bezahlen sind.
 
-> Weiters ist eine Funktion in der Testphase, dass Rechnungen aus der Foodsoft heraus bezahlt werden können, indem sich die Foodsoft mit dem Bankkonto verbindet und einen Zahlungsauftrag anlegt.
+> Mit einer passenden [Bankanbindung](/de/documentation/admin/finances/bank-accounts) könnt ihr Rechnungen auch direkt aus der Foodsoft bezahlen, siehe [Rechnungen bezahlen](#rechnungen-bezahlen).
 {.is-info}
 
 # Erforderliche Berechtigungen
@@ -39,7 +39,7 @@ Eine neue Rechnung kann angelegt werden unter
 > Empfehlung: Rechnungen, die in Papierform vorliegen, sind mit einem Smartphone oder Tablet mit Kamerafunktion einfacher einzugeben. Sobald ein Rechnungsdatum eingegeben ist, kann die Eingabe jederzeit unterbrochen und die Rechnung unfertig gespeichert werden, um auf einem anderen Gerät fortgesetzt zu werden. Wichtig ist es, vor dem Speichern bei **Rechnungsdatum** das Datum der Rechnung (oder zumindest das aktuelle Datum) einzugeben, weil sie sonst schwer auffindbar ist.
 {.is-info}
 
-Hier ein Beispiel für eine Papierrechnung und die entsprechenden Eingaben in der Foodsoft, wie im Folgenden im Detail beschrieben.
+Hier ein Beispiel für eine Rechnung in der Foodsoft. Die Felder sind im Folgenden im Detail beschrieben.
 
 ![rechnung-beispiel-fs.png](/uploads-de/admin-finances-invoices-rechnung-beispiel-fs.png)
 
@@ -160,15 +160,9 @@ Pfandgutschrift der Produzentin brutto (inkl. MwSt) **als positiven Wert** eintr
 
 ## Anhang
 
-Foto der Papierrechnung im JPEG-Format oder PDF-Rechnungsdatei hochladen. Es kann nur eine Datei pro Rechnung hochgeladen werden.
+Foto der Papierrechnung (JPEG oder PNG) oder PDF-Datei hochladen. Du kannst mehrere Dateien auswählen, z.B. wenn die Rechnung aus mehreren Seiten besteht.
 
-Falls die Rechnung aus mehreren Seiten bzw. Dokumenten besteht, müssen diese vorher zu einer Datei zusammengefügt werden. Tipps für Programme, mit denen das geht:
-- PDF-Dateien
-  - https://pdfsam.org/
-- JPEG-Bilder
-  - alle Seiten auf einmal fotografieren
-  - im Bildbetrachter mehrere Bilder in eine PDF-Datei drucken (Drucker *in Datei drucken* auswählen)
-  - https://imagemagick.org/, Beispiel für Kommandozeilenbefehl zum Zusammenfügen von 3 Bildern nebeneinander (3x1) in Originalgröße (100%): `montage -geometry 100% -tile 3x1 img1.jpg img2.jpg img3.jpg merged.jpg`
+Beim Bearbeiten der Rechnung siehst du die vorhandenen Anhänge. Du kannst weitere hinzufügen oder einzelne löschen.
 
 > Auf Smartphones oder Tablets kann oft direkt die Kamera des Geräts ausgewählt und ein Foto der Rechnung aufgenommen und hochgeladen werden.
 {.is-info}
@@ -195,17 +189,11 @@ Wenn die Rechnung extra ausgewiesene Transportkosten enthält, können diese auf
 ## Abweichender Betrag
 Wenn ein anderer Betrag als jener auf der Rechnung zu bezahlen ist, dann soll dieser abweichende Betrag unter *Betrag* eingegeben werden. Das kann z.B. vorkommen, wenn der Lieferantin in der Rechnung ein Fehler passiert ist, und es zusätzlich zur Rechnung eine Gutschrift gibt. Dann sollten sowohl Rechnung als auch Gutschrift im Anhang zur Rechnung hochgeladen werden.
 
-> Siehe oben bei *Rechnung anlegen > Anhang*, wie mehrere Dateien zu einer verbunden werden können.
-{.is-info}
-
 ## Mehrteilige Rechnung
 Wenn für eine Bestellung mehrere Rechnungen ausgestellt werden, ist es sinnvoll, in der Foodsoft nur eine gemeinsame Rechnung anzulegen.
 - Bei *Rechnungsnummer* werden dann alle Nummern der einzelnen Rechnungen eingetragen (z.B. `20210045, 20210046`),
 - bei *Betrag* die Summe der Rechnungen,
-- bei *Anhang* die in einer gemeinsamen Datei vereinten Einzelrechnungen
-
-> Siehe oben bei *Rechnung anlegen > Anhang*, wie mehrere Dateien zu einer verbunden werden können.
-{.is-info}
+- bei *Anhang* die Dateien aller Einzelrechnungen
 
 ## Zahlung per Einzieher (SEPA-Lastschrift)
 
@@ -246,12 +234,12 @@ Um eine bereits angelegte Rechnung zu bearbeiten: zunächst wie oben beschrieben
 > Benutzerinnen ohne Berechtigung *Finanzen* können nur Rechnungen bearbeiten, die sie selbst angelegt haben, und die noch nicht bezahlt sind.
 {.is-warning}
 
-> Wenn bereits ein Anhang hochgeladen wurde, ist dieser in der *Bearbeiten*-Ansicht nicht sichtbar, sondern nur in der Anzeige-Ansicht (siehe oben). Wenn du den Anhang unverändert lassen möchtest, brauchst du hier den Anhang nicht nochmal hochzuladen. Nur wenn du den bereits hochgeladenen Anhang durch einen anderen ersetzen möchtest, wähle hier den neuen Anhang aus.
-{.is-warning}
-
 # Rechnung prüfen
 
 ## Rechnungs-Detailansicht
+
+![Detailansicht einer Rechnung](/uploads-de/admin-finances-invoices-anzeigen.png)
+
 In der Rechnungs-Detailansicht unmittelbar nach dem Erstellen der Rechnung oder über *Finanzen > Rechnungen > Nummer oder Rechnungsdatum anklicken* sind folgende Details einzusehen:
 - **Pfandbereinigter Betrag** = Rechnungsbetrag - Pfand berechnet + Pfand gutgeschrieben
 - **Total** = Summe aus Bestellungen und Lager-Lieferungen brutto (inkl. Pfand und MwSt, d.h. nicht Pfand-bereinigt\!), neu seit 2021-01: inklusive Transportkosten (werden bei Bestellung als zusätzlicher Plus-Betrag angezeigt; Transportkosten anlegen: siehe [Bestellungen](/de/documentation/admin/orders), Beispiel für Darstellung siehe unten).
@@ -307,16 +295,14 @@ Mögliche Ursachen für Differenzen sind:
 
 ## Transportkosten in Rechnungen
 Beispiel:
-- 19,20 Euro Bestellbetrag
+- 44,76 Euro Bestellbetrag
 - 10 Euro Transportkosten
-- 30 Euro Rechnungsbetrag (inkl. Transportkosten)
+- 55,36 Euro Rechnungsbetrag (inkl. Transportkosten)
 
-> Beim Erstellen oder Bearbeiten der Rechnung beim Auswählen der Bestellung scheinen die Transportkosten zunächst nicht auf, wenn sie vorher schon [zur Bestellung hinzugefügt wurden](/de/documentation/admin/orders):
->
-> ![admin_finances_order_transportkosten_rechnung_bearbeiten.png](/uploads-de/admin-finances-order-transportkosten-rechnung-bearbeiten.png)
+> Wenn du beim Erstellen oder Bearbeiten der Rechnung eine Bestellung auswählst, steht dort der Betrag ohne Transportkosten, auch wenn sie schon [zur Bestellung hinzugefügt wurden](/de/documentation/admin/orders#transportkosten-hinzufügen).
 {.is-warning}
 
-> Ebenso werden Transportkosten nicht in der Ansicht einzelner Bestellungen unter *Finanzen > Bestellungen abrechnen* angezeigt:
+> Unter *Finanzen > Bestellungen abrechnen* stehen die Transportkosten zwar in der Liste, werden aber in der Zusammenfassung beim Gewinn nicht berücksichtigt:
 >
 > ![admin_finances_order_transportkosten_bestellung_abrechnen.png](/uploads-de/admin-finances-order-transportkosten-bestellung-abrechnen.png)
 {.is-warning}
@@ -339,7 +325,7 @@ Beispiel:
 
 Für die Bezahlung von Rechnungen gibt es folgende Möglichkeiten:
 - **Manuelle Überweisung per E-Banking** durch Foodcoop-Mitglied mit Bankzugang. Die Daten für die Überweisung (Empfängerin, IBAN, Betrag, Verwendungszweck: Rechnungsnummer(n)) können aus der Foodsoft von der Übersicht *Finanzen > Rechnungen > unbezahlte Rechnungen* bzw. *Finanzen > Übersicht > Unbezahlte Rechnungen > alle anzeigen* kopiert werden.
-- **Automatisierte Überweisung durch die Foodsoft über die Bankanbindung**: Wenn die Foodsoft mit dem Bankkonto verknüpft ist, macht die Foodsoft das automatisch, siehe [Bankkonto](/de/documentation/admin/finances/bank-accounts).
+- **Überweisung aus der Foodsoft über die Bankanbindung**: Kreuze unter *unbezahlte Rechnungen* die Rechnungen an, die bezahlt werden sollen, und klicke auf *Ausgewählte Rechnungen bezahlen*. Danach bestätigst du die Überweisungen bei der Bank. Voraussetzung ist ein Bankkonto mit [Bankgateway](/de/documentation/admin/finances/bank-accounts), das der Kategorie der Lieferantin zugeordnet ist, und die IBAN der Lieferantin.
 - **Per Einzieher**: manche Lieferantinnen ziehen die Rechnungsbeträge selbst vom Foodcoop-Bankkonto ab.
 
 Sobald eine Rechnung bezahlt ist, sollte sie auch in der Foodsoft als bezahlt gekennzeichnet werden, indem bei *bezahlt am* das Datum der Bezahlung eingetragen wird, wenn sie tatsächlich bezahlt wurde (z.B. indem im E-Banking eine Überweisung durchgeführt wurde). Wenn die Foodsoft [mit dem Bankkonto verknüpft ist](/de/documentation/admin/finances/bank-accounts), geschieht dies automatisch beim nächsten Import der Bankdaten.

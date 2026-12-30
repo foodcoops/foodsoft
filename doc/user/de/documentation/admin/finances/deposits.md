@@ -56,6 +56,8 @@ Mögliche Fehlerquellen:
 Siehe [Lieferantinnen](/de/documentation/admin/suppliers) > Artikel anlegen/bearbeiten: Pfand für Artikel eingeben.
 Das Pfand wird in den Artikelpreis inkludiert und scheint beim Bestellen nicht extra ausgewiesen auf.
 
+Gib das Pfand für eine ganze [Einheit der Lieferantin](/de/documentation/admin/article-units) an, also z.B. 1,80 € für eine Kiste mit 6 Flaschen zu je 0,30 €. Die Foodsoft teilt es auf die Flaschen auf, die die Mitglieder bestellen.
+
 ## Pfand bei Rechnungen von Lieferantinnen
 Siehe [Rechnungen](/de/documentation/admin/finances/invoices): Pfand-Gutschriften und unterschiedliche Pfandberechnung von Foodcoop/Lieferantin berücksichtigen
 

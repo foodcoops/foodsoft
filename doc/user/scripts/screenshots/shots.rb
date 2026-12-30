@@ -120,7 +120,19 @@ shot('admin-orders-bestellung-anpassen') { |n| visit("orders/#{order(:apple, 're
 { faxpdf: 'fax', gruppenpdf: 'by_groups', artikelpdf: 'by_articles', 'matrixpdf-2': 'matrix' }.each do |file, kind|
   shot("admin-orders-#{file}") { |n| pdf n, "Order#{kind.camelize}".constantize.new(order(:vegetable, 'finished')).to_pdf, page: kind == 'matrix' ? 2 : 1 }
 end
-shot('admin-orders-bestellung-anpassen-pdf') { |n| pdf n, OrderByArticles.new(order(:apple, 'received')).to_pdf }
+shot('admin-orders-bestellung-anpassen-pdf') do |n|
+  Order.transaction do # as if the additional apples had been given to one of the groups
+    order_article(order(:apple, 'received'), :apples).group_order_articles.max_by(&:id).update!(result: 1.4)
+    pdf n, OrderByArticles.new(order(:apple, 'received')).to_pdf
+    raise ActiveRecord::Rollback
+  end
+end
+# Shows what the script in the page about JavaScript adds
+shot('admin-orders-pickup-links') do |n|
+  visit("orders/#{order(:apple, 'received').id}", width: 800)
+  js("(() => { const p = document.querySelector('#main .well p'); p.innerHTML = p.innerHTML.replace('abgeholt werden', 'abgeholt werden (<a id=\"shot-link\" href=\"#\">Abholdatum ändern</a>)'); })()")
+  shoot n, clip: '#main .well.alert', mark: '#shot-link'
+end
 
 ## Billing
 
@@ -136,9 +148,26 @@ shot('admin-finances-accounts-kontotransaktionstyp-erstellen') { |n| visit('admi
 shot('admin-finances-invoices-rechnung-beispiel-fs') { |n| visit("finance/invoices/#{Invoice.last.id}/edit"); shoot n, clip: '#main', max_width: 700 }
 shot('admin-finances-invoices-date') { |n| visit('finance/invoices/new'); js("$('#invoice_date').datepicker('show')"); sleep 0.5; shoot n, clip: '#invoice_date, .datepicker' }
 shot('admin-finances-invoices-anzeigen') { |n| visit("finance/invoices/#{Invoice.last.id}"); shoot n, clip: '#main' }
-shot('admin-finances-order-transportkosten-unbezahlte-rechnungen') { |n| visit('finance/invoices/unpaid'); shoot n, clip: '#main' }
+# The same order and invoice with 10 euros for the transport
+shot('admin-finances-order-transportkosten-rechnung') do |n|
+  apple = order(:apple, 'received')
+  invoice = apple.invoice
+  amount = invoice.amount
+  apple.update!(transport: 10, transport_distribution: 2)
+  invoice.update!(amount: amount + 10)
+  visit("finance/balancing/new?order_id=#{apple.id}", width: 1300)
+  shoot n.sub('rechnung', 'bestellung-abrechnen'), clip: '#main'
+  visit("finance/invoices/#{invoice.id}")
+  shoot n, clip: '#main', max_width: 700
+  visit('finance/invoices/unpaid')
+  shoot n.sub('rechnung', 'unbezahlte-rechnungen'), clip: '#main'
+ensure
+  invoice&.update!(amount: amount)
+  apple&.update!(transport: nil, transport_distribution: 0)
+end
 shot('admin-finances-bank-accounts-bankkonto') { |n| visit("finance/bank_accounts/#{BankAccount.first.id}/bank_transactions", width: 1200); shoot n, clip: '#main' }
 shot('admin-finances-bank-accounts-konto-anlegen') { |n| visit('admin/finances', width: 1200, height: 1100); click('a[href$="/bank_accounts/new"]'); shoot n, clip: MODAL }
+shot('admin-finances-bank-accounts-neue-kontotransaktion0') { |n| visit("finance/links/#{link_id}"); shoot n, clip: '#main .btn-toolbar' }
 shot('admin-finances-bank-accounts-neue-kontotransaktion1') { |n| visit("finance/links/#{link_id}"); click('#main .dropdown-toggle'); shoot n, clip: '#main .btn-toolbar, #main .dropdown-menu' }
 shot('admin-finances-bank-accounts-neue-kontotransaktion2') { |n| visit("finance/links/#{link_id}"); click('#main .dropdown-toggle'); click('#main .dropdown-menu a[href*="new_financial_transaction"]'); shoot n, clip: MODAL }
 

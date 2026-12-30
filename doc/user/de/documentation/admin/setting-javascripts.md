@@ -154,9 +154,7 @@ const max_note_characters = 20; // bis zu dieser Zeichezahl bei Bezeichnung anh�
 if(href.includes("group_orders") && href.includes("?order_id=")) {
   document.querySelectorAll("tr.order-article").forEach(tr => {
     const name = tr.querySelector("td.name");
-    const pullLeft = tr.querySelector("div.pull-left");
-    const items = pullLeft.innerHTML.split("<br>");
-    let note = items[2].split(":").slice(1).join(":").trim();
+    let note = tr.querySelector("div.pull-left .text-wrap").innerHTML.split(":").slice(1).join(":").trim();
     if(note) {
         if(note.length > max_note_characters) {
             const noteRow = document.createElement('tr');
@@ -246,6 +244,9 @@ if(href.includes("/orders/") || href.includes("file:///")) {
 </script>
 
 ```
+
+> Die Skripts sind mit der Foodsoft 5 getestet. Eigene Skripts und eigenes CSS aus der Foodsoft 4 funktionieren vielleicht nicht mehr, weil sich der Aufbau der Seiten geändert hat.
+{.is-info}
 
 > Die Skripts funktionieren zum Teil nur, wenn die Foodsoft auf Deutsch eingestellt ist. Eine Anpassung auf andere Sprachen sollte bei Bedarf leicht möglich sein.
 {.is-warning}
