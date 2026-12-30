@@ -181,7 +181,7 @@ Terms that the app already used were kept where possible. The others are AI tran
 | box-fill phase | dozenvulfase | remplissage des caisses | fase de llenar las cajas | kutu doldurma aşaması |
 | stock | voorraad | cellier | stock | stok |
 | stock order | voorraadbestelling | commande depuis le cellier | pedido de stock | stok siparişi |
-| restocking order | aanvulbestelling | | | |
+| restocking order | aanvulbestelling | commande pour le cellier | pedido para el stock | stok için sipariş |
 | stocktaking | inventaris | inventaire | inventario | stok sayımı |
 | share, stop sharing | delen, niet meer delen | partager, ne plus partager | compartir, dejar de compartir | paylaşmak, paylaşımı durdurmak |
 | synchronisation source | synchronisatiebron | source de synchronisation | fuente de sincronización | senkronizasyon kaynağı |
