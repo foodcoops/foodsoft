@@ -5,7 +5,10 @@ description: ''
 
 # Videos
 
-> All videos are in German.
+> The videos still show Foodsoft 4. Some things look different in Foodsoft 5, but the videos may still be helpful.
+{.is-warning}
+
+> All videos are in German, but YouTube can translate the subtitles automatically if a video has any: start the video, turn on the subtitles (*CC*), and choose *Subtitles/CC > Auto-translate > English* in the settings (cogwheel). It is a machine translation, so expect some mistakes.
 {.is-info}
 
 ## Logging in for the first time

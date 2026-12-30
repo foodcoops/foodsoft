@@ -5,6 +5,9 @@ description: ''
 
 # Videos
 
+> Die Videos zeigen noch die Foodsoft 4. In der Foodsoft 5 sieht manches anders aus, sie können aber trotzdem hilfreich sein.
+{.is-warning}
+
 ## Erstanmeldung
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/UKMVAJCIOi4" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>

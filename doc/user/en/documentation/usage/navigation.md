@@ -26,7 +26,7 @@ Foodsoft is clearest on a PC or laptop, but you can also use it on a smartphone.
 
 ## Logging in for the first time
 
-The following video tutorial by the foodcoop Fresskorb (in German) shows how to log in for the first time, complete your personal details and set a new password.
+The following video tutorial by the foodcoop Fresskorb (in German) shows how to log in for the first time, complete your personal details and set a new password. It still shows Foodsoft 4, so some things look different. See [Videos](/en/documentation/ressources/videos) for how to get translated subtitles.
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/UKMVAJCIOi4" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 

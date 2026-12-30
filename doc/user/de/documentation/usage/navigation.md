@@ -27,7 +27,7 @@ Am übersichtlichsten ist die Foodsoft auf einem PC oder Laptop, du kannst sie a
 
 ## Erstes Mal anmelden
 
-Im folgenden Video-Tutorial der Foodcoop Fresskorb erfährst du, wie du dich das erste Mal anmeldest, deine persönlichen Daten vervollständigst und dein Passwort neu setzt.
+Im folgenden Video-Tutorial der Foodcoop Fresskorb erfährst du, wie du dich das erste Mal anmeldest, deine persönlichen Daten vervollständigst und dein Passwort neu setzt. Es zeigt noch die Foodsoft 4, daher sieht manches anders aus.
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/UKMVAJCIOi4" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
