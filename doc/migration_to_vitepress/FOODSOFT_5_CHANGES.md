@@ -2,7 +2,7 @@
 
 Compared: tag `v4.9.2` with this branch (`5.0.0-rc1`). `CHANGELOG.md` has no entry for 5.0 yet, so this list comes from the code, the running app, Florian's [overview](https://github.com/lentschi/foodsoft/blob/user_docs_5.0/docs/index.md) and [INTERNAL_DISCUSSION_v5_DOCS.md](INTERNAL_DISCUSSION_v5_DOCS.md).
 
-How each entry was checked: **T** = tried in the running app, **C** = read in the code, **?** = still to be checked in step 4.3.
+How each entry was checked: **T** = tried in the running app, **C** = read in the code.
 
 Pages are given without their start: `admin/orders` is `/de/documentation/admin/orders`. Only `tutorials/toleranz` is directly under `/de/`.
 
@@ -82,7 +82,7 @@ Pages: `admin/lists`, `admin/suppliers`
 | A changed category of an existing article isn't noticed. | C |
 | Exported articles without order number can be imported again, but only for the same supplier in the same Foodsoft (column S). | C |
 | The option "Derzeitige Einheiten beibehalten" is gone. | T |
-| The docs' warnings about .ods files (2022) and decimal commas in .csv files need a new test (#1113). | ? |
+| .ods, .xls, .xlsx and .csv files can all be uploaded. Prices and deposits may have a decimal comma, but *Inhalt*, *Mindestbestellmenge* and *Menge für Mitglieder* need a decimal point. | T |
 
 ### 3.5 Sharing and synchronising suppliers
 
@@ -130,8 +130,8 @@ Pages: `admin/orders`, `admin/storage`, `usage/order`
 | In billing, "Menge" is in the billing unit and the prices are per supplier unit. The workarounds for cabbage and cheese become simpler if the billing unit is g. | T |
 | The PDFs by group and by article use the billing unit. The columns of the list for the supplier have changed. | C |
 | Suppliers have a *Bestellmethode* (e-mail) and a *Bestell-URL*. | C |
-| Stock articles have only one unit. Can their price still not be edited? | ? |
-| The hint that amounts must be entered with a decimal point needs a new test, as the fields are now number fields (#1367). | ? |
+| Stock articles have only one unit. Their price still can't be edited. | T |
+| "In Empfang nehmen" accepts amounts with a decimal comma (#1367). | T |
 
 ### 3.9 Finance
 
