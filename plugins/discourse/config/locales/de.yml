@@ -2,7 +2,10 @@ de:
   discourse:
     callback:
       invalid_nonce: Ungültige nonce
-      invalid_signature: Ungültige Signature
+      invalid_signature: Ungültige Signatur
       logged_in: Angemeldet!
     redirect:
       invalid_url: Weiterleitung nicht erlaubt
+    sso:
+      invalid_signature: Ungültige Signatur
+      nonce_missing: Nonce fehlt

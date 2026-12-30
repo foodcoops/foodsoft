@@ -1,4 +1,20 @@
 de:
+  activerecord:
+    attributes:
+      printer_job:
+        created_by: Erstellt von
+        document: Dokument
+        finished_at: Beendet am
+        finished_by: Beendet von
+        id: ID
+        last_update_at: Zuletzt aktualisiert
+        last_update_state: Status
+        order: Bestellung
+        pickup: Abholung
+      printer_job_update:
+        created_at: Zeitpunkt
+        message: Nachricht
+        state: Status
   config:
     keys:
       printer_print_order_articles: Artikel PDF drucken
@@ -26,6 +42,10 @@ de:
       finished: Beendet
       pending: Ausstehend
       queued: Warten auf den Bestellschluss
+      requeued: Erneut eingereiht
       title: Druckaufträge
+    jobs:
+      requeue: Erneut einreihen
     show:
+      requeue: Erneut einreihen
       title: Druckauftrag %{id}

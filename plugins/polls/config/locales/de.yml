@@ -23,7 +23,7 @@ de:
       poll_vote:
         name: Name
         note: Notiz
-        updated_at: Zuletzt aktualisierst
+        updated_at: Zuletzt aktualisiert
     models:
       poll: Umfrage
   config:
@@ -36,19 +36,20 @@ de:
   polls:
     choice:
       remove: Löschen
+      remove_choice: Wahlmöglichkeit löschen
     create:
       error: 'Umfrage konnte nicht erstellt werden: %{error}'
       notice: Umfrage wurde erstellt
     edit:
       title: Umfrage bearbeiten
     form:
-      already_voted: Die Wahlmöglichkeiten können icht mehr geändert werden, da bereits Stimmen abgegeben wurden.
+      already_voted: Die Wahlmöglichkeiten können nicht mehr geändert werden, da bereits Stimmen abgegeben wurden.
       new_choice: Zusätzliche Wahlmöglichkeit
       required_ordergroup_custom_field: '''%{label}'' von Bestellgruppe darf nicht leer sein'
-      required_user_custom_field: '''%{label}'' von Benutzer_in darf nicht leer sein'
+      required_user_custom_field: "'%{label}' von Benutzerin darf nicht leer sein"
     destroy:
       error: 'Umfrage konnte nicht gelöscht werden: %{error}'
-      no_right: Du hast nicht genügend Rechte um die Umfrage zu löschen
+      no_right: Du hast nicht genügend Rechte, um die Umfrage zu löschen
       notice: Umfrage wurde gelöscht
     index:
       new_poll: Neue Umfrage
@@ -58,10 +59,11 @@ de:
     polls:
       vote: Abstimmen
     show:
+      confirm: Willst du diese Umfrage wirklich löschen?
       vote: Abstimmen
     update:
       error: 'Umfrage konnte nicht aktualisiert werden: %{error}'
       notice: Umfrage wurde aktualisiert
     vote:
       submit: Abstimmen
-      no_right: Du kannst bei dieser Umfrage nicht teilnehmen
+      no_right: Du kannst an dieser Umfrage nicht teilnehmen

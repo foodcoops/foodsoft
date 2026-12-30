@@ -24,7 +24,7 @@ de:
       recent_changes: Letzte Änderungen
       search:
         action: Suche
-        placeholder: Seitentitle ...
+        placeholder: Seitentitel ...
       site_map: Site Map
       title: Alle Wikiseiten
       title_list: Seiten-Liste
@@ -56,7 +56,7 @@ de:
         link_lists: Mehr
         link_table: Tabellenformatierung
         link_templates: Vorlagen
-        link_variables: Foodsoft Variablen
+        link_variables: Foodsoft-Variablen
         list_item_1: Erster Punkt
         list_item_2: Zweiter Punkt
         noformat: Keine Formatierung
@@ -71,7 +71,7 @@ de:
         text: Text
         title: Schnelle Formatierungshilfe
         unordered_list: Listen mit Punkten
-        wiki_link_ex: Foodsoft Wiki Seite
+        wiki_link_ex: Foodsoft-Wikiseite
         wiki_links: Wiki-Links
       preview: Vorschau
     last_updated: Zuletzt aktualisiert
@@ -82,7 +82,7 @@ de:
     show:
       date_format: ! '%d.%m.%y %H:%M'
       delete: Seite löschen
-      delete_confirm: ! 'Achtung, auch alle Unterseiten werden gelöscht. Bist Du sicher?'
+      delete_confirm: Achtung, auch alle Unterseiten werden gelöscht. Bist du sicher?
       diff: Versionen vergleichen
       edit: Seite bearbeiten
       last_updated: Zuletzt bearbeitet von <b>%{user}</b> am %{when}
@@ -93,7 +93,7 @@ de:
     update:
       notice: Seite wurde aktualisiert
     variables:
-      description: Variablen geben Informationen wieder, die an anderer Stelle definiert wurden. Wenn Du die Variable benutzt, wird sie mit ihrem Wert ersetzt, wenn sie angezeigt wird. Foodsoft hat eine Reihe von vordefinierten Variablen, wie zum Beispiel Name und Adresse deiner Foodcoop, Softwareversion und die Anzahl der Mitglieder und Lieferanten. In der Tabelle unten sind alle Variablen aufgeführt. Du kannst diese in Wiki-Seiten und der Fusszeile (in den Einstellungen) nutzen.
+      description: Variablen geben Informationen wieder, die an anderer Stelle definiert wurden. Wenn du die Variable benutzt, wird sie mit ihrem Wert ersetzt, wenn sie angezeigt wird. Foodsoft hat eine Reihe von vordefinierten Variablen, wie zum Beispiel Name und Adresse deiner Foodcoop, Softwareversion und die Anzahl der Mitglieder und Lieferantinnen. In der Tabelle unten sind alle Variablen aufgeführt. Du kannst diese in Wiki-Seiten und der Fußzeile (in den Einstellungen) nutzen.
       title: Foodsoft-Variablen
       value: Aktueller Wert
       variable: Variable

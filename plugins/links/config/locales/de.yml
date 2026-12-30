@@ -15,10 +15,10 @@ de:
       form:
         title_new: Link hinzufügen
         title_edit: Link bearbeiten
-        description: Wenn eine Arbeitsgruppe ausgewählt ist, dann ist der Link nur für deren Mitglieder sichtbar. Die Option Indirekt ermöglicht es, dass die Foodsoft Nutzer_innen an die bei von der URL zurück gegebene Adresse weiterleitet. Diese Option sollte nur bei genauem Verständnis der Funktion aktiviert werden.
+        description: Wenn eine Arbeitsgruppe ausgewählt ist, dann ist der Link nur für deren Mitglieder sichtbar. Die Option Indirekt ermöglicht es, dass die Foodsoft Benutzerinnen an die von der URL zurückgegebene Adresse weiterleitet. Diese Option sollte nur bei genauem Verständnis der Funktion aktiviert werden.
   links:
     show:
-      indirect_no_location: Die konfigurierte URL hat keinen Location Header für die Weiterleitung zurück gegeben.
+      indirect_no_location: Die konfigurierte URL hat keinen Location-Header für die Weiterleitung zurückgegeben.
   navigation:
     admin:
       links: Links

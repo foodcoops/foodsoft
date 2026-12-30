@@ -7,13 +7,13 @@ de:
         availability_short: verf.
         deposit: Pfand
         fc_price: Endpreis
-        fc_price_desc: Preis incl. MwSt, Pfand und Foodcoop-Aufschlag.
+        fc_price_desc: Preis inkl. MwSt, Pfand und Foodcoop-Aufschlag.
         fc_price_short: FC-Preis
-        fc_share: FoodCoop-Aufschlag
+        fc_share: Foodcoop-Aufschlag
         fc_share_short: FC-Aufschlag
         gross_price: Bruttopreis
         id: Foodsoft-ID
-        manufacturer: Produzent
+        manufacturer: Produzentin
         name: Name
         note: Notiz
         order_number: Bestellnummer
@@ -24,21 +24,23 @@ de:
         tax: MwSt
         unit: Einheit
         custom_unit: Benutzerdefinierte Einheit
-        unit_quantity: Gebindegröße
-        unit_quantity_short: GebGr
+        unit_quantity: Einheit der Lieferantin
+        unit_quantity_short: Einh. Lief.
         units: Gebinde
-        supplier_order_unit: von Lieferantin bestellbar in (Einheit)
+        supplier_order_unit: Bestellbar von Lieferantin in (Einheit)
         ratios_to_supplier_order_unit: Inhalt
         minimum_order_quantity: Mindestbestellmenge
-        billing_unit: abgerechnet nach (Einheit)
-        group_order_granularity: für Mitglieder bestellbar in (Menge)
-        group_order_unit: für Mitglieder bestellbar in (Einheit)
+        billing_unit: Wird abgerechnet nach (Einheit)
+        group_order_granularity: Für Mitglieder bestellbar in (Menge)
+        group_order_unit: Für Mitglieder bestellbar in (Einheit)
+        original_unit: Ursprüngliche Einheit
         price_unit: pro (Preiseinheit)
       article_unit:
         code: Einheitencode gemäß Empfehlung der United Nations Economic Commission (UNECE)
         code_short: Code
         symbol: Einheitenzeichen
         description: Beschreibung (Englisch)
+        name: Name
       article_category:
         description: Beschreibung
         name: Name
@@ -52,7 +54,7 @@ de:
         name: Name
         note: Notiz
         origin: Herkunft
-        manufacturer: Produzent
+        manufacturer: Produzentin
         order_number: Bestellnummer
         article_category: Kategorie
 
@@ -64,14 +66,14 @@ de:
       bank_account:
         import_start_date: Startdatum für Importe
         balance: Kontostand
-        bank_gateway: Bankgateway
+        bank_gateway: Bank-Gateway
         description: Beschreibung
         iban: IBAN
         name: Name
       bank_gateway:
         authorization: Authorization-Header
         name: Name
-        unattended_user: Bedienerlos-Benutzer_in
+        unattended_user: Benutzerin für den automatischen Import
         url: URL
       bank_transaction:
         amount: Betrag
@@ -82,6 +84,7 @@ de:
         reference: Zahlungsreferenz
         text: Beschreibung
       delivery:
+        amount: Betrag
         date: Lieferdatum
         note: Notiz
         supplier: Lieferantin
@@ -91,6 +94,9 @@ de:
         data: Daten
         mime: MIME-Typ
         name: Name
+      financial_link:
+        id: ID
+        note: Notiz
       financial_transaction:
         amount: Betrag
         created_on: Datum
@@ -98,6 +104,11 @@ de:
         financial_transaction_type: Kontotransaktionstyp
         note: Notiz
         ordergroup: Bestellgruppe
+        payment_amount: Gezahlter Betrag
+        payment_fee: Transaktionsgebühr
+        payment_method: Zahlungsart
+        payment_plugin: Zahlungsanbieter
+        payment_state: Zahlungsstatus
         user: Eingetragen von
       financial_transaction_class:
         ignore_for_account_balance: Für Kontostand ignorieren
@@ -110,6 +121,8 @@ de:
       group_order:
         ordergroup: Bestellgruppe
         price: Bestellsumme
+        total: Gesamtsumme
+        transport: Transportkosten
         updated_by: Zuletzt bestellt
       group_order_article:
         ordered: Bestellt
@@ -135,32 +148,33 @@ de:
         number: Nummer
         orders: Bestellung
         paid_on: Bezahlt am
-        supplier: Lieferant
+        supplier: Lieferantin
+        total: Gesamtsumme
       mail_delivery_status:
         created_at: Zeitpunkt
         email: E-Mail
-        message: Nachicht
+        message: Nachricht
       order:
-        boxfill: Kistenfüllen ab
+        boxfill: Kistenauffüllphase ab
         closed_by: Abgerechnet von
         created_by: Erstellt von
         end_action: Endeaktion
         end_actions:
           auto_close: Bestellung beenden
           auto_close_and_send: Bestellung beenden und an Lieferantin schicken
-          auto_close_and_send_min_quantity: Bestellung beenden und an Lieferantin schicken sofern die Mindestbestellmenge erreicht wurde
+          auto_close_and_send_min_quantity: Bestellung beenden und an Lieferantin schicken, sofern der Mindestbestellwert erreicht wurde
           no_end_action: Keine automatische Aktion
         ends: Endet am
-        name: Lieferant
+        name: Lieferantin
         note: Notiz
         pickup: Abholung
         starts: Läuft vom
         status: Status
-        supplier: Lieferant
+        supplier: Lieferantin
         transport: Transportkosten
         transport_distribution: Transportkostenverteilung
         transport_distributions:
-          articles: Kosten anhand der Anzahl an erhaltenen Artiklen verteilen
+          articles: Kosten anhand der Anzahl an erhaltenen Artikeln verteilen
           ordergroup: Jede Bestellgruppe zahlt gleich viel
           price: Kosten anhand der Bestellsumme aufteilen
           skip: Kosten nicht auf die Bestellgruppen aufteilen
@@ -172,6 +186,7 @@ de:
         missing_units_short: Fehlend
         quantity: Gewünschte Einheiten
         quantity_short: Gewünscht
+        total_price: Gesamtpreis
         units_received: Gelieferte Gebinde
         units_received_short: Geliefert
         units_to_order: Bestellte Gebinde
@@ -183,13 +198,17 @@ de:
         account_balance: Kontostand
         available_funds: Verfügbares Guthaben
         break: "(Letzte) Pause"
+        break_end: Ende der Pause
+        break_start: Beginn der Pause
         break_until: bis
         contact: Kontakt
         contact_address: Adresse
         contact_person: Kontaktperson
         contact_phone: Telefon
+        created_on: Erstellt am
         description: Beschreibung
-        ignore_apple_restriction: Bestellstop bei zu wenig Äpfeln ignorieren
+        id: ID
+        ignore_apple_restriction: Bestellstopp bei zu wenigen Apfelpunkten ignorieren
         last_order: Zuletzt bestellt
         last_user_activity: Zuletzt aktiv
         name: Name
@@ -206,7 +225,7 @@ de:
         note: Notiz
       supplier:
         address: Adresse
-        contact_person: Ansprechpartner
+        contact_person: Ansprechperson
         customer_number: Kundennummer
         customer_number_short: Kundennr.
         delivery_days: Liefertage
@@ -214,18 +233,20 @@ de:
         fax: Fax
         iban: IBAN
         is_subscribed: abonniert?
-        min_order_quantity: Mindestbestellmenge
-        min_order_quantity_short: Menge (mind.)
+        min_order_quantity: Mindestbestellwert
+        min_order_quantity_short: Mindestwert
         name: Name
         note: Notiz
         order_howto: Kurzanleitung Bestellen
         phone: Telefon
         phone2: Telefon 2
-        remote_auto_sync: Synchronisation automatisch ausführen (täglich)
+        remote_auto_sync: Synchronisierung automatisch ausführen (täglich)
         remote_order_method: Bestellmethode
         remote_order_url: Bestell-URL
+        share_link: Link zum Teilen
         supplier_remote_source: Synchronisierungsquelle
-        shared_sync_method: Syncronisierungsmethode
+        shared_sync_method: Synchronisierungsmethode
+        supplier_category: Lieferantinnenkategorie
         url: Webseite
       supplier_category:
         name: Name
@@ -248,8 +269,9 @@ de:
         email: E-Mail
         first_name: Vorname
         iban: IBAN
+        id: ID
         last_activity: Letzte Aktivität
-        last_login: Letzter login
+        last_login: Letzter Login
         last_name: Nachname
         name: Name
         nick: Benutzername
@@ -269,10 +291,10 @@ de:
         role_invoices: Rechnungen
         role_orders: Bestellverwaltung
         role_pickups: Abholtage
-        role_suppliers: Lieferanten
+        role_suppliers: Lieferantinnen
         user_tokens: Mitglieder
     errors:
-      has_many_left: ist noch mit einem/r %{collection} verknüpft!
+      has_many_left: ist noch mit mindestens einem Eintrag verknüpft (%{collection})!
       models:
         bank_account:
           invalid_start_date: muss ein gültiges Datum sein, zum Beispiel 2024-01-15
@@ -282,11 +304,11 @@ de:
               taken: Name ist bereits vergeben
               taken_with_unit: Name und Einheit sind bereits vergeben
             minimum_order_quantity:
-              only_integer: Muss eine Ganzzahl sein, wenn die Liefereinheit eine Stückeinheit ist.
+              only_integer: Muss eine ganze Zahl sein, wenn die Einheit der Lieferantin eine Stückeinheit ist.
         supplier:
           attributes:
             shared_sync_method:
-              included: ist keine gültige Auswahl für diesen Lieferanten
+              included: ist keine gültige Auswahl für diese Lieferantin
         task:
           attributes:
             done:
@@ -296,7 +318,7 @@ de:
       article_version: Artikel
       article_category: Kategorie
       bank_account: Bankkonto
-      bank_gateway: Bankgateway
+      bank_gateway: Bank-Gateway
       bank_transaction: Banktransaktion
       delivery: Lieferung
       financial_transaction: Kontotransaktion
@@ -311,10 +333,10 @@ de:
         other: Bestellgruppen
       stock_article: Lagerartikel
       stock_taking: Inventur
-      supplier: Lieferant
-      supplier_category: Lieferantenkategorie
+      supplier: Lieferantin
+      supplier_category: Lieferantinnenkategorie
       task: Aufgabe
-      user: Benutzerinnen
+      user: Benutzerin
       workgroup: Arbeitsgruppe
   admin:
     access_to: Zugriff auf
@@ -324,7 +346,7 @@ de:
         all_users: Alle Benutzerinnen
         all_workgroups: Alle Arbeitsgruppen
         created_at: Erstellt am
-        first_paragraph: Hier kannst Du die Gruppen und Benutzerinnen der Foodsoft verwalten.
+        first_paragraph: Hier kannst du die Gruppen und Benutzerinnen der Foodsoft verwalten.
         groupname: Gruppenname
         members: Mitglieder
         name: Name
@@ -332,7 +354,7 @@ de:
         new_user: Neue Benutzerin
         new_workgroup: Neue Arbeitsgruppe
         newest_groups: Neueste Gruppen
-        newest_users: Neueste Benutzer/innen
+        newest_users: Neueste Benutzerinnen
         title: Administration
         type: Typ
         username: Benutzername
@@ -343,8 +365,8 @@ de:
         title_new: Bankkonto anlegen
     bank_gateways:
       form:
-        title_edit: Bankgateway bearbeiten
-        title_new: Bankgateway anlegen
+        title_edit: Bank-Gateway bearbeiten
+        title_new: Bank-Gateway anlegen
     configs:
       list:
         key: Schlüssel
@@ -368,18 +390,19 @@ de:
         title: Einstellungen
       update:
         notice: Einstellungen gespeichert.
-    confirm: Bist Du sicher?
+    confirm: Bist du sicher?
     finances:
       index:
         bank_accounts: Bankkonten
-        first_paragraph: Hier kannst du die Kontotransaktionsklassen und die dazugehörigen Kontotransaktionstypen verwalten. Jede Finanztansaktion hat einen bestimmten Typ, den du bei jeder Transaktion auswählen muss, falls du mehr als einen Typ angelegt hast. Die Kontotransaktionsklassen können zur Gruppierung der Kontotransaktionstypen verwendet werden und werden in der Kontoübersicht als weitere Spalten angezeigt, falls mehrere angelegt wurden.
+        bank_gateways: Bank-Gateways
+        first_paragraph: Hier kannst du die Kontotransaktionsklassen und die dazugehörigen Kontotransaktionstypen verwalten. Jede Kontotransaktion hat einen bestimmten Typ, den du bei jeder Transaktion auswählen musst, falls du mehr als einen Typ angelegt hast. Die Kontotransaktionsklassen können zur Gruppierung der Kontotransaktionstypen verwendet werden und werden in der Kontoübersicht als weitere Spalten angezeigt, falls mehrere angelegt wurden.
         new_bank_account: Neues Bankkonto anlegen
         new_financial_transaction_class: Neue Kontotransaktionsklasse anlegen
-        new_bank_gateway: Neuen Bank Gateway anlegen
+        new_bank_gateway: Neues Bank-Gateway anlegen
         title: Finanzen
         transaction_types: Kontotransaktionstypen
-        supplier_categories: Lieferantenkategorien
-        new_supplier_category: Neue Lieferantenkategorie anlegen
+        supplier_categories: Lieferantinnenkategorien
+        new_supplier_category: Neue Lieferantinnenkategorie anlegen
       transaction_types:
         name: Name
         new_financial_transaction_type: Neuen Kontotransaktionstyp anlegen
@@ -394,10 +417,10 @@ de:
         title_new: Kontotransaktionstyp anlegen
     mail_delivery_status:
       destroy_all:
-        notice: Alle E-Mail Probleme wurden gelöscht
+        notice: Alle E-Mail-Probleme wurden gelöscht
       index:
-        destroy_all: Alle E-Mail Probleme löschen
-        title: E-Mail Probleme
+        destroy_all: Alle E-Mail-Probleme löschen
+        title: E-Mail-Probleme
     ordergroups:
       destroy:
         error: "Bestellgruppe konnte nicht als gelöscht markiert werden: %{error}"
@@ -411,49 +434,49 @@ de:
         first_paragraph: Hier kannst du %{url} anlegen, Gruppen bearbeiten und löschen.
         new_ordergroup: Neue Bestellgruppe anlegen
         new_ordergroups: neue Bestellgruppen
-        second_paragraph: "Beachte dabei den <em>Unterschied zwischen Gruppe und Bestellgruppe</em>: Eine Bestellgruppe hat ein Konto und kann Essen bestellen. In einer <em>%{url}</em> (z.b. 'Sortiergruppe') koordinieren sich die Mitglieder mittels Aufgaben und Nachrichten. Nutzer/innen können immer nur einer Bestellgruppe, aber beliebig vielen anderen Gruppen angehören."
+        second_paragraph: "Beachte dabei den <em>Unterschied zwischen Gruppe und Bestellgruppe</em>: Eine Bestellgruppe hat ein Konto und kann Essen bestellen. In einer <em>%{url}</em> (z.B. 'Sortiergruppe') koordinieren sich die Mitglieder mittels Aufgaben und Nachrichten. Benutzerinnen können immer nur einer Bestellgruppe, aber beliebig vielen anderen Gruppen angehören."
         title: Bestellgruppen
         workgroup: Arbeitsgruppe
       new:
         title: Bestellgruppe anlegen
       show:
-        confirm: Bist Du sicher?
+        confirm: Bist du sicher?
         edit: Gruppe/Mitglieder bearbeiten
         title: Bestellgruppe %{name}
     search_placeholder: Name ...
     users:
       controller:
-        sudo_done: Du bist jetzt als Benutzer %{user} angemeldet. Sei vorsichtig und melde dich ab, wenn du fertig bist!
+        sudo_done: Du bist jetzt als Benutzerin %{user} angemeldet. Sei vorsichtig und melde dich ab, wenn du fertig bist!
       destroy:
-        error: "Benutzer/in konnte nicht gelöscht werden: %{error}"
-        notice: Benutzer/in wurde gelöscht
+        error: "Benutzerin konnte nicht gelöscht werden: %{error}"
+        notice: Benutzerin wurde gelöscht
       edit:
-        title: Benutzer/in bearbeiten
+        title: Benutzerin bearbeiten
       form:
         attachment_hint: Es sind nur JPEG, PNG und PDF erlaubt.
-        create_ordergroup: Bestellgruppe mit dem selben Namen erstellen und Benutzer_in hinzufügen.
-        send_welcome_mail: Eine Willkommen-Nachricht an Benutzer_in senden.
+        create_ordergroup: Bestellgruppe mit demselben Namen erstellen und Benutzerin hinzufügen.
+        send_welcome_mail: Eine Willkommensnachricht an die Benutzerin senden.
       index:
-        first_paragraph: Hier kannst du Benutzer/innen %{url}, bearbeiten und natürlich auch löschen.
-        new_user: Neue/n Benutzer/in anlegen
+        first_paragraph: Hier kannst du Benutzerinnen %{url}, bearbeiten und natürlich auch löschen.
+        new_user: Neue Benutzerin anlegen
         new_users: neu anlegen
-        show_deleted: Gelöschte Benutzer anzeigen
-        title: Benutzer/innen verwalten
+        show_deleted: Gelöschte Benutzerinnen anzeigen
+        title: Benutzerinnen verwalten
       new:
-        title: Neue/n Benutzer/in anlegen
+        title: Neue Benutzerin anlegen
       restore:
-        error: "Benutzer/in konnte nicht wiederhergestellt werden: %{error}"
-        notice: Benutzer/in wurde wiederhergestellt
+        error: "Benutzerin konnte nicht wiederhergestellt werden: %{error}"
+        notice: Benutzerin wurde wiederhergestellt
       show:
-        confirm_sudo: Wenn du fortsetzt, dann wirst du als Benutzer %{user} angemeldet. Sei vorsichtig und melde dich ab, wenn du fertig bist!
+        confirm_sudo: Wenn du fortfährst, dann wirst du als Benutzerin %{user} angemeldet. Sei vorsichtig und melde dich ab, wenn du fertig bist!
         groupabos: Gruppenabos
         member_since: Mitglied seit %{time}
         person: Person
         preference: Einstellungen
-        show_email_problems: Zeige E-Mail Probleme
-        sudo: Als anderer Benutzer anmelden
+        show_email_problems: Zeige E-Mail-Probleme
+        sudo: Als andere Benutzerin anmelden
       users:
-        show_email_problems: Zeige E-Mail Probleme
+        show_email_problems: Zeige E-Mail-Probleme
     workgroups:
       destroy:
         error: "Arbeitsgruppe konnte nicht gelöscht werden: %{error}"
@@ -468,12 +491,12 @@ de:
         new_workgroup: Neue Arbeitsgruppe anlegen
         new_workgroups: neue Arbeitsgruppen
         ordergroup: Bestellgruppe
-        second_paragraph: "Beachte dabei den Unterschied zwischen <em>Gruppe</em> und <em>Bestellgruppe</em>: eine <em>%{url}</em> hat ein Konto und kann Essen bestellen. In einer Arbeitsgruppe (z.b. 'Sortiergruppe') koordinieren sich die Mitglieder mittels Aufgaben und Nachrichten. Benutzer/innen können immer nur einer Bestellgruppe, aber beliebig vielen anderen Gruppen angehören."
+        second_paragraph: "Beachte dabei den Unterschied zwischen <em>Gruppe</em> und <em>Bestellgruppe</em>: eine <em>%{url}</em> hat ein Konto und kann Essen bestellen. In einer Arbeitsgruppe (z.B. 'Sortiergruppe') koordinieren sich die Mitglieder mittels Aufgaben und Nachrichten. Benutzerinnen können immer nur einer Bestellgruppe, aber beliebig vielen anderen Gruppen angehören."
         title: Arbeitsgruppen
       new:
         title: Arbeitsgruppe anlegen
       show:
-        confirm: Bist Du sicher?
+        confirm: Bist du sicher?
         edit: Gruppe/Mitglieder bearbeiten
         title: Arbeitsgruppe %{name}
       workgroups:
@@ -481,16 +504,17 @@ de:
         name: Name
     supplier_categories:
       form:
-        title_new: Neue Lieferantenkategorie anlegen
-        title_edit: Lieferantenkategorie bearbeiten
+        title_new: Neue Lieferantinnenkategorie anlegen
+        title_edit: Lieferantinnenkategorie bearbeiten
   application:
     controller:
       error_authn: Anmeldung erforderlich!
-      error_denied: Du darfst die gewünschte Seite nicht sehen. Wenn Du denkst, dass Du dürfen solltest, frage eine/n Administrator/in, dass sie/er Dir die entsprechenden Rechte einräumt. Falls Du Zugang zu mehreren Benutzerkonten hast, möchtest Du Dich vielleicht %{sign_in}.
-      error_denied_sign_in: als ein anderer Benutzer anmelden
+      error_denied: Du darfst die gewünschte Seite nicht sehen. Wenn du denkst, dass du das dürfen solltest, bitte eine Administratorin, dir die entsprechenden Rechte zu geben. Falls du Zugang zu mehreren Benutzerkonten hast, möchtest du dich vielleicht %{sign_in}.
+      error_denied_sign_in: als andere Benutzerin anmelden
       error_feature_disabled: Diese Funktion ist derzeit nicht aktiviert.
       error_members_only: Diese Aktion ist nur für Mitglieder der Gruppe erlaubt!
-      error_minimum_balance: Ihr Kontostand liegt leider unter dem Minimum von %{min}.
+      error_minimum_balance: Dein Kontostand liegt leider unter dem Minimum von %{min}.
+      error_not_enabled: Diese Funktion ist nicht aktiviert (%{config}).
       error_token: Zugriff verweigert (ungültiger Token)!
   article_categories:
     create:
@@ -510,14 +534,14 @@ de:
     article:
       last_update: "zuletzt geändert: %{last_update} | Brutto: %{gross_price}"
     articles:
-      confirm_delete: Willst Du wirklich alle gewählten Artikel löschen?
+      confirm_delete: Willst du wirklich alle gewählten Artikel löschen?
       option_available: Artikel sind verfügbar
       option_delete: Artikel löschen
       option_not_available: Artikel sind nicht mehr verfügbar
       option_select: Aktion wählen ...
       price_netto: Preis
-      unit_quantity_desc: Gebindegröße
-      unit_quantity_short: GebGr
+      unit_quantity_desc: Einheit der Lieferantin
+      unit_quantity_short: Einh. Lief.
     controller:
       create_from_upload:
         notice: "Es wurden %{count} neue Artikel gespeichert."
@@ -525,9 +549,11 @@ de:
       error_nosel: Du hast keine Artikel ausgewählt
       error_update: "Es trat ein Fehler beim Aktualisieren des Artikels '%{article}' auf: %{msg}"
       parse_upload:
-        no_file: Bitte eine Datei zum hochladen auswählen.
+        no_file: Bitte eine Datei zum Hochladen auswählen.
         notice: "%{count} Artikel sind erfolgreich analysiert."
         articles_without_order_number: "%{count} Artikel hatten keine Bestellnummer und wurden daher ignoriert."
+      sync:
+        exceeds_shared_supplier_article_sync_limit: Die Lieferantin hat zu viele Artikel, um sie mit der aktuellen Einstellung („%{sync_method}“) zu synchronisieren. Bitte wähle stattdessen „%{import_sync_method}“.
       update_all:
         notice: Alle Artikel und Preise wurden aktualisiert
       update_sel:
@@ -538,12 +564,12 @@ de:
       update_sync:
         notice: Alle Artikel und Preise wurden aktualisiert
       complete_units_migration:
-        notice: Artikel erfolgreich migriert
+        notice: Artikel erfolgreich umgestellt
     destroy_active_article:
       drop: entfernen
       note: "%{article} wird in laufenden Bestellungen verwendet und kann nicht gelöscht werden. Bitte zuerst den Artikel aus den Bestellungen %{drop_link}."
     edit_all:
-      note: "Pflichtfelder sind: Name, Einheit, (netto) Preis und Bestellnummer."
+      note: "Pflichtfelder sind: Name, Einheit, Nettopreis und Bestellnummer."
       submit: Alle Artikel aktualisieren
       title: Alle Artikel von %{supplier} bearbeiten
       warning: "Achtung, alle Artikel werden aktualisiert!"
@@ -552,10 +578,10 @@ de:
       title_new: Neuen Artikel einfügen
       per: pro
     index:
-      change_supplier: Lieferant wechseln
+      change_supplier: Lieferantin wechseln
       download: Artikel herunterladen
       edit_all: Alle bearbeiten
-      migrate_units: Alte Artikeleinheiten migrieren
+      migrate_units: Alte Artikel umstellen
       ext_db:
         import: Suchen/Importieren
         sync: Synchronisieren
@@ -570,26 +596,26 @@ de:
       title: Artikel von %{supplier} (%{count})
       upload: Artikel hochladen
     prepare_units_migration:
-      title: Artikel von %{supplier} migrieren
+      title: Artikel von %{supplier} umstellen
       explanation: |
-        Es wird sehr empfohlen ein Backup herunterzuladen ehe Sie fortfahren:
+        Es wird sehr empfohlen, ein Backup herunterzuladen, bevor du fortfährst:
       download: Artikel-Backup herunterladen
       migrate_units: Nächster Schritt
     migrate_units:
-      title: Artikel von %{supplier} migrieren
+      title: Artikel von %{supplier} umstellen
       explanation: |
-        Die Artikeleinheiten werden nun in eine neue, flexiblere Form konvertiert. Passen Sie die Konvertierungsvorschläge an, ehe sie fortfahren.
+        Die Artikel werden nun auf die neuen, flexibleren Einheiten umgestellt. Passe die Vorschläge bei Bedarf an, bevor du fortfährst.
       column_headers:
-        apply: Konvertieren
-        original_plaintext_unit: Ursprüngliche Volltext-Einheit
+        apply: Umstellen
+        original_plaintext_unit: Ursprüngliche Einheit (Freitext)
         affected_articles: Betroffene Artikel
-        contains: Beinhaltet
-      run_migration: Migration jetzt durchführen
+        contains: Inhalt
+      run_migration: Umstellung jetzt durchführen
     model:
       error_in_use: "%{article} kann nicht gelöscht werden. Der Artikel befindet sich in einer laufenden Bestellung!"
       error_nosel: Du hast keine Artikel ausgewählt
     parse_upload:
-      body: "<p><i>Bitte überprufe die engelesenen Artikel.</i></p> <p><i>Achtung, momentan gibt es keine Überprüfung auf doppelte Artikel.</i></p>"
+      body: <p><i>Bitte überprüfe die eingelesenen Artikel.</i></p> <p><i>Achtung, momentan gibt es keine Überprüfung auf doppelte Artikel.</i></p>
       submit: Hochladen
       title: Artikel hochladen
     sync:
@@ -603,8 +629,8 @@ de:
         title: Auslisten ...
       price_short: Preis
       submit: Alle synchronisieren
-      title: Artikel mit externer Datenbank synchronisieren
-      unit_quantity_short: GebGr
+      title: Artikel synchronisieren
+      unit_quantity_short: Einh. Lief.
       update:
         body: "Jeder Artikel wird doppelt angezeigt: die alten Werte sind grau und die Textfelder sind mit den aktuellen Werten vorausgefüllt. Abweichungen zu den alten Artikeln sind gelb markiert."
         title: Aktualisieren ...
@@ -623,7 +649,7 @@ de:
       file_label: Bitte wähle eine kompatible Datei aus
       options:
         outlist_absent: Artikel löschen, die nicht in der hochgeladenen Datei sind.
-        activate_unit_migration: "Einheitenmigration erneut freischalten."
+        activate_unit_migration: Umstellung der Artikeleinheiten erneut freischalten.
         delete_unavailable: "Nicht verfügbare Artikel löschen."
       sample:
         juices: Säfte
@@ -635,9 +661,9 @@ de:
         tomato_juice: Tomatensaft
         walnuts: Walnüsse
       submit: Datei hochladen
-      text_1: 'Du kannst hier eine Tabelle hochladen, um die Artikel des Lieferanten %{supplier} zu aktualisieren. Excel (xls, xlsx) und OpenOffice (ods) Tabellen werden akzeptiert, darüber hinaus Dateien im Format "csv" (comma-separated values, mit dem Spaltentrennzeichen ";" und utf-8 Kodierung). Nur das erste Tabellenblatt wird importiert und die Spalten müssen in der folgenden Anordnung vorliegen:'
-      text_2: Die hier gezeigten Spalten sind Beispiele. Ist ein "x" in der ersten Spalte, wird der Artikel aussortiert und entfernt. Das erlaubt Dir die Tabelle zu ändern und schnell viele Artikel auf ein Mal zu entfernen, zum Beispiel wenn Artkiel des Lieferanten nicht mehr verfügbar sind. Die Kategorie wird der Foodsoft Kategorie zugeordnet (durch die Kategorienamen und die Importnamen).
-      title: Artikel des Lieferanten %{supplier} hochladen
+      text_1: "Du kannst hier eine Tabelle hochladen, um die Artikel der Lieferantin %{supplier} zu aktualisieren. Excel (xls, xlsx) und OpenOffice (ods) Tabellen werden akzeptiert, darüber hinaus Dateien im Format \"csv\" (comma-separated values, mit dem Spaltentrennzeichen \";\" und utf-8 Kodierung). Nur das erste Tabellenblatt wird importiert und die Spalten müssen in der folgenden Anordnung vorliegen:"
+      text_2: Die hier gezeigten Zeilen sind Beispiele. Ist ein "x" in der ersten Spalte, wird der Artikel ausgelistet und entfernt. Das erlaubt dir, die Tabelle zu ändern und schnell viele Artikel auf einmal zu entfernen, zum Beispiel wenn Artikel der Lieferantin nicht mehr verfügbar sind. Die Kategorie wird der Foodsoft-Kategorie zugeordnet (durch die Kategorienamen und die Importnamen).
+      title: Artikel der Lieferantin %{supplier} hochladen
   bank_account_connector:
     confirm: Bitte bestätige den Code %{code}.
     fields:
@@ -647,32 +673,32 @@ de:
       tan: TAN
       username: Benutzername
   bank_gateway_connector:
-    insecure_gateway_url: Das Bankgateway ist nicht mit https konfiguriert.
-    invalid_gateway_url: Das Bankgateway ist nicht mit einer gültigen URL konfiguriert.
-    invalid_result_url: Das Bankgateway hat einen unbrauchbaren Verweis zurückgegeben.
-    no_location: Das Bankgateway hat keine Weiterleitung zurückgegeben.
+    insecure_gateway_url: Das Bank-Gateway ist nicht mit https konfiguriert.
+    invalid_gateway_url: Das Bank-Gateway ist nicht mit einer gültigen URL konfiguriert.
+    invalid_result_url: Das Bank-Gateway hat einen unbrauchbaren Verweis zurückgegeben.
+    no_location: Das Bank-Gateway hat keine Weiterleitung zurückgegeben.
   config:
     hints:
-      applepear_url: Seite, auf der das Äpfel- und Birnensystem für Aufgaben erklärt wird.
-      charge_members_manually: Wann die Aufzeichnungen über was wer bekommen hat wo anders (z.B. auf Papier) geführt werden und nicht in die Foosoft eingetragen werden, sollte diese Option aktiviert werden. Die Abrechnung muss dann manuell (mittels "Neue Überweisungen eingeben") eingetragen werden. Bestellungen müssen nach wie vor abgerechnet werden, aber das belastet nicht die Konten der Mitglieder.
+      applepear_url: Seite, auf der das Apfelpunktesystem für Aufgaben erklärt wird.
+      charge_members_manually: Wenn ihr woanders (z.B. auf Papier) aufzeichnet, wer was bekommen hat, und das nicht in die Foodsoft eintragen möchtet, sollte diese Option aktiviert werden. Die Konten der Mitglieder müssen dann manuell belastet werden (mit "Neue Transaktionen eingeben"). Bestellungen müssen nach wie vor abgerechnet werden, aber das belastet nicht die Konten der Mitglieder.
       contact:
-        email: E-Mail Adresse zur allgemeinen Kontaktaufnahme, die auf der Webseite und in einigen Formularen gezeigt wird.
-        street: Anschrift; üblicherweise ist dies Euer Liefer- und Abholort.
+        email: E-Mail-Adresse zur allgemeinen Kontaktaufnahme, die auf der Webseite und in einigen Formularen gezeigt wird.
+        street: Anschrift; üblicherweise ist dies euer Liefer- und Abholort.
       currency_space: Leerzeichen beim Währungssymbol hinzufügen.
       currency_unit: Währungssymbol zur Anzeige von Preisen.
-      custom_css: Um das Layout der Seite anzupassen, kannst Du CSS verwenden. Kann leer gelassen werden, um den Standard Stil zu verwenden.
+      custom_css: Um das Layout der Seite anzupassen, kannst du CSS verwenden. Kann leer gelassen werden, um den Standardstil zu verwenden.
       email_from: E-Mails werden so aussehen, als ob sie von dieser Adresse gesendet wurden. Kann leer gelassen werden, um die Kontaktadresse der Foodcoop zu benutzen.
-      email_replyto: Setze diese Adresse, wenn Du Antworten auf Foodsoft E-Mails auf eine andere, als die oben angegebene Absenderadresse bekommen möchtest.
-      email_sender: E-Mails werden so aussehen, als ob sie von dieser Adresse versendet wurden. Um zu vermeiden, dass E-Mails dadurch als Spam eingeordnet werden, muss der Webserver möglicherweise im SPF Eintrag der Domain der E-Mail Adresse eingetragen werden.
+      email_replyto: Setze diese Adresse, wenn du Antworten auf Foodsoft-E-Mails auf eine andere als die oben angegebene Absenderadresse bekommen möchtest.
+      email_sender: E-Mails werden so aussehen, als ob sie von dieser Adresse versendet wurden. Um zu vermeiden, dass E-Mails dadurch als Spam eingeordnet werden, muss der Webserver möglicherweise im SPF-Eintrag der Domain der E-Mail-Adresse eingetragen werden.
       help_url: Link zur Dokumentationsseite
       homepage: Webseite der Foodcoop
-      ignore_browser_locale: Ignoriere die Sprache des Computers des Anwenders, wenn der Anwender noch keine Sprache gewählt hat.
+      ignore_browser_locale: Ignoriere die Sprache des Computers, wenn die Benutzerin noch keine Sprache gewählt hat.
       minimum_balance: Mitglieder können nur bestellen, wenn ihr Kontostand mindestens diesem Betrag entspricht.
-      name: Der Name Deiner Foodcoop
+      name: Der Name eurer Foodcoop
       order_schedule:
         boxfill:
-          recurr: Standarddatum für den Begin der Kistenauffüllphase
-          time: Standardzeit für den Begin der Kistenauffüllphase
+          recurr: Standarddatum für den Beginn der Kistenauffüllphase
+          time: Standardzeit für den Beginn der Kistenauffüllphase
         ends:
           recurr: Standarddatum für den Bestellschluss
           time: Standardzeit für den Bestellschluss
@@ -681,24 +707,25 @@ de:
       pdf_add_page_breaks:
         order_by_articles: Jeden Artikel auf eine eigene Seite bringen
         order_by_groups: Jede Bestellgruppe auf eine eigene Seite bringen
-      pdf_font_size: Standardmäßige Schriftgröße für PDF Dokumente (12 ist der Standardwert)
-      pdf_page_size: Seitengröße für PDF Dokumente, normalerweise "A4"
-      price_markup: Prozentsatz, welcher als Aufschlag auf alle Preise addiert wird
-      stop_ordering_under: Mitglieder können nur bestellen, wenn sie mindestens diese Anzahl von Apfel-Punkten haben.
+      pdf_font_size: Standardmäßige Schriftgröße für PDF-Dokumente (12 ist der Standardwert)
+      pdf_page_size: Seitengröße für PDF-Dokumente, normalerweise "A4"
+      price_markup: Prozentsatz, der als Aufschlag auf alle Preise addiert wird
+      stop_ordering_under: Mitglieder können nur bestellen, wenn sie mindestens diese Anzahl von Apfelpunkten haben.
       tasks_period_days: Anzahl der Tage zwischen Bestellungen (Standard 7 - für eine Woche)
       tasks_upfront_days: Anzahl der Tage, für welche du im Voraus wiederkehrende Aufgaben definieren möchtest
-      tax_default: Standard Mehrwertsteuersatz für neue Artikel
+      tax_default: Standard-Mehrwertsteuersatz für neue Artikel
+      tolerance_is_costly: Wenn aktiviert, wird die Toleranz in die Gesamtsumme einer laufenden Bestellung eines Mitglieds eingerechnet.
       distribution_strategy: Wie bei der Verteilung von Artikeln nach dem Empfangen einer Bestellung vorgegangen werden soll.
-      use_apple_points: Wenn das Apfel Punktesystem aktiviert ist, ist es erforderlich, dass Mitglieder Aufgaben erledigen um bestellen zu können.
-      use_boxfill: Wenn aktiviert, können Benutzer nahe am Ende der Bestellung diese nur mehr so verändern, dass sich die Gesamtsumme erhöht. Dies hilft beim auffüllen der verbleibenden Kisten. Es muss trotzdem noch das Kistenauffülldatum bei der Bestellung gesetzt werden.
-      use_iban: Zusätzlich Feld für die internationale Kontonummer bei Benutzern und Lieferanten anzeigen
+      use_apple_points: Wenn das Apfelpunktesystem aktiviert ist, müssen Mitglieder Aufgaben erledigen, um bestellen zu können.
+      use_boxfill: Wenn aktiviert, können Mitglieder ihre Bestellung gegen Ende nur mehr so verändern, dass sich die Gesamtmenge erhöht. Das hilft beim Auffüllen der verbleibenden Kisten. Der Beginn der Kistenauffüllphase muss trotzdem noch bei jeder Bestellung gesetzt werden.
+      use_iban: Zusätzliches Feld für die internationale Kontonummer (IBAN) bei Benutzerinnen und Lieferantinnen anzeigen
       use_financial_links: Wenn aktiviert, werden Optionen zum Anlegen von Finanzlinks angezeigt, die zusammenhängende Kontotransaktionen, Rechnungen und Banktransaktionen gruppieren können. Außerdem werden Optionen zum Anlegen von Foodcoop-Transaktionen angezeigt (Transaktionen, die keiner Bestellgruppe zugeordnet sind, sondern als Ausgleichsbuchungen zwecks doppelter Buchführung dienen).
-      use_nick: Benutzernamen anstatt reale Namen zeigen und verwenden, jeder Benutzer muss dazu einen Benutzernamen (Spitznamen) haben.
-      profile_data_public_by_default: Beim Anlegen einer neuen Benutzer:in werden bei den Privatsphäre-Optionen "Telefon/E-Mail/Name ist für Mitglieder sichtbar" standardmäßig Haken gesetzt. Wenn Benutzernamen deaktiviert sind, sind Namen immer für alle sichtbar.
-      use_self_service: Wenn aktiviert, können Benutzer_innen selbständig dafür freigegebene Abrechungsfunktionen nutzen.
-      webstats_tracking_code: Tracking Code für Webseitenanalyse (wie Piwik oder Google Analytics), leer lassen wenn keine Analyse erfolgt
+      use_nick: Benutzernamen anstatt realer Namen zeigen und verwenden. Jede Benutzerin muss dazu einen Benutzernamen haben.
+      profile_data_public_by_default: Beim Anlegen einer neuen Benutzerin werden bei den Privatsphäre-Optionen "Telefon/E-Mail/Name ist für Mitglieder sichtbar" standardmäßig Haken gesetzt. Wenn Benutzernamen deaktiviert sind, sind Namen immer für alle sichtbar.
+      use_self_service: Wenn aktiviert, können Mitglieder dafür freigegebene Abrechnungsfunktionen selbständig nutzen.
+      webstats_tracking_code: Tracking-Code für Webseitenanalyse (wie Piwik oder Google Analytics), leer lassen, wenn keine Analyse erfolgt
     keys:
-      applepear_url: Hilfe URL für das Äpfel Punktesystem zum Engagement
+      applepear_url: URL der Hilfe zum Apfelpunktesystem
       charge_members_manually: Mitglieder manuell abrechnen
       contact:
         city: Stadt
@@ -716,7 +743,7 @@ de:
       default_role_invoices: Rechnungen
       default_role_orders: Bestellverwaltung
       default_role_pickups: Abholtage
-      default_role_suppliers: Lieferanten
+      default_role_suppliers: Lieferantinnen
       disable_invite: Einladungen deaktivieren
       disable_members_overview: Mitgliederliste deaktivieren
       email_from: Absenderadresse
@@ -729,7 +756,7 @@ de:
       name: Name
       order_schedule:
         boxfill:
-          recurr: Kistenauffüllen ab
+          recurr: Kistenauffüllphase ab
           time: Zeit
         ends:
           recurr: Bestellschluss
@@ -737,15 +764,16 @@ de:
         initial: Bestellstart
       page_footer: Fußzeile Webseite
       pdf_add_page_breaks: Seitenwechsel
-      pdf_font_size: Schriftgrösse
+      pdf_font_size: Schriftgröße
       pdf_page_size: Seitenformat
-      price_markup: Foodcoop Marge
-      stop_ordering_under: Apfelpunkte Minimum
+      price_markup: Foodcoop-Aufschlag
+      stop_ordering_under: Mindestanzahl an Apfelpunkten
       tasks_period_days: Zeitintervall
       tasks_upfront_days: Im Voraus
       tax_default: Mehrwertsteuer
       time_zone: Zeitzone
-      distribution_strategy: Verteilungs-Strategie
+      tolerance_is_costly: Toleranz in Gesamtsumme einrechnen
+      distribution_strategy: Verteilungsstrategie
       distribution_strategy_options:
         first_order_first_serve: Zuerst an die verteilen, die zuerst bestellt haben
         no_automatic_distribution: Keine automatische Verteilung
@@ -772,20 +800,20 @@ de:
     add_stock_change:
       how_many_units: "Wie viele Einheiten (%{unit}) des Artikels »%{name}« liefern?"
     create:
-      notice: Lieferung wurde erstellt. Bitte nicht vergessen die Rechnung anzulegen!
+      notice: Lieferung wurde erstellt. Bitte nicht vergessen, die Rechnung anzulegen!
     destroy:
       notice: Lieferung wurde gelöscht.
     edit:
       title: Lieferung bearbeiten
     form:
-      confirm_foreign_supplier_reedit: Der Lagerartikel »%{name}« wurde erfolgreich gespeichert. Er gehört jedoch nicht zu dem Lieferanten dieser Lieferung. Möchtest Du diesen Lagerartikel erneut bearbeiten?
+      confirm_foreign_supplier_reedit: Der Lagerartikel »%{name}« wurde erfolgreich gespeichert. Er gehört jedoch nicht zur Lieferantin dieser Lieferung. Möchtest du diesen Lagerartikel erneut bearbeiten?
       create_from_blank: Ohne Vorlage anlegen
       create_stock_article: Lagerartikel anlegen
       title_fill_quantities: 2. Liefermenge angeben
       title_finish_delivery: 3. Lieferung abschließen
       title_select_stock_articles: 1. Lagerartikel auswählen
     index:
-      confirm_delete: Bist Du sicher?
+      confirm_delete: Bist du sicher?
       new_delivery: "Neue Lieferung für %{supplier} anlegen"
       title: "%{supplier}/Lieferungen"
     invoice_amount: Rechnungsbetrag
@@ -805,7 +833,7 @@ de:
       action_other_price: Kopieren
     stock_change_fields:
       remove_article: Artikel aus Lieferung entfernen
-    suppliers_overview: Lieferantenübersicht
+    suppliers_overview: Lieferantinnenübersicht
     update:
       notice: Lieferung wurde aktualisiert.
   documents:
@@ -852,8 +880,8 @@ de:
     general_msg: "Ein Fehler ist aufgetreten: %{msg}"
     internal_server_error:
       text1: Ein unerwarteter Fehler ist aufgetreten. Entschuldigung!
-      text2: Wir wurden benachrichtigt. Fall das Problem weiterhin besteht, gib uns bitte bescheid.
-      title: Interner Server Fehler
+      text2: Wir wurden benachrichtigt. Falls das Problem weiterhin besteht, gib uns bitte Bescheid.
+      title: Interner Serverfehler
     not_found:
       text: Diese Seite existiert anscheinend nicht. Entschuldigung!
       title: Seite nicht gefunden
@@ -863,7 +891,7 @@ de:
       notice: Das Feedback wurde erfolgreich verschickt. Vielen Dank!
     new:
       first_paragraph: Fehler gefunden? Vorschlag? Idee? Kritik? Wir freuen uns über jegliches Feedback.
-      second_paragraph: Bitte beachte, dass das Foodsoft Team nur die Software wartet. Bei Fragen zur Organisation in Deiner Foodcoop, kontaktiere besser die entsprechenden Ansprechpartner.
+      second_paragraph: Bitte beachte, dass das Foodsoft-Team nur die Software wartet. Bei Fragen zur Organisation in deiner Foodcoop kontaktiere besser die entsprechenden Ansprechpersonen.
       send: Absenden
       title: Gib Feedback
   finance:
@@ -872,7 +900,7 @@ de:
         alert: "Ein Fehler ist beim Abrechnen aufgetreten: %{message}"
         notice: Bestellung wurde erfolgreich abgerechnet, die Kontostände aktualisiert.
       close_all_direct_with_invoice:
-        notice: "Es wurden %{count} Bestellung abgerechnet."
+        notice: Es wurden %{count} Bestellungen abgerechnet.
       close_direct:
         alert: "Bestellung kann nicht abgerechnet werden: %{message}"
         notice: Bestellung wurde abgerechnet.
@@ -891,6 +919,7 @@ de:
         edit_transport: Transportkosten bearbeiten
         gross: Brutto
         net: Netto
+        not_ordered: Folgende Artikel wurden nicht bestellt
       edit_transport:
         title: Transportkosten verteilen
       group_order_articles:
@@ -915,8 +944,8 @@ de:
         alert: Achtung, Bestellung wurde schon abgerechnet
         articles_overview: Artikelübersicht
         close_direct: Abrechnung überspringen
-        close_direct_confirm: Du bist dabei die Bestellung abzuschließen, ohne die Mitgliederkonten zu belasten. Das sollte nur getan werden, wenn die Mitgliederkonten manuell belastet wurden oder wenn Du wirklich weißt, was Du tust.
-        comment_on_transaction: Hier kannst Du deine Abrechnung kommentieren
+        close_direct_confirm: Du bist dabei, die Bestellung abzurechnen, ohne die Mitgliederkonten zu belasten. Das sollte nur getan werden, wenn die Mitgliederkonten manuell belastet wurden oder wenn du wirklich weißt, was du tust.
+        comment_on_transaction: Hier kannst du deine Abrechnung kommentieren
         comments: Kommentare
         confirm_order: Bestellung abrechnen
         create_invoice: Rechnung anlegen
@@ -973,14 +1002,14 @@ de:
         notice: "Es wurden %{count} neue Transaktionen importiert."
     bank_transactions:
       index:
-        assign_unlinked_transactions: Transaktionen zuordenen
+        assign_unlinked_transactions: Transaktionen zuordnen
         import_transactions: Importieren
         import_transactions_reconfigured: Neu konfigurieren und importieren
         title: Banktransaktionen für %{name} (%{balance})
       show:
         add_financial_link: Finanzlink hinzufügen
-        belongs_to_supplier: gehört zu Lieferant_in
-        belongs_to_user: gehört zu Benutzer_in
+        belongs_to_supplier: gehört zu Lieferantin
+        belongs_to_user: gehört zu Benutzerin
         in_ordergroup: in Bestellgruppe
       transactions:
         add_financial_link: Hinzufügen
@@ -997,6 +1026,8 @@ de:
         notice: Ein neuer Finanzlink wurde erstellt.
       create_financial_transaction:
         notice: Neue Kontotransaktion wurde hinzugefügt.
+      incomplete:
+        title: Unvollständige Finanzlinks
       index_bank_transaction:
         title: Banktransaktion hinzufügen
       index_financial_transaction:
@@ -1054,14 +1085,14 @@ de:
         new_ordergroup: Weitere Bestellgruppe hinzufügen
         save: Transaktionen speichern
         set_balance: Setze den Kontostand der Bestellgruppe auf den eingegebenen Betrag.
-        sidebar: Hier kannst Du mehrere Konten gleichzeitig aktualisieren. Z.B. alle Überweisungen der Bestellgruppen aus einem Kontoauszug.
+        sidebar: Hier kannst du mehrere Konten gleichzeitig aktualisieren. Z.B. alle Überweisungen der Bestellgruppen aus einem Kontoauszug.
         title: Mehrere Konten aktualisieren
       ordergroup:
         remove: Entfernen
-        remove_group: Gruppe enfernen
+        remove_group: Gruppe entfernen
       transactions:
-        confirm_revert: Willst du %{name} wirklich rückgängig machen? Hierbei wird eine zusätzliche Transaktion mit dem invertierten Betrag hinzugefügt und gemeinsam mit der originalen Transaktion versteckt. Diese versteckten Transaktionen sind nur über die Option 'Versteckte anzeigen' sichtbar und können von normalen Benutzer_innen überhaupt nicht angezeigt werden.
-        revert_title: Transaktion rückgängig machen und vor normalen Benutzer_innen verstecken.
+        confirm_revert: Willst du %{name} wirklich rückgängig machen? Hierbei wird eine zusätzliche Transaktion mit dem invertierten Betrag hinzugefügt und gemeinsam mit der originalen Transaktion versteckt. Diese versteckten Transaktionen sind nur über die Option 'Versteckte anzeigen' sichtbar und können von normalen Benutzerinnen überhaupt nicht angezeigt werden.
+        revert_title: Transaktion rückgängig machen und vor normalen Benutzerinnen verstecken.
       transactions_search:
         show_hidden: Versteckte anzeigen
     index:
@@ -1069,7 +1100,7 @@ de:
       amount_fc: Betrag(FC)
       end: Ende
       everything_cleared: Super, alles schon abgerechnet...
-      last_transactions: Letzte Überweisungen
+      last_transactions: Letzte Transaktionen
       open_transactions: Noch nicht abgerechnet
       show_all: alle anzeigen
       title: Finanzbereich
@@ -1077,8 +1108,8 @@ de:
     invoices:
       controller:
         pay:
-          multiple_bank_gateways: Die ausgewählten Rechnungen gehören zu mehr als einem Bankgateway, bitte zahle sie getrennt.
-          no_gateway_for_invoices: Keine der ausgewählten Rechnungen kann über ein Bankgateway bezahlt werden.
+          multiple_bank_gateways: Die ausgewählten Rechnungen gehören zu mehr als einem Bank-Gateway, bitte zahle sie getrennt.
+          no_gateway_for_invoices: Keine der ausgewählten Rechnungen kann über ein Bank-Gateway bezahlt werden.
           no_invoices: Bitte wähle mindestens eine Rechnung aus.
           payment_pending: Eine Zahlung für die ausgewählten Rechnungen ist bereits auf dem Weg zur Bank.
       edit:
@@ -1101,13 +1132,14 @@ de:
     ordergroups:
       index:
         new_financial_link: Neuer Finanzlink
-        new_transaction: Neue Überweisungen eingeben
+        new_transaction: Neue Transaktionen eingeben
         show_all: Alle Transaktionen
         show_foodcoop: Foodcoop-Transaktionen
         title: Konten verwalten
       ordergroups:
         account_statement: Kontoauszug
         new_transaction: Neue Transaktion
+        total: Gesamt
     update:
       notice: Rechnung wurde aktualisiert.
   foodcoop:
@@ -1121,10 +1153,10 @@ de:
         break: "%{start} - %{end}"
     users:
       index:
-        body: "<p>Hier kannst Du den Mitgliedern Deiner Foodcoop eine Nachricht schreiben. Damit Deine Kontaktdaten einzusehen sind, musst Du sie unter %{profile_link} freigeben.</p>"
+        body: <p>Hier kannst du den Mitgliedern deiner Foodcoop eine Nachricht schreiben. Damit deine Kontaktdaten einzusehen sind, musst du sie unter %{profile_link} freigeben.</p>
         ph_name: Name ...
         ph_ordergroup: Bestellgruppe ...
-        profile_link: Einstellungen
+        profile_link: Profil
         title: Mitglieder
     workgroups:
       edit:
@@ -1132,7 +1164,7 @@ de:
         invite_new: Neue Mitglieder kannst du %{invite_link} einladen.
         title: Gruppe bearbeiten
       index:
-        body: "<p>Das bearbeiten von Gruppen ist nur für Mitglieder der Gruppe möglich.<br/> Wenn du einer Gruppe beitreten willst, dann schreib doch den Mitgliedern eine Nachricht.</p>"
+        body: <p>Das Bearbeiten von Gruppen ist nur für Mitglieder der Gruppe möglich.<br/> Wenn du einer Gruppe beitreten willst, dann schreib doch den Mitgliedern eine Nachricht.</p>
         title: Arbeitsgruppen
       workgroup:
         edit: Gruppe bearbeiten
@@ -1154,7 +1186,7 @@ de:
     transactions:
       date: Datum
       amount: Betrag
-      transaction_text: Buchungstext
+      transaction_text: Transaktionstext
   group_orders:
     archive:
       desc: Siehe hier alle %{link}.
@@ -1167,12 +1199,12 @@ de:
       error_stale: In der Zwischenzeit hat jemand anderes auch bestellt, daher konnte die Bestellung nicht aktualisiert werden.
       notice: Die Bestellung wurde gespeichert.
     errors:
-      closed: Diese Bestellung ist bereits abgeschlossen.
-      no_member: Du bist kein Mitglieder einer Bestellgruppe.
-      notfound: Fehlerhafte URL, das ist nicht Deine Bestellung.
+      closed: Diese Bestellung ist bereits beendet.
+      no_member: Du bist kein Mitglied einer Bestellgruppe.
+      notfound: Fehlerhafte URL, das ist nicht deine Bestellung.
     form:
       action_save: Bestellung speichern
-      account_statement: Kontostand
+      account_statement: Kontoauszug
       new_funds: Neuer Kontostand
       price: Preis
       reset_article_search: Suche zurücksetzen
@@ -1180,11 +1212,12 @@ de:
       sum_amount: Gesamtbestellmenge bisher
       title: Bestellen
       total_sum_amount: Gesamtbetrag
-      total_tolerance: Gesamt-Toleranz
+      total_tolerance: Gesamttoleranz
       units: Gebinde
       units_full: Volle Gebinde
-      units_total: Gesamt-Einheiten
+      units_total: Gesamteinheiten
       hide_article_info: Fortfahren
+      new_available_funds: Neues verfügbares Guthaben
     index:
       closed_orders:
         more: mehr...
@@ -1198,18 +1231,18 @@ de:
         title: Guthaben
       title: Bestellüberblick
     messages:
-      not_enough_apples: Um zu Bestellen brauchst Du mindestends %{stop_ordering_under} Äpfel. Momentan hat Deine Bestellgruppe aber nur %{apples} Äpfel.
+      not_enough_apples: Um zu bestellen, brauchst du mindestens %{stop_ordering_under} Apfelpunkte. Momentan hat deine Bestellgruppe aber nur %{apples} Apfelpunkte.
     order:
       title: Artikel
     show:
       articles:
         edit_order: Bestellung anpassen
         not_ordered_msg: Du hast noch nicht bestellt
-        order_closed_msg: Die Bestellung is leider schon zu Ende. Beim nächsten mal früher aufstehen...
+        order_closed_msg: Die Bestellung ist leider schon zu Ende. Beim nächsten Mal früher aufstehen...
         order_nopen_title: Unter Berücksichtigung der derzeitigen Bestellungen aller Gruppen
         order_not_open: Erhalten
-        order_now: Das ist Deine Chance!
-        order_open: Zu Erhalten
+        order_now: Das ist deine Chance!
+        order_open: Zu erhalten
         ordered: Bestellt
         ordered_title: Menge + Toleranz
         show_hide: Zeige/Verstecke nicht bestellte Artikel
@@ -1239,7 +1272,7 @@ de:
       role_invoices: Rechnungen
       role_orders: Bestellung
       role_pickups: Abholtage
-      role_suppliers: Lieferanten
+      role_suppliers: Lieferantinnen
       show_google_maps: Auf Google Maps anzeigen
       sort_by: Nach %{text} sortieren
     deliveries:
@@ -1258,15 +1291,15 @@ de:
       task_title: "%{name} (%{duration}h)"
     unit_conversion_fields:
       title: Einheiten umrechnen
-      disabled_title: Einheit kann nicht konvertiert werden
+      disabled_title: Einheit kann nicht umgerechnet werden
       cancel: Abbrechen
       apply: Anwenden
   home:
     apple_bar:
-      desc: "Abgebildet ist das Verhältnis von erledigten Aufgaben zu dem Bestellvolumen Deiner Bestellgruppe im Vergleich zum Durchschnitt in der Foodcoop. Konkret: Pro %{amount} Bestellsumme solltest Du eine Aufgabe machen!"
+      desc: "Abgebildet ist das Verhältnis von erledigten Aufgaben zu dem Bestellvolumen deiner Bestellgruppe im Vergleich zum Durchschnitt in der Foodcoop. Konkret: Pro %{amount} Bestellsumme solltest du eine Aufgabe machen!"
       more_info: Mehr Informationen
-      points: "Deine aktueller Äpfelpunktestand: %{points}"
-      warning: Achtung, hast Du weniger als %{threshold} Äpfel, darfst Du nicht mehr bestellen!
+      points: "Dein aktueller Apfelpunktestand: %{points}"
+      warning: Achtung, hast du weniger als %{threshold} Apfelpunkte, darfst du nicht mehr bestellen!
     changes_saved: Änderungen wurden gespeichert.
     index:
       due_date_format: "%A, %d. %b"
@@ -1277,17 +1310,17 @@ de:
           title: Letzte Transaktionen
           view: Kontoauszug anzeigen
       ordergroup:
-        title: Engagement Deiner Bestellgruppe
+        title: Engagement deiner Bestellgruppe
       tasks_move:
         action: Aufgaben übernehmen/ablehnen
-        desc: Du bis für Aufgaben verantwortlich.
+        desc: Du bist für diese Aufgaben verantwortlich.
         title: Aufgaben übernehmen
       tasks_open:
         title: Offene Aufgaben
         view_all: Alle Aufgaben anzeigen
-      title: Startseite
+      title: Übersichtsseite
       your_tasks: Deine Aufgaben
-    no_ordergroups: Leider bist Du kein Mitglied einer Bestellgruppe
+    no_ordergroups: Leider bist du kein Mitglied einer Bestellgruppe
     ordergroup:
       account_summary: Kontoauszug
       invite: Neue Person einladen
@@ -1297,7 +1330,7 @@ de:
     profile:
       groups:
         cancel: Mitgliedschaft beenden
-        cancel_confirm: Bist Du sicher, dass Du Deine Mitgliedschaft beenden willst?
+        cancel_confirm: Bist du sicher, dass du deine Mitgliedschaft beenden willst?
         invite: Neues Mitglied einladen
         title: Du bist Mitglied in folgenden Gruppen
       title: Mein Profil
@@ -1328,7 +1361,7 @@ de:
       products:
         edit: Artikel aktualisieren
         edit_stock: Lagerverwaltung
-        edit_suppliers: Lieferanten verwalten
+        edit_suppliers: Lieferantinnen verwalten
         title: Artikelverwaltung
       tasks: Meine Aufgaben
       title: Direkt zu ...
@@ -1336,17 +1369,17 @@ de:
     errors:
       already_member: ist bereits in Verwendung. Person ist schon Mitglied der Foodcoop.
     modal_form:
-      body: "<p>Hier kannst Du jemanden einladen, der nicht Teil der Foodcoop ist, deiner Bestellgruppe <b>%{group}</b> beizutreten. Nachdem die Einladung angenommen wurde, wird die Person in der Lage sein, Artikel zu deiner Bestellung hinzuzufügen (und zu entfernen).</p> <p>Dies ist eine praktische Funktion, um jemanden in die Foodcoop einzuladen oder mit mehreren Leuten in einem Haushalt zu bestellen.</p>"
+      body: <p>Hier kannst du jemanden einladen, der nicht Teil der Foodcoop ist, deiner Bestellgruppe <b>%{group}</b> beizutreten. Nachdem die Einladung angenommen wurde, wird die Person in der Lage sein, Artikel zu deiner Bestellung hinzuzufügen (und zu entfernen).</p> <p>Dies ist eine praktische Funktion, um jemanden in die Foodcoop einzuladen oder mit mehreren Leuten in einem Haushalt zu bestellen.</p>
       title: Person einladen
     new:
       action: Einladung abschicken
       body: "<p>Hier kannst du eine Person in die Gruppe <b>%{group}</b> einladen, die noch nicht Mitglied der Foodcoop ist.</p>"
-    success: Benutzer/in wurde erfolgreich eingeladen.
+    success: Benutzerin wurde erfolgreich eingeladen.
   js:
     ordering:
-      confirm_change: Änderungen an dieser Bestellung gehen verloren, wenn zu einer anderen Bestellung gewechselt wird. Möchtest Du trotzdem wechseln?
+      confirm_change: Änderungen an dieser Bestellung gehen verloren, wenn zu einer anderen Bestellung gewechselt wird. Möchtest du trotzdem wechseln?
     trix_editor:
-      file_size_alert: Der Dateianhang ist zu groß! Die maximale Größe beträgt 512Mb
+      file_size_alert: Der Dateianhang ist zu groß! Die maximale Größe beträgt 512 MB
   layouts:
     email:
       footer_1_separator: "--"
@@ -1370,26 +1403,26 @@ de:
       page: Seite %{number} von %{count}
   login:
     accept_invitation:
-      body: "<p>Du bist eingeladen worden als Mitglied der Gruppe <b>%{group}</b> in der Foodcoop %{foodcoop} mitzumachen.</p> <p>Wenn Du mitmachen möchtest, dann fülle bitte dieses Formular aus.</p> <p>Deine Daten werden selbstverständlich nicht an Dritte, aus was auch immer für Gründen, weitergeben. Du kannst auch entscheiden, wieviel deiner persönlichen Daten für alle einsehbar sein sollen. 'Alle' bedeutet hier alle Foodcoop-Mitglieder. Die Administratoren haben aber jederzeit Zugriff auf deine Daten.</p>"
-      submit: Foodsoft Account erstellen
+      body: <p>Du bist eingeladen worden, als Mitglied der Gruppe <b>%{group}</b> in der Foodcoop %{foodcoop} mitzumachen.</p> <p>Wenn du mitmachen möchtest, dann fülle bitte dieses Formular aus.</p> <p>Deine Daten werden selbstverständlich nicht an Dritte, aus was auch immer für Gründen, weitergegeben. Du kannst auch entscheiden, wie viel deiner persönlichen Daten für alle einsehbar sein sollen. 'Alle' bedeutet hier alle Foodcoop-Mitglieder. Die Administratorinnen haben aber jederzeit Zugriff auf deine Daten.</p>
+      submit: Foodsoft-Account erstellen
       title: Einladung in die %{name}
     controller:
       accept_invitation:
-        notice: Herzlichen Glückwunsch, Dein Account wurde erstellt. Du kannst Dich nun einloggen.
-      error_group_invalid: Die Gruppe, in die Du eingeladen wurdest, existiert leider nicht mehr.
+        notice: Herzlichen Glückwunsch, dein Account wurde erstellt. Du kannst dich nun einloggen.
+      error_group_invalid: Die Gruppe, in die du eingeladen wurdest, existiert leider nicht mehr.
       error_invite_invalid: Deine Einladung ist nicht (mehr) gültig.
       error_token_invalid: Ungültiger oder abgelaufener Token. Bitte versuch es erneut.
       reset_password:
-        notice: Wenn Deine E-Mail hier registiert ist bekommst Du jetzt eine Nachricht mit einem Passwort-Zurücksetzen-Link.
+        notice: Wenn deine E-Mail-Adresse hier registriert ist, bekommst du jetzt eine Nachricht mit einem Passwort-Zurücksetzen-Link.
       update_password:
-        notice: Dein Passwort wurde aktualisiert. Du kannst Dich jetzt anmelden.
+        notice: Dein Passwort wurde aktualisiert. Du kannst dich jetzt anmelden.
     forgot_password:
-      body: "<p>Kein Problem, Du kannst dir einfach ein neues Passwort zulegen.</p> <p>Dazu musst hier die E-Mail-Adresse eingeben, mit der Du in der Foodsoft angemeldet bist. Du erhälst dann eine E-Mail mit weiteren Instruktionen.</p>"
+      body: <p>Kein Problem, du kannst dir einfach ein neues Passwort zulegen.</p> <p>Dazu musst du hier die E-Mail-Adresse eingeben, mit der du in der Foodsoft angemeldet bist. Du erhältst dann eine E-Mail mit weiteren Instruktionen.</p>
       submit: Neues Passwort anfordern
       title: Passwort vergessen?
     new_password:
       body: "<p>Bitte neues Passwort für <b>%{user}</b> eingeben.</p>"
-      submit: Neues passwort speichern
+      submit: Neues Passwort speichern
       title: Neues Passwort
   mailer:
     dateformat: "%d. %b"
@@ -1410,28 +1443,28 @@ de:
       text: |
         Liebe Bestellgruppe %{group},
 
-        euer Kontostand is durch eine Buchung am %{when} ins Minus gerutscht: %{balance}
-        Es wurden %{amount} für "%{note}" abgebucht, die Buchung wurde von %{user} erstellt.
-        Bitte zahlt so bald wie möglich wieder Geld ein, un das Gruppenkonto auszugleichen.
+        euer Kontostand ist durch eine Transaktion am %{when} ins Minus gerutscht: %{balance}
+        Es wurden %{amount} für "%{note}" abgebucht, die Transaktion wurde von %{user} erstellt.
+        Bitte zahlt so bald wie möglich wieder Geld ein, um das Gruppenkonto auszugleichen.
 
 
         Viele Grüße von %{foodcoop}
     failure_in_unattended_bank_import:
-      subject: 'bankgateway "%{bankgateway}" import hat fehlgeschlagen!'
+      subject: Import des Bank-Gateways "%{bankgateway}" ist fehlgeschlagen!
       text: |
-        Liebe(r) %{user},
+        Hallo %{user},
 
-        du bist als Benutzer des Headless Jobs des Bankgateways "%{bankgateway}" eingetragen und
-        dieser Job ist fehlgeschlagen.
+        du bist als Benutzerin für den automatischen Import des Bank-Gateways "%{bankgateway}" eingetragen und
+        dieser Import ist fehlgeschlagen.
     not_enough_users_assigned:
       subject: '"%{task}" braucht noch Leute!'
       text: |
-        Liebe(r) %{user},
+        Hallo %{user},
 
         die Aufgabe '%{task}' deiner Arbeitsgruppe ist am %{when} fällig
-        und es fehlen noch Mitstreiter_innen!
+        und es fehlen noch Mitstreiterinnen!
 
-        Sofern du dich noch nicht für diese Aufgabe eingetragen hast ist des jetzt die Chance:
+        Sofern du dich noch nicht für diese Aufgabe eingetragen hast, ist das jetzt die Chance:
 
         %{workgroup_tasks_url}
 
@@ -1459,8 +1492,8 @@ de:
         Liebe Bestellgruppe %{ordergroup},
 
         die Bestellung für "%{order}" wurde geliefert.
-      abundant_articles: Zuviel geliefert
-      scarce_articles: Zuwenig geliefert
+      abundant_articles: Zu viel geliefert
+      scarce_articles: Zu wenig geliefert
       article_details: |
         o %{name}:
         -- Bestellt: %{ordered} x %{unit}
@@ -1478,7 +1511,7 @@ de:
         %{user}
         %{foodcoop}
     reset_password:
-      subject: Neues Password für %{username}
+      subject: Neues Passwort für %{username}
       text: |
         Hallo %{user},
 
@@ -1491,12 +1524,12 @@ de:
 
         Grüße sendet die Foodsoft! :)
     upcoming_tasks:
-      nextweek: "Aufgaben für die nächtste Woche:"
+      nextweek: "Aufgaben für die nächste Woche:"
       subject: Aufgaben werden fällig!
       text0: |
-        Liebe(r) %{user},
+        Hallo %{user},
 
-        Du bist für "%{task}" eingetragen. Die Aufgabe ist morgen (%{when}) fällig!
+        du bist für "%{task}" eingetragen. Die Aufgabe ist morgen (%{when}) fällig!
       text1: |
         Deine Aufgaben: %{user_tasks_url}
 
@@ -1505,7 +1538,7 @@ de:
     welcome:
       subject: Willkommen in der Foodcoop
       text0: |
-        Liebe(r) %{user},
+        Hallo %{user},
 
         für dich wurde ein neuer Foodsoft-Zugang erstellt.
       text1: |
@@ -1541,21 +1574,21 @@ de:
       invalid_mime: hat einen ungültigen MIME-Typ (%{mime})
       no_ordergroup: keine Bestellgruppe
     group_order_article:
-      order_closed: Bestellung ist geschlossen und kann nicht geändert werden
+      order_closed: Bestellung ist beendet und kann nicht geändert werden
   navigation:
     admin:
       config: Einstellungen
       finance: Finanzen
       home: Übersicht
-      mail_delivery_status: E-Mail Probleme
+      mail_delivery_status: E-Mail-Probleme
       ordergroups: Bestellgruppen
       title: Administration
-      users: Benutzer/innen
+      users: Benutzerinnen
       workgroups: Arbeitsgruppen
     articles:
       categories: Kategorien
       stock: Lager
-      suppliers: Lieferanten/Artikel
+      suppliers: Lieferantinnen/Artikel
       title: Artikel
       article_units: Artikeleinheiten
     dashboard: Übersichtsseite
@@ -1597,8 +1630,11 @@ de:
       error_single_group: "%{user} ist schon in einer anderen Bestellgruppe"
       invalid_balance: ist keine gültige Zahl
   orders:
+    add_article:
+      notice: Artikel "%{name}" wurde hinzugefügt.
     articles:
       article_count: "Bestellte Artikel:"
+      ordered_by_members: Von Mitgliedern bestellt
       prices: Netto-/Bruttopreis
       prices_sum: "Summe (Netto/Brutto-Preise):"
       units_full: Volle Gebinde
@@ -1611,7 +1647,7 @@ de:
       field_locked_title: Die Verteilung dieses Artikels auf die einzelnen Bestellgruppen wurde manuell angepasst. Das Eingabefeld wurde gesperrt, um die manuellen Änderungen zu bewahren. Um den Artikel neu zu verteilen, drücke den Entsperrknopf und ändere die gelieferte Menge.
       field_unlocked_title: Die Verteilung dieses Artikels auf die einzelnen Bestellgruppen wurde manuell angepasst. Wenn du die gelieferte Menge änderst, werden die vorherigen manuellen Änderungen überschrieben.
     edit_amounts:
-      no_articles_available: Keine Artikel zum hinzufügen verfügbar
+      no_articles_available: Keine Artikel zum Hinzufügen verfügbar
       set_all_to_zero: Alle auf Null setzen
     fax:
       amount: Menge
@@ -1621,28 +1657,28 @@ de:
       name: Name
       number: Nummer
       unit: Einheit
-      to_address: Versandaddresse
+      to_address: Versandadresse
     finish:
       notice: Die Bestellung wurde beendet.
     form:
       ignore_warnings: Warnungen ignorieren
-      prices: Price (netto/FC)
+      prices: Preis (Netto/FC)
       select_all: Alle auswählen
       stockit: Verfügbar
       title: Artikel
     index:
       action_end: Beenden
       action_receive: In Empfang nehmen
-      confirm_delete: Willst Du wirklich die Bestellung löschen?
-      confirm_end: Willst Du wirklich die Bestellung %{order} beenden? Es gibt kein zurück.
+      confirm_delete: Willst du wirklich die Bestellung löschen?
+      confirm_end: Willst du wirklich die Bestellung %{order} beenden? Es gibt kein Zurück.
       new_order: Neue Bestellung anlegen
-      no_open_or_finished_orders: Derzeit gibt es keine laufende oder beendete Bestellungen.
+      no_open_or_finished_orders: Derzeit gibt es keine laufenden oder beendeten Bestellungen.
       orders_finished: Beendet
       orders_open: Laufend
       orders_settled: Abgerechnet
       title: Bestellungen verwalten
     model:
-      close_direct_message: Die Bestellung wurde abgechlossen, ohne die Mitgliederkonten zu belasten.
+      close_direct_message: Die Bestellung wurde abgerechnet, ohne die Mitgliederkonten zu belasten.
       error_boxfill_before_ends: muss nach dem Kistenauffülldatum liegen (oder leer bleiben)
       error_closed: Bestellung wurde schon abgerechnet
       error_nosel: Es muss mindestens ein Artikel ausgewählt sein.
@@ -1650,8 +1686,8 @@ de:
       error_starts_before_ends: muss nach dem Bestellstart liegen (oder leer bleiben)
       notice_close: "Bestellung: %{name}, bis %{ends}"
       stock: Lager
-      warning_ordered: "Warnung: Die rot markierten Artikel wurden in der laufenden Bestellung bereits bestellt. Wenn Du sie hier abwählst, werden alle bestehenden Bestellungen dieses Artikels gelöscht."
-      warning_ordered_stock: "Warnung: Die rot markierten Artikel wurden in der laufenden Lagerbestellung bereits bestellt bzw. gekauft. Wenn Du sie hier abwählst, werden alle bestehenden Bestellungen bzw. Käufe dieses Artikels gelöscht und nicht abgerechnet!"
+      warning_ordered: "Warnung: Die rot markierten Artikel wurden in der laufenden Bestellung bereits bestellt. Wenn du sie hier abwählst, werden alle bestehenden Bestellungen dieses Artikels gelöscht."
+      warning_ordered_stock: "Warnung: Die rot markierten Artikel wurden in der laufenden Bestellung aus dem Lager bereits bestellt bzw. gekauft. Wenn du sie hier abwählst, werden alle bestehenden Bestellungen bzw. Käufe dieses Artikels gelöscht und nicht abgerechnet!"
       error_invalid: "Die Bestellung enthält Fehler."
     new:
       title: Neue Bestellung anlegen
@@ -1660,7 +1696,7 @@ de:
       consider_member_tolerance: Toleranz berücksichtigen
       notice: "Bestellung in Empfang genommen: %{msg}"
       notice_none: Keine neuen Artikel für den Empfang ausgewählt.
-      paragraph: Wenn die Bestellmenge mit der Liefermenge übereinstimmt, können die entsprechenden Felder frei gelassen werden. Es empfiehlt sich aber dennoch alle Felder auszufüllen, da daurch einfach nachvollziebar ist ob alle Mengen kontrolliert wurden.
+      paragraph: Wenn die Bestellmenge mit der Liefermenge übereinstimmt, können die entsprechenden Felder leer gelassen werden. Es empfiehlt sich aber dennoch, alle Felder auszufüllen, da dadurch einfach nachvollziehbar ist, ob alle Mengen kontrolliert wurden.
       rest_to_stock: Rest ins Lager
       submit: Bestellung in Empfang nehmen
       surplus_options: "Verteilungsoptionen:"
@@ -1675,11 +1711,11 @@ de:
       comments:
         title: Kommentare
       comments_link: Kommentare
-      confirm_delete: Willst Du wirklich die Bestellung löschen?
+      confirm_delete: Willst du wirklich die Bestellung löschen?
       confirm_end: |-
-        Willst Du wirklich die Bestellung %{order} beenden?
-        Es gibt kein zurück.
-      confirm_send_to_supplier: Die Bestellung wurde bereit am %{when} zur Lieferantin geschickt. Willst du sie wirklich erneut schicken?
+        Willst du wirklich die Bestellung %{order} beenden?
+        Es gibt kein Zurück.
+      confirm_send_to_supplier: Die Bestellung wurde bereits am %{when} an die Lieferantin geschickt. Willst du sie wirklich erneut schicken?
       create_invoice: Rechnung anlegen
       description1_order: "%{state} Bestellung von %{supplier} angelegt von %{who},"
       description1_period:
@@ -1697,7 +1733,7 @@ de:
       show_invoice: Rechnung anzeigen
       sort_article: Sortiert nach Artikeln
       sort_group: Sortiert nach Gruppen
-      stock_order: Lagerbestellung
+      stock_order: Bestellung aus dem Lager
       title: "Bestellung: %{name}"
       warn_not_closed: Achtung, Bestellung wurde noch nicht abgerechnet.
     state:
@@ -1710,6 +1746,7 @@ de:
     update_order_amounts:
       msg1: "%{count} Artikel (%{units} Einheiten) aktualisiert"
       msg2: "%{count} (%{units}) Toleranzmenge"
+      msg3: "%{count} (%{units}) ins Lager"
       msg4: "%{count} (%{units}) übrig"
   pickups:
     document:
@@ -1722,10 +1759,11 @@ de:
       group_pdf: Gruppen PDF
       matrix_pdf: Matrix PDF
       title: Abholtage
+      without_pickup: Ohne Abholtag
   sessions:
     logged_in: Angemeldet!
     logged_out: Abgemeldet!
-    login_invalid_email: Ungültige E-Mail Adresse oder Passwort
+    login_invalid_email: Ungültige E-Mail-Adresse oder Passwort
     login_invalid_nick: Benutzername oder Passwort ungültig
     new:
       forgot_password: Passwort vergessen?
@@ -1744,6 +1782,8 @@ de:
       unit: Einheit
       unit_ratios: Inhalt
       add_ratio: Inhalt hinzufügen
+      group_order_granularity_title: Kleinste Menge, in deren Schritten Bestellgruppen diesen Artikel bestellen können
+      minimum_order_quantity_title: Mindestmenge, die von diesem Artikel insgesamt bestellt werden muss
       warn_about_needless_custom_unit: Wenn möglich keine benutzerdefinierten Einheiten eintippen, sondern stattdessen das Einheiten-Dropdown verwenden (Das gewährleistet Interoperabilität mit anderen Systemen und erlaubt die automatische Umrechnung in andere Einheiten.)
     article_unit_ratio:
       remove: Inhalt entfernen
@@ -1753,24 +1793,24 @@ de:
       price_sum: Summe
       ordered_in_total: Gesamt bestellt
       received_in_total: Gesamt geliefert
-      received_negative_diff: Zuwenig geliefert
-      received_positive_diff: Zuviel geliefert
+      received_negative_diff: Zu wenig geliefert
+      received_positive_diff: Zu viel geliefert
       fetched_negative_diff: Weniger abgeholt als bestellt
       fetched_positive_diff: Mehr abgeholt als bestellt
       corrections_details_header: Bisherige Korrekturen im Detail
     group:
       access: Zugriff auf
       activated: aktiviert
-      apple_limit: Äpfel-Bestellbeschränkung
+      apple_limit: Apfelpunkte-Bestellbeschränkung
       break: von %{start} bis %{end}
       deactivated: deaktiviert
     group_form_fields:
       search: Suche ...
-      search_user: Nach Nutzerin suchen
-      user_not_found: Keine Nutzerin gefunden
+      search_user: Nach Benutzerin suchen
+      user_not_found: Keine Benutzerin gefunden
     open_orders:
       no_open_orders: Derzeit gibt es keine laufenden Bestellungen
-      not_enough_apples: Achtung, Deine Bestellgruppe hat zu wenig Äpfel um Bestellen zu können!
+      not_enough_apples: Achtung, deine Bestellgruppe hat zu wenig Apfelpunkte, um bestellen zu können!
       title: Laufende Bestellungen
       total_sum: Gesamtsumme
       who_ordered: Wer hat bestellt?
@@ -1789,7 +1829,7 @@ de:
       done_q: Erledigt?
       mark_done: Aufgabe als erledigt markieren
       reject_task: Aufgabe ablehnen
-      who: Wer machts?
+      who: Wer macht's?
       who_hint: "(Wie viele werden noch benötigt?)"
     user_form_fields:
       contact_address_hint: Die Adresse deiner Bestellgruppe. Wenn du sie aktualisierst, wird sie auch bei den anderen Mitgliedern deiner Bestellgruppe aktualisiert.
@@ -1805,7 +1845,7 @@ de:
       article_category:
         description: Kommagetrennte Liste von Kategorienamen die beim Import/Datenabgleich erkannt wurden
       order_article:
-        units_to_order: Wenn Du die Gesamtanzahl gelieferter Gebinde änderst, musst Du auch die individuelle Anzahl der einzelnen Bestellgruppen anpassen, indem Du auf den Artikelnamen klickst. Sie werden nicht automatisch neuberechnet und andernfalls werden den Bestellgruppen Artikel in Rechnung gestellt, die nicht geliefert wurden!
+        units_to_order: Wenn du die Gesamtanzahl gelieferter Gebinde änderst, musst du auch die individuelle Anzahl der einzelnen Bestellgruppen anpassen, indem du auf den Artikelnamen klickst. Sie werden nicht automatisch neuberechnet und andernfalls werden den Bestellgruppen Artikel in Rechnung gestellt, die nicht geliefert wurden!
         update_global_price: Ändert auch den Preis für zukünftige Bestellungen
       stock_article:
         copy:
@@ -1813,12 +1853,12 @@ de:
         edit_stock_article:
           price: "<ul><li>Preisänderung gesperrt.</li><li>Bei Bedarf %{stock_article_copy_link}.</li></ul>"
       supplier:
-        min_order_quantity: Die Mindestbestellmenge wird während der Bestellung angezeigt und soll motivieren
+        min_order_quantity: Der Mindestbestellwert wird während der Bestellung angezeigt und soll motivieren
         remote_order_method: Auf welchem Weg die Bestellung automatisch an die Lieferantin gesendet werden kann.
         remote_order_url: Eine URL wie „ftp://user:password@example.org“.
       task:
         duration: Wie lange dauert die Aufgabe, 1-3 Stunden
-        required_users: Wieviel Benutzer/innen werden insgesamt benötigt?
+        required_users: Wie viele Benutzerinnen werden insgesamt benötigt?
       tax: In Prozent, Standard sind 7,0
     labels:
       settings:
@@ -1837,7 +1877,7 @@ de:
           privacy: Privatsphäre
       article:
         supplier_id: Lieferantin
-    no: "Nein"
+    "no": "Nein"
     options:
       settings:
         profile:
@@ -1851,7 +1891,7 @@ de:
     required:
       mark: "*"
       text: benötigt
-    yes: "Ja"
+    "yes": "Ja"
   stock_takings:
     create:
       notice: Inventur wurde erfolgreich angelegt.
@@ -1866,12 +1906,12 @@ de:
       stock_articles: Lagerartikel
       temp_inventory: vorläufigen Lagerbestand
       text_deviations: Bitte trage hier alle gezählten Abweichungen vom %{inv_link} ein. Bei Schwund benutze einfach ein Minus vor der Zahl.
-      text_need_articles: Einen neuen Lagerartikel musst Du vorher %{create_link} bevor Du Ihn hier verwenden kannst.
+      text_need_articles: Einen neuen Lagerartikel musst du vorher %{create_link}, bevor du ihn hier verwenden kannst.
       title: Neue Inventur anlegen
     show:
       amount: Menge
       article: Artikel
-      confirm_delete: Willst Du wirklicht die Inventur löschen?
+      confirm_delete: Willst du wirklich die Inventur löschen?
       date: Datum
       note: Notiz
       overview: Inventurübersicht
@@ -1879,7 +1919,7 @@ de:
       title: Inventur anzeigen
       unit: Einheit
     stock_takings:
-      confirm_delete: Bist Du sicher?
+      confirm_delete: Bist du sicher?
       date: Datum
       note: Notiz
     update:
@@ -1899,13 +1939,13 @@ de:
       title: Lagerartikel bearbeiten
     form:
       copy_stock_article: Lagerartikel kopieren
-      price_hint: Um Chaos zu vermeiden können bis auf weiteres die Preise von angelegten Lagerartikeln nicht mehr verändert werden.
+      price_hint: Um Chaos zu vermeiden, können bis auf Weiteres die Preise von angelegten Lagerartikeln nicht mehr verändert werden.
     index:
-      confirm_delete: Bist Du sicher?
-      new_delivery: Neue Lieferung ..
+      confirm_delete: Bist du sicher?
+      new_delivery: Neue Lieferung ...
       new_stock_article: Neuen Lagerartikel anlegen
       new_stock_taking: Inventur anlegen
-      order_online: Lagerbestellung online stellen
+      order_online: Bestellung aus dem Lager online stellen
       show_stock_takings: Inventurübersicht
       stock_count: "Artikelanzahl:"
       stock_worth: "Aktueller Lagerwert:"
@@ -1913,7 +1953,7 @@ de:
       toggle_unavailable: Nicht verfügbare Artikel zeigen/verstecken
       view_options: Ansichtsoptionen
     new:
-      search_text: "Suche nache Artikeln aus allen Katalogen:"
+      search_text: "Suche nach Artikeln aus allen Katalogen:"
       title: Neuen Lagerartikel anlegen
     show:
       change_quantity: Veränderung
@@ -1928,44 +1968,40 @@ de:
       search: Einheit/Symbol suchen
       only_recommended: Nur empfohlene
     rows:
-      request_translation: Für diese Einheit existiert noch keine Übersetzung. Wenn Sie der Meinung sind, dass es eine gebräuchliche Einheit ist, klicken Sie hier um ein neues GitHub Issue zu erstellen.
+      request_translation: Für diese Einheit existiert noch keine Übersetzung. Wenn du meinst, dass es eine gebräuchliche Einheit ist, klicke hier, um ein neues GitHub-Issue zu erstellen.
     create_link:
       add: Hinzufügen
     destroy_link:
       delete: Entfernen
-      confirm: Wollen Sie die Artikeleinheit wirklich entfernen? (Bestehende Artikel, die diese Einheit verwenden, werden nicht verändert, aber man kann die Einheit dann nicht mehr in neuen Artikeln verwenden.)
+      confirm: Möchtest du die Artikeleinheit wirklich entfernen? (Bestehende Artikel, die diese Einheit verwenden, werden nicht verändert, aber man kann die Einheit dann nicht mehr in neuen Artikeln verwenden.)
     create:
       success: Artikeleinheit %{name} erfolgreich hinzugefügt.
     destroy:
       success: Artikeleinheit %{name} erfolgreich entfernt.
+  bank_account:
+    model:
+      invalid_balance: ist keine gültige Zahl
   suppliers:
     create:
-      notice: Lieferant wurde erstellt
+      notice: Lieferantin wurde erstellt
     destroy:
-      notice: Lieferant wurde gelöscht
+      notice: Lieferantin wurde gelöscht
     edit:
       title: Lieferantin bearbeiten
     index:
-      action_import: Lieferantin aus externer Datenbank importieren
       action_new: Neue Lieferantin anlegen
       articles: Artikel (%{count})
-      confirm_del: Achtung, willst Du wirklich den Lieferanten %{name} löschen?
+      confirm_del: Achtung, willst du wirklich die Lieferantin %{name} löschen?
       deliveries: Lieferungen (%{count})
       stock: im Lager (%{count})
-      title: Lieferanten
+      title: Lieferantinnen
     new:
       title: Neue Lieferantin
     shared_supplier_methods:
       all_available: Alle Artikel (neue sind verfügbar)
       all_unavailable: Alle Artikel (neue sind nicht verfügbar)
       import: Artikel zum Import auswählen
-    shared_supplier_note: Lieferantin ist mit externer Datenbank verknüpft.
-    shared_suppliers:
-      body: "<p>Hier werden die Lieferantinnen der externen Datenbank angezeigt.</p> <p>Ihr könnt externe Lieferantinnen importieren, indem ihr sie einfach abonniert. (siehe unten)</p> <p>Damit wird eine neue Lieferantin angelegt und mit der externen Datenbank verknüpft.</p>"
-      subscribe: abonnieren
-      subscribe_again: erneut abonnieren
-      supplier: Lieferantin
-      title: Externe Listen
+    shared_supplier_note: Lieferantin ist mit einer Synchronisierungsquelle verknüpft.
     show:
       last_deliveries: Letzte Lieferungen
       last_orders: Letzte Bestellungen
@@ -1973,9 +2009,9 @@ de:
       show_deliveries: Zeige alle Lieferungen
       share: Teilen
       remove_share: Nicht mehr teilen
-      confirm_remove_share: Willst Du wirklich aufhören die Artikel dieser Lieferantin zu teilen? (Wenn Du sie später wieder freigeben willst, musst du den Link an alle Abonnentinnen schicken, die deiner Meinung nach Zugriff haben sollten.)
+      confirm_remove_share: Willst du wirklich aufhören, die Artikel dieser Lieferantin zu teilen? (Wenn du sie später wieder teilen willst, musst du den neuen Link an alle schicken, die deiner Meinung nach Zugriff haben sollen.)
     update:
-      notice: Lieferant wurde aktualisiert
+      notice: Lieferantin wurde aktualisiert
     import_search_results:
       action_import: importieren
       already_imported: schon importiert
@@ -2003,8 +2039,8 @@ de:
     error_not_found: Keine Arbeitsgruppe gefunden
     form:
       search:
-        hint: Nach Nutzerin suchen
-        noresult: Keine Nutzerin gefunden
+        hint: Nach Benutzerin suchen
+        noresult: Keine Benutzerin gefunden
         placeholder: Suche ...
       submit:
         periodic: Wiederkehrende Aufgabe speichern
@@ -2029,7 +2065,7 @@ de:
       accept_task: Aufgabe übernehmen
       confirm_delete_group: Diese und alle folgenden wöchentlichen Aufgaben wirklich löschen?
       confirm_delete_single: Die Aufgabe wirklich löschen?
-      confirm_delete_single_from_group: Bist Du sicher, dass Du diese Aufgabe löschen möchtest (und in Bezug stehende wiederkehrende Aufgabe behalten möchtest)?
+      confirm_delete_single_from_group: Bist du sicher, dass du diese Aufgabe löschen möchtest (und in Bezug stehende wiederkehrende Aufgabe behalten möchtest)?
       delete_group: Aufgabe und folgende löschen
       edit_group: Wiederkehrende ändern
       hours: "%{count}h"
