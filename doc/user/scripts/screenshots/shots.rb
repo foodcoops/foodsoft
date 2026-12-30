@@ -1,6 +1,9 @@
 # What each screenshot shows. The name is the file name in public/uploads-<language>.
 # Pages are found through ids and classes, not through texts, so that this works in every language.
 
+# One line per screenshot, where possible
+# rubocop:disable Style/Semicolon
+
 def supplier(key) = Supplier.find_by!(name: T[:suppliers][key])
 def article(sup, key) = supplier(sup).articles.where(type: nil).find { |a| a.name == T[:articles][key] }
 def order(sup, state) = Order.where(supplier: sup && supplier(sup), state: state).last!
@@ -139,7 +142,12 @@ end
 
 shot('abrechnung') { |n| visit("finance/balancing/new?order_id=#{order(:apple, 'received').id}", width: 1300); click("#order_article_#{order_article(order(:apple, 'received'), :apples).id} td.name a"); shoot n, clip: '#main' }
 shot('admin-orders-artikel-abrechnen') { |n| visit("finance/balancing/new?order_id=#{order(:apple, 'received').id}", width: 1300, height: 1300); click('#result_table tr a[href$="/edit"]'); shoot n, clip: MODAL }
-shot('admin-finances-order-transportkosten-bearbeiten1') { |n| visit("finance/balancing/new?order_id=#{order(:apple, 'received').id}", width: 1300); click('.ordered-articles thead .dropdown-toggle'); js("document.querySelector('.ordered-articles thead .dropdown-menu').classList.add('dropdown-menu-right')"); shoot n, clip: '.ordered-articles, .ordered-articles thead .dropdown-menu', mark: '.ordered-articles thead .dropdown-menu a[href*=transport]' }
+shot('admin-finances-order-transportkosten-bearbeiten1') do |n|
+  visit("finance/balancing/new?order_id=#{order(:apple, 'received').id}", width: 1300)
+  click('.ordered-articles thead .dropdown-toggle')
+  js("document.querySelector('.ordered-articles thead .dropdown-menu').classList.add('dropdown-menu-right')")
+  shoot n, clip: '.ordered-articles, .ordered-articles thead .dropdown-menu', mark: '.ordered-articles thead .dropdown-menu a[href*=transport]'
+end
 shot('admin-finances-order-transportkosten-bearbeiten2') { |n| visit("finance/balancing/new?order_id=#{order(:apple, 'received').id}", width: 1300); click('.ordered-articles thead .dropdown-toggle'); click('a[href*=transport]'); fill('#order_transport', 10); shoot n, clip: MODAL }
 
 ## Finances
@@ -234,3 +242,4 @@ def link_id
   t.update!(financial_link: FinancialLink.create!) unless t.financial_link
   t.financial_link_id
 end
+# rubocop:enable Style/Semicolon

@@ -71,9 +71,9 @@ class Shooter
   def open_menu(selector) = js("document.querySelector(#{selector.to_json}).classList.add('open')")
 
   # clip: selectors, the picture shows the smallest area with all of them. to: cuts off below this many pixels.
-  def shoot(name, clip: 'body', mark: nil, pad: 10, mark_pad: 4, max_height: nil, max_width: nil)
+  def shoot(name, clip: 'body', mark: nil, pad: 10, max_height: nil, max_width: nil)
     js(HELPERS)
-    js("document.activeElement && document.activeElement.blur()")
+    js('document.activeElement && document.activeElement.blur()')
     js("document.querySelectorAll('footer, .alert-success').forEach(e => e.style.display = 'none')")
     js(<<~JS)
       (() => {
@@ -83,7 +83,7 @@ class Shooter
         document.querySelectorAll('input').forEach(i => { if (i.value.includes('localhost')) i.value = swap(i.value); });
       })()
     JS
-    Array(mark).each { |m| js("shotMark(#{m.to_json}, #{mark_pad})") }
+    Array(mark).each { |m| js("shotMark(#{m.to_json}, 4)") }
     box = js("(() => { const r = shotRects(#{clip.to_json}); if (!r.length) return null; const f = (a, k) => Math[a](...r.map(x => x[k])); return [f('min','left') + scrollX, f('min','top') + scrollY, f('max','right') + scrollX, f('max','bottom') + scrollY, document.documentElement.scrollWidth]; })()")
     raise "nothing to show: #{clip}" unless box
 

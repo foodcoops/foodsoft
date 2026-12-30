@@ -27,7 +27,7 @@ workgroups = {
   finance: { role_finance: true, role_invoices: true }, stock: { role_suppliers: true, role_article_meta: true }
 }.to_h { |k, roles| [k, Workgroup.create!(name: T[:workgroups][k], **roles)] }
 
-groups = T[:groups].to_h { |k, name| [k, Ordergroup.create!(name: name, contact_person: name, contact_phone: '01234 56789', contact_address: "#{T[:address][:street]}, #{T[:address][:city]}")] }
+groups = T[:groups].transform_values { |name| Ordergroup.create!(name: name, contact_person: name, contact_phone: '01234 56789', contact_address: "#{T[:address][:street]}, #{T[:address][:city]}") }
 members = { anton: :anton, susi: :family, fritz: :family, franz: :franz, heli: :flat, anna: :flat, sevi: :flat }
 users = members.each_with_index.to_h do |(k, group), i|
   first, last = T[:users][k]
