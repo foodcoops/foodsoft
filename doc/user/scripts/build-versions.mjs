@@ -57,7 +57,26 @@ function listVersions() {
   return { master, releases, previews }
 }
 
-function build({ ref, name }) {
+// The languages that a version publishes. A fork can switch some of them off in fork.json.
+function listLanguages(ref) {
+  const folder = `${DOCS}/.vitepress`
+  const languages = git('ls-tree', '--name-only', ref, `${folder}/sidebar/`).split('\n')
+    .filter((file) => file.endsWith('.json'))
+    .map((file) => path.basename(file, '.json'))
+  if (!git('ls-tree', '--name-only', ref, `${folder}/fork.json`)) return languages
+  const active = JSON.parse(git('show', `${ref}:${folder}/fork.json`)).languages
+  return active ? languages.filter((language) => active.includes(language)) : languages
+}
+
+// For the version menu. Only previews list the other previews, so that readers of a release do not end up in a draft.
+function menuEntries(current) {
+  const { master, releases, previews } = versions
+  const toEntries = (list, preview) => list.map(({ ref, name }) => ({ name, preview, languages: listLanguages(ref) }))
+  return [...toEntries([...master, ...releases], false), ...(previews.includes(current) ? toEntries(previews, true) : [])]
+}
+
+function build(version) {
+  const { ref, name } = version
   const target = path.join(output, name)
   if (fs.existsSync(target)) throw new Error(`There is already a version called ${name}`)
 
@@ -71,7 +90,12 @@ function build({ ref, name }) {
       cwd: path.join(temp, DOCS),
       stdio: 'inherit',
       // Without the protocol, because GitHub may report http:// for a site that is also available through https://
-      env: { ...process.env, DOCS_VERSION: name, DOCS_OVERVIEW_URL: `//${site.host}${site.pathname}` }
+      env: {
+        ...process.env,
+        DOCS_VERSION: name,
+        DOCS_VERSIONS: JSON.stringify(menuEntries(version)),
+        DOCS_OVERVIEW_URL: `//${site.host}${site.pathname}`
+      }
     })
     run('npm', 'ci', '--prefer-offline', '--no-audit', '--no-fund')
     run('npm', 'run', 'build', '--', '--base', `${site.pathname}${name}/`)
@@ -81,8 +105,8 @@ function build({ ref, name }) {
   }
 }
 
-function buildAll(versions) {
-  return versions.filter((version) => {
+function buildAll(list) {
+  return list.filter((version) => {
     console.log(`\n=== ${version.name} (${version.ref}) ===`)
     try {
       build(version)
@@ -126,7 +150,8 @@ function section(title, versions, describe) {
   return `<h2>${title}</h2>\n<ul>\n${items.join('\n')}\n</ul>`
 }
 
-const { master, releases, previews } = listVersions()
+const versions = listVersions()
+const { master, releases, previews } = versions
 if (![...master, ...releases, ...previews].length) throw new Error('No version contains the docs')
 
 fs.mkdirSync(output, { recursive: true })

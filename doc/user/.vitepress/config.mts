@@ -6,10 +6,26 @@ import { loadSidebar } from './sidebar/index.mjs'
 // Set by the build that publishes several versions
 const version = process.env.DOCS_VERSION
 const overviewUrl = process.env.DOCS_OVERVIEW_URL
+const allVersions: { name: string; preview: boolean; languages: string[] }[] = JSON.parse(process.env.DOCS_VERSIONS ?? '[]')
 
-function versionNav(current: string, allVersions: string): DefaultTheme.NavItem[] {
+function versionNav(language: string, labels: { version: string; previews: string; all: string }): DefaultTheme.NavItem[] {
   if (!version || !overviewUrl) return []
-  return [{ text: `${current}: ${version}`, items: [{ text: allVersions, link: overviewUrl, target: '_self', noIcon: true }] }]
+
+  const toItem = (text: string, path: string) => ({ text, link: overviewUrl + path, target: '_self', noIcon: true })
+  // Not every page exists in every version, so link to the start page. Without the language, it chooses one itself.
+  const versionItems = (preview: boolean) => allVersions
+    .filter((other) => other.preview === preview)
+    .map(({ name, languages }) => toItem(name, languages.includes(language) ? `${name}/${language}/` : `${name}/`))
+  const previews = versionItems(true)
+
+  return [{
+    text: `${labels.version}: ${version}`,
+    items: [
+      ...versionItems(false),
+      ...(previews.length ? [{ text: labels.previews, items: previews }] : []),
+      { items: [toItem(labels.all, '')] }
+    ]
+  }]
 }
 
 // Same heading anchors as in the wiki the docs come from, so that existing links keep working
@@ -56,7 +72,7 @@ export default defineConfig<ThemeConfig>({
       link: '/de/',
       title: 'Foodsoft-Dokumentation',
       themeConfig: {
-        nav: versionNav('Version', 'Alle Versionen'),
+        nav: versionNav('de', { version: 'Version', previews: 'Vorschau', all: 'Alle Versionen' }),
         sidebar: loadSidebar('de'),
         outline: { level: [1, 3], label: 'Auf dieser Seite' },
         footer: {
@@ -84,7 +100,7 @@ export default defineConfig<ThemeConfig>({
       link: '/en/',
       title: 'Foodsoft documentation',
       themeConfig: {
-        nav: versionNav('Version', 'All versions'),
+        nav: versionNav('en', { version: 'Version', previews: 'Previews', all: 'All versions' }),
         sidebar: loadSidebar('en'),
         outline: { level: [1, 3], label: 'On this page' },
         footer: {
@@ -112,7 +128,7 @@ export default defineConfig<ThemeConfig>({
       link: '/nl/',
       title: 'Foodsoft-documentatie',
       themeConfig: {
-        nav: versionNav('Versie', 'Alle versies'),
+        nav: versionNav('nl', { version: 'Versie', previews: 'Voorvertoningen', all: 'Alle versies' }),
         sidebar: loadSidebar('nl'),
         outline: { level: [1, 3], label: 'Op deze pagina' },
         // Shown on every page. Remove it when somebody who speaks the language has reviewed the translation.

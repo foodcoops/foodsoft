@@ -79,8 +79,21 @@ If a page in `fork.json` does not exist (any more), the build fails.
 | `/foodsoft/preview-1170/` | Proposed changes | Pushing docs changes to the branch `docs-preview/1170` |
 
 - The docs of a release never change. Corrections are published with the next release.
-- To show changes to others before they are merged, push them to a preview branch: `git push origin HEAD:docs-preview/<name>`. Slashes in the name become hyphens in the address. Delete that branch when you no longer need it. The preview disappears with the next deployment.
+- To show changes to others before they are merged, push them to a preview branch: `git push origin HEAD:docs-preview/<name>`. Slashes in the name become hyphens in the address.
 - If `master` or a release fails to build, nothing is deployed and the published site stays as it is.
+
+### Remove a version
+
+A version is published as long as its branch or tag exists. So to remove a preview, delete its branch: `git push origin --delete docs-preview/<name>`.
+
+This does not start a deployment. The preview only disappears from the site and the overview with the next one. To start one right away, do one of the following on GitHub under *Actions* > *Docs*:
+
+- Click *Run workflow*. This button only exists if the workflow is on the default branch.
+- Open an earlier run that was started by a push and click *Re-run all jobs*. The branch of that run must still exist.
+
+To remove a release, delete its tag in the same way. Usually, you should not do this, because people may still use that release.
+
+### Build all versions locally
 
 Every deployment builds all versions. To do this locally, run `git fetch --tags origin` and then the following command in the main folder of the repository. It builds what is on `origin`, not your local changes:
 
@@ -88,7 +101,7 @@ Every deployment builds all versions. To do this locally, run `git fetch --tags 
 node doc/user/scripts/build-versions.mjs http://localhost:8080/foodsoft /tmp/foodsoft-docs
 ```
 
-The version menu gets its content from the environment variables `DOCS_VERSION` and `DOCS_OVERVIEW_URL`. Keep supporting them, because the build script on `master` also builds the older releases.
+The version menu lists the development version and all releases. Previews are only listed in other previews. The menu gets its content from the environment variables `DOCS_VERSION`, `DOCS_VERSIONS` and `DOCS_OVERVIEW_URL`. Do not rename them or change their format, because the build script on `master` also builds the older releases.
 
 ## License
 
