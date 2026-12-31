@@ -108,7 +108,10 @@
     #messagegroup
       = f.input :messagegroup_id, :as => :select, include_blank: false, :collection => Messagegroup.undeleted.order(:name)
     #order
-      = f.input :order_id, :as => :select, include_blank: false, :collection => Order.finished_not_closed.order('pickup DESC').includes(:supplier).limit(25),
+      - orders = Order.finished_not_closed.order('pickup DESC').includes(:supplier).limit(25).to_a
+      -# the order we were linked from may be open or older, keep it selectable
+      - orders |= Order.where(id: @message.order_id).to_a
+      = f.input :order_id, :as => :select, include_blank: false, :collection => orders,
           :label_method => ->(obj){ t('.order_item', supplier_name: obj.name, pickup: format_date(obj.pickup)) }
     #recipients
       = f.input :recipient_tokens, :input_html => {'data-pre' => User.where(id: @message.recipients_ids).map(&:token_attributes).to_json }
