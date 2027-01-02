@@ -42,3 +42,7 @@ Capfile
 config/deploy
 config/deploy.rb
 Gemfile.capistrano*
+
+# User docs
+doc/user/.vitepress/cache
+doc/user/.vitepress/dist

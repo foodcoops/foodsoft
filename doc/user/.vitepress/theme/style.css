@@ -1,0 +1,130 @@
+/* Page title and description from the front matter */
+.page-title {
+  margin-bottom: 32px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--vp-c-divider);
+}
+
+.page-title h1 {
+  font-size: 32px;
+  font-weight: 600;
+  line-height: 40px;
+}
+
+.page-title p {
+  margin-top: 8px;
+  color: var(--vp-c-text-2);
+}
+
+.page-notice {
+  margin-bottom: 32px;
+  padding: 8px 16px;
+  border-radius: 4px;
+  background-color: var(--vp-c-default-soft);
+  font-size: 14px;
+  line-height: 24px;
+}
+
+.page-notice a {
+  color: var(--vp-c-brand-1);
+  text-decoration: underline;
+}
+
+.page-footer {
+  margin-top: 32px;
+  font-size: 13px;
+  color: var(--vp-c-text-2);
+}
+
+.page-footer a {
+  text-decoration: underline;
+}
+
+/* Pages use several level 1 headings as sections, so they must stay below the page title */
+.vp-doc h1 {
+  margin: 48px 0 16px;
+  font-size: 28px;
+  line-height: 36px;
+}
+
+.vp-doc > div > h1:first-child {
+  margin-top: 0;
+}
+
+/* Callouts: blockquotes followed by {.is-info} etc. */
+.vp-doc blockquote:is(.is-info, .is-success, .is-warning, .is-danger) {
+  padding: 12px 16px;
+  border-left: 4px solid var(--callout-color);
+  border-radius: 4px;
+  background-color: var(--callout-background);
+}
+
+.vp-doc blockquote:is(.is-info, .is-success, .is-warning, .is-danger) > p {
+  color: var(--vp-c-text-1);
+}
+
+.vp-doc blockquote.is-info {
+  --callout-color: var(--vp-c-indigo-1);
+  --callout-background: var(--vp-c-indigo-soft);
+}
+
+.vp-doc blockquote.is-success {
+  --callout-color: var(--vp-c-green-1);
+  --callout-background: var(--vp-c-green-soft);
+}
+
+.vp-doc blockquote.is-warning {
+  --callout-color: var(--vp-c-yellow-1);
+  --callout-background: var(--vp-c-yellow-soft);
+}
+
+.vp-doc blockquote.is-danger {
+  --callout-color: var(--vp-c-red-1);
+  --callout-background: var(--vp-c-red-soft);
+}
+
+/* Lists of links with a description: {.links-list} */
+.vp-doc ul.links-list {
+  padding-left: 0;
+  list-style: none;
+}
+
+.vp-doc ul.links-list > li {
+  margin-top: 8px;
+  padding: 10px 16px;
+  border: 1px solid var(--vp-c-divider);
+  border-left: 4px solid var(--vp-c-brand-1);
+  border-radius: 4px;
+  color: var(--vp-c-text-2);
+}
+
+.vp-doc ul.links-list > li > a:first-child {
+  display: block;
+}
+
+.vp-doc img.align-center {
+  display: block;
+  margin: 0 auto;
+}
+
+.vp-doc iframe {
+  max-width: 100%;
+}
+
+/* Indent long labels, so that they do not wrap below the icon */
+.VPSidebarItem .text:has(> .sidebar-icon) {
+  padding-left: 26px;
+}
+
+.VPSidebarItem .sidebar-icon {
+  margin-left: -26px;
+}
+
+.sidebar-icon {
+  display: inline-block;
+  width: 18px;
+  height: 18px;
+  margin-right: 8px;
+  vertical-align: -4px;
+  fill: currentColor;
+}

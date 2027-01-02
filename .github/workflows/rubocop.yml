@@ -1,6 +1,14 @@
 name: RuboCop
 
-on: [push, pull_request]
+on:
+  push:
+    paths-ignore:
+      - "doc/user/**"
+      - ".github/workflows/docs.yml"
+  pull_request:
+    paths-ignore:
+      - "doc/user/**"
+      - ".github/workflows/docs.yml"
 
 jobs:
   test:

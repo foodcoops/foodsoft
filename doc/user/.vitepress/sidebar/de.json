@@ -1,0 +1,184 @@
+[
+  {
+    "text": "Willkommen",
+    "icon": "hand-heart",
+    "link": "/de/"
+  },
+  {
+    "text": "Umstieg auf die Foodsoft 5",
+    "link": "/de/documentation/upgrade-5"
+  },
+  {
+    "text": "Foodsoft-Anwendung",
+    "items": [
+      {
+        "text": "Starten und Navigieren",
+        "icon": "application-import",
+        "link": "/de/documentation/usage/navigation"
+      },
+      {
+        "text": "Mein Profil & Bestellgruppe",
+        "icon": "account-group",
+        "link": "/de/documentation/usage/profile-ordergroup"
+      },
+      {
+        "text": "Bestellen & Abholen",
+        "icon": "cart",
+        "link": "/de/documentation/usage/order"
+      },
+      {
+        "text": "Kommunikation",
+        "icon": "email-multiple",
+        "link": "/de/documentation/usage/communication"
+      },
+      {
+        "text": "Aufgaben & Mitmachen",
+        "icon": "run",
+        "link": "/de/documentation/usage/tasks-cooperate"
+      },
+      {
+        "text": "Informationen & Dokumente",
+        "icon": "animation-outline",
+        "link": "/de/documentation/usage/sharedocuments"
+      },
+      {
+        "text": "Videos",
+        "link": "/de/documentation/ressources/videos"
+      },
+      {
+        "text": "How to do: Toleranzen",
+        "link": "/de/tutorials/toleranz"
+      }
+    ],
+    "link": "/de/documentation/usage"
+  },
+  {
+    "text": "Foodsoft-Administration",
+    "items": [
+      {
+        "text": "Überblick",
+        "icon": "glasses",
+        "link": "/de/documentation/admin/general"
+      },
+      {
+        "text": "Lieferantinnen und Artikel",
+        "icon": "food-apple",
+        "link": "/de/documentation/admin/suppliers",
+        "collapsed": true,
+        "items": [
+          {
+            "text": "Artikeleinheiten",
+            "link": "/de/documentation/admin/article-units"
+          },
+          {
+            "text": "Lieferantinnen mit anderen Foodcoops teilen",
+            "link": "/de/documentation/admin/shared-suppliers"
+          }
+        ]
+      },
+      {
+        "text": "Bestellungen",
+        "icon": "cart",
+        "link": "/de/documentation/admin/orders"
+      },
+      {
+        "text": "Lager",
+        "icon": "library-shelves",
+        "link": "/de/documentation/admin/storage"
+      },
+      {
+        "text": "Finanzen",
+        "icon": "cash-multiple",
+        "link": "/de/documentation/admin/finances",
+        "collapsed": true,
+        "items": [
+          {
+            "text": "Foodsoft-Konten für Guthaben der Mitglieder",
+            "link": "/de/documentation/admin/finances/accounts"
+          },
+          {
+            "text": "Rechnungen",
+            "link": "/de/documentation/admin/finances/invoices"
+          },
+          {
+            "text": "Bankkonto mit Foodsoft verknüpfen",
+            "link": "/de/documentation/admin/finances/bank-accounts"
+          },
+          {
+            "text": "Brutto, Netto, Mehrwertsteuer",
+            "link": "/de/documentation/admin/finances/value-added-tax"
+          },
+          {
+            "text": "Pfand",
+            "link": "/de/documentation/admin/finances/deposits"
+          }
+        ]
+      },
+      {
+        "text": "Benutzerinnen",
+        "icon": "account-group",
+        "link": "/de/documentation/admin/users"
+      },
+      {
+        "text": "Einstellungen",
+        "icon": "cog",
+        "link": "/de/documentation/admin/settings"
+      },
+      {
+        "text": "Begriffserklärungen",
+        "icon": "book-open-page-variant",
+        "link": "/de/documentation/admin/terms-definitions"
+      },
+      {
+        "text": "Häufige Fragen und Probleme",
+        "link": "/de/documentation/admin/faq"
+      },
+      {
+        "text": "Datenbank - phpMyAdmin",
+        "link": "/de/documentation/admin/datenbank"
+      },
+      {
+        "text": "Listen und Tabellen in der Foodsoft",
+        "link": "/de/documentation/admin/lists"
+      },
+      {
+        "text": "JavaScripts zur Anpassung von Foodsoft-Seiten",
+        "link": "/de/documentation/admin/setting-javascripts"
+      },
+      {
+        "text": "Foodsoft-Demoinstallationen",
+        "link": "/de/documentation/admin/foodsoft-demo"
+      },
+      {
+        "text": "Foodsoft-Server",
+        "link": "/de/documentation/admin/request-foodsoftinstance"
+      }
+    ],
+    "link": "/de/documentation/admin"
+  },
+  {
+    "text": "Foodsoft-Entwicklung",
+    "items": [
+      {
+        "text": "Erste Schritte",
+        "icon": "puzzle",
+        "link": "/de/documentation/development/first-steps"
+      },
+      {
+        "text": "Leitfaden für die Dokumentation",
+        "icon": "book-open-page-variant",
+        "link": "/de/documentation/development/howtowrite"
+      }
+    ],
+    "link": "/de/documentation/development"
+  },
+  {
+    "text": "Archiv",
+    "items": [
+      {
+        "text": "Foodsoft-Administration",
+        "link": "/de/archive/fs-admin"
+      }
+    ]
+  }
+]

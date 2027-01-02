@@ -1,0 +1,97 @@
+# Publishes the user docs in doc/user through GitHub Pages, see doc/user/scripts/build-versions.mjs.
+# A deployment replaces the whole site, so each one builds master, all releases and all previews.
+name: Docs
+
+on:
+  push:
+    branches:
+      - master
+      - "docs-preview/**"
+    tags:
+      - "v*"
+    # GitHub does not apply this to tags
+    paths:
+      - "doc/user/**"
+      - ".github/workflows/docs.yml"
+  pull_request:
+    paths:
+      - "doc/user/**"
+      - ".github/workflows/docs.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  # One deployment at a time, but do not let pull requests wait for each other
+  group: docs-${{ github.event_name == 'pull_request' && github.ref || 'deployment' }}
+  cancel-in-progress: false
+
+jobs:
+  check:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: doc/user
+    steps:
+      - name: Checkout source code
+        uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Setup Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: doc/user/package-lock.json
+      - name: Install dependencies
+        run: npm ci
+      - name: Build docs
+        run: npm run build
+
+  build:
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: read
+    steps:
+      - name: Checkout source code with all branches and tags
+        uses: actions/checkout@v7
+        with:
+          # A preview may contain a newer build script than master
+          ref: ${{ startsWith(github.ref, 'refs/heads/docs-preview/') && github.ref || 'master' }}
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Setup Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: doc/user/package-lock.json
+      - name: Get the URL of the site
+        id: pages
+        uses: actions/configure-pages@v6
+      - name: Build all versions
+        run: node doc/user/scripts/build-versions.mjs "$SITE_URL" "$RUNNER_TEMP/site" "$GITHUB_REF"
+        env:
+          SITE_URL: ${{ steps.pages.outputs.base_url }}
+      - name: Upload site
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: ${{ runner.temp }}/site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5
