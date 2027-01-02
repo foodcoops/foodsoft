@@ -3,16 +3,17 @@ es:
     attributes:
       article:
         article_category: Categoría
-        availability: '¿Está disponible este artículo?'
+        availability: "¿Está disponible este artículo?"
         availability_short: disp.
         deposit: Depósito
         fc_price: Precio del grupo de consumo
-        fc_price_desc: Precio incluyendo impuestos, depósito y cargo del grupo de consumo.
+        fc_price_desc: Precio incluyendo IVA, depósito y recargo del grupo de consumo.
         fc_price_short: Precio grupo consumo
-        fc_share: Margen del grupo de consumo
-        fc_share_short: Margen gc
+        fc_share: Recargo del grupo de consumo
+        fc_share_short: Recargo gc
         gross_price: Precio bruto
-        manufacturer: Elaborador-a
+        id: ID de Foodsoft
+        manufacturer: Productor/a
         name: Nombre
         note: Nota
         order_number: Número de pedido
@@ -22,9 +23,24 @@ es:
         supplier: Proveedor
         tax: IVA
         unit: Unidad
-        unit_quantity: Cantidad de unidades
-        unit_quantity_short: C.U.
-        units: Unidades
+        custom_unit: Unidad personalizada
+        unit_quantity: Unidad del proveedor
+        unit_quantity_short: Un. prov.
+        units: Lotes
+        supplier_order_unit: Se pide al proveedor en (unidad)
+        ratios_to_supplier_order_unit: Contenido
+        minimum_order_quantity: Cantidad mínima de pedido
+        billing_unit: Se factura por (unidad)
+        group_order_granularity: Los miembros piden en (cantidad)
+        group_order_unit: Los miembros piden en (unidad)
+        price_unit: por (unidad de precio)
+        original_unit: Unidad original
+      article_unit:
+        code: Código de unidad según la recomendación de la Comisión Económica de las Naciones Unidas (CEPE)
+        code_short: Código
+        symbol: Símbolo
+        description: Descripción (en inglés)
+        name: Nombre
       article_category:
         description: Importar nombres
         name: Nombre
@@ -32,8 +48,21 @@ es:
         deposit: Depósito
         price: Precio (neto)
         tax: IVA
-        unit_quantity: Cantidad de unidades
+        unit_quantity: Tamaño del lote
+        availability: ¿Está disponible el artículo?
+        name: Nombre
+        note: Nota
+        origin: Origen
+        manufacturer: Productor/a
+        order_number: Número de pedido
+        article_category: Categoría
+        supplier_order_unit: Se pide al proveedor en
+        group_order_granularity: Los miembros piden en
+        billing_unit: Se factura por
+        price_unit: Unidad de precio
+        minimum_order_quantity: Cantidad mínima de pedido
       bank_account:
+        import_start_date: Fecha de inicio de la importación
         balance: Saldo
         bank_gateway: Pasarela bancaria
         description: Descripción
@@ -42,7 +71,7 @@ es:
       bank_gateway:
         authorization: Cabecera-Autorización
         name: Nombre
-        unattended_user: Usuario desatendido
+        unattended_user: Usuario/a para la importación automática
         url: Enlace
       bank_transaction:
         amount: Cantidad
@@ -50,12 +79,13 @@ es:
         external_id: Identificación externa
         financial_link: Enlace financiero
         iban: IBAN
-        reference: Referencia
+        reference: Referencia de pago
         text: Descripción
       delivery:
         date: Fecha entrega
         note: Nota
         supplier: Proveedor
+        amount: Importe
       document:
         created_at: Creado en
         created_by: Creado por
@@ -65,11 +95,16 @@ es:
       financial_transaction:
         amount: Importe
         created_on: Fecha
-        financial_transaction_class: Transacciones financieras
+        financial_transaction_class: Clase de transacción financiera
         financial_transaction_type: Tipo de transacción financiera
         note: Nota
         ordergroup: Grupo de pedido
         user: Ingresado por
+        payment_amount: Importe pagado
+        payment_fee: Gastos de transacción
+        payment_method: Método de pago
+        payment_plugin: Proveedor de pago
+        payment_state: Estado del pago
       financial_transaction_class:
         ignore_for_account_balance: Ignorar en el saldo de la cuenta
         name: Nombre
@@ -82,11 +117,13 @@ es:
         ordergroup: Grupo de pedido
         price: Suma de pedidos
         updated_by: Pedido por última vez por
+        total: Suma total
+        transport: Coste de transporte
       group_order_article:
-        ordered: Pedido el
-        quantity: Importe
+        ordered: Pedido
+        quantity: Cantidad
         received: Recibido
-        result: Importe
+        result: Cantidad
         tolerance: Tolerancia
         total_price: Suma
         unit_price: Precio/Unidad
@@ -95,31 +132,32 @@ es:
         attachment: Adjunto
         created_at: Creado en
         created_by: Creado por
-        date: Fecha de Pago
+        date: Fecha de la factura
         delete_attachment: Borra adjunto
         deliveries: Entregas en stock
         deposit: Depósito cobrado
         deposit_credit: Depósito devuelto
         financial_link: Enlace financiero
-        net_amount: Importe ajustado para devolver
+        net_amount: Importe ajustado por el depósito
         note: Nota
         number: Número
         orders: Pedidos
         paid_on: Pagado el
         supplier: Proveedor
+        total: Suma total
       mail_delivery_status:
         created_at: Hora
         email: Correo electrónico
         message: Mensaje
       order:
-        boxfill: Repartir cajas después
-        closed_by: Cerrado por
+        boxfill: Fase de llenar las cajas desde
+        closed_by: Liquidado por
         created_by: Creado por
         end_action: Acción final
         end_actions:
           auto_close: Cerrar el pedido
           auto_close_and_send: Cerrar el pedido y enviar al proveedor
-          auto_close_and_send_min_quantity: Cerrar el pedido y enviar al proveedor si se ha alcanzado el mínimo
+          auto_close_and_send_min_quantity: Cerrar el pedido y enviar al proveedor si se ha alcanzado el valor mínimo de pedido
           no_end_action: Ninguna acción automática
         ends: Finaliza el
         name: Proveedor
@@ -138,19 +176,21 @@ es:
         updated_by: Editado por última vez por
       order_article:
         article: Artículo
+        article_version: Artículo
         missing_units: Unidades que faltan
         missing_units_short: Faltan
         quantity: Cantidad deseada
         quantity_short: Deseado
-        units_received: Unidades recibidas
-        units_received_short: Recibido
+        units_received: Unidades entregadas
+        units_received_short: Entregado
         units_to_order: Unidades pedidas
         units_to_order_short: Pedido
         update_global_price: Actualizar el precio globalmente
+        total_price: Precio total
       order_comment:
         text: Añade comentario a este pedido ...
       ordergroup:
-        account_balance: Balance de cuenta
+        account_balance: Saldo de la cuenta
         available_funds: Crédito disponible
         break: "(Último) descanso"
         break_until: hasta
@@ -159,14 +199,18 @@ es:
         contact_person: Persona de contacto
         contact_phone: Teléfono
         description: Descripción
-        ignore_apple_restriction: Ignora el bloqueo del pedido por la restricción de puntos-manzana
+        ignore_apple_restriction: Ignora el bloqueo del pedido por falta de puntos-manzana
         last_order: Último pedido
         last_user_activity: Última actividad
         name: Nombre
         user_tokens: Miembros
+        break_end: Fin del descanso
+        break_start: Inicio del descanso
+        created_on: Creado en
+        id: ID
       stock_article:
         available: Disponible
-        price: Precio
+        price: Precio neto
         quantity: En stock
         quantity_available: Cantidad disponible
         quantity_available_short: Disp.
@@ -184,15 +228,21 @@ es:
         fax: Fax
         iban: IBAN
         is_subscribed: suscrito?
-        min_order_quantity: Cantidad mínima para pedir
-        min_order_quantity_short: Cant. min.
+        min_order_quantity: Valor mínimo de pedido
+        min_order_quantity_short: Valor mín.
         name: Nombre
         note: Nota
         order_howto: Cómo pedir
         phone: teléfono
         phone2: teléfono 2
-        shared_sync_method: Cómo sincronizar
+        remote_auto_sync: Sincronizar automáticamente (a diario)
+        remote_order_method: Método de pedido
+        remote_order_url: URL de pedido
+        supplier_remote_source: Fuente de sincronización
+        shared_sync_method: Método de sincronización
         url: Web
+        share_link: Enlace para compartir
+        supplier_category: Categoría del proveedor
       supplier_category:
         name: Nombre
         description: Descripción
@@ -205,7 +255,7 @@ es:
         done: Hecho?
         due_date: Fecha
         duration: Duración
-        name: Actividad
+        name: Tarea
         required_users: Gente necesaria
         user_list: Usuarios responsables
         workgroup: Grupo de trabajo
@@ -218,7 +268,7 @@ es:
         last_login: Último login
         last_name: Apellido
         name: Nombre
-        nick: apodo
+        nick: Nombre de usuario
         ordergroup: Grupo de pedido
         password: Contraseña
         password_confirmation: Repite la contraseña
@@ -226,6 +276,7 @@ es:
         workgroup:
           one: Grupo de trabajo
           other: Grupos de trabajo
+        id: ID
       workgroup:
         description: Descripción
         name: Nombre
@@ -237,14 +288,21 @@ es:
         role_pickups: Fecha de recogida
         role_suppliers: Proveedores
         user_tokens: Miembros
+      financial_link:
+        id: ID
+        note: Nota
     errors:
       has_many_left: todavía está asociado con un %{collection}!
       models:
+        bank_account:
+          invalid_start_date: debe ser una fecha válida, por ejemplo 2024-01-15
         article_version:
           attributes:
             name:
               taken: ese nombre ya está cogido
               taken_with_unit: nombre y unidad ya están en uso
+            minimum_order_quantity:
+              only_integer: Debe ser un número entero si la unidad del proveedor es una unidad por pieza
         supplier:
           attributes:
             shared_sync_method:
@@ -255,17 +313,18 @@ es:
               exclusion: las tareas completadas no se puede repetir
     models:
       article: Artículo
+      article_version: Artículo
       article_category: Categoría
       bank_account: Cuenta bancaria
       bank_gateway: Pasarela bancaria
       bank_transaction: Transacción bancaria
       delivery: Entrega
-      financial_transaction: Transacción financiara
-      financial_transaction_class: Transacciones financieras
+      financial_transaction: Transacción financiera
+      financial_transaction_class: Clase de transacción financiera
       financial_transaction_type: Tipo de transacción financiera
       invoice: Factura
       order: Pedido
-      order_article: Pedir artículo
+      order_article: Artículo de pedido
       order_comment: Comentario de pedido
       ordergroup:
         one: Grupo de pedido
@@ -275,7 +334,7 @@ es:
       supplier: Proveedor
       supplier_category: Categoría del proveedor
       task: Tarea
-      user: Usuario
+      user: Usuario/a
       workgroup: Grupo de trabajo
   admin:
     access_to: acceder a
@@ -299,6 +358,7 @@ es:
         username: nombre de usuario
     bank_accounts:
       form:
+        hint_import_start_date: Desde qué fecha el banco debe enviar las transacciones. Solo se aplica mientras no se haya importado nada de esta cuenta; dejar en blanco para usar los últimos 12 meses.
         title_edit: Editar cuenta bancaria
         title_new: Añadir nueva cuenta bancaria
     bank_gateways:
@@ -328,11 +388,11 @@ es:
         title: Configuración
       update:
         notice: Configuración guardada.
-    confirm: '¿Estás seguro/a?'
+    confirm: "¿Estás seguro/a?"
     finances:
       index:
         bank_accounts: Cuentas bancarias
-        first_paragraph: Aquí puede administrar las clases de transacciones financieras y los tipos de transacciones financieras correspondientes. Cada transacción financiera tiene un tipo, que usted tiene que seleccionar en cada transacción, si usted creó más de un tipo. Las clases de transacciones financieras pueden utilizarse para agrupar los tipos de transacciones financieras y se mostrarán como columnas adicionales en el resumen de la cuenta, si se ha creado más de una.
+        first_paragraph: Aquí puedes administrar las clases de transacciones financieras y los tipos de transacciones financieras correspondientes. Cada transacción financiera tiene un tipo, que tienes que seleccionar en cada transacción si has creado más de un tipo. Las clases de transacciones financieras pueden utilizarse para agrupar los tipos de transacciones financieras y se mostrarán como columnas adicionales en el resumen de la cuenta si se ha creado más de una.
         new_bank_account: Añadir nueva cuenta bancaria
         new_financial_transaction_class: Añadir nueva clase de transacción financiera
         new_bank_gateway: Añadir nueva pasarela bancaria
@@ -340,6 +400,7 @@ es:
         transaction_types: Tipos de transacciones financieras
         supplier_categories: Categorías de proveedores
         new_supplier_category: Nueva categoría de proveedor
+        bank_gateways: Pasarelas bancarias
       transaction_types:
         name: Nombre
         new_financial_transaction_type: Añadir nuevo tipo de transacción financiera
@@ -360,7 +421,7 @@ es:
         title: Problemas de email
     ordergroups:
       destroy:
-        error: 'El grupo de pedidos no se pudo eliminar: %{error}'
+        error: "El grupo de pedidos no se pudo eliminar: %{error}"
         notice: Grupo de pedido se marcó como borrado
       edit:
         title: Edita el grupo de pedido
@@ -371,13 +432,13 @@ es:
         first_paragraph: Aquí puedes añadir %{url}, y editar o borrar grupos.
         new_ordergroup: Añade nuevo grupo de pedido
         new_ordergroups: nuevos grupos de pedido
-        second_paragraph: 'Considera la diferencia entre  <em>grupo</em> y <em>grupo de pedido</em>: Un grupo de pedido tiene una cuenta y puede pedir productos. En una <em>%{url}</em> (por ejemplo ''grupo de hacer cajas''), los miembros se coordinan entre ellos a través de tareas y mensajes. Los usuarios pueden estar sĺo en un grupo de pedido, pero pueden estar en muchos grupos de trabajo.'
+        second_paragraph: "Considera la diferencia entre  <em>grupo</em> y <em>grupo de pedido</em>: Un grupo de pedido tiene una cuenta y puede pedir productos. En una <em>%{url}</em> (por ejemplo 'grupo de hacer cajas'), los miembros se coordinan entre ellos a través de tareas y mensajes. Los usuarios pueden estar sĺo en un grupo de pedido, pero pueden estar en muchos grupos de trabajo."
         title: Grupos de pedido
         workgroup: grupo de trabajo
       new:
         title: Crea grupo de pedido
       show:
-        confirm: '¿Estas seguro/a?'
+        confirm: "¿Estas seguro/a?"
         edit: Edita grupo/miembros
         title: Grupo de pedido %{name}
     search_placeholder: nombre ..
@@ -385,7 +446,7 @@ es:
       controller:
         sudo_done: Estás logueado como %{user}. Be careful, and do not forget to log out when done!
       destroy:
-        error: 'El usuario no se ha podido borrar: %{error}'
+        error: "El usuario no se ha podido borrar: %{error}"
         notice: El usuario/a ha sido borrado
       edit:
         title: Edita usuario/a
@@ -402,7 +463,7 @@ es:
       new:
         title: Crea nuevo usuario
       restore:
-        error: 'El usuario/a no se ha podido restaurar: %{error}'
+        error: "El usuario/a no se ha podido restaurar: %{error}"
         notice: El usuario/a ha sido restaurado
       show:
         confirm_sudo: Si continuas, asumirás la identidad de %{user}. No ovides cerrar sesi[on al terminar.
@@ -416,7 +477,7 @@ es:
         show_email_problems: Muestra los problemas de email
     workgroups:
       destroy:
-        error: 'No se pudo borrar el Grupo de trabajo: %{error}'
+        error: "No se pudo borrar el Grupo de trabajo: %{error}"
         notice: Se ha borrado el grupo de trabajo
       edit:
         title: Editar grupo de trabajo
@@ -428,12 +489,12 @@ es:
         new_workgroup: Crear nuevo grupo de trabajo
         new_workgroups: nuevo grupo de trabajo
         ordergroup: grupo de pedido
-        second_paragraph: 'Considera la diferencia entre  <em>grupo</em> y <em>grupo de pedido</em>: Un grupo de pedido tiene una cuenta y puede pedir productos. En una <em>%{url}</em> (por ejemplo ''grupo de hacer cajas''), los miembros se coordinan entre ellos a través de tareas y mensajes. Los usuarios pueden estar sĺo en un grupo de pedido, pero pueden estar en muchos grupos de trabajo.'
+        second_paragraph: "Considera la diferencia entre  <em>grupo</em> y <em>grupo de pedido</em>: Un grupo de pedido tiene una cuenta y puede pedir productos. En una <em>%{url}</em> (por ejemplo 'grupo de hacer cajas'), los miembros se coordinan entre ellos a través de tareas y mensajes. Los usuarios pueden estar sĺo en un grupo de pedido, pero pueden estar en muchos grupos de trabajo."
         title: Grupo de trabajo
       new:
         title: Crear grupo de trabajo
       show:
-        confirm: '¿Estás seguro/a?'
+        confirm: "¿Estás seguro/a?"
         edit: Edita grupo/miembros
         title: Grupo de trabajo %{name}
       workgroups:
@@ -452,11 +513,12 @@ es:
       error_members_only: Esta acción está sólo disponible para miembros de un grupo.
       error_minimum_balance: Lo sentimos, el saldo de tu cuenta está por debajo del mínimo de %{min}.
       error_token: Acceso denegado (invalid token).
+      error_not_enabled: Esta función no está activada (%{config}).
   article_categories:
     create:
       notice: La categoría fue registrada
     destroy:
-      error: 'La categoría no ha podido ser eliminada: %{message}'
+      error: "La categoría no ha podido ser eliminada: %{message}"
     edit:
       title: Edita categoría
     index:
@@ -468,25 +530,28 @@ es:
       notice: La categoría fue actualizada
   articles:
     article:
-      last_update: 'última actualización: %{last_update} | bruto: %{gross_price}'
+      last_update: "última actualización: %{last_update} | bruto: %{gross_price}"
     articles:
-      confirm_delete: '¿Estás segura que quieres borrar todos los artículos seleccionados?'
+      confirm_delete: "¿Estás segura que quieres borrar todos los artículos seleccionados?"
       option_available: Haz artículos disponibles
       option_delete: Borra artículo
       option_not_available: Haz artículos no disponibles
       option_select: Selecciona acción ...
       price_netto: Precio
-      unit_quantity_desc: Cantidad de unidades
-      unit_quantity_short: C.U.
+      unit_quantity_desc: Unidad del proveedor
+      unit_quantity_short: Un. prov.
     controller:
       create_from_upload:
         notice: "Se han guardado %{count} nuevos artículos."
       error_invalid: Hay errores en los artículos
       error_nosel: No se ha seleccionado ningún artículo
-      error_update: 'Ha ocurrido un error miebtras se actualizaba el artículo ''%{article}'': %{msg}'
+      error_update: "Ha ocurrido un error miebtras se actualizaba el artículo '%{article}': %{msg}"
       parse_upload:
         no_file: Elige un archivo para subir.
         notice: "%{count} artículos fueron analizados con éxito."
+        articles_without_order_number: "%{count} artículos no tenían número de pedido y se han ignorado."
+      sync:
+        exceeds_shared_supplier_article_sync_limit: El proveedor tiene demasiados artículos para sincronizarlos con el ajuste actual ("%{sync_method}"). Elige "%{import_sync_method}" en su lugar.
       update_all:
         notice: Se han actualizado todos los artículos y precios.
       update_sel:
@@ -496,21 +561,25 @@ es:
         notice_unavail: Todos los artículos seleccionados se han marcado como no disponibles.
       update_sync:
         notice: Se han actualizado todos los artículos y precios.
+      complete_units_migration:
+        notice: Los artículos se han convertido
     destroy_active_article:
       drop: eliminar
-      note: "%{article} está siendo utilizado en pedidos activos y no se puede borrar. Por favor, primero ... el artículo de los pedidos %{drop_link}."
+      note: "%{article} está siendo utilizado en pedidos abiertos y no se puede borrar. Por favor, primero %{drop_link} el artículo de los pedidos."
     edit_all:
-      note: 'Los campos necesarios son: nombre, unidad, precio (neto) y número de pedido.'
+      note: "Los campos necesarios son: nombre, unidad, precio neto y número de pedido."
       submit: Actualizar todos los artículos
       title: Editar todos los artículos de %{supplier}
-      warning: '¡Ojo! Todos los artículos serán actualizados'
+      warning: "¡Ojo! Todos los artículos serán actualizados"
     form:
       title_edit: Editar artículo
       title_new: Añadir un nuevo artículo
+      per: por
     index:
       change_supplier: Cambiar proveedor
       download: Descargar artículos
       edit_all: Editar todos
+      migrate_units: Convertir artículos antiguos
       ext_db:
         import: Importar artículo
         sync: Sincronizar
@@ -524,8 +593,24 @@ es:
       search_placeholder: Nombre ...
       title: Artículo de %{supplier} (%{count})
       upload: Subir artículos
+    prepare_units_migration:
+      explanation: |
+        Se recomienda encarecidamente descargar una copia de seguridad antes de continuar:
+      title: Convertir artículos de %{supplier}
+      download: Descargar copia de seguridad de los artículos
+      migrate_units: Siguiente paso
+    migrate_units:
+      title: Convertir artículos de %{supplier}
+      explanation: |
+        Los artículos se convertirán ahora a las nuevas unidades, más flexibles. Adapta las propuestas si es necesario antes de continuar.
+      column_headers:
+        apply: Convertir
+        original_plaintext_unit: Unidad original (texto libre)
+        affected_articles: Artículos afectados
+        contains: Contenido
+      run_migration: Convertir ahora
     model:
-      error_in_use: "%{article} no puede borrarse porque el artículo es parte de un pedido actual!"
+      error_in_use: "%{article} no puede borrarse porque el artículo es parte de un pedido abierto!"
       error_nosel: No has elegido ningún artículo
     parse_upload:
       body: "<p><i>Por favor verifica los artículos.</i></p> <p><i>Advertencia, al momento no hay verificación de artículos duplicados.</i></p>"
@@ -534,7 +619,7 @@ es:
     sync:
       outlist:
         alert_used: Alerta, %{article} se usa en un pedido abierto. Por favor sácalo del pedido primero.
-        body: 'Los próximos artículos fueron sacados de la lista y serán <b>borrados</b>:'
+        body: "Los próximos artículos fueron sacados de la lista y serán <b>borrados</b>:"
         body_ignored:
           one: Se ha salteado un artículo sin número de pedido.
           other: "Se han salteado %{count} artículos sin número de pedido."
@@ -542,10 +627,10 @@ es:
         title: Quitar de la lista...
       price_short: Precio
       submit: Sincronizar todo
-      title: Sincronizar artículos con la base de datos externa
-      unit_quantity_short: Cantidad de unidad
+      title: Sincronizar artículos
+      unit_quantity_short: Un. prov.
       update:
-        body: 'Todos los artículos se muestran dos veces: los valores antiguos están en gris, y los campos de texto tienen los valores nuevos. Las diferencias están marcadas en amarillo.'
+        body: "Todos los artículos se muestran dos veces: los valores antiguos están en gris, y los campos de texto tienen los valores nuevos. Las diferencias están marcadas en amarillo."
         title: Actualizar ...
         update_msg:
           one: Un artículo debe ser actualizado.
@@ -562,6 +647,8 @@ es:
       file_label: Por favor elige un archivo compatible
       options:
         outlist_absent: Borrar artículos que no están en el archivo subido.
+        activate_unit_migration: Volver a activar la conversión de las unidades de los artículos.
+        delete_unavailable: Borrar los artículos no disponibles.
       sample:
         juices: Jugos
         nuts: Nueces
@@ -576,31 +663,36 @@ es:
       text_2: Las hileras que se muestran aquí son ejemplos. Cuando hay una "x" en la primera columna, el artículo se sacará de la lista. Esto te permite editar la hoja de cálculo y rápidamente sacar muchos artículos a la vez, por ejemplo cuando los artículos ya no están disponibles con el proveedor. La categoría se hará coincidir con tu lista de categorías de Foodsoft (tanto por nombre de categoría como nombre de importación).
       title: Subir artículos de %{supplier}
   bank_account_connector:
-    confirm: Por favor, confirme el código %{code}.
+    confirm: Por favor, confirma el código %{code}.
     fields:
       email: E-Mail
       pin: PIN
       password: Contraseña
       tan: TAN
-      username: Nombre de Usuario/a
+      username: Nombre de usuario
+  bank_gateway_connector:
+    insecure_gateway_url: La pasarela bancaria no está configurada con https.
+    invalid_gateway_url: La pasarela bancaria no está configurada con una URL válida.
+    invalid_result_url: La pasarela bancaria ha devuelto una referencia inservible.
+    no_location: La pasarela bancaria no ha devuelto ninguna redirección.
   config:
     hints:
-      applepear_url: Web donde se explica el sistema de manzanas y peras.
-      charge_members_manually: Cuando tienes registro de quién recibió que y en donde (por ejemplo, en papel) y no quieres poner esta información en Foodsoft, selecciona esta opción. Tendrás que cambiar las cuentas de los miembros manualmente (utilizando 'añade nueva transacción'). Todavía tendrás que cerrar los pedidos en la pantalla de balance, pero esto no efectuará el cobro a las cuentas de los miembros.
+      applepear_url: Web donde se explica el sistema de puntos-manzana para las tareas.
+      charge_members_manually: Cuando tienes registro de quién recibió qué en otro lugar (por ejemplo, en papel) y no quieres poner esta información en Foodsoft, selecciona esta opción. Tendrás que hacer los cargos en las cuentas de los miembros manualmente (utilizando "Añade nuevas transacciones"). Todavía tendrás que liquidar los pedidos, pero esto no efectuará el cobro a las cuentas de los miembros.
       contact:
         email: Dirección email de contacto que aparece en la web y en algunos formularios.
         street: Direción, normalmente el lugar donde se envían y recogen los pedidos.
       currency_space: Agregar un espacio después del símbolo de moneda.
       currency_unit: Símbolo de moneda para mostrar precios.
       custom_css: Para modificar el diseño de este sitio, puedes ingresar modificaciones del estilo utilizando CSS. Dejar en blanco para usar el estilo por defecto.
-      email_from: Los emails aparecerán provenientes de esta dirección. Dejar en blanco para usar la dirección de contacto de la cooperativa.
+      email_from: Los emails aparecerán provenientes de esta dirección. Dejar en blanco para usar la dirección de contacto del grupo de consumo.
       email_replyto: Ingresa esta dato cuando quieres recibir respuesta de los correos enviados por Foodsoft a una dirección diferente a la de arriba.
       email_sender: Los emails aparecerán como enviados por esta dirección. Para evitar que tus mensajes sean clasificados como spam, el servidor web podría tener que ser registrado en el record SPF del dominio de la dirección de correo.
       help_url: Sitio web de documentación.
-      homepage: Sitio web de tu cooperativa.
+      homepage: Sitio web de tu grupo de consumo.
       ignore_browser_locale: Ignorar el lenguaje de la computadora del usuario cuando éste no ha elegido un lenguaje todavía.
-      minimum_balance: Los miembros sólo pueden hacer pedidos cuando su balance de cuenta está por encima o igual a esta cantidad.
-      name: El nombre de tu cooperativa.
+      minimum_balance: Los miembros sólo pueden hacer pedidos cuando el saldo de su cuenta está por encima o igual a esta cantidad.
+      name: El nombre de tu grupo de consumo.
       order_schedule:
         boxfill:
           recurr: Programa cuándo la fase de llenado de cajas comienza por defecto.
@@ -615,17 +707,20 @@ es:
         order_by_groups: Poner cada grupo de pedidos en una página separada.
       pdf_font_size: Tamaño de fuente base para los documentos de PDF (12 por defecto).
       pdf_page_size: Tamaño de página para documentos PDF, típicamente "A4" o "carta".
-      price_markup: Porcentaje que se agrega al precio bruto para los miembros de la cooperativa.
+      price_markup: Porcentaje de recargo que se agrega al precio bruto para los miembros del grupo de consumo.
       stop_ordering_under: Los miembros sólo pueden pedir cuando tienen al menos esta cantidad de puntos.
       tasks_period_days: Número de días entre dos tareas periódicas (por defecto 7, que es una semana).
       tasks_upfront_days: Con cuántos días de antelación te gustaría programar las tareas periódicas.
       tax_default: Porcentaje por defecto del IVA para artículos nuevos.
+      tolerance_is_costly: Si está activado, la tolerancia se incluye en el precio total del pedido abierto de un miembro.
       distribution_strategy: Cómo se deben distribuir los artículos después de recibir un pedido.
       use_apple_points: Cuando el sistema de puntos-manzana está habilitado los miembros deberán realizar algunas tareas para poder hacer pedidos.
-      use_boxfill: Cuando está activado, cerca del cierre de un pedido los miembros no podrán cambiar su pedido a menos que se incremente el valor pedido total. Esto ayudará a llenar las cajas que faltan. Igualmente deberás decidir una fecha de llenado de cajas para los pedidos.
+      use_boxfill: Cuando está activado, cerca del cierre de un pedido los miembros sólo podrán cambiar su pedido si así aumenta la cantidad total pedida. Esto ayudará a llenar las cajas que faltan. Igualmente deberás indicar en cada pedido cuándo empieza la fase de llenar las cajas.
       use_iban: Cuando esta opción está habilitada, el proveedor y el usuario pueden guardan también su número de cuenta bancaria internacional (IBAN).
-      use_nick: Muestra y utiliza apodos en lugar de nombres reales. Cuando activas esto debes chequear que todos los usuarios tengan apodo.
-      use_self_service: Cuando está activado, los miembros pueden usar las funciones de balance seleccionadas por sí mismos.
+      use_financial_links: Si está activado, se muestran opciones para crear enlaces financieros, que pueden agrupar transacciones financieras, facturas y transacciones bancarias relacionadas. También se muestran opciones para crear transacciones del grupo de consumo (transacciones que no están asignadas a ningún grupo de pedido, sino que sirven de contrapartida para la contabilidad por partida doble).
+      use_nick: Muestra y utiliza nombres de usuario en lugar de nombres reales. Cuando activas esto debes comprobar que todos los usuarios tengan nombre de usuario.
+      profile_data_public_by_default: Al crear un nuevo usuario, las opciones de privacidad "Teléfono / Correo electrónico / Nombre visible para otros miembros" estarán marcadas por defecto. Si los nombres de usuario están desactivados, el nombre siempre será visible.
+      use_self_service: Cuando está activado, los miembros pueden usar por sí mismos las funciones de liquidación seleccionadas.
       webstats_tracking_code: Código de seguimiento para analíticas web (como Piwik o Google analytics). Dejar en blanco si no usa estas analíticas.
     keys:
       applepear_url: Enlace de ayuda para el sistema de puntos-manzana
@@ -644,7 +739,7 @@ es:
       default_role_article_meta: Artículos
       default_role_finance: Finanzas
       default_role_invoices: Facturas
-      default_role_orders: Pedidos
+      default_role_orders: Gestión de pedidos
       default_role_pickups: Días de recogida
       default_role_suppliers: Proveedores
       disable_invite: Desactivar invitaciones
@@ -655,26 +750,27 @@ es:
       help_url: URL de documentación
       homepage: Página inicial
       ignore_browser_locale: Ignorar idioma del navegador
-      minimum_balance: Balance mínimo
+      minimum_balance: Saldo mínimo
       name: Nombre
       order_schedule:
         boxfill:
-          recurr: Llenar las cajas luego
+          recurr: Fase de llenar las cajas desde
           time: hora
         ends:
-          recurr: Pedido termin
+          recurr: Cierre del pedido
           time: hora
         initial: Inicio agendado
       page_footer: Pie de página
       pdf_add_page_breaks: Saltos de página
       pdf_font_size: Tamaño de fuente
       pdf_page_size: Tamaño de págin
-      price_markup: Margen de la cooperativa
+      price_markup: Recargo del grupo de consumo
       stop_ordering_under: Puntos-manzana mínimos
       tasks_period_days: Periodo
       tasks_upfront_days: Crear de antemano
       tax_default: IVA por defecto
       time_zone: Zona horaria
+      tolerance_is_costly: Incluir la tolerancia en el total
       distribution_strategy: Estrategia de distribución
       distribution_strategy_options:
         first_order_first_serve: Primero distribuya a quienes ordenaron primero
@@ -682,12 +778,14 @@ es:
       use_apple_points: Puntos-manzana
       use_boxfill: Fase de llenar las cajas
       use_iban: Usar IBAN
-      use_nick: Usa apodos
-      use_self_service: Usar auto servicio
+      use_financial_links: Usar enlaces financieros y transacciones del grupo de consumo
+      use_nick: Usar nombres de usuario
+      profile_data_public_by_default: Datos del perfil visibles para otros por defecto
+      use_self_service: Usar autoservicio
       webstats_tracking_code: Código de seguimiento
     tabs:
       applications: Aplicaciones
-      foodcoop: Cooperativa
+      foodcoop: Grupo de consumo
       language: Idioma
       layout: Disposición
       list: Lista
@@ -698,7 +796,7 @@ es:
       tasks: Tareas
   deliveries:
     add_stock_change:
-      how_many_units: 'Cuántas unidades (%{unit}) enviar? Nombre del artículo de stock: %{name}.'
+      how_many_units: "Cuántas unidades (%{unit}) enviar? Nombre del artículo de stock: %{name}."
     create:
       notice: Se ha creado el envío. No olvides añadir una factura!
     destroy:
@@ -713,11 +811,11 @@ es:
       title_finish_delivery: 3. Termina envío
       title_select_stock_articles: 1. Selecciona artículos en stock
     index:
-      confirm_delete: '¿Estás seguro/a?'
-      new_delivery: 'Crea nuevo envío para %{supplier} '
+      confirm_delete: "¿Estás seguro/a?"
+      new_delivery: "Crea nuevo envío para %{supplier} "
       title: "%{supplier}/envíos"
     invoice_amount: Importe factura
-    invoice_net_amount: Importe neto de la factura
+    invoice_net_amount: Importe ajustado de la factura
     new:
       title: Nuevo envío para %{supplier}
     show:
@@ -745,21 +843,21 @@ es:
       carry_over: Arrastre de saldo
       expense: Salidas
       filename: Informe financiero %{begin}-%{end}
-      financial_transactions: 'Transacciones: %{name}'
+      financial_transactions: "Transacciones: %{name}"
       general: General
       group_transactions: Transacciones de los grupos de pedido
       income: Entradas
       invoices: Facturas
-      period: 'Periodo: del %{begin} al %{end}'
+      period: "Periodo: del %{begin} al %{end}"
       sum: Total
       title: Informe financiero
     order_by_articles:
       filename: Pedido %{name}-%{date} - por artículos
-      title: 'Pedido ordenado por artículos: %{name}, cerrado el %{date}'
+      title: "Pedido ordenado por artículos: %{name}, cerrado el %{date}"
     order_by_groups:
       filename: Pedido %{name}-%{date} - por grupo
       sum: Suma
-      title: 'Pedido ordenado por grupo:  %{name}, cerrado el %{date}'
+      title: "Pedido ordenado por grupo:  %{name}, cerrado el %{date}"
     order_fax:
       filename: Pedido %{name}-%{date} - Fax
       rows:
@@ -773,11 +871,11 @@ es:
     order_matrix:
       filename: Pedido %{name}-%{date} - matrix para ordenar
       heading: Descripción del artículo (%{count})
-      title: 'Matriz de ordenamiento de pedidos: %{name}, cerrada a las %{date}'
+      title: "Matriz de ordenamiento de pedidos: %{name}, cerrada a las %{date}"
   errors:
     general: Ha ocurrido un problema.
     general_again: Ha ocurrido un problema. Por favor inténtalo de nuevo.
-    general_msg: 'Ha ocurrido un problema: %{msg}'
+    general_msg: "Ha ocurrido un problema: %{msg}"
     internal_server_error:
       text1: Ha ocurrido un error interno del servidor. ¡Lo sentimos!
       text2: Hemos sido notificados. Si esto continúa siendo un problema, por favor dínoslo.
@@ -785,29 +883,41 @@ es:
     not_found:
       text: Esta página parece no existir. ¡Lo sentimos!
       title: Página no encontrada
+    step_error: Introduce un número >=%{min} que sea múltiplo de %{granularity}.
+  feedback:
+    create:
+      notice: Tus comentarios se han enviado. ¡Muchas gracias!
+    new:
+      first_paragraph: ¿Has encontrado un error? ¿Sugerencias? ¿Ideas? ¿Críticas? Nos alegra recibir cualquier comentario.
+      second_paragraph: Ten en cuenta que el equipo de Foodsoft solo se encarga del mantenimiento del software. Para preguntas sobre la organización de tu grupo de consumo, ponte en contacto con la persona correspondiente.
+      send: Enviar
+      title: Enviar comentarios
   finance:
     balancing:
       close:
-        alert: 'Ocurrió un error en la contabilidad: %{message}'
-        notice: El pedido se ha cerrado con éxito, el balance de la cuenta ha sido actualizado.
+        alert: "Ocurrió un error al liquidar: %{message}"
+        notice: El pedido se ha liquidado con éxito, los saldos de las cuentas han sido actualizados.
       close_all_direct_with_invoice:
-        notice: '%{count} pedidos han sido liquidados.'
+        notice: "%{count} pedidos han sido liquidados."
       close_direct:
-        alert: 'El pedido no se puede cerrar: %{message}'
-        notice: El pedido ha sido cerrado
+        alert: "El pedido no se puede liquidar: %{message}"
+        notice: El pedido ha sido liquidado.
       confirm:
-        clear: Cierra
-        first_paragraph: 'Cuando el pedido se cierre se actualizarán todas las cuentas del grupo. <br />Las cuentas serán cargadas así:'
-        or_cancel: o vuelve a contabilidad
-        title: Cierra el pedido
+        clear: Liquidar
+        first_paragraph: "Cuando se liquide el pedido, se actualizarán todas las cuentas de los grupos.<br />Se cargarán los siguientes importes en las cuentas:"
+        create_financial_link: Crear un enlace financiero común para las nuevas transacciones.
+        create_foodcoop_transaction: Crear una transacción del grupo de consumo con la suma invertida (%{sum}).
+        or_cancel: o volver a la liquidación
+        title: Liquidar pedido
       edit_note:
         title: Editar nota de pedido
       edit_results_by_articles:
         add_article: Añadir artículo
         amount: Importe
-        edit_transport: Editar transporte
+        edit_transport: Editar costes de transporte
         gross: Bruto
         net: Neto
+        not_ordered: Los siguientes artículos no se han pedido
       edit_transport:
         title: Distribuir costes de transporte
       group_order_articles:
@@ -816,26 +926,26 @@ es:
         total_fc: Suma (precio al grupo)
         units: Unidades
       index:
-        close_all_direct_with_invoice: Cerrar todo con factura
+        close_all_direct_with_invoice: Liquidar todo con factura
         title: Pedidos cerrados
       invoice:
         edit: Editar factura
-        invoice_amount: 'Importe factura:'
-        invoice_date: 'Fecha factura:'
-        invoice_number: 'Número de factura:'
+        invoice_amount: "Importe factura:"
+        invoice_date: "Fecha factura:"
+        invoice_number: "Número de factura:"
         minus_refund_calculated: "- depósito descontado:"
         new: crea nueva factura
-        new_body: 'Crea una factura para este pedido:'
+        new_body: "Crea una factura para este pedido:"
         plus_refund_credited: "+ depósito devuelto:"
-        refund_adjusted_amount: 'importe a devolver:'
+        refund_adjusted_amount: "importe ajustado por el depósito:"
       new:
-        alert: Atención, este pedido ya ha sido contabilizado
+        alert: Atención, este pedido ya ha sido liquidado
         articles_overview: Lista de artículos
-        close_direct: Saltearse el cierre de pedido
-        close_direct_confirm: Estás por cerrar el pedido sin cobrar a las cuentas de los miembros. Haz esto sólo cuando ya les has descontado manualmente, o si realmente sabes lo que haces.
-        comment_on_transaction: Aquí puedes añadir un comentario a tus cuentas
+        close_direct: Saltar la liquidación
+        close_direct_confirm: Estás por liquidar el pedido sin cobrar a las cuentas de los miembros. Haz esto sólo cuando ya les has descontado manualmente, o si realmente sabes lo que haces.
+        comment_on_transaction: Aquí puedes añadir un comentario sobre la liquidación
         comments: Comentarios
-        confirm_order: Cerrar pedido
+        confirm_order: Liquidar pedido
         create_invoice: Añadir factura
         edit_note: Editar nota
         edit_order: Editar pedido
@@ -843,43 +953,52 @@ es:
         invoice: Factura
         notes_and_journal: Notas/Protocolo
         summary: Sumario
-        title: Cuentas %{name}
+        title: Liquidar %{name}
         view_options: Opciones de vista
       order_article:
-        confirm: '¿Estás seguro/a?'
+        confirm: "¿Estás seguro/a?"
       orders:
-        clear: contabilidad
-        cleared: contabilizado (%{amount})
+        clear: liquidar
+        cleared: liquidado (%{amount})
         end: Fin
         ended: cerrado
         name: Proveedor
         no_closed_orders: Ahora mismo no hay pedidos cerrados
         state: Estado
       summary:
-        changed: '¡Han cambiado los datos!'
+        changed: "¡Han cambiado los datos!"
         duration: Desde %{starts} hasta %{ends}
-        fc_amount: 'Valor de venta:'
+        fc_amount: "Importe gc:"
         fc_profit: beneficio FC
-        gross_amount: 'Valor bruto:'
-        groups_amount: 'Grupos de pedido suma:'
-        net_amount: 'Valor neto:'
+        gross_amount: "Valor bruto:"
+        groups_amount: "Grupos de pedido suma:"
+        net_amount: "Valor neto:"
         reload: Actualiza sumario
-        with_extra_charge: 'con cargo extra:'
-        without_extra_charge: 'sin cargo extra:'
+        with_extra_charge: "con recargo:"
+        without_extra_charge: "sin recargo:"
     bank_accounts:
       assign_unlinked_transactions:
-        notice: '%{count} transacciones han sido asignadas'
+        notice: "%{count} transacciones han sido asignadas"
       import:
-        notice: '%{count} nuevas transacciones han sido importadas'
+        notice: "%{count} nuevas transacciones han sido importadas"
         no_import_method: Para esta cuenta bancaria no se ha configurado ningún método de importación.
         submit: Importar
         title: Importar transacciones bancarias para %{name}
       index:
         title: Cuentas bancarias
+    bank_gateways:
+      callback:
+        error:
+          expired: Este enlace de pago ha caducado.
+          invalid: Este enlace de pago no es válido.
+          unknown: Este enlace de pago no se conoce.
+          used: Este enlace de pago ya se ha utilizado.
+        notice: Se han importado %{count} transacciones nuevas.
     bank_transactions:
       index:
         assign_unlinked_transactions: Asignar transacciones
         import_transactions: Importar
+        import_transactions_reconfigured: Reconfigurar e importar
         title: Transacciones bancarias para %{name} (%{balance})
       show:
         add_financial_link: Añadir enlace financiero
@@ -929,21 +1048,26 @@ es:
         new_financial_transaction: Nueva transacción financiera
         title: Enlace financiero %{number}
         type: Tipo
+        remove_from_link: Quitar del enlace
+        remove_from_link_confirm: Esto no borrará la transacción, solo la quitará del enlace financiero. ¿Quieres continuar?
+      incomplete:
+        title: Enlaces financieros incompletos
     financial_transactions:
       controller:
         create:
           notice: Se ha guardado la transacción.
         create_collection:
-          alert: 'Ha ocurrido un error: %{error}'
+          alert: "Ha ocurrido un error: %{error}"
           error_note_required: Note se requiere!
           notice: Se han guardado todas las transacciones
         destroy:
           notice: La transacción ha sido eliminada.
       index:
-        balance: 'Saldo de la cuenta: %{balance}'
+        balance: "Saldo de la cuenta: %{balance}"
         last_updated_at: "(última actualización hace %{when})"
         new_transaction: Crea nueva transacción
-        title: Balance de cuentas para %{name}
+        title: Estado de cuenta de %{name}
+        title_foodcoop: Estado de cuenta del grupo de consumo
       index_collection:
         show_groups: Manejar cuentas
         title: Transacciones financieras
@@ -957,15 +1081,15 @@ es:
         create_financial_link: Crear un vínculo financiero común para las nuevas transacciones.
         create_foodcoop_transaction: Crear una transacción con la suma inversa para el foodcoop (en el caso de "doble entrada de cuenta")
         new_ordergroup: Añade nuevo grupo de pedido
-        save: Guarda transacción
+        save: Guarda transacciones
         set_balance: Ajuste el saldo del grupo de pedido a la cantidad introducida.
-        sidebar: Aquí puedes actualizar más cuentas al mismo tiempo. Por ejemplo, todas las transferencias del grupo de pedido de un balance de cuenta.
-        title: Actualizar más cuentas
+        sidebar: Aquí puedes actualizar varias cuentas al mismo tiempo. Por ejemplo, todas las transferencias de los grupos de pedido de un extracto bancario.
+        title: Actualizar varias cuentas
       ordergroup:
         remove: Remover
         remove_group: Remover grupo
       transactions:
-        confirm_revert: '¿Estás seguro de que quieres revertir %{name}? En este caso se creará una nueva transacción con una cantidad invertida y en combinación con la transacción original ocultada. Estas transacciones ocultas sólo son visibles a través de la opción ''Mostrar oculto'' y no son visibles para los usuarios normales en absoluto.'
+        confirm_revert: "¿Estás seguro de que quieres revertir %{name}? En este caso se creará una nueva transacción con una cantidad invertida y en combinación con la transacción original ocultada. Estas transacciones ocultas sólo son visibles a través de la opción 'Mostrar oculto' y no son visibles para los usuarios normales en absoluto."
         revert_title: Revertir la transacción, que la ocultará a los usuarios normales.
       transactions_search:
         show_hidden: Mostrar transacciones ocultas
@@ -973,13 +1097,19 @@ es:
       amount_fc: Importe(FC)
       create_report: Crear informe
       end: Fin
-      everything_cleared: Genial, todo está contabilizado...
+      everything_cleared: Genial, todo está liquidado...
       last_transactions: Transacciones recientes
-      open_transactions: Pedidos abiertos
+      open_transactions: Pedidos sin liquidar
       show_all: muestra todo
       title: Finanzas
       unpaid_invoices: Facturas impagas
     invoices:
+      controller:
+        pay:
+          multiple_bank_gateways: Las facturas seleccionadas pertenecen a más de una pasarela bancaria; págalas por separado.
+          no_gateway_for_invoices: Ninguna de las facturas seleccionadas se puede pagar mediante una pasarela bancaria.
+          no_invoices: Selecciona al menos una factura.
+          payment_pending: Ya hay un pago de las facturas seleccionadas de camino al banco.
       edit:
         title: Edita factura
       form:
@@ -994,7 +1124,8 @@ es:
         title: Factura %{number}
       unpaid:
         invoices_sum: Total suma
-        invoices_text: Referencia
+        invoices_text: Referencia de pago
+        pay: Pagar las facturas seleccionadas
         title: Facturas impagas
     ordergroups:
       index:
@@ -1004,8 +1135,9 @@ es:
         show_foodcoop: Transacciones de Foodcoop
         title: Maneja los grupos
       ordergroups:
-        account_statement: Balance de cuenta
+        account_statement: Estado de cuenta
         new_transaction: Nueva transacción
+        total: Total
     update:
       notice: La factura ha sido actualizada
   foodcoop:
@@ -1019,11 +1151,11 @@ es:
         break: "%{start} - %{end}"
     users:
       index:
-        body: "<p>Desde aquí puedes escribir un mensaje a los miembros de tu cooperativa Foodcoop. Recuerda habilitar en %{profile_link} tus detalles de contacto para que sean visibles.</p>"
+        body: <p>Desde aquí puedes escribir un mensaje a los miembros de tu grupo de consumo. Recuerda habilitar en tu %{profile_link} tus detalles de contacto para que sean visibles.</p>
         ph_name: Nombre ...
         ph_ordergroup: Grupo de pedido ...
-        profile_link: opciones
-        title: Usuarios
+        profile_link: perfil
+        title: Miembros
     workgroups:
       edit:
         invite_link: aquí
@@ -1035,17 +1167,31 @@ es:
       workgroup:
         edit: Edita grupo
         show_tasks: Muestra todas las tareas
+  foodsoft_file:
+    invalid_unit: "\"%{unit}\" no es una unidad válida (artículo %{article})"
   group_order_articles:
     form:
       amount_change_for: Cambia la cantidad de %{article}
-      result_hint: 'Unidad: %{unit}'
+      result_hint: "Unidad: %{unit}"
+  self_service:
+    index:
+      title: Autoservicio
+      transactions: Transacciones
+      pickup: Recogida
+    pickup:
+      availability: Disponibilidad
+      fetched: Recogido
+    transactions:
+      date: Fecha
+      amount: Importe
+      transaction_text: Texto de la transacción
   group_orders:
     archive:
       desc: Ver todos %{link} aquí.
-      open_orders: pedidos activos
+      open_orders: pedidos abiertos
       title: Pedidos de %{group}
-      title_closed: cerrado
-      title_open: cerrado/abierto
+      title_closed: liquidado
+      title_open: cerrado/sin liquidar
     create:
       error_general: El pedido no se ha podido actualizar a causa de un bug.
       error_stale: Alguien más ha pedido mientras tanto y no he podido actualizar el pedido.
@@ -1057,7 +1203,7 @@ es:
     form:
       action_save: Guardar pedido
       account_statement: Estado de cuenta
-      new_funds: Nuevo balance de cuenta
+      new_funds: Nuevo saldo de la cuenta
       price: Precio
       reset_article_search: Reinicia la búsqueda
       search_article: Busca artículos...
@@ -1065,19 +1211,21 @@ es:
       title: Pedidos
       total_sum_amount: Cantidad total
       total_tolerance: Tolerancia total
-      units: Unidades
-      units_full: Unidades llenas
+      units: Lotes
+      units_full: Lotes completos
       units_total: Total de unidades
+      hide_article_info: Continuar
+      new_available_funds: Nuevo crédito disponible
     index:
       closed_orders:
         more: más...
-        title: Pedidos cerrados
+        title: Pedidos liquidados
       finished_orders:
-        title: Pedidos sin cerrar
+        title: Pedidos sin liquidar
         total_sum: Suma total
       funds:
-        finished_orders: Pedidos sin cerrar
-        open_orders: Pedidos actuales
+        finished_orders: Pedidos sin liquidar
+        open_orders: Pedidos abiertos
         title: Crédito
       title: Lista de pedidos
     messages:
@@ -1089,9 +1237,9 @@ es:
         edit_order: Edita pedido
         not_ordered_msg: No has hecho un pedido aún
         order_closed_msg: Lo siento, este pedido ya está cerrado.
-        order_nopen_title: Considerando los pedidos activos de todos los grupos
+        order_nopen_title: Considerando los pedidos abiertos de todos los grupos
         order_not_open: Recibido
-        order_now: '¡Esta es tu oportunidad!'
+        order_now: "¡Esta es tu oportunidad!"
         order_open: Disponible
         ordered: Pedido
         ordered_title: Cantidad + tolerancia
@@ -1107,15 +1255,15 @@ es:
       title: Resultado de tu pedido para %{order}
     switch_order:
       remaining: "quedan aún %{remaining}"
-      title: Pedidos activos
+      title: Pedidos abiertos
     update:
       error_general: El pedido no se ha podido actualizar por un problema informático
       error_stale: Mientras tanto, alguien más ha pedido, y no he podido actualizar el pedido.
       notice: El pedido se ha guardado.
   helpers:
     application:
-      edit_user: Edita usuario
-      nick_fallback: "(no tiene apodo)"
+      edit_user: Edita miembros
+      nick_fallback: (no tiene nombre de usuario)
       role_admin: Admin
       role_article_meta: Artículos
       role_finance: Finanzas
@@ -1139,11 +1287,16 @@ es:
     tasks:
       required_users: "Aún se necesitan %{count} miembros!"
       task_title: "%{name} (%{duration}h)"
+    unit_conversion_fields:
+      title: Convertir unidades
+      disabled_title: La unidad no se puede convertir
+      cancel: Cancelar
+      apply: Aplicar
   home:
     apple_bar:
-      desc: 'Esto muestra la proporción de tareas completadas respecto al volumen de pedidos de tu grupo de pedido en comparación con el promedio en Foodcoop. En práctica: por cada %{amount} de pedidos totales, tú deberías hacer una tarea!'
+      desc: "Esto muestra la proporción de tareas completadas respecto al volumen de pedidos de tu grupo de pedido en comparación con el promedio en Foodcoop. En práctica: por cada %{amount} de pedidos totales, tú deberías hacer una tarea!"
       more_info: Más información
-      points: 'Tus puntos-manzana: %{points}'
+      points: "Tus puntos-manzana: %{points}"
       warning: Cuidado, si tienes menos de %{threshold} puntos-manzana no puedes hacer un pedido!
     changes_saved: Guarda los cambios.
     index:
@@ -1153,7 +1306,7 @@ es:
         title: Mi grupo de pedido
         transactions:
           title: Últimas transacciones
-          view: Muestra el balance de cuenta
+          view: Muestra el estado de cuenta
       ordergroup:
         title: Compromiso de tu grupo de pedido
       tasks_move:
@@ -1163,11 +1316,11 @@ es:
       tasks_open:
         title: Tareas abiertas
         view_all: Muestra todas las tareas
-      title: Inicio
+      title: Escritorio
       your_tasks: Tus tareas
     no_ordergroups: Lamentablemente no eres miembro de ningún grupo de pedido.
     ordergroup:
-      account_summary: Balance de cuenta
+      account_summary: Estado de cuenta
       invite: Invita una nueva persona
       search: Busca ...
       title: Mi grupo de pedido
@@ -1175,7 +1328,7 @@ es:
     profile:
       groups:
         cancel: Deja el grupo
-        cancel_confirm: '¿Estás seguro/a de que quieres dejar este grupo?'
+        cancel_confirm: "¿Estás seguro/a de que quieres dejar este grupo?"
         invite: Invita a nuevo miembro/a
         title: Eres miembro/a de los grupos
       title: Mi Perfil
@@ -1184,16 +1337,16 @@ es:
         title: "%{user}"
     reference_calculator:
       transaction_types_headline: Propósito
-      placeholder: Por favor, introduzca primero las cantidades que desea transferir en cada campo, para ver la referencia que debe utilizar para esa transacción.
+      placeholder: Por favor, introduce primero en cada campo las cantidades que quieres transferir, para ver la referencia de pago que debes usar para esa transacción.
       text0: Por favor transfiera
-      text1: con la referencia
+      text1: con la referencia de pago
       text2: a la cuenta bancaria
-      title: Calculador de referencia
+      title: Calculador de referencia de pago
     start_nav:
       admin: Administración
       finances:
         accounts: Actualizar cuentas
-        settle: Pedidos de la cuenta
+        settle: Liquidar pedidos
         title: Finanzas
       foodcoop: Foodcoop
       members: Miembros
@@ -1204,10 +1357,10 @@ es:
         overview: Todos los pedidos
         title: Pedidos
       products:
-        edit: Actualizar productos
+        edit: Actualizar artículos
         edit_stock: Edita stock
         edit_suppliers: Edita proveedores
-        title: Productos
+        title: Artículos
       tasks: Mis tareas
       title: Acceso directo a ...
   invites:
@@ -1218,29 +1371,30 @@ es:
       title: Invitar a una persona
     new:
       action: Enviar invitación
-      body: "<p>Aquí puedes añadir a una persona al grupo <b>%{group}</b>, aunque todavía no sea miembro de la cooperativa de consumo.</p>"
+      body: <p>Aquí puedes añadir a una persona al grupo <b>%{group}</b>, aunque todavía no sea miembro del grupo de consumo.</p>
     success: El usuario ha sido invitado.
   js:
     ordering:
       confirm_change: Las modificaciones sobre este pedido se perderán cuando cambies el pedido. ¿Quieres perder los cambios que has hecho y continuar?
     trix_editor:
-      file_size_alert: '¡El archivo adjunto es demasiado grande!  El tamaño máximo es de 512Mb'
+      file_size_alert: "¡El archivo adjunto es demasiado grande!  El tamaño máximo es de 512Mb"
   layouts:
     email:
       footer_1_separator: "--"
-      footer_2_foodsoft: 'Foodsoft: %{url}'
-      footer_3_homepage: 'Foodcoop: %{url}'
-      footer_4_help: 'Ayuda: %{url}'
-      help: 'Ayuda'
+      footer_2_foodsoft: "Foodsoft: %{url}"
+      footer_3_homepage: "Foodcoop: %{url}"
+      footer_4_help: "Ayuda: %{url}"
+      help: "Ayuda"
     foodsoft: Foodsoft
     footer:
       revision: revisión %{revision}
     header:
+      demo_mode: ¡Modo de demostración!
       help: Ayuda
       logout: Salir
       ordergroup: Mis grupos de pedido
       profile: Edita perfil
-      reference_calculator: Calculador de referencia
+      reference_calculator: Calculador de referencia de pago
     logo: "<span>food</span>soft"
   lib:
     render_pdf:
@@ -1263,7 +1417,7 @@ es:
     forgot_password:
       body: "<p>Puedes elegir una nueva contraseña.</p> <p>Completa tu dirección de email con la que te registraste aquí. Recibirás un email con los detalles para recuperar tu contraseña.</p>"
       submit: Solicita una nueva contraseña
-      title: '¿Olvidaste tu contraseña?'
+      title: "¿Olvidaste tu contraseña?"
     new_password:
       body: "<p>Completa la nueva contraseña para <b>%{user}</b></p>"
       submit: Guardar la nueva contraseña
@@ -1272,7 +1426,7 @@ es:
     dateformat: "%d %b"
     from_via_foodsoft: "%{name} vía Foodsoft"
     invite:
-      subject: Invitación al Foodcoop
+      subject: Invitación al grupo de consumo
       text: |
         Hola!
 
@@ -1283,19 +1437,26 @@ es:
 
         Saludos, el equipo de FoodSoft!
     negative_balance:
-      subject: Balance de cuenta negativo
+      subject: Saldo de cuenta negativo
       text: |
         Querido %{group},
 
-        El balance de vuestra cuenta ha caído bajo cero a causa de una reserva el %{when}: %{balance}
+        El saldo de vuestra cuenta ha caído bajo cero a causa de una transacción el %{when}: %{balance}
 
         Hubo un cargo de %{amount} por "%{note}" de %{user}.
 
-        Por favor, deposita el dinero a tu cuenta lo antes posible.
+        Por favor, depositad dinero en vuestra cuenta lo antes posible.
 
 
 
         Muchas gracias, %{foodcoop}.
+    failure_in_unattended_bank_import:
+      subject: ¡La importación de la pasarela bancaria "%{bankgateway}" ha fallado!
+      text: |
+        Hola %{user}:
+
+        Tu usuario es el de la importación automática de la pasarela bancaria "%{bankgateway}"
+        y esta importación ha fallado.
     not_enough_users_assigned:
       subject: '"%{task}" todavía necesita gente!'
       text: |
@@ -1310,7 +1471,7 @@ es:
 
         Tus tareas: %{user_tasks_url}
     order_result:
-      subject: 'Pedido cerrado: %{name}'
+      subject: "Pedido cerrado: %{name}"
       text0: |
         Queridos miebros de %{ordergroup},
 
@@ -1327,17 +1488,17 @@ es:
 
         Abrazos %{foodcoop}.
     order_received:
-      subject: 'Envío de pedido registrado: %{name}'
+      subject: "Envío de pedido registrado: %{name}"
       text0: |
         Estimado %{ordergroup},
 
-        el pedido de "%{order}" ha sido recibido.
-      abundant_articles: Recibido demasiado
-      scarce_articles: Recibido muy poco
+        el pedido de "%{order}" ha sido entregado.
+      abundant_articles: Entregado de más
+      scarce_articles: Entregado de menos
       article_details: |
         o %{name}:
-        -- Solicitado: %{ordered} x %{unit}
-        -- Recibido: %{received} x %{unit}
+        -- Pedido: %{ordered} x %{unit}
+        -- Entregado: %{received} x %{unit}
     order_result_supplier:
       subject: Nuevo pedido para %{name}
       text: |
@@ -1351,7 +1512,7 @@ es:
         %{user}
         %{foodcoop}
     reset_password:
-      subject: Hay tareas que se deben hacer ya!
+      subject: Nueva contraseña para %{username}
       text: |
         Hola %{user},
 
@@ -1363,7 +1524,7 @@ es:
 
         ¡Saludos, tu equipo de Foodsoft!
     upcoming_tasks:
-      nextweek: 'Tareas para la semana que viene:'
+      nextweek: "Tareas para la semana que viene:"
       subject: Tareas que hay que hacer ya!
       text0: |
         Querido/a %{user},
@@ -1375,7 +1536,7 @@ es:
 
         Saludos de %{foodcoop}.
     welcome:
-      subject: Bienvenido al Foodcoop
+      subject: Bienvenido al grupo de consumo
       text0: |
         Estimado %{user},
 
@@ -1430,10 +1591,11 @@ es:
       stock: Existencias
       suppliers: Proveedores/artículos
       title: Artículos
+      article_units: Unidades de artículos
     dashboard: Escritorio
     finances:
       accounts: Administrar cuentas
-      balancing: Pedidos de cuenta
+      balancing: Liquidar pedidos
       bank_accounts: Cuentas bancarias
       home: Resumen
       invoices: Facturas
@@ -1445,6 +1607,7 @@ es:
       archive: Mis Pedidos
       manage: Gestionar pedidos
       ordering: Hacer pedido!
+      self_service: Autoservicio
       pickups: Días de recogida
       title: Pedidos
     tasks: Tareas
@@ -1461,7 +1624,7 @@ es:
       title: Añade artículo enviado al pedido
   ordergroups:
     edit:
-      title: Editar células
+      title: Editar grupo de pedido
     index:
       title: Grupos de pedido
     model:
@@ -1469,15 +1632,16 @@ es:
       invalid_balance: no es un número válido
   orders:
     articles:
-      article_count: 'Artículos pedidos:'
+      article_count: "Artículos pedidos:"
       prices: Precio Neto/Bruto
-      prices_sum: 'Suma (Precio Neto/Bruto):'
-      units_full: Unidades completas
+      prices_sum: "Suma (Precio Neto/Bruto):"
+      units_full: Lotes completos
       units_ordered: Unidades pedidas
+      ordered_by_members: Pedido por los miembros
     create:
       notice: Se ha creado el pedido
     edit:
-      title: 'Edita pedido: %{name}'
+      title: "Edita pedido: %{name}"
     edit_amount:
       field_locked_title: La distribución de este artículo entre los grupos de pedido se ha cambiado a mano. Este campo está bloqueado para proteger esos cambios. Para redistribuir y descartar esos cambios presiona el botón Desbloquear y cambia la cantidad.
       field_unlocked_title: La distribución de este artículo entre los grupos de pedido se ha cambiado a mano. Cuando cambies las cantidades, esos cambios manuales se perderán.
@@ -1491,6 +1655,7 @@ es:
       heading: Pedido para %{name}
       name: Nombre
       number: Número
+      unit: Unidad
       to_address: Dirección de envío
     finish:
       notice: El pedido ha sido cerrado.
@@ -1498,57 +1663,58 @@ es:
       ignore_warnings: Ignorar las advertencias
       prices: Precios (net/FC)
       select_all: Selecciona todos
-      stockit: En stock
+      stockit: Disponible
       title: Artículo
     index:
       action_end: Cerrar
       action_receive: Recibir
-      confirm_delete: '¿Estás seguro/a de que quieres borrar el pedido?'
+      confirm_delete: "¿Estás seguro/a de que quieres borrar el pedido?"
       confirm_end: Realmente quieres cerrar el pedido %{order}? No hay vuelta atrás.
       new_order: Crea nuevo pedido
       no_open_or_finished_orders: Por el momento no hay pedidos abiertos ni cerrados.
-      orders_finished: Terminado
+      orders_finished: Cerrado
       orders_open: Abierto
-      orders_settled: Cerrado
+      orders_settled: Liquidado
       title: Maneja los pedidos
     model:
-      close_direct_message: Pedido cerrado sin cobrar a las cuentas de los miembros.
+      close_direct_message: Pedido liquidado sin cobrar a las cuentas de los miembros.
       error_boxfill_before_ends: debe ser después de la fecha de llenado de cajas (o permanecer vacía)
-      error_closed: El pedido ya estaba cerrado
+      error_closed: El pedido ya estaba liquidado
       error_nosel: Debes seleccionar al menos un artículo. Quizás quieres borrar el pedido?
       error_starts_before_boxfill: tiene que ser después de la fecha de comienzo (o estar vacío)
       error_starts_before_ends: debe ser después de la fecha de inicio (o permanecer vacío)
-      notice_close: 'Pedido: %{name}, hasta %{ends}'
+      notice_close: "Pedido: %{name}, hasta %{ends}"
       stock: Existencias
-      warning_ordered: 'Cuidado: los artículos marcados en rojo ya han sido pedidos en este pedido abierto. Si los deseleccionas aquí, todos los pedidos actuales de estos artículos se borrarán. Para proceder, confirma abajo.'
-      warning_ordered_stock: 'Cuidado: Los artículos marcados en rojo ya han sido pedidos en este pedido de stock. Si los deseleccionas aquí, todos los pedidos y compras de estos artículos se borrarán y no estarán en la contabilidad. Para proceder, confirma abajo.'
+      warning_ordered: "Cuidado: los artículos marcados en rojo ya han sido pedidos en este pedido abierto. Si los deseleccionas aquí, todos los pedidos actuales de estos artículos se borrarán. Para proceder, confirma abajo."
+      warning_ordered_stock: "Cuidado: Los artículos marcados en rojo ya han sido pedidos en este pedido de stock abierto. Si los deseleccionas aquí, todos los pedidos y compras de estos artículos se borrarán y no se liquidarán. Para proceder, confirma abajo."
+      error_invalid: El pedido contiene errores.
     new:
       title: Crea nuevo pedido
     receive:
       add_article: Añade artículo
       consider_member_tolerance: considera la tolerancia
-      notice: 'Pedido recibido: %{msg}'
+      notice: "Pedido recibido: %{msg}"
       notice_none: Ningún nuevo artículo para recibir
       paragraph: Si el pedido y el importe recibido son los mismos, los campos correspondientes pueden estar vacíos. Sigue siendo buena práctica entrar en todos los campos, ya que esto proporciona una forma fácil de verificar que todos los artículos han sido seleccionados.
       rest_to_stock: restablecer a valores en existencias
       submit: recibe pedido
-      surplus_options: 'Opciones de distribución:'
+      surplus_options: "Opciones de distribución:"
       title: Recibiendo %{order}
     send_to_supplier:
       notice: El pedido ha sido enviado al proveedor.
     show:
       action_end: Cierra!
-      amounts: 'Suma neto/bruto:'
+      amounts: "Suma neto/bruto:"
       articles: Lista de artículos
-      articles_ordered: 'Artículos pedidos:'
+      articles_ordered: "Artículos pedidos:"
       comments:
         title: Comentarios
       comments_link: Comentarios
-      confirm_delete: '¿Estás seguro/a de que quieres borrar el pedido?'
+      confirm_delete: "¿Estás seguro/a de que quieres borrar el pedido?"
       confirm_end: |-
-        ¿Realmente desea cerrar el pedido %{order}?
+        ¿Realmente quieres cerrar el pedido %{order}?
         No hay vuelta atrás.
-      confirm_send_to_supplier: El pedido ya ha sido enviado al proveedor el %{when}. ¿Realmente desea enviarlo de nuevo?
+      confirm_send_to_supplier: El pedido ya ha sido enviado al proveedor el %{when}. ¿Realmente quieres enviarlo de nuevo?
       create_invoice: Añade factura
       description1_order: "%{state} pedido de %{supplier} abierto por %{who}"
       description1_period:
@@ -1556,7 +1722,7 @@ es:
         starts: abierto desde %{starts}
         starts_ends: abierto desde %{starts} hasta %{ends}
       description2: "%{ordergroups} ha pedido %{article_count} artículos, con un valor total de %{net_sum} / %{gross_sum} (neto / bruto)."
-      group_orders: 'Pedidos del grupo:'
+      group_orders: "Pedidos del grupo:"
       search_placeholder:
         articles: Busca artículos...
         default: Busca por artículos...
@@ -1564,14 +1730,14 @@ es:
       search_reset: Reinicia la búsqueda
       send_to_supplier: Envía al proveedor
       show_invoice: Muestra factura
-      sort_article: Artículos ordenados
-      sort_group: Separados en grupos
-      stock_order: Pedido para guardar en Stock
-      title: 'Pedido: %{name}'
-      warn_not_closed: Cuidado, el pedido todavía no está cerrado.
+      sort_article: Ordenado por artículos
+      sort_group: Ordenado por grupos
+      stock_order: Pedido para el stock
+      title: "Pedido: %{name}"
+      warn_not_closed: Cuidado, el pedido todavía no está liquidado.
     state:
-      closed: cerrado
-      finished: terminado
+      closed: liquidado
+      finished: cerrado
       open: abierto
       received: recibido
     update:
@@ -1580,6 +1746,9 @@ es:
       msg1: "%{count} artículos (%{units} units) actualizados"
       msg2: "%{count} (%{units}) usando tolerancia"
       msg4: "%{count} (%{units}) sobra"
+      msg3: "%{count} (%{units}) al stock"
+    add_article:
+      notice: Se ha añadido el artículo "%{name}".
   pickups:
     document:
       empty_selection: Debe seleccionar al menos un pedido.
@@ -1591,13 +1760,14 @@ es:
       group_pdf: Grupo PDF
       matrix_pdf: Matrix PDF
       title: Días de recogida
+      without_pickup: Sin día de recogida
   sessions:
-    logged_in: '¡Te has conectado!'
-    logged_out: '¡Te has desconectado!'
+    logged_in: "¡Te has conectado!"
+    logged_out: "¡Te has desconectado!"
     login_invalid_email: Dirección de email o contraseña no válidas
     login_invalid_nick: Usuario o contraseña no válidos
     new:
-      forgot_password: '¿Has olvidado la contraseña?'
+      forgot_password: "¿Has olvidado la contraseña?"
       login: Entra
       nojs: Atención, las cookies y el javascript deben ser activados! Por favor desactiva %{link}.
       noscript: NoScript
@@ -1608,9 +1778,27 @@ es:
       ordered_desc: Número de artículos pedidos por miembro (cantidad + tolerancia)
       received: Recibido
       received_desc: Número de artículos que el miembro recibirá
+    article_fields_units:
+      custom_unit: Personalizada
+      unit: Unidad
+      unit_ratios: Contenido
+      add_ratio: Añadir contenido
+      warn_about_needless_custom_unit: Si es posible, no escribas unidades personalizadas y elige una de la lista. (Las unidades de la lista son compatibles con otros sistemas y se pueden convertir automáticamente en otras unidades.)
+      group_order_granularity_title: Pasos en los que los grupos de pedido pueden pedir este artículo
+      minimum_order_quantity_title: Cantidad mínima de este artículo que hay que pedir en total
+    article_unit_ratio:
+      remove: Quitar contenido
+      per: por
     articles_by:
       price: Precio total
       price_sum: Suma
+      ordered_in_total: Pedido en total
+      received_in_total: Entregado en total
+      received_negative_diff: Entregado de menos
+      received_positive_diff: Entregado de más
+      fetched_negative_diff: Recogido menos de lo pedido
+      fetched_positive_diff: Recogido más de lo pedido
+      corrections_details_header: Correcciones hasta ahora en detalle
     group:
       access: Acceso a
       activated: activado
@@ -1622,11 +1810,11 @@ es:
       search_user: Busca usuario
       user_not_found: No se ha encontrado al usuario
     open_orders:
-      no_open_orders: No hay pedidos activos
-      not_enough_apples: 'Atención: tu grupo de pedido no tiene suficientes puntos-manzana para hacer un pedido!'
-      title: Pedidos activos
+      no_open_orders: No hay pedidos abiertos
+      not_enough_apples: "Atención: tu grupo de pedido no tiene suficientes puntos-manzana para hacer un pedido!"
+      title: Pedidos abiertos
       total_sum: Suma total
-      who_ordered: '¿Quién ha pedido?'
+      who_ordered: "¿Quién ha pedido?"
     order_download_button:
       article_pdf: Artículos PDF
       download_file: Descargar archivo
@@ -1639,10 +1827,10 @@ es:
     task_list:
       accept_task: Acepta la tarea
       done: Hecho
-      done_q: '¿Hecho?'
+      done_q: "¿Hecho?"
       mark_done: Marca la tarea como realizada
       reject_task: Rechaza esta tarea
-      who: '¿Quién la está realizando?'
+      who: "¿Quién la está realizando?"
       who_hint: "(¿Cuánto más se necesita?)"
     user_form_fields:
       contact_address_hint: La dirección de tu grupo de pedido. Si la cambias, también se cambiará para los demás miembros de tu grupo.
@@ -1658,7 +1846,7 @@ es:
       article_category:
         description: lista separada por comas de nombres de categorías reconocidos en la importación/sincronización
       order_article:
-        units_to_order: Si cambias la cantidad total de unidades enviadas también tendrás que cambiar los valores individuales de grupo haciendo click en el nombre del artículo. No serán recalculados automáticamente, así que a los otros grupos de pedido se les podrían ser cobrar artículos que no llegarán!
+        units_to_order: Si cambias la cantidad total de unidades entregadas también tendrás que cambiar los valores individuales de los grupos haciendo clic en el nombre del artículo. No se recalcularán automáticamente y se podrían cobrar a los grupos de pedido artículos que no se entregaron.
         update_global_price: Actualizar el precio para futuros pedidos
       stock_article:
         copy:
@@ -1666,7 +1854,9 @@ es:
         edit_stock_article:
           price: "<ul><li>Los cambios de precio están prohibidos.</li><li>Si es totalmente necesario, %{stock_article_copy_link}.</li></ul>"
       supplier:
-        min_order_quantity: La cantidad mínima que se puede pedir será mostrada durante el proceso de pedido y debería motivar que se pida el producto.
+        min_order_quantity: El valor mínimo de pedido será mostrado durante el pedido y debería motivar a los miembros a pedir
+        remote_order_method: Cómo se puede enviar automáticamente el pedido al proveedor.
+        remote_order_url: Una URL como «ftp://user:password@example.org».
       task:
         duration: Cuánto se tarda en hacer la tarea, 1-3 horas.
         required_users: Cuánta gente se necesitará en total?
@@ -1674,7 +1864,7 @@ es:
     labels:
       settings:
         notify:
-          negative_balance: Infórmame cuando mi grupo de pedido tenga un balance negativo.
+          negative_balance: Infórmame cuando mi grupo de pedido tenga un saldo negativo.
           order_finished: Infórmame acerca del resultado de mi pedido (cuando se cierre).
           order_received: Infórmame sobre los datos de entrega (después de recibir el pedido).
           upcoming_tasks: Recordarme las tareas incompletas.
@@ -1686,9 +1876,9 @@ es:
         settings_group:
           messages: Mensajes
           privacy: Privacidad
-        article:
-          supplier_id: Proveedor
-    'no': 'No'
+      article:
+        supplier_id: Proveedor
+    "no": "No"
     options:
       settings:
         profile:
@@ -1702,7 +1892,7 @@ es:
     required:
       mark: "*"
       text: requerido
-    'yes': 'Sí'
+    "yes": "Sí"
   stock_takings:
     create:
       notice: El inventario se ha creado con éxito.
@@ -1715,14 +1905,14 @@ es:
       amount: Cantidad
       create: crea
       stock_articles: Artículos en existencias
-      temp_inventory: inventario temporal
-      text_deviations: Por favor, rellene todas las desviaciones excedentes del %{inv_link}. Para la reducción, utilice un número negativo.
+      temp_inventory: stock temporal
+      text_deviations: Por favor, rellena todas las desviaciones respecto al %{inv_link}. Para la reducción, utiliza un número negativo.
       text_need_articles: Tienes que %{create_link} un nuevo artículo de existencias antes de poder usarlo aquí.
       title: Crear nuevo inventario
     show:
       amount: Cantidad
       article: Artículo
-      confirm_delete: '¿Realmente deseas eliminar el inventario?'
+      confirm_delete: "¿Realmente deseas eliminar el inventario?"
       date: Fecha
       note: Nota
       overview: Inventario
@@ -1730,14 +1920,14 @@ es:
       title: Muestra inventario
       unit: Unidad
     stock_takings:
-      confirm_delete: '¿Estás seguro que quieres borrar esto?'
+      confirm_delete: "¿Estás seguro que quieres borrar esto?"
       date: Fecha
       note: Nota
     update:
       notice: Inventario actualizado.
   stockit:
     check:
-      not_empty: "%{name} no se pudo borrar, el inventario no es cero."
+      not_empty: "%{name} no se pudo borrar, el stock no es cero."
     copy:
       title: Copia artículo de stock
     create:
@@ -1758,13 +1948,13 @@ es:
       new_stock_taking: Añade inventario
       order_online: Publica el pedido de stock
       show_stock_takings: Resumen del inventario
-      stock_count: 'Número de artículos'
-      stock_worth: 'Valor actual del stock:'
+      stock_count: "Número de artículos"
+      stock_worth: "Valor actual del stock:"
       title: Existencias (%{article_count})
       toggle_unavailable: Muestra/esconde los artículos no disponibles
       view_options: Ver opciones
     new:
-      search_text: 'Busca artículos en todos los catálogos:'
+      search_text: "Busca artículos en todos los catálogos:"
       title: Añade mi nuevo artículo de stock
     show:
       change_quantity: Cambia
@@ -1774,6 +1964,21 @@ es:
       stock_changes: Cambio de cantidades en stock
     update:
       notice: Se ha guardado el artículo de stock %{name}.
+  article_units:
+    index:
+      search: Buscar unidad/símbolo
+      only_recommended: Solo recomendadas
+    rows:
+      request_translation: Todavía no hay traducción para esta unidad. Si crees que es de uso común, haz clic aquí para crear una nueva incidencia en GitHub.
+    create_link:
+      add: Añadir
+    destroy_link:
+      delete: Eliminar
+      confirm: ¿Realmente quieres eliminar esta unidad de artículo? (Los artículos existentes que la usan no cambiarán, pero ya no se podrá usar para artículos nuevos.)
+    create:
+      success: La unidad de artículo %{name} se ha añadido.
+    destroy:
+      success: La unidad de artículo %{name} se ha eliminado.
   suppliers:
     create:
       notice: Se ha creado el proveedor/a
@@ -1782,7 +1987,6 @@ es:
     edit:
       title: Edita proveedor/a
     index:
-      action_import: Importa proveedor de una base de datos externa
       action_new: Crea un nuevo proveedor/a
       articles: artículos (%{count})
       confirm_del: Estas seguro de que quieres borrar al proveedor  %{name}?
@@ -1795,24 +1999,27 @@ es:
       all_available: Todos los artículos (hay artículos nuevos)
       all_unavailable: Todos los artículos (no hay artículos nuevos)
       import: Elige artículos para importar
-    shared_supplier_note: El proveedor está conectado a la base de datos externa
-    shared_suppliers:
-      body: "<p>Aquí se muestran los proveedores de la base de datos externa.</p> <p>Puedes importar proveedores externos suscribiéndote (ver más abajo).</p> <p>Un nuevo proveedor será creado y conectado a la base de datos externa.</p>"
-      subscribe: Suscríbete
-      subscribe_again: Suscríbete de nuevo
-      supplier: Proveedor/a
-      title: Listas externas
+    shared_supplier_note: El proveedor está conectado a una fuente de sincronización.
     show:
       last_deliveries: Envíos recientes
       last_orders: Últimos pedidos
       new_delivery: Nuevo envío
       show_deliveries: Muestra todos
+      share: Compartir
+      remove_share: Dejar de compartir
+      confirm_remove_share: ¿Realmente quieres dejar de compartir los artículos de este proveedor? (Si más adelante quieres volver a compartirlos, tendrás que enviar el nuevo enlace a todas las personas que creas que deben tener acceso.)
     update:
       notice: Se ha actualizado el proveedor/a
     import_search_results:
       action_import: importar
       already_imported: importado
       not_found: No se han encontrado articulos
+    remote_order_methods:
+      email: Correo electrónico
+  supplier_shares:
+    share_link:
+      not_shared: Actualmente los artículos del proveedor no se comparten con nadie.
+      share_link_copied_to_clipboard: El enlace para compartir se ha copiado al portapapeles.
   tasks:
     accept:
       notice: Has aceptado la tarea
@@ -1880,8 +2087,8 @@ es:
     back: Volver
     cancel: Cancelar
     close: Cerrar
-    confirm_delete: '¿Realmente desea eliminar %{name}?'
-    confirm_restore: '¿Realmente desea restaurar %{name}?'
+    confirm_delete: "¿Realmente desea eliminar %{name}?"
+    confirm_restore: "¿Realmente desea restaurar %{name}?"
     copy: Copia
     delete: Eliminar
     download: Descarga
@@ -1915,3 +2122,6 @@ es:
   time:
     formats:
       foodsoft_datetime: "%d/%b/%Y %H:%M"
+  bank_account:
+    model:
+      invalid_balance: no es un número válido

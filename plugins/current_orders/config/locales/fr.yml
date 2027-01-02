@@ -1,10 +1,77 @@
 fr:
+  config:
+    hints:
+      use_current_orders: Activer le plugin current_orders. Il permet aux membres ayant le droit de gérer les commandes de modifier les quantités des membres dans plusieurs commandes à la fois, avec trois nouvelles pages dans le menu Commandes. Particulièrement utile pour les jours de retrait.
+    keys:
+      use_current_orders: Pages de distribution supplémentaires
   current_orders:
     articles:
+      article:
+        counts: "%{ordergroups} cellules ont commandé %{articles} articles différents."
+        no_selection: Choisis un article pour voir qui l'a commandé, ou télécharge les listes de retrait à droite.
       article_info:
+        origin_in: en %{origin}
         supplied_by: de %{supplier}
         supplied_and_made_by: fait par %{manufacturer}
+        supplied_by_made_by: de %{supplier}, fait par %{manufacturer}
+        unit: par %{unit}
         from: de %{supplier}
+      form:
+        article_placeholder: Rechercher des articles...
+        current_orders: Toutes les commandes actuelles
+      index:
+        title: Distribuer les articles
+      ordergroups:
+        piece: pc
+        unit: unité
+        add_new: Ajouter une cellule...
+      show:
+        title: "%{name}"
+    navigation:
+      receive: Réceptionner
+      articles: Distribuer
+      ordergroups: Commandes des membres
+    group_orders:
+      index:
+        title: Tes commandes actuelles
     ordergroups:
+      articles:
+        add_new: Ajouter un article...
+        no_selection: Choisis une cellule pour afficher les articles.
+      form:
+        ordergroup_placeholder: Choisir une cellule...
+      index:
+        title: Articles pour la cellule
+      payment_bar:
+        account_balance: Solde du compte
+        new_pin: PIN
+        new_transaction: Nouvelle transaction
+        payment: "Paiement :"
       show:
         title: Articles pour %{name}
+    orders:
+      receive:
+        title: Réceptionner les commandes
+        no_finished_orders: Il n'y a actuellement aucune commande à réceptionner.
+  documents:
+    multiple_orders_by_articles:
+      filename: Commandes actuelles triées par article
+      title: Commandes actuelles - par article
+    multiple_orders_by_groups:
+      filename: Commandes actuelles triées par cellule
+      title: Commandes actuelles - par cellule
+  helpers:
+    current_orders:
+      pay_done: Entièrement payé
+      pay_none: Rien à payer
+      pay_amount: À payer %{amount}
+  js:
+    current_orders:
+      articles:
+        above: "%{count} de plus<br>que disponible"
+        below: "%{count} de reste"
+        equal: tout est distribué
+  group_orders:
+    show:
+      articles:
+        no_articles: Aucun article commandé

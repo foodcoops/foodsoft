@@ -1,0 +1,42 @@
+fr:
+  payments:
+    mollie:
+      new:
+        title: Créditer ton compte
+        no_ordergroup: Tu dois être membre d'une cellule
+      create:
+        invalid_amount: Montant invalide
+      form:
+        amount_pay: Montant à payer
+        submit: Payer en ligne
+        financial_transaction_type: Type de transaction financière
+        fee: Choisis les frais de transaction correspondants
+        payment_method: Moyen de paiement
+      controller:
+        result:
+          notice: Ton compte a été crédité de %{amount}.
+          failed: Le paiement a échoué.
+          wait: Ton compte sera crédité dès réception du paiement.
+        transaction_note: Paiement par %{method}
+  config:
+    hints:
+      use_mollie: Permettre aux membres de créditer eux-mêmes le compte Foodsoft de leur cellule par paiement en ligne avec Mollie.
+      mollie:
+        api_key: Tu trouveras la clé API dans le tableau de bord de Mollie. Utilise ici la clé API live (ou la clé API de test pour une instance de démonstration).
+        financial_transaction_type: Type de transaction financière à attribuer aux paiements Mollie.
+        charge_fees: Facturer aux cellules les frais de transaction appliqués par Mollie. Disponible uniquement pour l'EUR pour l'instant.
+        currency: Monnaie que Mollie doit utiliser (code ISO)
+        default_amount: Montant proposé par défaut pour créditer la cellule.
+    keys:
+      use_mollie: Utiliser Mollie
+      mollie:
+        api_key: Clé API
+        financial_transaction_type: Type de transaction financière
+        charge_fees: Facturer les frais de transaction
+        currency: Monnaie
+        default_amount: Montant par défaut
+  home:
+    index:
+      credit_your_account: Créditer ton compte
+    ordergroup:
+      credit_your_account: Créditer ton compte

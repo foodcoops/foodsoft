@@ -1,0 +1,51 @@
+fr:
+  config:
+    keys:
+      printer_print_order_articles: Imprimer le PDF par articles
+      printer_print_order_fax: Imprimer le PDF pour le fax
+      printer_print_order_groups: Imprimer le PDF par cellules
+      printer_print_order_matrix: Imprimer le PDF de la matrice
+      printer_token: Jeton secret
+      use_printer: Utiliser l'imprimante
+  helpers:
+    submit:
+      printer_job:
+        create: Créer une tâche d'impression
+  navigation:
+    orders:
+      printer_jobs: Tâches d'impression
+  orders:
+    show:
+      confirm_create_printer_job: Une tâche d'impression a déjà été créée pour cette commande. Veux-tu en créer une nouvelle ?
+  printer_jobs:
+    create:
+      notice: "%{count} tâches d'impression ont été créées."
+    destroy:
+      notice: La tâche d'impression a été supprimée.
+    index:
+      finished: Terminées
+      pending: En attente
+      queued: En attente de la clôture de la commande
+      requeued: Remise en file d'attente
+      title: Tâches d'impression
+    show:
+      title: Tâche d'impression %{id}
+      requeue: Remettre en file d'attente
+    jobs:
+      requeue: Remettre en file d'attente
+  activerecord:
+    attributes:
+      printer_job:
+        created_by: Créée par
+        document: Document
+        finished_at: Terminée le
+        finished_by: Terminée par
+        id: ID
+        last_update_at: Dernière mise à jour
+        last_update_state: Statut
+        order: Commande
+        pickup: Retrait
+      printer_job_update:
+        created_at: Date
+        message: Message
+        state: Statut

@@ -1,0 +1,25 @@
+fr:
+  activerecord:
+    attributes:
+      link:
+        name: Nom
+        url: URL
+        workgroup: Équipe
+        indirect: Indirect
+        authorization: En-tête Authorization
+  admin:
+    links:
+      index:
+        title: Liens
+        new_link: Ajouter un nouveau lien
+      form:
+        description: Si une équipe est sélectionnée, le lien n'est visible que par ses membres. Avec l'option Indirect, Foodsoft redirige vers l'adresse renvoyée par l'URL. N'active cette option que si tu comprends exactement son fonctionnement.
+        title_new: Ajouter un lien
+        title_edit: Modifier le lien
+  links:
+    show:
+      indirect_no_location: L'URL configurée n'a pas renvoyé d'en-tête Location pour la redirection.
+  navigation:
+    admin:
+      links: Liens
+    links: Liens

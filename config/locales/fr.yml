@@ -7,23 +7,40 @@ fr:
         availability_short: disp.
         deposit: Consigne
         fc_price: Prix pour les membres
-        fc_price_desc: Prix avec TVA, consigne et part de la coop inclus.
+        fc_price_desc: Prix avec TVA, consigne et majoration de la boufcoop inclus.
         fc_price_short: Prix final
-        fc_share: Marge de la coop
-        fc_share_short: Marge
+        fc_share: Majoration de la boufcoop
+        fc_share_short: Majoration
         gross_price: Prix TTC
+        id: ID Foodsoft
         manufacturer: Product-rice-eur
         name: Nom
+        note: Note
         order_number: Numéro
         order_number_short: Numéro
         origin: Lieu de production
         price: Prix HT
-        supplier: Fournisseu-r-se
+        supplier: Fournisseur-e
         tax: TVA
         unit: Unité
-        unit_quantity: Unités par lot
-        unit_quantity_short: U.
+        custom_unit: Unité personnalisée
+        unit_quantity: Unité du-de la fournisseur-e
+        unit_quantity_short: U. fourn.
         units: Lots
+        supplier_order_unit: Commandable auprès du-de la fournisseur-e en (unité)
+        ratios_to_supplier_order_unit: Contenu
+        minimum_order_quantity: Quantité minimale de commande
+        billing_unit: Facturé par (unité)
+        group_order_granularity: Commandable par les membres en (quantité)
+        group_order_unit: Commandable par les membres en (unité)
+        price_unit: par (unité de prix)
+        original_unit: Unité d'origine
+      article_unit:
+        code: Code d'unité selon la recommandation de la Commission économique des Nations unies (CEE-ONU)
+        code_short: Code
+        symbol: Symbole
+        description: Description (en anglais)
+        name: Nom
       article_category:
         description: Description
         name: Nom
@@ -31,30 +48,81 @@ fr:
         deposit: Consigne
         price: Prix HT
         tax: TVA
-        unit_quantity: Unités par lot
-      bank_transaction:
+        unit_quantity: Taille du lot
+        availability: Article disponible ?
+        name: Nom
+        note: Note
+        origin: Lieu de production
+        manufacturer: Product-rice-eur
+        order_number: Numéro de commande
+        article_category: Catégorie
+        supplier_order_unit: Commandable auprès du-de la fournisseur-e en
+        group_order_granularity: Commandable par les membres en
+        billing_unit: Facturé par
+        price_unit: Unité de prix
+        minimum_order_quantity: Quantité minimale de commande
+      bank_account:
+        import_start_date: Date de début des importations
+        balance: Solde
+        bank_gateway: Passerelle bancaire
+        description: Description
         iban: IBAN
+        name: Nom
+      bank_gateway:
+        authorization: En-tête Authorization
+        name: Nom
+        unattended_user: Compte pour l'importation automatique
+        url: URL
+      bank_transaction:
+        amount: Montant
+        date: Date
+        external_id: ID externe
+        financial_link: Lien financier
+        iban: IBAN
+        reference: Référence de paiement
+        text: Description
       delivery:
         date: Date de réapprovisionnement
+        note: Note
         supplier: Fournisseur-e
+        amount: Montant
       document:
         created_at: Créé le
         created_by: Crée par
+        data: Données
         mime: Type MIME
         name: Nom
       financial_transaction:
         amount: Montant
         created_on: Date
+        financial_transaction_class: Classe de transaction financière
+        financial_transaction_type: Type de transaction financière
+        note: Note
         ordergroup: Cellule
         user: Créateur-trice
+        payment_amount: Montant payé
+        payment_fee: Frais de transaction
+        payment_method: Moyen de paiement
+        payment_plugin: Prestataire de paiement
+        payment_state: Statut du paiement
+      financial_transaction_class:
+        ignore_for_account_balance: Ignorer pour le solde du compte
+        name: Nom
+      financial_transaction_type:
+        bank_account: Compte bancaire
+        name: Nom
+        financial_transaction_class: Classe de transaction financière
+        name_short: Nom court
       group_order:
         ordergroup: Cellule
         price: Total de la commande
         updated_by: Dernière commande
+        total: Total
+        transport: Frais de transport
       group_order_article:
         ordered: Commandée
         quantity: Quantité
-        received: Quantité
+        received: Reçue
         result: Quantité
         tolerance: Tolérance
         total_price: Total
@@ -64,52 +132,82 @@ fr:
         attachment: Appendice
         created_at: Créé le
         created_by: Établi par
-        date: Date de facturation
+        date: Date de la facture
         delete_attachment: Supprimer appendice
         deliveries: Réapprovisionnement en cellier
         deposit: Consigne facturée
         deposit_credit: Consigne remboursée
-        net_amount: Montant recalculé en excluant les consignes
+        financial_link: Lien financier
+        net_amount: Montant corrigé des consignes
+        note: Note
         number: Numéro
         orders: Commande
         paid_on: Payée le
         supplier: Fournisseur-e
+        total: Total
       mail_delivery_status:
         created_at: Créé le
+        email: Email
+        message: Message
       order:
+        boxfill: Début de la phase de remplissage des caisses
         closed_by: Décompté par
         created_by: Établi par
+        end_action: Action de fin
+        end_actions:
+          auto_close: Clôturer la commande
+          auto_close_and_send: Clôturer la commande et l'envoyer au-à la fournisseur-e
+          auto_close_and_send_min_quantity: Clôturer la commande et l'envoyer au-à la fournisseur-e si le montant minimum de commande est atteint
+          no_end_action: Aucune action automatique
         ends: Clôture le
         name: Fournisseur-e
+        note: Note
+        pickup: Retrait
         starts: Ouverture le
         status: Statut
-        supplier: Fournisseu-r-se
+        supplier: Fournisseur-e
+        transport: Frais de transport
+        transport_distribution: Répartition des frais de transport
+        transport_distributions:
+          articles: Répartir les frais selon le nombre d'articles reçus
+          ordergroup: Chaque cellule paie le même montant
+          price: Répartir les frais selon le montant de la commande
+          skip: Ne pas répartir les frais
         updated_by: Dernière modification par
       order_article:
+        article: Article
+        article_version: Article
         missing_units: Nombre d'unités manquantes pour compléter le lot en cours
         missing_units_short: Manquant
         quantity: Quantité demandée
         quantity_short: Demandé
-        units_received: Unités recues
-        units_received_short: Recu
+        units_received: Unités livrées
+        units_received_short: Livré
         units_to_order: Quantité
         units_to_order_short: Commandé
         update_global_price: Mettre à jour le prix global
+        total_price: Prix total
       order_comment:
         text: Commenter cette commande...
       ordergroup:
-        account_balance: Crédit initial
+        account_balance: Solde du compte
         available_funds: Crédit disponible
         break: "(dernière) pause"
         break_until: à
+        contact: Contact
         contact_address: Adresse
         contact_person: Personne à contacter
         contact_phone: Téléphone
+        description: Description
         ignore_apple_restriction: Pour cette cellule, ne pas bloquer les commandes en cas de manque de glands
         last_order: dernière commande
         last_user_activity: dernière activité
         name: Nom
         user_tokens: Membres
+        break_end: Fin de la pause
+        break_start: Début de la pause
+        created_on: Créée le
+        id: ID
       stock_article:
         available: Disponible
         price: Prix HT
@@ -117,33 +215,55 @@ fr:
         quantity_available: Quantité disponible
         quantity_available_short: Disp.
         quantity_ordered: Commandés
+      stock_taking:
+        date: Date
+        note: Note
       supplier:
         address: Adresse
         contact_person: Contact
         customer_number: Numéro de client de la coop
         customer_number_short: Num. de client
         delivery_days: Jours de livraison
+        email: Email
+        fax: Fax
+        iban: IBAN
         is_subscribed: abonné?
-        min_order_quantity: Prix minimum d'une commande
-        min_order_quantity_short: Qté min.
+        min_order_quantity: Montant minimum de commande
+        min_order_quantity_short: Montant min.
         name: Nom
+        note: Note
         order_howto: Comment commander
         phone: Téléphone
         phone2: Autre téléphone
+        remote_auto_sync: Synchroniser automatiquement (tous les jours)
+        remote_order_method: Méthode de commande
+        remote_order_url: URL de commande
+        supplier_remote_source: Source de synchronisation
+        shared_sync_method: Méthode de synchronisation
         url: Site web
+        share_link: Lien de partage
+        supplier_category: Catégorie de fournisseurs
+      supplier_category:
+        name: Nom
+        description: Description
+        financial_transaction_class: Classe de transaction financière
+        bank_account: Compte bancaire
       task:
         created_by: Crée par
         created_on: Créé le
+        description: Description
         done: Fait?
         due_date: Echéance
         duration: Durée
-        name: Activité
+        name: Boulot
         required_users: Nombre de personnes nécessaires
         user_list: Responsables inscritEs
         workgroup: Équipe
       user:
         attachment: Appendice
+        email: Email
         first_name: Prénom
+        iban: IBAN
         last_activity: dernière activité
         last_login: Dernière connection
         last_name: Nom de famille
@@ -156,32 +276,63 @@ fr:
         workgroup:
           one: Équipe
           other: Équipes
+        id: ID
       workgroup:
+        description: Description
         name: Nom
+        role_admin: Administration
         role_article_meta: Base de données des produits
         role_finance: Trésorerie
         role_invoices: Facture
         role_orders: Gestion des commandes
+        role_pickups: Jours de retrait
         role_suppliers: Contact avec les fournisseur-e-s
         user_tokens: Membres
+      financial_link:
+        id: ID
+        note: Note
     errors:
       has_many_left: est encore associé à une %{collection}!
       models:
+        bank_account:
+          invalid_start_date: doit être une date valide, par exemple 2024-01-15
+        article_version:
+          attributes:
+            name:
+              taken: le nom est déjà pris
+              taken_with_unit: le nom et l'unité sont déjà pris
+            minimum_order_quantity:
+              only_integer: Doit être un nombre entier si l'unité du-de la fournisseur-e est une unité à la pièce
+        supplier:
+          attributes:
+            shared_sync_method:
+              included: n'est pas une option valide pour ce-tte fournisseur-e
         task:
           attributes:
             done:
               exclusion: répétition hebdomadaire invalide pour un boulot déjà effectué
     models:
+      article: Article
+      article_version: Article
       article_category: Catégorie
+      bank_account: Compte bancaire
+      bank_gateway: Passerelle bancaire
+      bank_transaction: Transaction bancaire
       delivery: Réapprovisionnement
       financial_transaction: Transaction
+      financial_transaction_class: Classe de transaction financière
+      financial_transaction_type: Type de transaction financière
       invoice: Facture
       order: Commande
       order_article: Article à commander
       order_comment: Commentaire
+      ordergroup:
+        one: Cellule
+        other: Cellules
       stock_article: l'article à ajouter au cellier
       stock_taking: Inventaire
       supplier: Fournisseur-e
+      supplier_category: Catégorie de fournisseurs
       task: Boulot
       user: Membre
       workgroup: Équipe
@@ -202,16 +353,75 @@ fr:
         new_workgroup: Nouvelle équipe
         newest_groups: Cellules les plus récentes
         newest_users: Membres les plus récents
+        title: Administration
+        type: type
         username: identifiant
+    bank_accounts:
+      form:
+        hint_import_start_date: Date à partir de laquelle la banque doit envoyer les transactions. Ne s'applique que tant que rien n'a été importé depuis ce compte ; laisser vide pour utiliser les 12 derniers mois.
+        title_edit: Modifier le compte bancaire
+        title_new: Ajouter un compte bancaire
+    bank_gateways:
+      form:
+        title_edit: Modifier la passerelle bancaire
+        title_new: Ajouter une passerelle bancaire
     configs:
+      list:
+        key: Clé
+        title: Liste des réglages
+        value: Valeur
       show:
+        submit: Enregistrer
         title: configuration
+      tab_layout:
+        pdf_title: Documents PDF
       tab_messages:
         emails_title: Envoyer mail
+      tab_payment:
+        schedule_title: Calendrier des commandes
+      tab_security:
+        default_roles_title: Accès à
+        default_roles_paragraph: Par défaut, tous les membres de la boufcoop ont accès aux rubriques suivantes.
+      tab_tasks:
+        periodic_title: Boulots récurrents
+      tabs:
+        title: Configuration
+      update:
+        notice: Configuration enregistrée.
     confirm: T'es sûrE de ton coup?
+    finances:
+      index:
+        bank_accounts: Comptes bancaires
+        first_paragraph: Ici, tu peux gérer les classes de transactions financières et les types de transactions financières correspondants. Chaque transaction financière a un type, que tu dois choisir pour chaque transaction si tu en as créé plusieurs. Les classes de transactions financières permettent de regrouper les types de transactions financières et sont affichées comme colonnes supplémentaires dans l'aperçu des comptes s'il y en a plusieurs.
+        new_bank_account: Ajouter un compte bancaire
+        new_financial_transaction_class: Ajouter une classe de transaction financière
+        new_bank_gateway: Ajouter une passerelle bancaire
+        title: Trésorerie
+        transaction_types: Types de transactions financières
+        supplier_categories: Catégories de fournisseurs
+        new_supplier_category: Ajouter une catégorie de fournisseurs
+        bank_gateways: Passerelles bancaires
+      transaction_types:
+        name: Nom
+        new_financial_transaction_type: Ajouter un type de transaction financière
+    financial_transaction_classes:
+      form:
+        title_edit: Modifier la classe de transaction financière
+        title_new: Ajouter une classe de transaction financière
+    financial_transaction_types:
+      form:
+        name_short_desc: Le nom court est obligatoire pour les types de transactions financières qui doivent être reconnus automatiquement dans les transactions bancaires. S'il y a plusieurs comptes bancaires, il est possible de choisir le compte de destination des virements.
+        title_edit: Modifier le type de transaction financière
+        title_new: Ajouter un type de transaction financière
+    mail_delivery_status:
+      destroy_all:
+        notice: Tous les problèmes d'email ont été supprimés
+      index:
+        destroy_all: Supprimer tous les problèmes d'email
+        title: Problèmes d'email
     ordergroups:
       destroy:
-        error: 'La cellule n''a pas pu être dissoute: %{error}'
+        error: "La cellule n'a pas pu être dissoute: %{error}"
         notice: La cellule a été supprimée
       edit:
         title: Modifier les informations sur la cellule
@@ -222,7 +432,7 @@ fr:
         first_paragraph: Sur cette page, des cellules peuvent être %{url}, modifiées ou bien dissoutes.
         new_ordergroup: Définir une nouvelle cellule
         new_ordergroups: créées
-        second_paragraph: 'Attention à bien noter la <em>différence entre une équipe et une cellule</em>: chaque membre fait partie d''une cellule, qui possède un certain crédit servant à payer les commandes, tandis qu''une <em> %{url} </em> (par exemple l''équipe distribution) s''occupe des boulots utiles à la boufcoop. Les membres appartiennent toujours à une et une seule cellule, mais peuvent faire partie de plusieurs équipes.'
+        second_paragraph: "Attention à bien noter la <em>différence entre une équipe et une cellule</em>: chaque membre fait partie d'une cellule, qui possède un certain crédit servant à payer les commandes, tandis qu'une <em> %{url} </em> (par exemple l'équipe distribution) s'occupe des boulots utiles à la boufcoop. Les membres appartiennent toujours à une et une seule cellule, mais peuvent faire partie de plusieurs équipes."
         title: Cellules
         workgroup: équipe
       new:
@@ -233,28 +443,41 @@ fr:
         title: Cellule %{name}
     search_placeholder: nom ...
     users:
+      controller:
+        sudo_done: Tu utilises maintenant le compte de %{user}. Fais attention, et n'oublie pas de te déconnecter quand tu auras fini !
       destroy:
-        error: 'La ajouter n''a pas pu être dissoute: %{error}'
+        error: "La ajouter n'a pas pu être dissoute: %{error}"
         notice: La ajouter a été supprimée
       edit:
         title: modifier les données sur le_la membre
+      form:
+        attachment_hint: Seuls les fichiers JPEG, PNG et PDF sont autorisés.
+        create_ordergroup: Créer une cellule du même nom et y ajouter ce membre.
+        send_welcome_mail: Envoyer un message de bienvenue au membre.
       index:
         first_paragraph: Sur cette page, tu peux %{url}, modifier ou bien retirer des membres.
         new_user: Ajouter unE nouveLLE_eau membre
         new_users: ajouter
+        show_deleted: Afficher les membres supprimés
         title: Administration des membres
       new:
         title: Ajouter unE nouveLLE_eau membre
       restore:
+        error: "Le membre n'a pas pu être restauré : %{error}"
         notice: User était restauré
       show:
+        confirm_sudo: Si tu continues, tu utiliseras le compte de %{user}. N'oublie pas de te déconnecter quand tu auras fini !
         groupabos: Participation à des équipes
         member_since: Membre depuis %{time}
         person: Personne
         preference: Préférences
+        show_email_problems: Afficher les problèmes d'email
+        sudo: Utiliser ce compte
+      users:
+        show_email_problems: Afficher les problèmes d'email
     workgroups:
       destroy:
-        error: 'Cette équipe n''a pas pu être supprimée: %{error}'
+        error: "Cette équipe n'a pas pu être supprimée: %{error}"
         notice: L'équipe a bien été supprimée
       edit:
         title: Modifier les données sur l'équipe
@@ -266,7 +489,7 @@ fr:
         new_workgroup: Définir une nouvelle équipe
         new_workgroups: nouvelles équipes
         ordergroup: cellule
-        second_paragraph: 'Attention à bien noter la <em>différence entre une équipe et une cellule</em>: chaque membre fait partie d''une <em>%{url}</em>, qui possède un certain crédit servant à payer les commandes, tandis qu''une équipe (par exemple l''équipe distribution) s''occupe des boulots utiles à la boufcoop. Les membres appartiennent toujours à une et une seule cellule, mais peuvent faire partie de plusieurs équipes.'
+        second_paragraph: "Attention à bien noter la <em>différence entre une équipe et une cellule</em>: chaque membre fait partie d'une <em>%{url}</em>, qui possède un certain crédit servant à payer les commandes, tandis qu'une équipe (par exemple l'équipe distribution) s'occupe des boulots utiles à la boufcoop. Les membres appartiennent toujours à une et une seule cellule, mais peuvent faire partie de plusieurs équipes."
         title: Équipes
       new:
         title: Définir une nouvelle équipe
@@ -277,6 +500,10 @@ fr:
       workgroups:
         members: membres
         name: nom
+    supplier_categories:
+      form:
+        title_new: Ajouter une catégorie de fournisseurs
+        title_edit: Modifier la catégorie de fournisseurs
   application:
     controller:
       error_authn: Identification requise!
@@ -284,12 +511,14 @@ fr:
       error_denied_sign_in: te reconnectes
       error_feature_disabled: Cette fonction est désactivée.
       error_members_only: Cette action ne peut être effectuée que par les membres du groupe.
+      error_minimum_balance: Désolé, le solde de ton compte est inférieur au minimum de %{min}.
       error_token: Accès interdit (jeton invalide)!
+      error_not_enabled: Cette fonctionnalité n'est pas activée (%{config}).
   article_categories:
     create:
       notice: La catégorie a bien été définie.
     destroy:
-      error: 'Cette catégorie n''a pas pu être supprimée: %{message}'
+      error: "Cette catégorie n'a pas pu être supprimée: %{message}"
     edit:
       title: Modifier la catégorie
     index:
@@ -301,7 +530,7 @@ fr:
       notice: La catégorie a été mise à jour
   articles:
     article:
-      last_update: 'dernière modification: %{last_update} | TTC: %{gross_price}'
+      last_update: "dernière modification: %{last_update} | TTC: %{gross_price}"
     articles:
       confirm_delete: Tu veux vraiment supprimer tous ces produits?
       option_available: Marquer comme disponible(s)
@@ -309,8 +538,8 @@ fr:
       option_not_available: Marquer comme indisponible(s)
       option_select: Choisir une action...
       price_netto: Prix
-      unit_quantity_desc: Unités par lot
-      unit_quantity_short: U/L
+      unit_quantity_desc: Unité du-de la fournisseur-e
+      unit_quantity_short: U. fourn.
     controller:
       create_from_upload:
         notice: "%{count} nouveaux produits on été sauvegardés."
@@ -318,7 +547,11 @@ fr:
       error_nosel: Aucun produit n'a été sélectionné
       error_update: 'Une erreur s''est produite lors de la mise à jour du produit "%{article}": %{msg}'
       parse_upload:
+        no_file: Sélectionne un fichier à envoyer.
         notice: "%{count} produits ont été examinés avec succès."
+        articles_without_order_number: "%{count} articles n'avaient pas de numéro de commande et ont donc été ignorés."
+      sync:
+        exceeds_shared_supplier_article_sync_limit: Le-la fournisseur-e a trop d'articles pour les synchroniser avec le réglage actuel ("%{sync_method}"). Choisis plutôt "%{import_sync_method}".
       update_all:
         notice: Les produits et les prix ont été mis à jour.
       update_sel:
@@ -328,20 +561,25 @@ fr:
         notice_unavail: Les produits sélectionnés ont été marqués comme indisponibles.
       update_sync:
         notice: Les produits et les prix ont été mis à jour.
+      complete_units_migration:
+        notice: Les articles ont été convertis
     destroy_active_article:
       drop: supprimer
       note: "%{article} apparaît dans des listes de commande en cours et ne peut donc être supprimé. Il faut d'abord %{drop_link} des listes de commande."
     edit_all:
-      note: 'Les champs obligatoires sont: le nom, l''unité, le prix HT et le numéro de commande.'
+      note: "Les champs obligatoires sont: le nom, l'unité, le prix HT et le numéro de commande."
       submit: Mettre à jour tous les produits
       title: Modifier tous les produits de %{supplier}
-      warning: 'Attention, tous les produits vont être mis à jour!'
+      warning: "Attention, tous les produits vont être mis à jour!"
     form:
       title_edit: Modifier ce produit
       title_new: Ajouter un nouveau produit
+      per: par
     index:
       change_supplier: Changer de fournisseur-e
+      download: Télécharger les articles
       edit_all: Tout modifier
+      migrate_units: Convertir les anciens articles
       ext_db:
         import: Rechercher/Importer
         sync: Synchroniser
@@ -355,6 +593,22 @@ fr:
       search_placeholder: Nom...
       title: Produits de %{supplier} (%{count})
       upload: Transférer les produits
+    prepare_units_migration:
+      explanation: |
+        Il est fortement recommandé de télécharger une sauvegarde avant de continuer :
+      title: Convertir les articles de %{supplier}
+      download: Télécharger une sauvegarde des articles
+      migrate_units: Étape suivante
+    migrate_units:
+      title: Convertir les articles de %{supplier}
+      explanation: |
+        Les articles vont maintenant être convertis vers les nouvelles unités, plus flexibles. Adapte les propositions si nécessaire avant de continuer.
+      column_headers:
+        apply: Convertir
+        original_plaintext_unit: Unité d'origine (texte libre)
+        affected_articles: Articles concernés
+        contains: Contenu
+      run_migration: Convertir maintenant
     model:
       error_in_use: "%{article} ne peut pas être supprimé car il fait partie d'une liste de commande en cours!"
       error_nosel: Aucun produit n'a été sélectionné
@@ -365,7 +619,7 @@ fr:
     sync:
       outlist:
         alert_used: Attention, %{article} fait partie d'une commande en cours! Il faut d'abord le supprimer de cette commande.
-        body: 'Les produits suivants ne sont plus dans la liste et seront donc <b>supprimés</b>:'
+        body: "Les produits suivants ne sont plus dans la liste et seront donc <b>supprimés</b>:"
         body_ignored:
           one: Un produit sans numéro de commande a été ignoré.
           other: "%{count} produits sans numéro de commande ont été ignorés."
@@ -373,35 +627,104 @@ fr:
         title: Exclure de la liste...
       price_short: Prix unitaire
       submit: Tout supprimer ou mettre à jour.
-      title: Synchroniser les produits avec les données de l'annuaire mutualisé
-      unit_quantity_short: U/L
+      title: Synchroniser les produits
+      unit_quantity_short: U. fourn.
       update:
-        body: 'Chaque produit apparaît deux fois: les anciennes données sont rappelées en gris, et les champs du formulaire ont été préremplis avec les nouvelles valeurs. Les changements sont marqués en jaune.'
+        body: "Chaque produit apparaît deux fois: les anciennes données sont rappelées en gris, et les champs du formulaire ont été préremplis avec les nouvelles valeurs. Les changements sont marqués en jaune."
         title: Mettre à jour...
         update_msg:
           one: Un article doit être mis à jour.
           other: "%{count} produits doivent être mis à jour."
+      upnew:
+        body_count:
+          one: Il y a un nouvel article à ajouter.
+          other: Il y a %{count} articles à ajouter.
+        title: Ajouter les nouveaux ...
     upload:
       fields:
         reserved: "(Reservé)"
         status: Statut (x=exclu)
       file_label: Merci de choisir un fichier compatible
+      options:
+        outlist_absent: Supprimer les articles absents du fichier envoyé.
+        activate_unit_migration: Réactiver la conversion des unités d'articles.
+        delete_unavailable: Supprimer les articles non disponibles.
       sample:
         juices: Jus
         nuts: Noix
         organic: biologique
+        supplier_1: La ferme aux noix
         supplier_2: champs bruns
         supplier_3: champs verts
         tomato_juice: Jus de tomate
         walnuts: Noix
       submit: Transférer le fichier
+      text_1: "Tu peux envoyer ici un tableau pour mettre à jour les articles de %{supplier}. Les tableaux Excel (xls, xlsx) et OpenOffice (ods) sont acceptés, ainsi que les fichiers csv (colonnes séparées par \";\" et encodage utf-8). Seule la première feuille est importée, et les colonnes doivent être dans l'ordre suivant :"
+      text_2: Les lignes affichées ici sont des exemples. Un "x" dans la première colonne signifie que l'article n'est plus proposé et sera supprimé. Tu peux ainsi modifier le tableau et supprimer rapidement beaucoup d'articles à la fois, par exemple quand ils ne sont plus disponibles chez le-la fournisseur-e. La catégorie est associée à ta liste de catégories Foodsoft (par le nom de la catégorie et les noms d'importation).
       title: Transférer les données sur les produits de %{supplier}
+  bank_account_connector:
+    confirm: Merci de confirmer le code %{code}.
+    fields:
+      email: Email
+      pin: PIN
+      password: Mot de passe
+      tan: TAN
+      username: Identifiant
+  bank_gateway_connector:
+    insecure_gateway_url: La passerelle bancaire n'est pas configurée avec https.
+    invalid_gateway_url: La passerelle bancaire n'est pas configurée avec une URL valide.
+    invalid_result_url: La passerelle bancaire a renvoyé une référence inutilisable.
+    no_location: La passerelle bancaire n'a pas renvoyé de redirection.
   config:
     hints:
-      homepage: Site de votre coop.
-      name: Le nom de votre coop.
+      applepear_url: Site web où est expliqué le système de glands pour les boulots.
+      charge_members_manually: Sélectionne cette option si vous notez ailleurs (par exemple sur papier) qui a reçu quoi et que vous ne voulez pas le saisir dans Foodsoft. Il faudra alors débiter les comptes des membres manuellement (avec "Saisir une nouvelle transaction"). Il faut toujours décompter les commandes, mais cela ne débitera pas les comptes des membres.
+      contact:
+        email: Adresse email générale de contact, affichée sur le site web et sur certains formulaires.
+        street: Adresse, en général celle où ont lieu vos livraisons et retraits.
+      currency_space: Ajouter un espace après le symbole monétaire.
+      currency_unit: Symbole monétaire pour l'affichage des prix.
+      custom_css: Pour modifier la mise en page de ce site, tu peux saisir des styles en langage CSS. Laisser vide pour utiliser le style par défaut.
+      email_from: Les emails sembleront provenir de cette adresse. Laisser vide pour utiliser l'adresse de contact de la boufcoop.
+      email_replyto: À renseigner si tu veux recevoir les réponses aux emails envoyés par Foodsoft à une autre adresse que celle ci-dessus.
+      email_sender: Les emails sembleront être envoyés depuis cette adresse. Pour éviter qu'ils soient classés comme spam, il peut être nécessaire d'enregistrer le serveur web dans l'enregistrement SPF du domaine de l'adresse email.
+      help_url: Site web de la documentation.
+      homepage: Site de votre boufcoop.
+      ignore_browser_locale: Ignorer la langue de l'ordinateur tant que la personne n'a pas encore choisi de langue.
+      minimum_balance: Les membres ne peuvent commander que si le solde de leur compte est supérieur ou égal à ce montant.
+      name: Le nom de votre boufcoop.
+      order_schedule:
+        boxfill:
+          recurr: Date de début par défaut de la phase de remplissage des caisses.
+          time: Heure de début par défaut de la phase de remplissage des caisses.
+        ends:
+          recurr: Date par défaut de clôture des commandes.
+          time: Heure par défaut de clôture des commandes.
+        initial: Le calendrier commence à cette date.
+      page_footer: Affiché en bas de chaque page. Saisir "blank" pour désactiver complètement le pied de page.
+      pdf_add_page_breaks:
+        order_by_articles: Mettre chaque article sur une page séparée.
+        order_by_groups: Mettre chaque cellule sur une page séparée.
+      pdf_font_size: Taille de police de base des documents PDF (12 est la valeur standard).
+      pdf_page_size: Format de page des documents PDF, en général "A4" ou "letter".
+      price_markup: Pourcentage de majoration ajouté au prix TTC pour les membres de la boufcoop.
+      stop_ordering_under: Les membres ne peuvent commander que s'ils ont au moins ce nombre de glands.
+      tasks_period_days: Nombre de jours entre deux boulots récurrents (7 par défaut, soit une semaine).
+      tasks_upfront_days: Nombre de jours à l'avance pour lesquels tu veux planifier les boulots récurrents.
+      tax_default: Taux de TVA par défaut pour les nouveaux articles.
+      tolerance_is_costly: Si cette option est activée, la tolérance est comprise dans le prix total de la commande en cours d'un membre.
       distribution_strategy: Comment procéder à la distribution des articles après réception d'une commande.
+      use_apple_points: Si le système de glands est activé, les membres doivent effectuer des boulots pour pouvoir continuer à commander.
+      use_boxfill: Si cette option est activée, vers la fin d'une commande les membres ne peuvent modifier la leur que si cela augmente la quantité totale commandée. Cela aide à remplir les caisses restantes. Il faut tout de même indiquer le début de la phase de remplissage des caisses pour chaque commande.
+      use_iban: Si cette option est activée, les fournisseurs et les membres disposent d'un champ supplémentaire pour le numéro de compte bancaire international (IBAN).
+      use_financial_links: Si cette option est activée, il est possible de créer des liens financiers, qui regroupent des transactions, factures et transactions bancaires associées. Il est aussi possible de créer des transactions de la boufcoop (des transactions qui ne sont attribuées à aucune cellule, mais servent d'écritures de contrepartie pour la comptabilité en partie double).
+      use_nick: Afficher et utiliser les identifiants au lieu des vrais noms. Avant d'activer cette option, vérifie que chaque membre a un identifiant.
+      profile_data_public_by_default: Lors de la création d'un compte, les options de confidentialité "Téléphone / Email / Nom visible par les autres membres" seront cochées par défaut. Si les identifiants sont désactivés, le nom est toujours visible.
+      use_self_service: Si cette option est activée, les membres peuvent utiliser eux-mêmes certaines fonctions de décompte.
+      webstats_tracking_code: Code de suivi pour l'analyse d'audience (comme Piwik ou Google Analytics). Laisser vide pour ne pas suivre les visites.
     keys:
+      applepear_url: URL de l'aide sur le système de glands
+      charge_members_manually: Débiter les membres manuellement
       contact:
         city: Ville
         country: Pays
@@ -409,20 +732,71 @@ fr:
         phone: Numéro
         street: Rue
         zip_code: Code postal
+      currency_space: ajouter un espace
       currency_unit: Monnaie
+      custom_css: CSS personnalisé
+      default_locale: Langue par défaut
+      default_role_article_meta: Articles
+      default_role_finance: Trésorerie
+      default_role_invoices: Factures
+      default_role_orders: Gestion des commandes
+      default_role_pickups: Jours de retrait
+      default_role_suppliers: Fournisseur-e-s
+      disable_invite: Désactiver les invitations
       disable_members_overview: Désactiver la liste des membres
+      email_from: Adresse d'expédition
+      email_replyto: Adresse de réponse
+      email_sender: Adresse de l'expéditeur-rice
+      help_url: URL de la documentation
+      homepage: Site web
+      ignore_browser_locale: Ignorer la langue du navigateur
+      minimum_balance: Solde minimum
       name: Nom
+      order_schedule:
+        boxfill:
+          recurr: Début du remplissage des caisses
+          time: heure
+        ends:
+          recurr: Clôture de la commande
+          time: heure
+        initial: Début du calendrier
+      page_footer: Pied de page
+      pdf_add_page_breaks: Sauts de page
+      pdf_font_size: Taille de police
+      pdf_page_size: Format de page
+      price_markup: Majoration de la boufcoop
+      stop_ordering_under: Nombre minimum de glands
+      tasks_period_days: Période
+      tasks_upfront_days: Créer à l'avance
+      tax_default: TVA par défaut
+      time_zone: Fuseau horaire
+      tolerance_is_costly: Compter la tolérance dans le prix total
       distribution_strategy: Stratégie de distribution
       distribution_strategy_options:
         first_order_first_serve: Distribuez d'abord à ceux qui ont commandé en premier
         no_automatic_distribution: Pas de distribution automatique
+      use_apple_points: Glands
+      use_boxfill: Phase de remplissage des caisses
+      use_iban: Utiliser l'IBAN
+      use_financial_links: Utiliser les liens financiers et les transactions de la boufcoop
+      use_nick: Utiliser les identifiants
+      profile_data_public_by_default: Données du profil visibles par défaut
+      use_self_service: Utiliser le libre-service
+      webstats_tracking_code: Code de suivi
     tabs:
+      applications: Applications
+      foodcoop: Boufcoop
       language: Langue
+      layout: Mise en page
       list: Liste
+      messages: Messages
       others: Autre
+      payment: Trésorerie
+      security: Sécurité
+      tasks: Boulots
   deliveries:
     add_stock_change:
-      how_many_units: 'Combien d''unités (%{unit}) de l''article %{name} doivent-elles être livrées?'
+      how_many_units: "Combien d'unités (%{unit}) de l'article %{name} doivent-elles être livrées?"
     create:
       notice: Le réapprovisionnement a bien a été défini. Attention à ne pas oublier de déposer la facture correspondante!
     destroy:
@@ -430,7 +804,7 @@ fr:
     edit:
       title: Modifier le réapprovisionnement
     form:
-      confirm_foreign_supplier_reedit: 'L''article %{name} a bien été ajouté au cellier. Mais un problème a été détecté: l''article provient d''un-e autre fournisseur-e que celleui dont provient cette livraison. Modifier l''article à nouvau?'
+      confirm_foreign_supplier_reedit: "L'article %{name} a bien été ajouté au cellier. Mais un problème a été détecté: l'article provient d'un-e autre fournisseur-e que celleui dont provient cette livraison. Modifier l'article à nouvau?"
       create_from_blank: Ajouter un nouvel article quelconque
       create_stock_article: Ajouter un article au cellier
       title_fill_quantities: 2. Définir les quantités livrées
@@ -438,10 +812,10 @@ fr:
       title_select_stock_articles: 1. Choisir les produits dans le cellier
     index:
       confirm_delete: T'es sûrE de ton coup?
-      new_delivery: 'Approvisionner le cellier par %{supplier}'
+      new_delivery: "Approvisionner le cellier par %{supplier}"
       title: "%{supplier}/Réapprovisionnements"
     invoice_amount: Montant de la facture
-    invoice_net_amount: Montant HT de la facture
+    invoice_net_amount: Montant corrigé de la facture
     new:
       title: Approvisionnement du cellier par %{supplier}
     show:
@@ -469,21 +843,21 @@ fr:
       carry_over: Report du solde
       expense: Sorties
       filename: Rapport financier %{begin}-%{end}
-      financial_transactions: 'Transactions : %{name}'
+      financial_transactions: "Transactions : %{name}"
       general: Général
       group_transactions: Transactions des groupes de commande
       income: Entrées
       invoices: Factures
-      period: 'Période : du %{begin} au %{end}'
+      period: "Période : du %{begin} au %{end}"
       sum: Total
       title: Rapport financier
     order_by_articles:
       filename: Commande %{name}-%{date} - Trier par
-      title: 'Ordre des produits pour la commande: %{name}, clôturée le %{date}'
+      title: "Ordre des produits pour la commande: %{name}, clôturée le %{date}"
     order_by_groups:
       filename: Commande %{name}-%{date} - Répartition par cellules
       sum: prix total
-      title: 'Répartition par cellules pour la commande: %{name}, clôturée le %{date}'
+      title: "Répartition par cellules pour la commande: %{name}, clôturée le %{date}"
     order_fax:
       filename: Commande %{name}-%{date} - Fax
       rows:
@@ -493,53 +867,82 @@ fr:
         - Nom du produit
         - Prix unitaire
         - Prix
+      total: Total
     order_matrix:
       filename: Commande %{name}-%{date} - Tableau de répartition
       heading: Liste des produits (%{count})
-      title: 'Tableau de répartition pour la commande: %{name}; clôturée le %{date}'
+      title: "Tableau de répartition pour la commande: %{name}; clôturée le %{date}"
   errors:
     general: Un problème a été rencontré.
     general_again: Une erreur s'est produite. Merci de réessayer.
-    general_msg: 'Une erreur s''est produite: %{msg}'
+    general_msg: "Une erreur s'est produite: %{msg}"
+    internal_server_error:
+      text1: Une erreur inattendue s'est produite. Désolé !
+      text2: Nous avons été prévenus. Si le problème persiste, merci de nous le signaler.
+      title: Erreur interne du serveur
+    not_found:
+      text: Cette page n'existe apparemment pas, désolé !
+      title: Page introuvable
+    step_error: Saisis un nombre >=%{min} qui soit un multiple de %{granularity}.
+  feedback:
+    create:
+      notice: Ton message a bien été envoyé. Merci beaucoup !
+    new:
+      first_paragraph: Tu as trouvé un bug ? Une suggestion ? Une idée ? Une critique ? Tous les retours sont les bienvenus.
+      second_paragraph: Attention, l'équipe Foodsoft ne s'occupe que de la maintenance du logiciel. Pour toute question sur l'organisation de ta boufcoop, adresse-toi plutôt à la personne de contact concernée.
+      send: Envoyer
+      title: Donner ton avis
   finance:
     balancing:
       close:
-        alert: 'Une erreur s''est produite lors du décompte: %{message}'
+        alert: "Une erreur s'est produite lors du décompte: %{message}"
         notice: La commande a été décomptée avec succès, et les comptes des membres ont été mis à jour.
+      close_all_direct_with_invoice:
+        notice: "%{count} commandes ont été décomptées."
       close_direct:
-        alert: 'Impossible de clôturer cette commande: %{message}'
+        alert: "Impossible de décompter cette commande: %{message}"
         notice: La commande a été clôturée avec succès.
       confirm:
         clear: Terminer
         first_paragraph: "Lorsque la commande sera clôturée, les comptes seront mis à jour en conséquence.\n<br/>\nLes décomptes pour cette commande s'élèveront comme suit: "
+        create_financial_link: Créer un lien financier commun pour les nouvelles transactions.
+        create_foodcoop_transaction: Créer une transaction de la boufcoop avec la somme inversée (%{sum}).
         or_cancel: ou retourner au décompte
         title: Décompter la commande
+      edit_note:
+        title: Modifier la note de la commande
       edit_results_by_articles:
         add_article: Ajouter un produit
         amount: Quantité
+        edit_transport: Modifier les frais de transport
         gross: Brut
+        net: Net
+        not_ordered: Les articles suivants n'ont pas été commandés
+      edit_transport:
+        title: Répartir les frais de transport
       group_order_articles:
         add_group: Ajouter une cellule
         total: Prix total
         total_fc: Prix total (pour la boufcoop)
         units: Nombre d'unités
       index:
+        close_all_direct_with_invoice: Décompter toutes les commandes avec facture
         title: Commandes clôturées
       invoice:
         edit: Modifier la facture
-        invoice_amount: 'Montant de la facture:'
-        invoice_date: 'Date de la facture:'
-        invoice_number: 'Numéro de la facture:'
+        invoice_amount: "Montant de la facture:"
+        invoice_date: "Date de la facture:"
+        invoice_number: "Numéro de la facture:"
         minus_refund_calculated: "Prix de la consigne:"
         new: Saisir une nouvelle facture
-        new_body: 'Ajouter une facture pour cette commande'
+        new_body: "Ajouter une facture pour cette commande"
         plus_refund_credited: "Remboursement de la consigne"
-        refund_adjusted_amount: 'Montant recalculé en excluant les consignes'
+        refund_adjusted_amount: "Montant recalculé en excluant les consignes"
       new:
         alert: Attention, cette commande a déjà été décomptée
         articles_overview: Aperçu des produits
         close_direct: Ne pas décompter
-        close_direct_confirm: Vous êtes sur le point de valider le décompte sans débiter les comptes des membres. Ne le faites que si vous avez déjà débité les comptes  manuellement, ou si vous savez vraiment ce que vous faites.
+        close_direct_confirm: Tu es sur le point de valider le décompte sans débiter les comptes des membres. Ne le fais que si tu as déjà débité les comptes manuellement, ou si tu sais vraiment ce que tu fais.
         comment_on_transaction: Ici, tu peux faire part de tes commentaires concernant le décompte de la facture
         comments: Commentaire
         confirm_order: Terminer la commande
@@ -565,47 +968,131 @@ fr:
       summary:
         changed: Les données ont été modifiées!
         duration: von %{starts} bis %{ends}
-        fc_amount: 'Montant boufcoop:'
+        fc_amount: "Montant boufcoop:"
         fc_profit: Gain de la boufcoop
-        gross_amount: 'Montant TTC:'
-        groups_amount: 'Montant payés par les cellules:'
-        net_amount: 'Montant HT:'
+        gross_amount: "Montant TTC:"
+        groups_amount: "Montant payés par les cellules:"
+        net_amount: "Montant HT:"
         reload: Actualiser le résumé
-        with_extra_charge: 'avec supplément:'
-        without_extra_charge: 'sans supplément:'
+        with_extra_charge: "avec majoration:"
+        without_extra_charge: "sans majoration:"
     base:
       report_form:
         submit: Créer
         title: Créer un rapport
+    bank_accounts:
+      assign_unlinked_transactions:
+        notice: "%{count} transactions ont été attribuées."
+      import:
+        notice: "%{count} nouvelles transactions ont été importées."
+        no_import_method: Aucune méthode d'importation n'est configurée pour ce compte bancaire.
+        submit: Importer
+        title: Importer des transactions bancaires pour %{name}
+      index:
+        title: Comptes bancaires
+    bank_gateways:
+      callback:
+        error:
+          expired: Ce lien de paiement a expiré.
+          invalid: Ce lien de paiement n'est pas valide.
+          unknown: Ce lien de paiement est inconnu.
+          used: Ce lien de paiement a déjà été utilisé.
+        notice: "%{count} nouvelles transactions ont été importées."
+    bank_transactions:
+      index:
+        assign_unlinked_transactions: Attribuer les transactions
+        import_transactions: Importer
+        import_transactions_reconfigured: Reconfigurer et importer
+        title: Transactions bancaires de %{name} (%{balance})
+      show:
+        add_financial_link: Ajouter un lien financier
+        belongs_to_supplier: appartient au-à la fournisseur-e
+        belongs_to_user: appartient au membre
+        in_ordergroup: dans la cellule
+      transactions:
+        add_financial_link: Ajouter un lien
     create:
       notice: La facture a bien été définie.
+    financial_links:
+      add_bank_transaction:
+        notice: La transaction bancaire a été ajoutée au lien.
+      add_financial_transaction:
+        notice: La transaction financière a été ajoutée au lien.
+      add_invoice:
+        notice: La facture a été ajoutée au lien.
+      create:
+        notice: Un nouveau lien financier a été créé.
+      create_financial_transaction:
+        notice: La transaction financière a été ajoutée.
+      index_bank_transaction:
+        title: Ajouter une transaction bancaire
+      index_financial_transaction:
+        title: Ajouter une transaction financière
+      index_invoice:
+        title: Ajouter une facture
+      new_financial_transaction:
+        title: Ajouter une transaction financière
+      remove_bank_transaction:
+        notice: La transaction bancaire a été retirée du lien.
+      remove_financial_transaction:
+        notice: La transaction financière a été retirée du lien.
+      remove_invoice:
+        notice: La facture a été retirée du lien.
+      show:
+        add_bank_transaction: Ajouter une transaction bancaire
+        add_financial_transaction: Ajouter une transaction financière
+        add_invoice: Ajouter une facture
+        amount: Montant
+        date: Date
+        description: Description
+        new_financial_transaction: Nouvelle transaction financière
+        title: Lien financier %{number}
+        type: Type
+        remove_from_link: Retirer du lien
+        remove_from_link_confirm: La transaction ne sera pas supprimée, mais seulement retirée du lien financier. Veux-tu continuer ?
+      incomplete:
+        title: Liens financiers incomplets
     financial_transactions:
       controller:
         create:
           notice: La transaction a été sauvegardée.
         create_collection:
-          alert: 'Une erreur s''est produite: %{error}'
+          alert: "Une erreur s'est produite: %{error}"
           error_note_required: Le commentaire ne peut pas être laissé vide.
           notice: Les transactions ont été sauvegardées.
+        destroy:
+          notice: La transaction a été supprimée.
       index:
-        balance: 'Solde: %{balance}'
+        balance: "Solde: %{balance}"
         last_updated_at: "(dernière mise à jour il y a %{when})"
         new_transaction: Ajouter une nouvelle transaction
         title: Relevé de compte pour %{name}
+        title_foodcoop: Relevé de compte de la boufcoop
       index_collection:
         show_groups: Gérer les comptes
         title: Transactions financières
       new:
         paragraph: Cet espace permet de rajouter ou d'enlever du crédit à la cellule <b>%{name}</b>.
+        paragraph_foodcoop: Ici, tu peux créditer ou débiter le compte de la <b>boufcoop</b>.
         title: Nouvelle transaction
       new_collection:
+        add_all_ordergroups: Ajouter toutes les cellules
+        add_all_ordergroups_custom_field: Ajouter toutes les cellules avec %{label}
+        create_financial_link: Créer un lien financier commun pour les nouvelles transactions.
+        create_foodcoop_transaction: Créer une transaction avec la somme inversée pour la boufcoop (en cas de "comptabilité en partie double")
         new_ordergroup: Créer d'autres cellules
         save: Sauvegarder les transactions
+        set_balance: Mettre le solde de la cellule au montant saisi.
         sidebar: "Cet espace permet de mettre à jour plusieurs comptes simultanément, \npar exemple pour saisir les versements des cellules sur leurs comptes à partir d'un relevé."
         title: Mettre à jour plusieurs comptes
       ordergroup:
         remove: Supprimer
         remove_group: Supprimer cette cellule
+      transactions:
+        confirm_revert: Veux-tu vraiment annuler %{name} ? Une transaction du montant inverse sera ajoutée et masquée avec la transaction d'origine. Les transactions masquées ne sont visibles qu'avec l'option 'Afficher les transactions masquées', et pas du tout pour les membres ordinaires.
+        revert_title: Annuler la transaction, ce qui la masquera pour les membres ordinaires.
+      transactions_search:
+        show_hidden: Afficher les transactions masquées
     index:
       amount_fc: Montant(boufcoop)
       create_report: Créer un rapport
@@ -617,23 +1104,40 @@ fr:
       title: Espace trésorerie
       unpaid_invoices: Factures à régler
     invoices:
+      controller:
+        pay:
+          multiple_bank_gateways: Les factures sélectionnées relèvent de plusieurs passerelles bancaires, merci de les payer séparément.
+          no_gateway_for_invoices: Aucune des factures sélectionnées ne peut être payée via une passerelle bancaire.
+          no_invoices: Sélectionne au moins une facture.
+          payment_pending: Un paiement pour les factures sélectionnées est déjà en route vers la banque.
       edit:
         title: Modifier cette facture
+      form:
+        attachment_hint: Seuls les fichiers JPEG, PNG et PDF sont autorisés.
       index:
         action_new: Ajouter une facture
+        show_unpaid: Afficher les factures impayées
         title: Factures
       new:
         title: Ajouter une facture
       show:
         title: Facture %{number}
+      unpaid:
+        invoices_sum: Somme totale
+        invoices_text: Référence de paiement
+        pay: Payer les factures sélectionnées
+        title: Factures impayées
     ordergroups:
       index:
+        new_financial_link: Nouveau lien financier
         new_transaction: Saisir une nouvelle transaction
         show_all: Toutes transactions
+        show_foodcoop: Transactions de la boufcoop
         title: Crédits des cellules
       ordergroups:
         account_statement: Relevé de compte
         new_transaction: Nouvelle transaction
+        total: Total
     update:
       notice: La facture a été mise à jour.
   foodcoop:
@@ -643,12 +1147,14 @@ fr:
         only_active: Seulement les cellules en activité
         only_active_desc: "(ayant commandé au moins une fois au cours des 3 derniers mois)"
         title: Cellules
+      ordergroups:
+        break: "%{start} - %{end}"
     users:
       index:
-        body: "<p>Cette page sert à envoyer des messages aux autres membres de la coop. Si tu veux que tes coordonnées soient visibles par les autres, il faut le spécifier dans tes %{profile_link}. </p>"
+        body: <p>Cette page sert à envoyer des messages aux autres membres de la boufcoop. Si tu veux que tes coordonnées soient visibles par les autres, il faut le spécifier dans ton %{profile_link}. </p>
         ph_name: Nom ...
         ph_ordergroup: Cellule ...
-        profile_link: préférences
+        profile_link: profil
         title: Membres
     workgroups:
       edit:
@@ -661,10 +1167,24 @@ fr:
       workgroup:
         edit: Modifier la cellule
         show_tasks: Afficher tous les boulots
+  foodsoft_file:
+    invalid_unit: "\"%{unit}\" n'est pas une unité valide (article %{article})"
   group_order_articles:
     form:
       amount_change_for: Modification de la quantité de %{article}
-      result_hint: 'Unité: %{unit}'
+      result_hint: "Unité: %{unit}"
+  self_service:
+    index:
+      title: Libre-service
+      transactions: Transactions
+      pickup: Retrait
+    pickup:
+      availability: Disponibilité
+      fetched: Retiré
+    transactions:
+      date: Date
+      amount: Montant
+      transaction_text: Texte de la transaction
   group_orders:
     archive:
       desc: Accéder à toutes les %{link}.
@@ -679,7 +1199,7 @@ fr:
     errors:
       closed: La commande est déjà clôturée.
       no_member: Tu n'es encore membre d'aucune cellule.
-      notfound: ' Mauvaise adresse, ce n''est pas ta commande.'
+      notfound: " Mauvaise adresse, ce n'est pas ta commande."
     form:
       action_save: Enregistrer ta commande
       account_statement: Relevé de compte
@@ -692,8 +1212,10 @@ fr:
       total_sum_amount: Montant total
       total_tolerance: Tolérance totale
       units: Lots
-      units_full: Lots complet
+      units_full: Lots complets
       units_total: Unités déjà commandées
+      hide_article_info: Continuer
+      new_available_funds: Nouveau crédit disponible
     index:
       closed_orders:
         more: suite...
@@ -707,7 +1229,7 @@ fr:
         title: Crédit
       title: Aperçu des commandes
     messages:
-      not_enough_apples: "Il faut que ta cellule ait au moins %{stop_ordering_under} glands pour pouvoir commander,\nalors que vous n'en avez que %{apples} pour le moment."
+      not_enough_apples: "Il faut que ta cellule ait au moins %{stop_ordering_under} glands pour pouvoir commander,\nalors qu'elle n'en a que %{apples} pour le moment."
     order:
       title: Article
     show:
@@ -747,6 +1269,7 @@ fr:
       role_finance: Finances
       role_invoices: Facture
       role_orders: Commande
+      role_pickups: Jours de retrait
       role_suppliers: Fournisseur-e
       show_google_maps: Afficher la position sur Google maps
       sort_by: Trier par %{text}
@@ -763,11 +1286,17 @@ fr:
         create: Envoyer une invitation
     tasks:
       required_users: "Il manque encore %{count} camarades!"
+      task_title: "%{name} (%{duration}h)"
+    unit_conversion_fields:
+      title: Convertir les unités
+      disabled_title: L'unité ne peut pas être convertie
+      cancel: Annuler
+      apply: Appliquer
   home:
     apple_bar:
       desc: "Ce système de glands sert à comparer la durée du travail collectif auquel ta cellule a contribué (rapportée à la quantité commandée) avec\nla moyenne du travail effectué par toutes les cellules.\nActuellement, cette moyenne est d'une heure de boulot pour %{amount} commandés."
       more_info: Plus d'informations
-      points: 'Nombre de glands: %{points}'
+      points: "Nombre de glands: %{points}"
       warning: "Attention, si ta cellule a moins de %{threshold} glands, tu ne pourras plus commander!\n(ce seuil est fixé par la coop)"
     changes_saved: Les modifications ont été sauvegardées.
     index:
@@ -787,7 +1316,7 @@ fr:
       tasks_open:
         title: Boulots disponibles
         view_all: Afficher tous les boulots
-      title: Page d'accueil
+      title: Tableau de bord
       your_tasks: Voilà le boulot que tu as accepté en ce moment
     no_ordergroups: Tu ne fais encore partie d'aucune cellule
     ordergroup:
@@ -805,7 +1334,16 @@ fr:
       title: Ton profil
       user:
         since: "(Membre depuis %{when})"
+        title: "%{user}"
+    reference_calculator:
+      transaction_types_headline: Motif
+      placeholder: Saisis d'abord dans chaque champ les montants que tu veux virer, pour voir la référence de paiement à utiliser pour cette transaction.
+      text0: Merci de virer
+      text1: avec la référence de paiement
+      text2: sur le compte bancaire
+      title: Calculateur de référence de paiement
     start_nav:
+      admin: Administration
       finances:
         accounts: Gérer les comptes
         settle: Décompter des commandes
@@ -829,10 +1367,11 @@ fr:
     errors:
       already_member: est déjà membre de la Boufcoop.
     modal_form:
+      body: <p>Ici, tu peux inviter une personne qui ne fait pas partie de la boufcoop à rejoindre ta cellule <b>%{group}</b>. Une fois l'invitation acceptée, cette personne pourra ajouter des articles à ta commande (et en retirer).</p> <p>C'est un bon moyen de faire découvrir la boufcoop à quelqu'un, ou de commander à plusieurs au sein d'un même foyer.</p>
       title: Engrainer une personne
     new:
       action: Engrainer!
-      body: "<p>Sur cette page, tu peux engrainer une personne qui ne fait pas encore partie de la Boufcoop à rejoindre la cellule <b>%{group}</b>"
+      body: <p>Sur cette page, tu peux engrainer une personne qui ne fait pas encore partie de la boufcoop à rejoindre la cellule <b>%{group}</b>.</p>
     success: La_le membre a été engrainéE avec succès!
   js:
     ordering:
@@ -841,23 +1380,28 @@ fr:
       file_size_alert: Le fichier joint est trop volumineux ! La taille maximale est de 512Mb
   layouts:
     email:
-      footer_3_homepage: 'Boufcoop: %{url}'
-      footer_4_help: 'Aide: %{url}'
-      help: 'Aide'
+      footer_1_separator: "--"
+      footer_2_foodsoft: "Foodsoft: %{url}"
+      footer_3_homepage: "Boufcoop: %{url}"
+      footer_4_help: "Aide: %{url}"
+      help: "Aide"
+    foodsoft: Foodsoft
     footer:
       revision: révision %{revision}
     header:
+      demo_mode: Mode démo !
       help: Aide
       logout: Déconnexion
       ordergroup: Ta cellule
       profile: Ton profil
+      reference_calculator: Calculateur de référence de paiement
     logo: "coop"
   lib:
     render_pdf:
       page: page %{number} de %{count}
   login:
     accept_invitation:
-      body: "<p>Tu viens d'être invité à rejoindre la cellule \"<b>%{group}</b>\" de la coopérative d'approvisionnement (bouffe-coop) %{foodcoop} ! </p>\n<p>Remplis ce formulaire si tu es d'accord pour être de la partie.</p>\n<p>Ces données ne seront en aucun cas publiées, ou transmises à quiconque d'extérieur à la coop.\nPour des raisons techniques, les membres de la coop qui s'occupent du site internet ont accès aux données,\nmais en ce qui concerne les autres membres de la coop, tu pourras choisir quelles données leurs sont visibles."
+      body: "<p>Tu viens d'être invité à rejoindre la cellule \"<b>%{group}</b>\" de la coopérative d'approvisionnement (bouffe-coop) %{foodcoop} ! </p>\n<p>Remplis ce formulaire si tu es d'accord pour être de la partie.</p>\n<p>Ces données ne seront en aucun cas publiées, ou transmises à quiconque d'extérieur à la coop.\nPour des raisons techniques, les membres de la coop qui s'occupent du site internet ont accès aux données,\nmais en ce qui concerne les autres membres de la coop, tu pourras choisir quelles données leurs sont visibles.</p>"
       submit: Créer un compte Foodsoft
       title: Invitation chez les %{name}
     controller:
@@ -879,8 +1423,10 @@ fr:
       submit: Sauvegarder le nouveau mot de passe
       title: Nouveau mot de passe
   mailer:
+    dateformat: "%d %b"
+    from_via_foodsoft: "%{name} via Foodsoft"
     invite:
-      subject: Invitation à participer à une Bouffecoop
+      subject: Invitation à participer à une boufcoop
       text: |
         Salut!
         %{user} <%{mail}> vient de t'engrainer à rejoindre la cellule "%{group}".
@@ -891,11 +1437,18 @@ fr:
       text: |
         CherEs %{group},
 
-        Votre compte sur la bouffecoop est passé au rouge le %{when}, et son solde actuel est %{balance}.
+        Votre compte est passé au rouge le %{when} à cause d'une transaction, et son solde actuel est %{balance}.
         %{amount} ont été prélevés par %{user} en règlement de "%{note}".
         Il faudrait penser rapidement à remettre du crédit!
 
         Message automatisé de %{foodcoop}
+    failure_in_unattended_bank_import:
+      subject: L'importation de la passerelle bancaire "%{bankgateway}" a échoué !
+      text: |
+        Salut %{user},
+
+        ton compte est celui de l'importation automatique de la passerelle bancaire "%{bankgateway}",
+        et cette importation a échoué.
     not_enough_users_assigned:
       subject: 'Il y a encore besoin de monde pour "%{task}"'
       text: |
@@ -907,11 +1460,13 @@ fr:
 
         Pour voir ton agenda complet: %{user_tasks_url}
     order_result:
-      subject: 'Commande close: %{name}'
+      subject: "Commande close: %{name}"
       text0: |
         CherEs %{ordergroup},
 
         La commande pour "%{order}" a été finalisée le %{when} par %{user}.
+      text1: |
+        Elle pourra probablement être retirée le %{pickup}.
       text2: |
         Voilà la liste des produits qui ont été commandés pour vous:
       text3: |-
@@ -919,6 +1474,30 @@ fr:
         Afficher sur le site: %{order_url}
 
         Message envoyé automatiquement par %{foodcoop}
+    order_received:
+      subject: "Livraison de la commande enregistrée: %{name}"
+      text0: |
+        CherEs %{ordergroup},
+
+        la commande "%{order}" a été livrée.
+      abundant_articles: Livré en trop grande quantité
+      scarce_articles: Livré en trop petite quantité
+      article_details: |
+        o %{name}:
+        -- Commandé: %{ordered} x %{unit}
+        -- Livré: %{received} x %{unit}
+    order_result_supplier:
+      subject: Nouvelle commande pour %{name}
+      text: |
+        Bonjour,
+
+        la coopérative %{foodcoop} souhaite passer une commande.
+
+        Vous trouverez en pièces jointes un PDF et un tableau.
+
+        Cordialement,
+        %{user}
+        %{foodcoop}
     reset_password:
       subject: Nouveau mot de passe pour %{username}
       text: |
@@ -931,7 +1510,7 @@ fr:
 
         Message automatiquement envoyé par Foodsoft.
     upcoming_tasks:
-      nextweek: 'Agenda de la semaine prochaine:'
+      nextweek: "Agenda de la semaine prochaine:"
       subject: Tu as du boulot!
       text0: |
         CherE %{user},
@@ -941,29 +1520,55 @@ fr:
         Ton agenda: %{user_tasks_url}
 
         Ceci est un rappel automatisé envoyé par %{foodcoop}.
+    welcome:
+      subject: Bienvenue dans la boufcoop
+      text0: |
+        CherE %{user},
+
+        un nouveau compte Foodsoft a été créé pour toi.
+      text1: |
+        Pour choisir un nouveau mot de passe, va sur la page suivante: %{link}
+        Ce lien n'est valide que pour une seule utilisation et expirera le %{expires}.
+        Tu peux toujours utiliser "Mot de passe oublié?" pour obtenir un nouveau lien.
+
+
+        Message automatisé de %{foodcoop}
   messages_mailer:
     foodsoft_message:
       footer: |
         Répondre: %{reply_url}
         Afficher ce message dans ton navigateur: %{msg_url}
         Préférences des messages: %{profile_url}
+      footer_group: |
+        Envoyé au groupe: %{group}
   model:
     delivery:
       each_stock_article_must_be_unique: Chaque article du cellier ne peut apparaître qu'une seule fois dans la commande.
+    financial_transaction:
+      foodcoop_name: Boufcoop
+    financial_transaction_type:
+      no_delete_last: Il doit exister au moins un type de transaction financière.
     group_order:
       stock_ordergroup_name: Cellier (%{user})
+    invoice:
+      invalid_mime: a un type MIME invalide (%{mime})
     membership:
-      no_admin_delete: 'Pas moyen de quitter le navire: tu es le ou la dernièrE administratrice à bord!'
+      no_admin_delete: "Pas moyen de quitter le navire: tu es le ou la dernièrE administratrice à bord!"
     order_article:
       error_price: doit être saisi et avoir un prix à jour
     user:
       invalid_mime: a un type MIME invalide (%{mime})
       no_ordergroup: aucune cellule
+    group_order_article:
+      order_closed: La commande est clôturée et ne peut pas être modifiée
   navigation:
     admin:
+      config: Configuration
       finance: Trésorerie
       home: Aperçu
+      mail_delivery_status: Problèmes d'email
       ordergroups: Cellules
+      title: Administration
       users: Membres
       workgroups: Équipes
     articles:
@@ -971,10 +1576,12 @@ fr:
       stock: Gestion du cellier
       suppliers: Annuaire
       title: Produits
+      article_units: Unités d'articles
     dashboard: Tableau de bord
     finances:
       accounts: Crédits des cellules
-      balancing: Décompte des commandes
+      balancing: Décompter les commandes
+      bank_accounts: Comptes bancaires
       home: Aperçu
       invoices: Factures
       title: Trésorerie
@@ -985,6 +1592,8 @@ fr:
       archive: Historique des commandes
       manage: Gestion des commandes
       ordering: Passer une commande
+      self_service: Libre-service
+      pickups: Jours de retrait
       title: Commandes
     tasks: Agenda
     workgroups: Équipes
@@ -1000,7 +1609,7 @@ fr:
       title: Ajouter le produit à une commande
   ordergroups:
     edit:
-      title: Modifier les cellules
+      title: Modifier la cellule
     index:
       title: Cellule
     model:
@@ -1008,18 +1617,22 @@ fr:
       invalid_balance: n'est pas un nombre valide
   orders:
     articles:
-      article_count: 'Produits commandés:'
+      article_count: "Produits commandés:"
       prices: Prix TTC/HT
-      prices_sum: 'Totaux (des prix TTC/HT):'
-      units_full: Lots complet
+      prices_sum: "Totaux (des prix TTC/HT):"
+      units_full: Lots complets
       units_ordered: Unités commandées
+      ordered_by_members: Commandé par les membres
     create:
       notice: La commande a bien été définie.
     edit:
-      title: 'Modifier la commande: %{name}'
+      title: "Modifier la commande: %{name}"
     edit_amount:
       field_locked_title: La répartition de cet article entre les cellules a été modifiée manuellement, et ce champ a été verrouillé pour éviter tout nouveau changement intempestif. Si tu veux tout de même effectuer un changement, cliques d'abord sur "Déverouiller".
       field_unlocked_title: La répartition de cet article entre les cellules a été modifiée manuellement. Toute nouvelle modification entrainera une perte de la valeur enregistrée actuellement.
+    edit_amounts:
+      no_articles_available: Aucun article à ajouter.
+      set_all_to_zero: Tout mettre à zéro
     fax:
       amount: Quantité
       articles: Produits
@@ -1027,6 +1640,7 @@ fr:
       heading: Commande pour %{name}
       name: Nom
       number: Numéro
+      unit: Unité
       to_address: Adresse du destinataire
     finish:
       notice: La commande a été clôturée.
@@ -1034,7 +1648,8 @@ fr:
       ignore_warnings: Ignorer les avertissements
       prices: Prix (HT/coop)
       select_all: Tout sélectionner
-      stockit: En stoc
+      stockit: Disponible
+      title: Article
     index:
       action_end: Clôturer
       action_receive: Réceptionner
@@ -1047,52 +1662,62 @@ fr:
       orders_settled: Décomptée
       title: Gestion des commandes
     model:
-      close_direct_message: Ordre décomptée sans charger les comptes des membres.
+      close_direct_message: La commande a été décomptée sans débiter les comptes des membres.
+      error_boxfill_before_ends: doit être postérieure à la date de remplissage des caisses (ou rester vide)
       error_closed: Cette commande a déjà été décomptée
       error_nosel: Au minimum un article doit être sélectionné.
+      error_starts_before_boxfill: doit être postérieure à la date de début (ou rester vide)
       error_starts_before_ends: doit être postérieur à la date de début de la commande (ou bien être laissé vierge)
-      notice_close: 'Commande: %{name}, jusqu''au %{ends}'
+      notice_close: "Commande: %{name}, jusqu'au %{ends}"
       stock: Cellier
-      warning_ordered: 'Attention: les produits en rouge ont déjà été commandés par des membres. Les décocher ici entrainera leur suppression et les demandes ne pourront donc pas être satisfaites.'
-      warning_ordered_stock: 'Attention: les produits en rouge ont déjà été demandés par des membres. Les décocher ici entrainera leur suppression et les demandes ne pourront donc pas être satisfaites.'
+      warning_ordered: "Attention: les produits en rouge ont déjà été commandés par des membres. Les décocher ici entrainera leur suppression et les demandes ne pourront donc pas être satisfaites."
+      warning_ordered_stock: "Attention: les produits en rouge ont déjà été demandés par des membres. Les décocher ici entrainera leur suppression et les demandes ne pourront donc pas être satisfaites."
+      error_invalid: La commande contient des erreurs.
     new:
       title: Définir une nouvelle commande
     receive:
       add_article: Ajouter un article
       consider_member_tolerance: prendre en compte la tolérance
-      notice: 'Commande recue: %{msg}'
+      notice: "Commande recue: %{msg}"
       notice_none: Aucun nouvel article à réceptionner
+      paragraph: Si les quantités commandée et reçue sont identiques, les champs correspondants peuvent rester vides. Il est toutefois conseillé de remplir tous les champs, car cela permet de vérifier facilement que tous les articles ont été contrôlés.
       rest_to_stock: stock restant
       submit: Réceptionner la commande
-      surplus_options: 'Options de répartition:'
+      surplus_options: "Options de répartition:"
       title: Réception de la commande %{order}
+    send_to_supplier:
+      notice: La commande a été envoyée au-à la fournisseur-e.
     show:
       action_end: Clôturer!
-      amounts: 'Total net/brut:'
+      amounts: "Total net/brut:"
       articles: Aperçu des produits
-      articles_ordered: 'Produits commandés:'
+      articles_ordered: "Produits commandés:"
       comments:
         title: Commentaire
       comments_link: Commenaire
       confirm_delete: Veux-tu vraiment supprimer la commande?
       confirm_end: |-
         Veux tu vraiment clôturer la commande %{order}? Pas d'annulation possible.
+      confirm_send_to_supplier: La commande a déjà été envoyée au-à la fournisseur-e le %{when}. Veux-tu vraiment la renvoyer ?
       create_invoice: Ajouter une facture
       description1_order: "Commande %{state} de %{supplier} créée par %{who},"
       description1_period:
+        pickup: et peut être retirée le %{pickup}
         starts: ouverte du %{starts}
         starts_ends: ouverte du %{starts} au %{ends}
       description2: "%{ordergroups} ont commandé %{article_count} articles, pour un montant total de %{net_sum} (net)/ %{gross_sum} (brut)"
-      group_orders: 'Commandes des cellules:'
+      group_orders: "Commandes des cellules:"
       search_placeholder:
         articles: Rechercher des articles...
         default: Rechercher des articles...
         groups: Rechercher des cellules...
       search_reset: Réinitialiser la recherche
+      send_to_supplier: Envoyer au-à la fournisseur-e
       show_invoice: Afficher la facture
       sort_article: Trié par article
       sort_group: Trié par cellules
-      title: 'Commande: %{name}'
+      stock_order: Commande pour le cellier
+      title: "Commande: %{name}"
       warn_not_closed: Attention, cette commande n'a pas encore été décomptée!
     state:
       closed: décomptée
@@ -1105,6 +1730,21 @@ fr:
       msg1: "%{count} articles (%{units} unités) ont été mis à jour"
       msg2: "%{count} (%{units}) après prise en compte des tolérances"
       msg4: "%{count} (%{units}) restants"
+      msg3: "%{count} (%{units}) vers le cellier"
+    add_article:
+      notice: L'article "%{name}" a été ajouté.
+  pickups:
+    document:
+      empty_selection: Il faut sélectionner au moins une commande.
+      filename: Retrait du %{date}
+      invalid_document: Type de document invalide
+      title: Retrait du %{date}
+    index:
+      article_pdf: PDF par articles
+      group_pdf: PDF par cellules
+      matrix_pdf: PDF de la matrice
+      title: Jours de retrait
+      without_pickup: Sans jour de retrait
   sessions:
     logged_in: Connecté!
     logged_out: Déconnecté!
@@ -1114,6 +1754,7 @@ fr:
       forgot_password: Mot de passe oublié?
       login: Te connecter
       nojs: Attention, les cookies et le javascript doivent être activés! Merci de désactiver %{link}.
+      noscript: NoScript
       title: Te connecter à Foodsoft
   shared:
     articles:
@@ -1121,9 +1762,27 @@ fr:
       ordered_desc: Nombre d'articles demandés par la cellule (quantité + tolérance)
       received: Reçu
       received_desc: Nombre d'articles qui seront octroyés à la cellule
+    article_fields_units:
+      custom_unit: Personnalisée
+      unit: Unité
+      unit_ratios: Contenu
+      add_ratio: Ajouter un contenu
+      warn_about_needless_custom_unit: Si possible, ne saisis pas d'unités personnalisées, mais choisis une unité dans la liste. (Les unités de la liste sont compatibles avec d'autres systèmes et peuvent être converties automatiquement dans d'autres unités.)
+      group_order_granularity_title: Paliers par lesquels les cellules peuvent commander cet article
+      minimum_order_quantity_title: Quantité minimale de cet article à commander au total
+    article_unit_ratio:
+      remove: Retirer le contenu
+      per: par
     articles_by:
       price: Prix total
       price_sum: Total
+      ordered_in_total: Commandé au total
+      received_in_total: Livré au total
+      received_negative_diff: Livré en trop petite quantité
+      received_positive_diff: Livré en trop grande quantité
+      fetched_negative_diff: Retiré moins que commandé
+      fetched_positive_diff: Retiré plus que commandé
+      corrections_details_header: Détail des corrections effectuées
     group:
       access: Accès à
       activated: activé
@@ -1143,6 +1802,7 @@ fr:
     order_download_button:
       article_pdf: Liste des articles en PDF
       download_file: Télécharger
+      fax_csv: CSV pour le fax
       fax_pdf: Fax au format PDF
       fax_txt: Fax au format texte
       group_pdf: Liste des cellules en PDF
@@ -1156,6 +1816,9 @@ fr:
       reject_task: Refuser ce boulot
       who: Qui le fait?
       who_hint: "(Combien manquent encore?)"
+    user_form_fields:
+      contact_address_hint: L'adresse de ta cellule. Si tu la modifies, elle change aussi pour les autres membres de la cellule.
+      messagegroups: Rejoindre ou quitter des groupes de messagerie
     workgroup_members:
       title: Membres des équipes
   simple_form:
@@ -1164,6 +1827,8 @@ fr:
     hints:
       article:
         unit: par exemple. kg ou 1l ou 500g
+      article_category:
+        description: liste, séparée par des virgules, des noms de catégories reconnus lors de l'importation/la synchronisation
       order_article:
         units_to_order: Attention, toute modification du nombre total d'unités réceptionées pour un article doit être répercuté manuellement sur les quantités attribuées à chaque cellule (pour cela, cliques sur le nom de l'article concerné). Si ce n'est pas fait, les cellules risquent d'être facturées pour des articles qu'elles n'ont jamais recus!
         update_global_price: Mettre à jour le prix pour les commandes futures
@@ -1173,7 +1838,9 @@ fr:
         edit_stock_article:
           price: "<ul><li>Modification du prix interdite. </li><li>Si nécessaire %{stock_article_copy_link}.</li></ul>"
       supplier:
-        min_order_quantity: Ce prix minimum sera affiché avec la liste de commande et permet de motiver les membres
+        min_order_quantity: Ce montant minimum sera affiché pendant la commande et permet de motiver les membres
+        remote_order_method: Comment la commande peut être envoyée automatiquement au-à la fournisseur-e.
+        remote_order_url: Une URL comme « ftp://user:password@example.org ».
       task:
         duration: Combien de temps dure le boulot, 1 à 3 heures
         required_users: De combien de personnes avons-nous besoin au total?
@@ -1183,6 +1850,7 @@ fr:
         notify:
           negative_balance: T'envoyer un avertissement si le compte de ta cellule vire au rouge.
           order_finished: T'envoyer un résumé de tes commandes après leur finalisation
+          order_received: M'informer des détails de la livraison (après réception de la commande).
           upcoming_tasks: T'envoyer un rappel de tes prochains boulots
         profile:
           email_is_public: Permettre aux autres membres de voir ton adresse email.
@@ -1190,10 +1858,11 @@ fr:
           name_is_public: Permettre aux autres membres de voir ton vrai nom.
           phone_is_public: Permettre aux autres membres de voir ton numéro de téléphone.
         settings_group:
+          messages: Messages
           privacy: Confidentialité
-        article:
-          supplier_id: Fournisseu-r-se
-    'no': 'Non'
+      article:
+        supplier_id: Fournisseur-e
+    "no": "Non"
     options:
       settings:
         profile:
@@ -1205,8 +1874,9 @@ fr:
             nl: Néerlandais
             tr: Turc
     required:
+      mark: "*"
       text: requis
-    'yes': 'Oui'
+    "yes": "Oui"
   stock_takings:
     create:
       notice: L'inventaire a été créé avec succès.
@@ -1219,19 +1889,24 @@ fr:
       amount: Quantité
       create: ajouter
       stock_articles: Articles du cellier
-      temp_inventory: l'inventaire courant
+      temp_inventory: le stock temporaire
       text_deviations: "Saisir ici les déviations constatées par rapport à %{inv_link}.\nEn cas de manque, utiliser un signe '-'."
       text_need_articles: Si certains articles n'apparaissent pas sur l'inventaire courant, il faut les y %{create_link} directement.
       title: Inventorier le cellier
     show:
       amount: Quantité
+      article: Article
       confirm_delete: Veux-tu vraiment annuler cet inventaire?
+      date: Date
+      note: Note
       overview: Aperçu de l'inventaire
       supplier: Fournisseur-e
       title: Afficher l'inventaire
       unit: Unité
     stock_takings:
       confirm_delete: T'es sûrE de ton coup?
+      date: Date
+      note: Note
     update:
       notice: Les données de l'inventaire ont été mises à jour.
   stockit:
@@ -1257,13 +1932,13 @@ fr:
       new_stock_taking: Inventorier le cellier
       order_online: Définir une commande à partir du cellier
       show_stock_takings: Historique des inventaires
-      stock_count: 'Nombre d''articles:'
-      stock_worth: 'Valeur actuelle du cellier:'
+      stock_count: "Nombre d'articles:"
+      stock_worth: "Valeur actuelle du cellier:"
       title: Cellier (%{article_count})
       toggle_unavailable: Afficher/cacher les articles actuellement indisponibles
       view_options: Préférences d'affichage
     new:
-      search_text: 'Rechercher des articles dans tous les catalogues:'
+      search_text: "Rechercher des articles dans tous les catalogues:"
       title: Ajouter un article au cellier
     show:
       change_quantity: Modification
@@ -1273,6 +1948,21 @@ fr:
       stock_changes: Afficher l'historique
     update:
       notice: Les données de l'article "%{name}" ont été mises à jour.
+  article_units:
+    index:
+      search: Rechercher une unité/un symbole
+      only_recommended: Seulement recommandées
+    rows:
+      request_translation: Il n'y a pas encore de traduction pour cette unité. Si tu penses qu'elle est d'usage courant, clique ici pour créer un nouveau ticket GitHub.
+    create_link:
+      add: Ajouter
+    destroy_link:
+      delete: Retirer
+      confirm: Veux-tu vraiment retirer cette unité d'article ? (Les articles existants qui l'utilisent ne seront pas modifiés, mais elle ne pourra plus être utilisée pour de nouveaux articles.)
+    create:
+      success: L'unité d'article %{name} a été ajoutée.
+    destroy:
+      success: L'unité d'article %{name} a été retirée.
   suppliers:
     create:
       notice: Fournisseur-e mis-e à jour
@@ -1281,7 +1971,6 @@ fr:
     edit:
       title: Modifier le-la fournisseur-e
     index:
-      action_import: Importer des données depuis l'annuaire mutualisé
       action_new: Ajouter un-e fournisseur-e
       articles: Articles (%{count})
       confirm_del: Attention, veux-tu vraiment supprimer le-la fournisseur-e %{name}?
@@ -1290,24 +1979,31 @@ fr:
       title: Fournisseur-e-s
     new:
       title: Ajouter un-e fournisseur-e
-    shared_supplier_note: Le-la fournisseur-e a été connecté à l'annuaire mutualisé.
-    shared_suppliers:
-      body: "<p>Les fournisseur-e-s de l'annuaire mutualisé sont affiché-e-s ici.</p>\n<p>Tu peux les ajouter à l'annuaire de ta coop en t'y abonnant ci-dessous.</p>\n<p>Tu seras alors redirigé vers la page d'ajout de fournisseur-e préremplie, et il te suffira de valider.</p>"
-      subscribe: s'abonner
-      subscribe_again: s'abonner à nouveau
-      supplier: Fournisseur-e
-      title: Listes externes
+    shared_supplier_methods:
+      all_available: Tous les articles (les nouveaux sont disponibles)
+      all_unavailable: Tous les articles (les nouveaux ne sont pas disponibles)
+      import: Choisir les articles à importer
+    shared_supplier_note: Le-la fournisseur-e est relié-e à une source de synchronisation.
     show:
       last_deliveries: Dernières livraisons
       last_orders: Dernières commande
       new_delivery: Approvisionner le cellier
       show_deliveries: Afficher tous les réapprovisionnements
+      share: Partager
+      remove_share: Ne plus partager
+      confirm_remove_share: Veux-tu vraiment cesser de partager les articles de ce-tte fournisseur-e ? (Si tu veux à nouveau les partager plus tard, il faudra envoyer le nouveau lien à toutes les personnes qui, selon toi, devraient y avoir accès.)
     update:
       notice: Les données du-de la fournisseur-e ont été mises à jour
     import_search_results:
       action_import: importer
       already_imported: déjà importé
       not_found: Aucun produit correspondant n'a été trouvé
+    remote_order_methods:
+      email: Email
+  supplier_shares:
+    share_link:
+      not_shared: Les articles de ce-tte fournisseur-e ne sont actuellement partagés avec personne.
+      share_link_copied_to_clipboard: Le lien de partage a été copié dans le presse-papiers.
   tasks:
     accept:
       notice: Tu as accepté ce boulot
@@ -1318,7 +2014,9 @@ fr:
     destroy:
       notice: Le boulot a été supprimé
     edit:
+      submit_periodic: Enregistrer le boulot récurrent
       title: Modifier les données du boulot
+      title_periodic: Modifier le boulot récurrent
       warning_periodic: "<strong>Avertissement:</strong>\nCe boulot fait partie d'une série de boulots <em>hebdomadaires</em>.\nSi les modifications sont enregistrées, il sera retiré de la série et converti en boulot ordinaire."
     error_not_found: Aucune équipe n'a été trouvée.
     form:
@@ -1340,6 +2038,7 @@ fr:
       new_task: Définir un nouveau boulot
       pages: Page
     new:
+      submit_periodic: Créer un boulot récurrent
       title: Définition d'un nouveau boulot
     repeated: Ce boulot a lieu toutes les semaines.
     set_done:
@@ -1348,7 +2047,10 @@ fr:
       accept_task: Te charger de ce boulot.
       confirm_delete_group: Veux-tu vraiment supprimer ce boulot hebdomadaire?
       confirm_delete_single: Es-tu sûr de vouloir supprimer ce boulot?
+      confirm_delete_single_from_group: Veux-tu vraiment supprimer ce boulot (et conserver les boulots récurrents associés) ?
       delete_group: Supprimer ce boulot
+      edit_group: Modifier la récurrence
+      hours: "%{count}h"
       mark_done: Marquer comme effectué
       reject_task: Refuser ce boulot
       title: Afficher la description du boulot
@@ -1365,18 +2067,33 @@ fr:
       title: Agenda de l'%{workgroup}
       title_all: Boulot prévu pour l'équipe
   ui:
+    actions: Actions
     back: Retour
     cancel: Annuler
     close: Fermer
     confirm_delete: Veux-tu vraiment supprimer %{name}?
+    confirm_restore: Veux-tu vraiment restaurer %{name} ?
+    copy: Copier
     delete: Supprimer
     download: Télécharger
     edit: Modifier
+    marks:
+      close: "&times;"
+      success: <i class="icon icon-ok"></i>
+    move: Déplacer
     or_cancel: ou annuler
     please_wait: Merci de patienter...
+    restore: Restaurer
     save: Sauvegarder
     search_placeholder: Rechercher ...
     show: Afficher
+  views:
+    pagination:
+      first: "&laquo;"
+      last: "&raquo;"
+      next: "&rsaquo;"
+      previous: "&lsaquo;"
+      truncate: ...
   workgroups:
     edit:
       title: Modifier l'équipe
@@ -1389,3 +2106,6 @@ fr:
   time:
     formats:
       foodsoft_datetime: "%d/%m/%Y %H:%M"
+  bank_account:
+    model:
+      invalid_balance: n'est pas un nombre valide

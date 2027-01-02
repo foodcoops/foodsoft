@@ -30,3 +30,22 @@ tr:
       title: Yazıcı görevleri
     show:
       title: Yazıcı görevi %{id}
+      requeue: Yeniden sıraya koy
+    jobs:
+      requeue: Yeniden sıraya koy
+  activerecord:
+    attributes:
+      printer_job:
+        created_by: Oluşturan
+        document: Belge
+        finished_at: Bitiş tarihi
+        finished_by: Bitiren
+        id: ID
+        last_update_at: Son güncelleme
+        last_update_state: Durum
+        order: Sipariş
+        pickup: Teslim alma
+      printer_job_update:
+        created_at: Zaman
+        message: Mesaj
+        state: Durum

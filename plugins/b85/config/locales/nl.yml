@@ -1,0 +1,14 @@
+nl:
+  suppliers:
+    remote_order_methods:
+      ftp_b85: FTP (BNN/B85)
+  orders:
+    model:
+      error_not_ftp_uploadable: De bestelmethode van de leverancier is “FTP”, maar de geselecteerde artikelen voldoen niet aan de eisen voor het bestelformaat (bestelnummer aanwezig en maximaal 13 tekens, omrekening voor de leverancierseenheid aanwezig, colligrootte en bestelhoeveelheid kleiner dan 10.000).
+  activerecord:
+    errors:
+      models:
+        supplier:
+          attributes:
+            remote_order_method:
+              no_open_orders: mag alleen gewijzigd worden als er geen lopende bestellingen zijn

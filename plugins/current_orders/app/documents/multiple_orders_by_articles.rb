@@ -33,7 +33,12 @@ class MultipleOrdersByArticles < OrderPdf
       next if rows.length == 0
 
       sum = order_article.group_orders_sum
-      rows.unshift I18n.t('documents.order_by_articles.rows').dup # table header
+      rows.unshift [ # table header
+        GroupOrder.human_attribute_name(:ordergroup),
+        I18n.t('shared.articles.ordered'),
+        I18n.t('shared.articles.received'),
+        I18n.t('shared.articles_by.price_sum')
+      ]
 
       rows << [I18n.t('documents.order_by_groups.sum'),
                order_article.tolerance > 0 ? "#{order_article.quantity} + #{order_article.tolerance}" : order_article.quantity,

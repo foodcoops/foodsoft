@@ -1,0 +1,15 @@
+nl:
+  services:
+    dropdown:
+      my_services: mijn diensten
+  config:
+    hints:
+      use_services: de moderne services-aanpassing gebruiken
+    keys:
+      use_services: Services gebruiken
+  navigation:
+    planned_tasks:
+      title: Diensten
+      all: Alle diensten
+    admin:
+      tasks: Diensten

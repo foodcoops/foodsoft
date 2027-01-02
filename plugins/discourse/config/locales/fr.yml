@@ -1,1 +1,11 @@
 fr:
+  discourse:
+    callback:
+      invalid_nonce: Nonce invalide
+      invalid_signature: Signature invalide
+      logged_in: Connexion réussie !
+    redirect:
+      invalid_url: Redirection non autorisée
+    sso:
+      invalid_signature: Signature invalide
+      nonce_missing: Nonce manquant

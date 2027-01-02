@@ -1,0 +1,69 @@
+es:
+  activerecord:
+    attributes:
+      poll:
+        choices: Opciones
+        created_at: Creada el
+        created_by: Creada por
+        description: Descripción
+        ends: Termina el
+        name: Nombre
+        max_points: Puntos máximos
+        min_points: Puntos mínimos
+        multi_select_count: Número máximo
+        one_vote_per_ordergroup: Solo un voto por grupo de pedido
+        starts: Empieza el
+        voting_method: Método de votación
+        voting_methods:
+          event: Fecha
+          single_select: Selección única
+          multi_select: Selección múltiple
+          points: Puntos
+          resistance_points: Puntos de resistencia
+      poll_vote:
+        name: Nombre
+        note: Nota
+        updated_at: Última actualización
+    models:
+      poll: Encuesta
+  config:
+    hints:
+      use_polls: Activar encuestas sencillas.
+    keys:
+      use_polls: Activar encuestas
+  navigation:
+    polls: Encuestas
+  polls:
+    choice:
+      remove: Borrar
+      remove_choice: Borrar opción
+    create:
+      error: "No se ha podido crear la encuesta: %{error}"
+      notice: Se ha creado la encuesta
+    edit:
+      title: Editar encuesta
+    form:
+      already_voted: Las opciones ya no se pueden cambiar porque ya ha habido votos.
+      new_choice: Opción adicional
+      required_ordergroup_custom_field: "'%{label}' del grupo de pedido no puede estar vacío"
+      required_user_custom_field: "'%{label}' del usuario no puede estar vacío"
+    destroy:
+      error: "No se ha podido borrar la encuesta: %{error}"
+      no_right: No tienes permisos suficientes para borrar esta encuesta
+      notice: Se ha borrado la encuesta
+    index:
+      new_poll: Nueva encuesta
+      title: Encuestas
+    new:
+      title: Nueva encuesta
+    polls:
+      vote: Votar
+    show:
+      vote: Votar
+      confirm: ¿Realmente quieres borrar esta encuesta?
+    update:
+      error: "No se ha podido actualizar la encuesta: %{error}"
+      notice: Se ha actualizado la encuesta
+    vote:
+      submit: Votar
+      no_right: No puedes participar en esta encuesta

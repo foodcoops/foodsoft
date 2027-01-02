@@ -6,3 +6,6 @@ tr:
       logged_in: Giriş yapıldı!
     redirect:
       invalid_url: Yönlendirmeye izin verilmedi
+    sso:
+      invalid_signature: Geçersiz imza
+      nonce_missing: Nonce eksik

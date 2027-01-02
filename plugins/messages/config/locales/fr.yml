@@ -3,16 +3,28 @@ fr:
     attributes:
       message:
         body: Contenu
+        messagegroup_id: Groupe de messagerie
         order_id: Commande
         ordergroup_id: Cellule
         private: Privé
         recipient_tokens: Destinataires
+        send_method:
+          all: Envoyer à tous les membres
+          recipients: Envoyer à certains membres
+          order: Envoyer aux membres qui ont participé à une commande
+          ordergroup: Envoyer aux membres d'une cellule
+          messagegroup: Envoyer aux membres d'un groupe de messagerie
+          workgroup: Envoyer aux membres d'une équipe
         send_to_all: Envoyer à tous les membres
         subject: Sujet
         workgroup_id: Équipe
       messagegroup:
+        description: Description
         name: Nom
         user_tokens: Membres
+    models:
+      message: Message
+      messagegroup: Groupe de messagerie
   admin:
     ordergroups:
       show:
@@ -20,6 +32,33 @@ fr:
     users:
       show:
         send_message: Envoyer un message
+    messagegroups:
+      index:
+        title: Groupes de messagerie
+        first_paragraph: Les groupes de messagerie de Foodsoft peuvent être administrés sur cette page. Tu peux %{url}, les modifier ou les supprimer.
+        second_paragraph: " "
+        new_messagegroup: Ajouter
+        new_messagegroups: ajouter des groupes de messagerie
+      new:
+        title: Nouveau groupe de messagerie
+      edit:
+        title: Modifier le groupe de messagerie
+      show:
+        title: Groupe de messagerie %{name}
+        send_message: Envoyer un message
+      destroy:
+        error: "Le groupe de messagerie n'a pas pu être supprimé : %{error}"
+        notice: Le groupe de messagerie a été supprimé
+    confirm: Veux-tu vraiment supprimer %{name} ?
+  config:
+    hints:
+      mailing_list: Adresse email d'une liste de diffusion à utiliser à la place de la messagerie pour écrire à tous les membres.
+      mailing_list_subscribe: Adresse email à laquelle les membres peuvent écrire pour s'inscrire.
+      use_messages: Permettre aux membres de communiquer entre eux dans Foodsoft.
+    keys:
+      use_messages: Messages
+      mailing_list: Liste de diffusion
+      mailing_list_subscribe: Inscription à la liste de diffusion
   helpers:
     messages:
       write_message: Écrire un message
@@ -33,16 +72,40 @@ fr:
         view_all:
           text: 'Afficher %{messages} ou %{threads}'
           messages: tous les messages
+          threads: fils de discussion
     start_nav:
       write_message: Écrire un message
+  messagegroups:
+    index:
+      body: "Un groupe de messagerie est comme une liste de diffusion: tu peux rejoindre (ou quitter) chacun d'eux pour recevoir les messages qui lui sont envoyés."
+      title: Groupes de messagerie
+    join:
+      error: "Impossible de rejoindre le groupe de messagerie: %{error}"
+      notice: Tu as rejoint le groupe de messagerie
+    leave:
+      error: "Impossible de quitter le groupe de messagerie: %{error}"
+      notice: Tu as quitté le groupe de messagerie
+    messagegroup:
+      join: Rejoindre le groupe de messagerie
+      leave: Quitter le groupe de messagerie
   messages:
+    actionbar:
+      message_threads: Afficher par fils de discussion
+      messagegroups: Rejoindre des groupes de messagerie
+      messages: Afficher en liste
+      new: Nouveau message
     create:
       notice: Le message a bien été sauvegardé et est en cours d'envoi.
+    index:
+      title: Messages
     messages:
       reply: Répondre
     model:
       reply_header: ! 'Le %{when}, %{user} a écrit:'
+      reply_indent: "> %{line}"
+      reply_subject: "Re: %{subject}"
     new:
+      error_private: Désolé, ce message est privé.
       hint_private: Le message n'apparaîtra pas dans la boîte de réception du Foodsoft
       list:
         desc: ! 'Pour envoyer un message à tout le monde, passe par la mailing list "%{list}"'
@@ -50,17 +113,46 @@ fr:
         subscribe: Pour plus d'explications concernant la mailing list, consulte le %{link}
         subscribe_msg: Il faudra peut être d'abord t'inscrire à la mailing list.
         wiki: wiki (section mailing list)
+      message: message
       no_user_found: Aucun-e membre trouvée avec cet identifiant
+      order_item: "%{supplier_name} (retrait: %{pickup})"
+      reply_to: Ce message est une réponse à un autre %{link}.
       search: Rechercher ...
       search_user: Rechercher unE membre
       title: Nouveau message
     show:
       all_messages: Aperçu des messages
+      change_visibility: Modifier
       from: ! 'De:'
+      group: "Groupe:"
       reply: Répondre
+      reply_to: "En réponse à:"
       sent_on: ! 'Envoyé le:'
       subject: ! 'Sujet:'
       title: Afficher le contenu du message
+      to: "À:"
+      visibility: "Visibilité:"
+      visibility_private: Privé
+      visibility_public: Public
+    thread:
+      all_message_threads: Tous les fils de discussion
+      reply: Répondre
+      recipients: Destinataires
+    toggle_private:
+      not_allowed: Tu ne peux pas modifier la visibilité de ce message.
+  message_threads:
+    groupmessage_threads:
+      show_message_threads: tout afficher
+    index:
+      general: Messages généraux
+      title: Fils de discussion
+    message_threads:
+      last_reply_at: Dernière réponse le
+      last_reply_by: Dernière réponse de
+      started_at: Commencé le
+      started_by: Commencé par
+    show:
+      general: Messages généraux
   messages_mailer:
     foodsoft_message:
       footer: |
@@ -68,8 +160,17 @@ fr:
         Afficher ce message dans ton navigateur: %{msg_url}
         Préférences des messages: %{profile_url}
       reply: Répondre
-      see_message_online: Afficher ce message dans ton navigateur
-      messaging_options: Préférences des messages
+      see_message_online: Voir le message en ligne
+      messaging_options: Préférences de messagerie
+      footer_group: |
+        Envoyé au groupe: %{group}
+  navigation:
+    admin:
+      messagegroups: Groupes de messagerie
+    messages: Messages
+  shared:
+    user_form_fields:
+      messagegroups: Rejoindre ou quitter des groupes de messagerie
   simple_form:
     labels:
       settings:

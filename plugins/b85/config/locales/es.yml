@@ -1,0 +1,14 @@
+es:
+  suppliers:
+    remote_order_methods:
+      ftp_b85: FTP (BNN/B85)
+  orders:
+    model:
+      error_not_ftp_uploadable: El método de pedido del proveedor es «FTP», pero los artículos seleccionados no cumplen los criterios del formato de pedido (número de pedido existente de hasta 13 caracteres, conversión existente para la unidad del proveedor, tamaño del lote y cantidad pedida inferiores a 10.000).
+  activerecord:
+    errors:
+      models:
+        supplier:
+          attributes:
+            remote_order_method:
+              no_open_orders: solo se puede cambiar si no hay pedidos abiertos

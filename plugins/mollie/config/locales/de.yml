@@ -1,0 +1,42 @@
+de:
+  payments:
+    mollie:
+      new:
+        title: Konto aufladen
+        no_ordergroup: Du musst Mitglied einer Bestellgruppe sein
+      create:
+        invalid_amount: Ungültiger Betrag
+      form:
+        amount_pay: Zu zahlender Betrag
+        submit: Online bezahlen
+        financial_transaction_type: Kontotransaktionstyp
+        fee: Wähle die passenden Transaktionskosten
+        payment_method: Zahlungsart
+      controller:
+        result:
+          notice: Deinem Konto wurden %{amount} gutgeschrieben.
+          failed: Zahlung fehlgeschlagen.
+          wait: Der Betrag wird deinem Konto gutgeschrieben, sobald die Zahlung eingegangen ist.
+        transaction_note: Zahlung mit %{method}
+  config:
+    hints:
+      use_mollie: Mitgliedern erlauben, das Konto ihrer Bestellgruppe mit Online-Zahlungen über Mollie aufzuladen.
+      mollie:
+        api_key: Du findest den API-Schlüssel im Mollie-Dashboard. Verwende hier den Live-API-Schlüssel (oder den Test-API-Schlüssel für eine Demo-Instanz).
+        financial_transaction_type: Kontotransaktionstyp, der den Zahlungen über Mollie zugeordnet werden soll.
+        charge_fees: Den Bestellgruppen die Transaktionsgebühren von Mollie verrechnen. Das ist derzeit nur für EUR verfügbar.
+        currency: Währung, die Mollie verwenden soll (ISO-Code)
+        default_amount: Betrag, der standardmäßig für das Guthaben der Bestellgruppe vorgeschlagen wird.
+    keys:
+      use_mollie: Mollie verwenden
+      mollie:
+        api_key: API-Schlüssel
+        financial_transaction_type: Kontotransaktionstyp
+        charge_fees: Transaktionsgebühren verrechnen
+        currency: Währung
+        default_amount: Standardbetrag
+  home:
+    index:
+      credit_your_account: Konto aufladen
+    ordergroup:
+      credit_your_account: Konto aufladen

@@ -1,0 +1,15 @@
+es:
+  services:
+    dropdown:
+      my_services: mis servicios
+  config:
+    hints:
+      use_services: usar la adaptación moderna de los servicios
+    keys:
+      use_services: usar servicios
+  navigation:
+    planned_tasks:
+      title: Servicios
+      all: Todos los servicios
+    admin:
+      tasks: Servicios

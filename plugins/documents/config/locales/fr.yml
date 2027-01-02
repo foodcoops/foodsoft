@@ -4,4 +4,37 @@ fr:
       document:
         created_at: Créé le
         created_by: Crée par
+        data: Données
+        mime: Type MIME
         name: Nom
+  config:
+    hints:
+      documents_allowed_extension: Liste des extensions de fichiers autorisées, séparées par des espaces.
+      use_documents: Ajouter au menu de la boufcoop une page simple de partage de documents.
+    keys:
+      documents_allowed_extension: Extensions autorisées
+      use_documents: Activer les documents
+  navigation:
+    documents: Documents
+  documents:
+    create:
+      error: "Le document ou le dossier n'a pas pu être créé : %{error}"
+      not_allowed_mime: Le type de fichier "%{mime}" n'est pas autorisé. Demande à un-e administrateur-rice de l'autoriser.
+      notice: Le document ou le dossier a été créé
+    destroy:
+      error: "Le document ou le dossier n'a pas pu être supprimé : %{error}"
+      no_right: Tu n'as pas les droits nécessaires pour supprimer le document ou le dossier
+      notice: Le document ou le dossier a été supprimé
+    form:
+      new: Nouveau document
+      new_folder: Nouveau dossier
+      submit: Créer
+    index:
+      new: Ajouter un document
+      new_folder: Créer un dossier
+      title: Documents
+    move:
+      root_folder: Début
+      title: Déplacer
+    update:
+      notice: Le document ou le dossier a été déplacé

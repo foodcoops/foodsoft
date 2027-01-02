@@ -32,6 +32,24 @@ es:
     users:
       show:
         send_message: Enviar mensaje
+    messagegroups:
+      index:
+        title: Grupos de mensajes
+        first_paragraph: Aquí puedes administrar los grupos de mensajes de Foodsoft. Puedes %{url}, editarlos o borrarlos.
+        second_paragraph: " "
+        new_messagegroup: Añadir
+        new_messagegroups: añadir grupos de mensajes
+      new:
+        title: Nuevo grupo de mensajes
+      edit:
+        title: Editar grupo de mensajes
+      show:
+        title: Grupo de mensajes %{name}
+        send_message: Enviar mensaje
+      destroy:
+        error: "No se ha podido borrar el grupo de mensajes: %{error}"
+        notice: Se ha borrado el grupo de mensajes
+    confirm: ¿Realmente quieres borrar %{name}?
   config:
     hints:
       mailing_list: Lista de correo para usar en lugar del sistema de mensajería para enviar correo a todos los miembros.
@@ -63,7 +81,7 @@ es:
       title: Grupos de mensaje
     join:
       error: 'No pudo unirse al grupo de mensaje: %{error}'
-      notice: Se ha unido al grupo de mensajes
+      notice: Te has unido al grupo de mensajes
     leave:
       error: 'El grupo de mensajes no se ha podido dejar: %{error}'
       notice: Se ha dejado el grupo de mensajes
@@ -73,7 +91,7 @@ es:
   messages:
     actionbar:
       message_threads: Muestra como hilos
-      messagegroups: Suscribirse a este grupo
+      messagegroups: Unirse a grupos de mensajes
       messages: Muestra como lista
       new: Nuevo mensaje
     create:
@@ -121,7 +139,7 @@ es:
       reply: Responde
       recipients: Destinatarios
     toggle_private:
-      not_allowed: No puede cambiar la visibilidad del mensaje.
+      not_allowed: No puedes cambiar la visibilidad del mensaje.
   message_threads:
     groupmessage_threads:
       show_message_threads: muestra todos
@@ -141,6 +159,9 @@ es:
         Respuesta: %{reply_url}
         Ver mensaje en línea: %{msg_url}
         Opciones de mensaje: %{profile_url}
+      reply: Responder
+      see_message_online: Ver mensaje en línea
+      messaging_options: Opciones de mensajes
       footer_group: |
         Enviado al grupo: %{group}
   navigation:

@@ -30,3 +30,22 @@ en:
       title: Printer jobs
     show:
       title: Printer job %{id}
+      requeue: Requeue
+    jobs:
+      requeue: Requeue
+  activerecord:
+    attributes:
+      printer_job:
+        created_by: Created by
+        document: Document
+        finished_at: Finished at
+        finished_by: Finished by
+        id: ID
+        last_update_at: Last updated
+        last_update_state: State
+        order: Order
+        pickup: Pickup
+      printer_job_update:
+        created_at: Time
+        message: Message
+        state: State

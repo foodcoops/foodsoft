@@ -6,3 +6,6 @@ en:
       logged_in: Logged in!
     redirect:
       invalid_url: Redirect not allowed
+    sso:
+      invalid_signature: Invalid signature
+      nonce_missing: Nonce is missing

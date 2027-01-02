@@ -50,7 +50,7 @@
                         %s=article.name
 
             %td
-              = form.input :supplier_order_unit, as: :select, collection: [], label: false, include_blank: t('.custom_unit'), input_html: {class: 'form-control', 'data-initial-value': sample[:conversion_result][:supplier_order_unit]}
+              = form.input :supplier_order_unit, as: :select, collection: [], label: false, include_blank: t('shared.article_fields_units.custom_unit'), input_html: {class: 'form-control', 'data-initial-value': sample[:conversion_result][:supplier_order_unit]}
             %td
               .d-flex.gap-1.align-items-center
                 = field_with_preset_value_and_errors(form: form,
@@ -67,7 +67,7 @@
                     field: :group_order_granularity,
                     value: sample[:conversion_result][:group_order_granularity],
                     errors: sample[:errors]&.messages&.dig(:"latest_article_version.group_order_granularity"),
-                    input_html: { type: :number, class: 'form-control', required: true, step: 0.001, title: "steps in which ordergroups can order this article" })
+                    input_html: { type: :number, class: 'form-control', required: true, step: 0.001, title: t('shared.article_fields_units.group_order_granularity_title') })
                 %span
                   = '&times;'.html_safe
                 = form.input :group_order_unit, as: :select, collection: [], input_html: {'data-initial-value': sample[:conversion_result][:group_order_unit], class: 'form-control'}, label: false, include_blank: false, wrapper: :inline_form

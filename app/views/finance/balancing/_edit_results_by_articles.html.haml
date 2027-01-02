@@ -49,7 +49,7 @@
       = render :partial => "order_article_result", :locals => {:order_article => order_article}
 
     %tr
-      %td{ colspan: 10 } The following were not ordered
+      %td{ colspan: 10 }= t '.not_ordered'
 
     - for order_article in @articles.select { |oa| oa.units == 0 }
       = render :partial => "order_article_result", :locals => {:order_article => order_article}

@@ -173,7 +173,7 @@ unece_units:
     name: Bottle
     abbreviation: btl.
     aliases:
-    - btl
+      - btl
   XBC:
     name: Bottlecrate / bottlerack
   XBQ:
@@ -494,7 +494,7 @@ unece_units:
     name: Package
     abbreviation: pkg.
     aliases:
-    - pkg
+      - pkg
   XPC:
     name: Parcel
   XPX:
@@ -744,7 +744,7 @@ unece_units:
   XPP:
     name: Piece
     aliases:
-    - pc
+      - pc
   XDU:
     name: Polystyrene tray, one layer, no cover
   XGU:
@@ -837,597 +837,597 @@ unece_units:
     name: decimetre
     long_name: decimetre
     symbols:
-    - dm
+      - dm
   CMT:
     name: centimetre
     long_name: centimetre
     symbols:
-    - cm
+      - cm
   4H:
     name: micrometre
     long_name: micrometre (micron)
     symbols:
-    - µm
+      - µm
   MMT:
     name: millimetre
     long_name: millimetre
     symbols:
-    - mm
+      - mm
   HMT:
     name: hectometre
     long_name: hectometre
     symbols:
-    - hm
+      - hm
   KMT:
     name: kilometre
     long_name: kilometre
     symbols:
-    - km
+      - km
   A45:
     name: decametre
     long_name: decametre
     symbols:
-    - dam
+      - dam
   INH:
     name: inch
     long_name: inch
     symbols:
-    - in
+      - in
   FOT:
     name: foot
     long_name: foot
     symbols:
-    - ft
+      - ft
   YRD:
     name: yard
     long_name: yard
     symbols:
-    - yd
+      - yd
   SMI:
     name: mile
     long_name: mile (statute mile)
     symbols:
-    - mile
-  '77':
+      - mile
+  "77":
     name: milli-inch
     long_name: milli-inch
     symbols:
-    - mil
+      - mil
   MTK:
     name: square metre
     long_name: square metre
     symbols:
-    - m²
-    - sq m
+      - m²
+      - sq m
   DAA:
     name: decare
     long_name: decare
     symbols:
-    - daa
+      - daa
   KMK:
     name: square kilometre
     long_name: square kilometre
     symbols:
-    - km²
-    - sq km
+      - km²
+      - sq km
   CMK:
     name: square centimetre
     long_name: square centimetre
     symbols:
-    - cm²
-    - sq cm
+      - cm²
+      - sq cm
   DMK:
     name: square decimetre
     long_name: square decimetre
     symbols:
-    - dm²
-    - sq dm
+      - dm²
+      - sq dm
   H16:
     name: are
     long_name: square decametre
     symbols:
-    - a
-    - dam²
-    - sq dam
+      - a
+      - dam²
+      - sq dam
   H18:
     name: hectare
     long_name: square hectometre
     symbols:
-    - ha
-    - hm²
-    - sq hm
+      - ha
+      - hm²
+      - sq hm
   MMK:
     name: square millimetre
     long_name: square millimetre
     symbols:
-    - mm²
-    - sq mm
+      - mm²
+      - sq mm
   M47:
     name: circular mil
     long_name: circular mil
     symbols:
-    - cmil
+      - cmil
   INK:
     name: square inch
     long_name: square inch
     symbols:
-    - in²
-    - sq in
+      - in²
+      - sq in
   FTK:
     name: square foot
     long_name: square foot
     symbols:
-    - ft²
-    - sq ft
+      - ft²
+      - sq ft
   YDK:
     name: square yard
     long_name: square yard
     symbols:
-    - yd²
-    - sq yd
+      - yd²
+      - sq yd
   MIK:
     name: square mile
     long_name: square mile (statute mile)
     symbols:
-    - mi²
-    - sq mi
+      - mi²
+      - sq mi
   ACR:
     name: acre
     long_name: acre
     symbols:
-    - acre
+      - acre
   KGM:
     name: kilogram
     long_name: kilogram
     symbols:
-    - kg
+      - kg
     aliases:
-    - kilo
+      - kilo
   HGM:
     name: hectogram
     long_name: hectogram
     symbols:
-    - hg
+      - hg
   KTN:
     name: kilotonne
     long_name: kilotonne
     symbols:
-    - kt
+      - kt
   DJ:
     name: decagram
     long_name: decagram
     symbols:
-    - dag
-    - dkg
+      - dag
+      - dkg
   DG:
     name: decigram
     long_name: decigram
     symbols:
-    - dg
+      - dg
   CGM:
     name: centigram
     long_name: centigram
     symbols:
-    - cg
+      - cg
   DTN:
     name: decitonne
     long_name: decitonne
     symbols:
-    - dt
-    - dtn
+      - dt
+      - dtn
   MGM:
     name: milligram
     long_name: milligram
     symbols:
-    - mg
+      - mg
   2U:
     name: megagram
     long_name: megagram
     symbols:
-    - Mg
+      - Mg
   MC:
     name: microgram
     long_name: microgram
     symbols:
-    - µg
+      - µg
   GRM:
     name: gram
     long_name: gram
     symbols:
-    - g
+      - g
     aliases:
-    - gr
-    - grm
+      - gr
+      - grm
   TNE:
     name: metric ton
     long_name: tonne (metric)
     symbols:
-    - t
-    - mt
+      - t
+      - mt
   M86:
     name: pfund
     long_name: pfund
     symbols:
-    - pfd
+      - pfd
   LBR:
     name: pound
     long_name: pound
     symbols:
-    - lb
+      - lb
   GRN:
     name: grain
     long_name: grain
     symbols:
-    - gr
+      - gr
   ONZ:
     name: ounce
     long_name: ounce (avoirdupois)
     symbols:
-    - oz
+      - oz
   CWI:
     name: hundred weight
     long_name: hundred weight (UK)
     symbols:
-    - cwt
+      - cwt
   CWA:
     name: hundred pound (cwt) / hundred weight (US)
     long_name: hundred pound (cwt) / hundred weight (US)
     symbols:
-    - cwt
+      - cwt
   LTN:
     name: ton (UK) or long ton (US)
     long_name: ton (UK) or long ton (US)
     symbols:
-    - ton (UK)
+      - ton (UK)
   STI:
     name: stone
     long_name: stone (UK)
     symbols:
-    - st
+      - st
   STN:
     name: ton (US) or short ton (UK/US)
     long_name: ton (US) or short ton (UK/US)
     symbols:
-    - ton (US)
+      - ton (US)
   APZ:
     name: troy ounce
     long_name: troy ounce or apothecary ounce
     symbols:
-    - tr oz
+      - tr oz
   F13:
     name: slug
     long_name: slug
     symbols:
-    - slug
+      - slug
   SEC:
     name: second
     long_name: second [unit of time]
     symbols:
-    - s
+      - s
   MIN:
     name: minute
     long_name: minute [unit of time]
     symbols:
-    - min
+      - min
   HUR:
     name: hour
     long_name: hour
     symbols:
-    - h
+      - h
   DAY:
     name: day
     long_name: day
     symbols:
-    - d
+      - d
   C26:
     name: millisecond
     long_name: millisecond
     symbols:
-    - ms
+      - ms
   WEE:
     name: week
     long_name: week
     symbols:
-    - wk
+      - wk
   MON:
     name: month
     long_name: month
     symbols:
-    - mo
+      - mo
   ANN:
     name: year
     long_name: year
     symbols:
-    - y
+      - y
   MTQ:
     name: cubic metre
     long_name: cubic metre
     symbols:
-    - m³
+      - m³
   LTR:
     name: litre
     long_name: litre
     symbols:
-    - l
+      - l
   MAL:
     name: megalitre
     long_name: megalitre
     symbols:
-    - Ml
+      - Ml
   DLT:
     name: decilitre
     long_name: decilitre
     symbols:
-    - dl
+      - dl
   4G:
     name: microlitre
     long_name: microlitre
     symbols:
-    - µl
+      - µl
   K6:
     name: kilolitre
     long_name: kilolitre
     symbols:
-    - kl
+      - kl
   A44:
     name: decalitre
     long_name: decalitre
     symbols:
-    - dal
+      - dal
   MMQ:
     name: cubic millimetre
     long_name: cubic millimetre
     symbols:
-    - mm³
+      - mm³
   CMQ:
     name: cubic centimetre
     long_name: cubic centimetre
     symbols:
-    - cm³
-    - cc
-    - ccm
+      - cm³
+      - cc
+      - ccm
   DMQ:
     name: cubic decimetre
     long_name: cubic decimetre
     symbols:
-    - dm³
+      - dm³
   MLT:
     name: millilitre
     long_name: millilitre
     symbols:
-    - ml
+      - ml
   HLT:
     name: hectolitre
     long_name: hectolitre
     symbols:
-    - hl
+      - hl
   CLT:
     name: centilitre
     long_name: centilitre
     symbols:
-    - cl
+      - cl
   DMA:
     name: cubic decametre
     long_name: cubic decametre
     symbols:
-    - dam³
+      - dam³
   H19:
     name: cubic hectometre
     long_name: cubic hectometre
     symbols:
-    - hm³
+      - hm³
   H20:
     name: cubic kilometre
     long_name: cubic kilometre
     symbols:
-    - km³
+      - km³
   M67:
     name: acre-foot
     long_name: acre-foot (based on U.S. survey foot)
     symbols:
-    - acre-ft
+      - acre-ft
   M68:
     name: cord
     long_name: cord (128 ft3)
     symbols:
-    - cord
+      - cord
   M69:
     name: cubic mile
     long_name: cubic mile (UK statute)
     symbols:
-    - mi³
+      - mi³
   M70:
     name: register ton
     long_name: register ton
     symbols:
-    - RT
+      - RT
   5I:
     name: standard cubic foot
     long_name: standard cubic foot
     symbols:
-    - std
+      - std
   INQ:
     name: cubic inch
     long_name: cubic inch
     symbols:
-    - in³
+      - in³
   FTQ:
     name: cubic foot
     long_name: cubic foot
     symbols:
-    - ft³
+      - ft³
   YDQ:
     name: cubic yard
     long_name: cubic yard
     symbols:
-    - yd³
+      - yd³
   GLI:
     name: gallon (UK)
     long_name: gallon (UK)
     symbols:
-    - gal
+      - gal
   GLL:
     name: gallon (US)
     long_name: gallon (US)
     symbols:
-    - gal
+      - gal
   PTI:
     name: pint (UK)
     long_name: pint (UK)
     symbols:
-    - pt
+      - pt
   QTI:
     name: quart (UK)
     long_name: quart (UK)
     symbols:
-    - qt
+      - qt
   PTL:
     name: liquid pint (US)
     long_name: liquid pint (US)
     symbols:
-    - liq pt
+      - liq pt
   QTL:
     name: liquid quart (US)
     long_name: liquid quart (US)
     symbols:
-    - liq qt
+      - liq qt
   PTD:
     name: dry pint (US)
     long_name: dry pint (US)
     symbols:
-    - dry pt
+      - dry pt
   OZI:
     name: fluid ounce (UK)
     long_name: fluid ounce (UK)
     symbols:
-    - fl oz
+      - fl oz
   J57:
     name: barrel (UK petroleum)
     long_name: barrel (UK petroleum)
     symbols:
-    - bbl
+      - bbl
   L43:
     name: peck (UK)
     long_name: peck (UK)
     symbols:
-    - pk (UK)
+      - pk (UK)
   L84:
     name: ton (UK shipping)
     long_name: ton (UK shipping)
     symbols:
-    - British shipping ton
+      - British shipping ton
   L86:
     name: ton (US shipping)
     long_name: ton (US shipping)
     symbols:
-    - "(US) shipping ton"
+      - "(US) shipping ton"
   OZA:
     name: fluid ounce (US)
     long_name: fluid ounce (US)
     symbols:
-    - fl oz
+      - fl oz
   BUI:
     name: bushel (UK)
     long_name: bushel (UK)
     symbols:
-    - bushel
+      - bushel
   BUA:
     name: bushel (US)
     long_name: bushel (US)
     symbols:
-    - bu
+      - bu
   BLL:
     name: barrel (US)
     long_name: barrel (US)
     symbols:
-    - barrel
+      - barrel
   BLD:
     name: dry barrel (US)
     long_name: dry barrel (US)
     symbols:
-    - bbl
+      - bbl
   GLD:
     name: dry gallon (US)
     long_name: dry gallon (US)
     symbols:
-    - dry gal
+      - dry gal
   QTD:
     name: dry quart (US)
     long_name: dry quart (US)
     symbols:
-    - dry qt
+      - dry qt
   G26:
     name: stere
     long_name: stere
     symbols:
-    - st
+      - st
   G21:
     name: cup
     long_name: cup [unit of volume]
     symbols:
-    - cup
+      - cup
   G24:
     name: tablespoon
     long_name: tablespoon (US)
     symbols:
-    - tbsp.
+      - tbsp.
   G25:
     name: teaspoon
     long_name: teaspoon (US)
     symbols:
-    - tsp.
+      - tsp.
   G23:
     name: peck (US)
     long_name: peck (US)
     symbols:
-    - pk (US)
+      - pk (US)
   JOU:
     name: joule
     long_name: joule
     symbols:
-    - J
+      - J
   J75:
     name: calorie
     long_name: calorie (mean)
     symbols:
-    - cal
+      - cal
   K51:
     name: kilocalorie
     long_name: kilocalorie (mean)
     symbols:
-    - kcal
+      - kcal
   J55:
     name: watt second
     long_name: watt second
     symbols:
-    - Ws
+      - Ws
   WHR:
     name: watt hour
     long_name: watt hour
     symbols:
-    - Wh
+      - Wh
   KWH:
     name: kilowatt hour
     long_name: kilowatt hour
     symbols:
-    - kWh
+      - kWh
   GWH:
     name: gigawatt hour
     long_name: gigawatt hour
     symbols:
-    - GWh
+      - GWh
   WTT:
     name: watt
     long_name: watt
     symbols:
-    - W
+      - W
   KWT:
     name: kilowatt
     long_name: kilowatt
     symbols:
-    - kW
+      - kW
   MAW:
     name: megawatt
     long_name: megawatt
     symbols:
-    - MW
+      - MW

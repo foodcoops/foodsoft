@@ -1,8 +1,4 @@
 nl:
-  activerecord:
-    attributes:
-      home:
-        credit_your_account: Geld storten
   home:
     index:
       credit_your_account: Geld storten
@@ -12,19 +8,21 @@ nl:
     mollie:
       new:
         title: Stort geld op je account
-        no_ordergroup: U dient lid te zijn van een huishouden
+        no_ordergroup: Je dient lid te zijn van een huishouden
       create:
         invalid_amount: Ongeldig bedrag
       form:
         amount_pay: Te betalen bedrag
-        method: Hoe te betalen
         submit: Betaal online
         financial_transaction_type: Financiële-transactietype
         fee: Selecteer de juiste transactiekosten
+        payment_method: Hoe te betalen
       controller:
         result:
-          notice: Er is %{amount} bijgeschreven op uw account.
+          notice: Er is %{amount} bijgeschreven op je account.
           failed: Betaling mislukt.
+          wait: Je tegoed wordt bijgewerkt zodra de betaling ontvangen is.
+        transaction_note: "%{method}-betaling"
   config:
     hints:
       use_mollie: Laat gebruikers zelf geld op de rekening van hun Foodsoft huishouden zetten met online betalingen via Mollie.

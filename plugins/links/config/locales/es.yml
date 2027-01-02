@@ -1,0 +1,25 @@
+es:
+  activerecord:
+    attributes:
+      link:
+        name: Nombre
+        url: URL
+        workgroup: Grupo de trabajo
+        indirect: Indirecto
+        authorization: Cabecera Authorization
+  admin:
+    links:
+      index:
+        title: Enlaces
+        new_link: Añadir nuevo enlace
+      form:
+        description: Si se selecciona un grupo de trabajo, el enlace solo es visible para sus miembros. Con la opción Indirecto, Foodsoft redirige a la dirección que devuelve la URL. Activa esta opción solo si entiendes exactamente cómo funciona.
+        title_new: Añadir enlace
+        title_edit: Editar enlace
+  links:
+    show:
+      indirect_no_location: La URL configurada no ha devuelto ninguna cabecera Location para la redirección.
+  navigation:
+    admin:
+      links: Enlaces
+    links: Enlaces

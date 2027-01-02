@@ -71,3 +71,7 @@ nl:
         above: '%{count} meer dan<br>beschikbaar'
         below: '%{count} blijft over'
         equal: alles verdeeld
+  group_orders:
+    show:
+      articles:
+        no_articles: Geen artikelen besteld

@@ -5,14 +5,14 @@ nl:
         body: Bericht
         messagegroup_id: Berichtengroep
         order_id: Bestelling
-        ordergroup_id: Bestelgroep
+        ordergroup_id: Huishouden
         private: Privé
         recipient_tokens: Geadresseerden
         send_method:
           all: Verzenden naar alle leden
           recipients: Verzenden naar specifieke leden
           order: Verzenden naar leden die besteld hebben
-          ordergroup: Verzenden naar leden van een bestelgroep
+          ordergroup: Verzenden naar leden van een huishouden
           messagegroup: Verzenden naar leden van een berichtengroep
           workgroup: Verzenden naar leden van een werkgroep
         send_to_all: Aan alle leden sturen
@@ -46,6 +46,9 @@ nl:
       show:
         title: Berichtgroep %{name}
         send_message: Bericht sturen
+      destroy:
+        error: "Berichtengroep kon niet verwijderd worden: %{error}"
+        notice: Berichtengroep is verwijderd
     confirm: Weet je het zeker dat je %{name} wil verwijderen?
   config:
     hints:

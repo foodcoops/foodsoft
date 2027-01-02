@@ -1,0 +1,69 @@
+fr:
+  activerecord:
+    attributes:
+      poll:
+        choices: Choix
+        created_at: Créé le
+        created_by: Créé par
+        description: Description
+        ends: Se termine le
+        name: Nom
+        max_points: Nombre maximal de points
+        min_points: Nombre minimal de points
+        multi_select_count: Nombre maximal
+        one_vote_per_ordergroup: Un seul vote par cellule
+        starts: Commence le
+        voting_method: Type de sondage
+        voting_methods:
+          event: Date
+          single_select: Choix unique
+          multi_select: Choix multiple
+          points: Points
+          resistance_points: Points de résistance
+      poll_vote:
+        name: Nom
+        note: Note
+        updated_at: Dernière mise à jour
+    models:
+      poll: Sondage
+  config:
+    hints:
+      use_polls: Activer des sondages simples.
+    keys:
+      use_polls: Activer les sondages
+  navigation:
+    polls: Sondages
+  polls:
+    choice:
+      remove: Supprimer
+      remove_choice: Supprimer ce choix
+    create:
+      error: "Le sondage n'a pas pu être créé : %{error}"
+      notice: Le sondage a été créé
+    edit:
+      title: Modifier le sondage
+    form:
+      already_voted: Les choix ne peuvent plus être modifiés, car des votes ont déjà été enregistrés.
+      new_choice: Choix supplémentaire
+      required_ordergroup_custom_field: Le champ '%{label}' de la cellule ne doit pas être vide
+      required_user_custom_field: Le champ '%{label}' du compte ne doit pas être vide
+    destroy:
+      error: "Le sondage n'a pas pu être supprimé : %{error}"
+      no_right: Tu n'as pas les droits nécessaires pour supprimer ce sondage
+      notice: Le sondage a été supprimé
+    index:
+      new_poll: Nouveau sondage
+      title: Sondages
+    new:
+      title: Nouveau sondage
+    polls:
+      vote: Voter
+    show:
+      vote: Voter
+      confirm: Veux-tu vraiment supprimer ce sondage ?
+    update:
+      error: "Le sondage n'a pas pu être mis à jour : %{error}"
+      notice: Le sondage a été mis à jour
+    vote:
+      submit: Voter
+      no_right: Tu ne peux pas participer à ce sondage

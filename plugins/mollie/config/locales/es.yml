@@ -1,0 +1,42 @@
+es:
+  payments:
+    mollie:
+      new:
+        title: Recarga tu cuenta
+        no_ordergroup: Tienes que ser miembro de un grupo de pedido
+      create:
+        invalid_amount: Importe inválido
+      form:
+        amount_pay: Importe a pagar
+        submit: Pagar en línea
+        financial_transaction_type: Tipo de transacción financiera
+        fee: Selecciona los gastos de transacción correspondientes
+        payment_method: Método de pago
+      controller:
+        result:
+          notice: Se han abonado %{amount} en tu cuenta.
+          failed: El pago ha fallado.
+          wait: Tu cuenta se recargará cuando se reciba el pago.
+        transaction_note: Pago con %{method}
+  config:
+    hints:
+      use_mollie: Permite que los miembros recarguen la cuenta de Foodsoft de su grupo de pedido con pagos en línea a través de Mollie.
+      mollie:
+        api_key: Encontrarás la clave API en el panel de Mollie. Usa aquí la clave API real (o la clave API de prueba para una instancia de demostración).
+        financial_transaction_type: Tipo de transacción financiera que se asigna a los pagos de Mollie.
+        charge_fees: Cobrar a los grupos de pedido los gastos de transacción de Mollie. De momento solo está disponible para EUR.
+        currency: Moneda que debe usar Mollie (código ISO)
+        default_amount: Importe por defecto para recargar la cuenta del grupo de pedido.
+    keys:
+      use_mollie: Usar Mollie
+      mollie:
+        api_key: Clave API
+        financial_transaction_type: Tipo de transacción financiera
+        charge_fees: Cobrar gastos de transacción
+        currency: Moneda
+        default_amount: Importe por defecto
+  home:
+    index:
+      credit_your_account: Recarga tu cuenta
+    ordergroup:
+      credit_your_account: Recarga tu cuenta

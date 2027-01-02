@@ -6,3 +6,6 @@ es:
       logged_in: Estás adentro!
     redirect:
       invalid_url: Redirección no permitida
+    sso:
+      invalid_signature: Firma inválida
+      nonce_missing: Falta el nonce

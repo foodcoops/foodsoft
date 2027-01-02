@@ -1,0 +1,15 @@
+tr:
+  services:
+    dropdown:
+      my_services: hizmetlerim
+  config:
+    hints:
+      use_services: modern hizmet uyarlamasını kullan
+    keys:
+      use_services: hizmetleri kullan
+  navigation:
+    planned_tasks:
+      title: Hizmetler
+      all: Tüm hizmetler
+    admin:
+      tasks: Hizmetler

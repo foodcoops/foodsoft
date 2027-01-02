@@ -31,14 +31,14 @@
       - if f.object.attachments.attached?
         .form-group
           %label.control-label
-            = t('ui.delete_attachment')
+            = Invoice.human_attribute_name(:delete_attachment)
           - f.object.attachments.reject(&:new_record?).each do |attachment|
             .control-text{id: "attachment_#{attachment.id}"}
               = f.hidden_field :attachments, value: attachment.signed_id, multiple: true
               = link_to url_for(attachment), target: "_blank" do
                 = image_tag attachment.preview(resize_to_limit: [100, 100]) if attachment.previewable?
                 = image_tag attachment.variant(resize_to_limit: [100, 100]) if attachment.variable?
-              = link_to 'Delete', delete_attachment_finance_invoice_path(f.object, attachment_id: attachment.id), method: :delete, remote: true, class: 'btn'
+              = link_to t('ui.delete'), delete_attachment_finance_invoice_path(f.object, attachment_id: attachment.id), method: :delete, remote: true, class: 'btn'
               %label= attachment.filename
               %hr
       = f.input :note
