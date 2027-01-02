@@ -8,6 +8,7 @@ class AlterArticlesAddMoreUnitLogic < ActiveRecord::Migration[5.2]
       t.column :group_order_granularity, :decimal, precision: 8, scale: 3, null: false, default: 1
       t.column :minimum_order_quantity, :float
       t.change :price, :decimal, precision: 12, scale: 6, null: false, default: '0.0', comment: 'stored in `article_versions.supplier_order_unit`'
+      t.change :deposit, :decimal, precision: 8, scale: 2, null: false, default: '0.0', comment: 'stored in `article_versions.supplier_order_unit`'
       t.change :unit, :string, null: true, default: nil
     end
 
@@ -19,7 +20,7 @@ class AlterArticlesAddMoreUnitLogic < ActiveRecord::Migration[5.2]
       t.column :unit, :string, length: 3
     end
 
-    article_versions = select_all('SELECT id, unit, unit_quantity, price FROM article_versions WHERE unit_quantity > 1 AND NOT unit IS NULL')
+    article_versions = select_all('SELECT id, unit, unit_quantity, price, deposit FROM article_versions WHERE unit_quantity > 1 AND NOT unit IS NULL')
     article_versions.each do |article_version|
       insert(%{
         INSERT INTO article_unit_ratios (article_version_id, sort, quantity, unit)
@@ -38,6 +39,7 @@ class AlterArticlesAddMoreUnitLogic < ActiveRecord::Migration[5.2]
           group_order_granularity = #{quote 1},
           group_order_unit = #{quote 'XPP'},
           price = LEAST(#{quote article_version['price'].to_f * article_version['unit_quantity']}, 999999),
+          deposit = LEAST(#{quote article_version['deposit'].to_f * article_version['unit_quantity']}, 999999),
           price_unit = #{quote 'XPP'},
           billing_unit = #{quote 'XPP'}
         WHERE article_versions.id = #{quote article_version['id']}
@@ -77,6 +79,7 @@ class AlterArticlesAddMoreUnitLogic < ActiveRecord::Migration[5.2]
       t.remove :minimum_order_quantity
       t.column :unit_quantity, :integer, null: false
       t.change :price, :decimal, precision: 8, scale: 2, null: false, comment: ''
+      t.change :deposit, :decimal, precision: 8, scale: 2, null: false, default: '0.0', comment: ''
       t.change :unit, :string, null: true, default: ''
     end
 

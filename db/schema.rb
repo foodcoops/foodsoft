@@ -77,7 +77,7 @@ ActiveRecord::Schema[7.2].define(version: 2026_11_29_160000) do
     t.integer "article_id", null: false
     t.decimal "price", precision: 12, scale: 6, default: "0.0", null: false, comment: "stored in `article_versions.supplier_order_unit`"
     t.decimal "tax", precision: 8, scale: 2, default: "0.0", null: false
-    t.decimal "deposit", precision: 8, scale: 2, default: "0.0", null: false
+    t.decimal "deposit", precision: 8, scale: 2, default: "0.0", null: false, comment: "stored in `article_versions.supplier_order_unit`"
     t.datetime "created_at"
     t.string "name", default: "", null: false
     t.integer "article_category_id", default: 0, null: false
