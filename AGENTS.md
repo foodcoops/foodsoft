@@ -31,6 +31,7 @@ Tests and RuboCop also run for every pull request and have to pass. Always run t
 Read the page before changing something in its area:
 
 - [Articles, versions and units](doc/architecture/articles-and-units.md): article fields, UNECE units, conversion, and when a new version is created.
+- [Synchronizing articles](doc/architecture/article-synchronization.md): sharing suppliers between foodcoops, importing from a server or a file.
 - [Publish/subscribe](doc/design_patterns/publish_subscribe.md)
 - [Finance](doc/building%20blocks/finance/finance.md)
 
