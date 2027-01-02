@@ -8,6 +8,7 @@ class AlterArticlesAddMoreUnitLogic < ActiveRecord::Migration[5.2]
       t.column :group_order_granularity, :decimal, precision: 8, scale: 3, null: false, default: 1
       t.column :minimum_order_quantity, :float
       t.change :price, :decimal, precision: 12, scale: 6, null: false, default: '0.0', comment: 'stored in `article_versions.supplier_order_unit`'
+      t.change :deposit, :decimal, precision: 8, scale: 2, null: false, default: '0.0', comment: 'stored in `article_versions.supplier_order_unit`'
       t.change :unit, :string, null: true, default: nil
     end
 
@@ -78,6 +79,7 @@ class AlterArticlesAddMoreUnitLogic < ActiveRecord::Migration[5.2]
       t.remove :minimum_order_quantity
       t.column :unit_quantity, :integer, null: false
       t.change :price, :decimal, precision: 8, scale: 2, null: false, comment: ''
+      t.change :deposit, :decimal, precision: 8, scale: 2, null: false, default: '0.0', comment: ''
       t.change :unit, :string, null: true, default: ''
     end
 
