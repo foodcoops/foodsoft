@@ -1,6 +1,6 @@
 # Synchronizing articles
 
-How a supplier's articles get into Foodsoft from another Foodsoft, from a server or from a file. For the article fields themselves, see [Articles, versions and units](articles-and-units.md).
+How a supplier's articles get into Foodsoft from another Foodsoft, from a server or from a file. For the article fields themselves, see [Articles, versions and units](versions-and-units.md).
 
 ## Overview
 
@@ -64,7 +64,7 @@ The articles are provided by the API at `/<foodcoop>/api/v2/shared_suppliers/{uu
 
 ## Saving
 
-`SupplierSyncService#persist` saves everything in one transaction: if one article is invalid, nothing is saved. The usual [versioning rules](articles-and-units.md#article-versioning) apply, so orders that have ended keep their data.
+`SupplierSyncService#persist` saves everything in one transaction: if one article is invalid, nothing is saved. The usual [versioning rules](versions-and-units.md#article-versioning) apply, so orders that have ended keep their data.
 
 - **Manually:** the user sees all changes in a form first, can correct them and choose the missing categories.
 - **Daily:** the task `foodsoft:remote_sync_suppliers` (scheduled in `config/schedule.rb`) saves without asking. As an article needs a category, a new article from another Foodsoft makes the whole synchronization of this supplier fail, until somebody synchronizes manually.

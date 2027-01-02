@@ -30,10 +30,9 @@ Tests and RuboCop also run for every pull request and have to pass. Always run t
 
 Read the page before changing something in its area:
 
-- [Articles, versions and units](doc/architecture/articles-and-units.md): article fields, UNECE units, conversion, and when a new version is created.
-- [Synchronizing articles](doc/architecture/article-synchronization.md): sharing suppliers between foodcoops, importing from a server or a file.
-- [Publish/subscribe](doc/design_patterns/publish_subscribe.md)
-- [Finance](doc/building%20blocks/finance/finance.md)
+- [Articles, versions and units](doc/architecture/articles/versions-and-units.md): article fields, UNECE units, conversion, and when a new version is created.
+- [Synchronizing articles](doc/architecture/articles/synchronization.md): sharing suppliers between foodcoops, importing from a server or a file.
+- [Finance](doc/architecture/finance/finance.md): transactions, their types and classes, and how they relate to invoices and bank accounts.
 
 **If you change a concept described in `doc/architecture`, update the page in the same pull request.** Only describe what can't easily be seen in the code: reasons, rules and misleading names.
 
@@ -41,6 +40,7 @@ Read the page before changing something in its area:
 
 - Don't hard-code texts. Put them into `config/locales`, or into the plugin's own `config/locales`.
 - One installation can serve several foodcoops, each with its own database and settings. So don't keep a foodcoop's data in global variables or class variables.
+- When an AJAX request has changed data, its response triggers an event on `document`, named like `StockArticle#create`. Pages that show the data listen to it and update themselves.
 - Add a test for every bug fix and every new feature.
 - Start commit messages with the issue, e.g. `Fixes #123: Show the deposit in the order form`.
 
