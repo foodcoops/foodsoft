@@ -120,16 +120,6 @@ class Article < ApplicationRecord
     order.order_articles.includes(:article_version).where(article_version: { article_id: id }).where('quantity > 0').one?
   end
 
-  # to get the correspondent shared article
-  def shared_article(supplier = self.supplier)
-    order_number.blank? and return nil
-    @shared_article ||= begin
-                          supplier.shared_supplier.find_article_by_number(order_number)
-    rescue StandardError
-                          nil
-    end
-  end
-
   # Return article attributes that were changed
   # @param new_article [Article] New article to update self
   # @return [Hash<Symbol, Object>] Attributes with new values

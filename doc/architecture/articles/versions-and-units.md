@@ -28,7 +28,6 @@ Only fields whose meaning isn't obvious from their name are listed.
 | `type` | `StockArticle` for articles in stock, otherwise empty (single-table inheritance). |
 | `quantity` | Quantity in stock, the sum of all `stock_changes`. Only used by `StockArticle`. |
 | `deleted_at` | Articles are never removed from the database, only marked as deleted, as old orders still need them. |
-| `shared_updated_on` | No longer used. |
 
 **Deprecated:** `Article` still passes reading and writing of nearly all `article_versions` fields on to its latest version, so `article.price` is the same as `article.latest_article_version.price`. This is used all over the code, but should be removed at some point, see [#1109](https://github.com/foodcoops/foodsoft/issues/1109). In new code, use the version directly.
 
