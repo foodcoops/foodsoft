@@ -75,7 +75,3 @@ The articles are provided by the API at `/<foodcoop>/api/v2/shared_suppliers/{uu
 - **A Foodsoft that doesn't know the field yet can't synchronize any more**, as it tries to assign everything it receives.
 - Add the field to `Article#unequal_attributes`, otherwise it is only set for new articles and never updated.
 - Add it to the import and export of files (`FoodsoftFile`, `ArticlesCsv`) and to `ExternalArticle` in `spec/swagger_helper.rb`.
-
-## Leftovers from sharedlists
-
-`Article#shared_article`, `articles.shared_updated_on` and the setting `shared_lists` no longer have any function. Don't use them.

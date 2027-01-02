@@ -8,10 +8,10 @@
 # In addition to the configuration file, values can be overridden in the database
 # using {RailsSettings::CachedSettings} as +foodcoop.<foodcoop_scope>.**+.
 #
-# Some values may not be set in the database (e.g. the database connection to
-# sharedlists, or +default_scope+), these are defined as children of the
-# +protected+ key. The default contains a sensible list, but you can modify
-# that. Here's an almost minimal example:
+# Some values may not be set in the database (e.g. the database connection, or
+# +default_scope+), these are defined as children of the +protected+ key. The
+# default contains a sensible list, but you can modify that. Here's an almost
+# minimal example:
 #
 #     default:
 #       default_scope: f
@@ -25,7 +25,6 @@
 #       price_markup: 6                 # foodcoop margin
 #
 #       protected:
-#         shared_lists: false           # allow database connection override
 #         use_messages: true            # foodcoops can't disable the use of messages
 #
 # When you like to whitelist protected attributes, define an entry +all: true+,
@@ -271,6 +270,8 @@ class FoodsoftConfig
           multi_coop_install: true,
           default_scope: true,
           notification: true,
+          # No longer used, but old configuration files may still contain it along with a database password.
+          # Settings that aren't protected are displayed in the configuration screen.
           shared_lists: true,
           protected: true,
           database: true,
