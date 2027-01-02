@@ -32,6 +32,7 @@ Read the page before changing something in its area:
 
 - [Articles, versions and units](doc/architecture/articles/versions-and-units.md): article fields, UNECE units, conversion, and when a new version is created.
 - [Synchronizing articles](doc/architecture/articles/synchronization.md): sharing suppliers between foodcoops, importing from a server or a file.
+- [Distributing articles](doc/architecture/orders/distribution.md): how much is ordered from the supplier, and which ordergroup gets how much.
 - [Finance](doc/architecture/finance/finance.md): transactions, their types and classes, and how they relate to invoices and bank accounts.
 
 **If you change a concept described in `doc/architecture`, update the page in the same pull request.** Only describe what can't easily be seen in the code: reasons, rules and misleading names.

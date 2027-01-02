@@ -37,7 +37,7 @@ class GroupOrderArticle < ApplicationRecord
   # Updates the quantity/tolerance for this GroupOrderArticle by updating both GroupOrderArticle properties
   # and the associated GroupOrderArticleQuantities chronologically.
   #
-  # See description of the ordering algorithm in the general application documentation for details.
+  # See doc/architecture/orders/distribution.md for a description of the algorithm.
   def update_quantities(quantity, tolerance)
     logger.debug("GroupOrderArticle[#{id}].update_quantities(#{quantity}, #{tolerance})")
     logger.debug("Current quantity = #{self.quantity}, tolerance = #{self.tolerance}")
@@ -115,7 +115,7 @@ class GroupOrderArticle < ApplicationRecord
   # Determines how many items of this article the Ordergroup receives.
   # Returns a hash with three keys: :quantity / :tolerance / :total
   #
-  # See description of the ordering algorithm in the general application documentation for details.
+  # See doc/architecture/orders/distribution.md for a description of the algorithm.
   def calculate_result(total = nil)
     # return memoized result unless a total is given
     return @calculate_result if total.nil? && !@calculate_result.nil?
