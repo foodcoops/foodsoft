@@ -1262,6 +1262,8 @@ en:
     tasks:
       required_users: "%{count} members are still needed!"
       task_title: "%{name} (%{duration}h)"
+      accepted: accepted
+      unaccepted: not yet accepted
     unit_conversion_fields:
       title: Convert units
       disabled_title: Unit cannot be converted

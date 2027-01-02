@@ -1,7 +1,15 @@
 module TasksHelper
   def task_assignments(task)
     task.assignments.map do |ass|
-      content_tag :span, show_user(ass.user), class: (ass.accepted? ? 'accepted' : 'unaccepted')
+      state = ass.accepted? ? 'accepted' : 'unaccepted'
+      label = I18n.t("helpers.tasks.#{state}")
+      # The state must not be conveyed by the name's colour alone, so that
+      # it stays distinguishable for people with a red-green deficiency,
+      # in greyscale and for screen readers.
+      marker = content_tag :span, (ass.accepted? ? '✓' : '?'), 'aria-hidden': true
+      state_text = content_tag :span, "(#{label})", class: 'sr-only'
+      content_tag :span, safe_join([show_user(ass.user), ' ', marker, state_text]),
+                  class: state, title: label
     end.join(', ').html_safe
   end
 
