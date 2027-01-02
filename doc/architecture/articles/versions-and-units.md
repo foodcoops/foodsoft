@@ -134,6 +134,16 @@ This results in:
 - 1 bottle is 1 / 20 × 10 = 0.5 litres. It is also 500 millilitres (`MLT`), as litres and millilitres have the same base unit.
 - The price is 30 € / 20 = 1.50 € per bottle and 30 € / 10 = 3 € per litre.
 
+### Migration from text units
+
+Before version 5, every unit was free text in `unit`, and `unit_quantity` was the number of them in a pack. Many foodcoops still have such articles:
+
+- **The database migration** only kept them working. 10 × "100g" became the custom unit "10x100g" with a ratio of 10 `XPP` (piece). Members order, and the price is shown, per piece.
+- **Users convert them to UNECE units** themselves, per supplier (`ArticlesController#migrate_units`). `ArticleUnitsLib.convert_old_unit` suggests units, which users can correct. `suppliers.unit_migration_completed` contains the time when this was done. As long as it is empty, the article list offers the migration.
+- Past orders aren't affected, as the usual [versioning rules](#article-versioning) apply.
+
+So code must always be able to handle articles without a `supplier_order_unit`.
+
 ### Which quantity is in which unit?
 
 | Field | Unit |
